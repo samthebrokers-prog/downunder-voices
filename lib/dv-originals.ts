@@ -31,6 +31,158 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'gas-security-fund-todd-energy-loans-subsidy-pause-it-2026',
+    publishedAt: '2026-11-28T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Officials say the Gas Security Fund loans look like subsidies. Pause the fund for good and back cheaper clean energy`,
+    summary: `Treasury and foreign affairs officials raised red flags about $23.5 million in taxpayer loans to Todd Energy. Even Shane Jones now says the fund could be paused. The next government should go further and put that money into power that lowers bills.`,
+    body: `For more than a year ministers have told New Zealanders that the $200 million Gas Security Fund is a sensible, businesslike loan scheme, not a handout to the oil and gas industry. This week their own officials said otherwise, and the minister in charge blinked.
+
+According to RNZ reporter Lauren Crimp, writing on 26 November, official documents first released to the NZ Herald show that staff at the Ministry of Foreign Affairs and Trade advised that the fund's first investments were likely to be treated as subsidies. Separate Treasury advice warned that the loans were comparatively concessionary: in plain English, cheaper than a commercial lender would offer. Faced with that, Resources Minister Shane Jones told RNZ that if he is part of the next government it would be reasonable to pause the fund and take a closer look.
+
+That is a remarkable turnaround, and it is the right instinct. But a pause is not enough. The fund should be wound up, and the money that is left should go into the cheapest, fastest ways of keeping the lights on and bills down.
+
+What the taxpayer is actually paying for
+
+Start with what ministers themselves announced. On 7 September, Shane Jones and Associate Finance Minister Chris Bishop said the fund would lend up to $23.5 million to two Todd Energy projects in Taranaki. The larger loan, up to $16.2 million, is for drilling and connecting a new well at the McKee field, with Todd putting in almost $7 million of its own. The second, up to $7.3 million, is to convert an existing well to reach a deeper reservoir, with Todd contributing about $3.1 million.
+
+Do the sums on that first project and the public is lending roughly 70 per cent of the cost. Green Party co-leader Chlöe Swarbrick made exactly that point to RNZ. When a private company puts in three dollars and the taxpayer puts in seven, on terms Treasury calls better than the market would offer, it is fair to ask who is carrying the risk and who keeps the reward.
+
+The ministers' release said the two projects could unlock up to 19.9 petajoules of extra gas over five to nine years, peaking at about 4 petajoules a year, which they put at about 6 per cent of New Zealand's expected gas production in 2027. Bishop said the first year's output equalled the power used by more than 80,000 households, and described the purpose in these words: "We're using public funding to de-risk new gas well drilling."
+
+That sentence is the whole debate. De-risking drilling for a profitable private company is a policy choice. It is not a neutral loan.
+
+Why the subsidy label matters
+
+Ministers have long insisted that the fund does not subsidise fossil fuels. RNZ reported that Jones and other ministers have repeatedly denied it, and that the Greens have accused them of lying, which ministers reject. Jones told RNZ: "That's a loan. A loan is not a subsidy." He also dismissed the officials' view as a narrow interpretation driven by globalists, and said he would not accept every word from Treasury or MFAT.
+
+The trouble is that the label is not just a matter of political spin. RNZ reported that MFAT's own draft talking points acknowledged that offering fossil fuel subsidies could breach some of New Zealand's trade agreements, although officials noted that these particular loans were consistent with them. If our own officials judge that we are handing out fossil fuel subsidies, our standing with trading partners is on the line as well as our money at home.
+
+There is also an honesty point. When the people whose job is to give free and frank advice say one thing, and ministers tell the public the opposite, voters deserve to see the advice. The fact that these documents reached the public through the Herald and the Greens, not through the ministers, says something about how this fund has been run.
+
+It will not fix this winter or next
+
+The strongest argument for the fund was speed: New Zealand's gas supply is falling, and ministers said public money would bring new gas to market faster. Yet RNZ reported that the government's own information has the Todd projects producing gas only by the end of next year if they succeed, and that official advice showed no new gas fields were likely to be found and developed before 2035.
+
+So the fund is not a quick fix. At best it slows the decline at the margins, at a price set by a minister rather than a market. For a country facing tight electricity supply right now, that is a poor use of scarce public money.
+
+A better use of $200 million
+
+Imagine the same money aimed at the demand side. Insulating and heating cold rental homes reduces winter peaks. Helping households and marae put solar panels and batteries on their roofs takes pressure off the grid in the evenings. Backing community energy schemes and grid-scale batteries can store cheap wind and solar power for when it is needed. None of this depends on a drilling rig finding gas, and every dollar of it lowers bills for families rather than lifting returns for a single company.
+
+That is the approach Labour, the Greens and The Opportunity Party should insist on in this parliamentary term, whichever side forms the government. The Opportunity Party has made climate commitments one of its five core demands in the coalition talks, as the NZ Herald's Katie Bradford reported this week, according to a summary in The Democracy Project's 28 November briefing. Ending public money for fossil fuel exploration would be a clear, measurable test of whether any deal takes those commitments seriously.
+
+The government's case
+
+The government's case deserves a fair hearing. Ministers argue that gas still matters for electricity security during dry years, for industry and for many households, and that domestic supply has been falling faster than expected. They point out that the support is structured as repayable, time-limited loans with Todd putting in its own capital, rather than grants, and that an independent Gas Advisory Panel advises on each investment, as their 7 September release set out. Jones told RNZ that the government could have taken equity stakes but chose loans that must be paid back. Those are serious points: nobody wants blackouts, and the transition will take time.
+
+But the question is not whether gas has a role for some years yet. It does. The question is whether taxpayers should be lending money on soft terms to drill for it when their own officials call that a subsidy, when it will not deliver before the end of next year at the earliest, and when the same money could cut demand and bills straight away.
+
+What should happen now
+
+The caretaker government should make no further loans from the fund until coalition talks are settled. Whoever governs next should publish the full Treasury and MFAT advice, honour the legal terms of the existing loans, and then close the fund to new applications. The remaining money should be redirected into home insulation, rooftop solar and batteries, and community energy, with clear public reporting on what it achieves.
+
+Shane Jones has opened the door to a pause. Labour, the Greens and The Opportunity Party should walk through it and make sure it becomes a full stop.
+
+This is an opinion column.
+
+Sources: RNZ (Lauren Crimp), "Shane Jones promises to pause and review $200 million Gas Security Fund", 26 November 2026, as published by the Otago Daily Times; Beehive (Hon Shane Jones and Hon Chris Bishop), "First two Gas Security Fund projects announced", 7 September 2026; The Democracy Project (Bryce Edwards), "News Briefing: 28 November 2026", 27 November 2026, summarising NZ Herald reporting by Katie Bradford.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/gas-security-fund-todd-energy-loans-subsidy-pause-it-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'fonterra-z-energy-pmo-lobbying-register-price-of-any-deal-2026',
+    publishedAt: '2026-11-28T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A climate lobbying note vanished inside the PM's office. A lobbying register should be the price of any deal`,
+    summary: `Two of the country's biggest emitters handed the Prime Minister's office a draft law change, and no record was kept. The Opportunity Party wants lobbying reform as a bottom line. Labour and the Greens should back it, and National should accept it.`,
+    body: `New Zealand likes to think of itself as one of the cleanest democracies in the world. The story of the missing climate briefing note shows how easily that reputation can be taken for granted, and why fixing lobbying rules should be part of any deal to form the next government.
+
+What happened
+
+The facts are now well documented. As RNZ reporter Lillian Hanly set out in a timeline published by The Spinoff on 4 June, the Supreme Court ruled in February 2024 that Mike Smith could take his climate case against seven big emitters, including Fonterra and Z Energy, to trial. Around late June 2024, according to that timeline, a Fonterra government affairs staffer handed a printed briefing note to a staffer in the Prime Minister's office. It proposed a two-sentence change to the Climate Change Response Act to stop such lawsuits. Around a month later, a Z Energy staffer handed over the same or a similar document.
+
+In May 2026 Justice Minister Paul Goldsmith announced a law change that would bar liability in tort for emissions claims, including in current cases. Only after a court order did the companies' briefing note become public, and a spokesperson for the Prime Minister's office said at the time that it had no record of the meetings or the notes on file.
+
+On 1 July, 1News reported that Chief Ombudsman John Allen had found the office acted unreasonably when it failed to disclose the note in response to an Official Information Act request from the Environmental Law Initiative. Allen found that the note's suggested wording was reflected in the proposed amendments, and called such material "documents of significance to informing the legislative process". 1News also reported that the note had been emailed to the then chief policy adviser's personal email address, which the Ombudsman found particularly concerning.
+
+This week, The Post's Andrea Vance reported that the chief archivist had found the office breached the Public Records Act over these documents, and that Archives New Zealand would take no further action, according to a summary in The Democracy Project's 28 November briefing.
+
+Why this matters beyond one office
+
+None of this proves that the law change was written for Fonterra and Z Energy, and no one should claim it does. But it shows a gap. Two companies with a direct financial interest in a court case were able to put draft law in front of the country's most powerful office, and the public only learned about it through a court process and the media. Ordinary people who want to change the law make submissions to a select committee, in public. They do not get to hand-deliver wording to the Prime Minister's staff.
+
+A compulsory public lobbying register, with cooling-off rules that have real teeth, would close that gap.
+
+The price of a deal
+
+This is where the coalition talks come in. According to NZ Herald political reporting by Katie Bradford, summarised in the same Democracy Project briefing, The Opportunity Party's five core demands include political finance and lobbying reform. That is a demand Labour and the Greens should support without hesitation, and it is one National should be willing to meet if it wants TOP's votes.
+
+A good package would be simple: a public register of lobbyists and who they meet; publication of ministerial and senior advisers' diaries; a ban on using personal email for government business, backed by penalties; and a stronger, better-funded Archives New Zealand that can enforce the Public Records Act rather than simply note breaches.
+
+The government's case
+
+In fairness, the Prime Minister's office accepted the Ombudsman's decision and recommendations and apologised, as the Otago Daily Times reported on 30 June. Christopher Luxon called the handling unacceptable, and told reporters it "doesn't help build transparency or public trust", according to the RNZ timeline. The staffer involved had left the office, Goldsmith said he had no direct correspondence with the companies, and the National MP who first proposed a similar bill said he had no contact with them about it. Ministers also argue that business groups have every right to put their views to government.
+
+They do. But that right should be exercised in daylight. Accepting a finding after the fact is not the same as changing the rules so it cannot happen again. A lobbying register costs little, protects honest ministers as well as the public, and would show that the next government, whoever leads it, has learned something from this episode.
+
+This is an opinion column.
+
+Sources: The Spinoff (Lillian Hanly, RNZ), "Missing climate briefing note: Who knew what, and when?", 4 June 2026; 1News (Justin Hu), "PM's office breached OIA over climate note – Ombudsman", 1 July 2026; Otago Daily Times / RNZ, "'Unreasonable': PM's office slammed over missing lobbyist document", 30 June 2026; The Democracy Project (Bryce Edwards), "News Briefing: 28 November 2026", 27 November 2026, summarising reporting by The Post (Andrea Vance) and the NZ Herald (Katie Bradford).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/fonterra-z-energy-pmo-lobbying-register-price-of-any-deal-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'victoria-labor-wipeout-lessons-for-the-centre-left-2026',
+    publishedAt: '2026-11-28T21:15:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Victorian Labor was crushed after 12 years. The lesson for the centre-left is to fix the basics, not to move right`,
+    summary: `Labor fell to third on first preferences and lost its premier's own seat, while the Greens had a strong night and One Nation surged. Progressive parties in Canberra and Wellington should read the result carefully.`,
+    body: `Victorian Labor did not just lose on Saturday. It was flattened. After 12 years in government it was on track for a handful of seats, and the results carry a warning for every centre-left party on both sides of the Tasman.
+
+What happened
+
+Late on election night, ABC analysts were projecting that Jess Wilson's Liberal-National Coalition would win about 48 of the 88 seats in the Legislative Assembly, comfortably more than the 45 needed to govern. Labor, which held 54 seats going into the election, was on track for a single-digit total, and the ABC reported that it was running third on first preferences, behind the Coalition and One Nation. Premier Ben Carroll, who had led the party for only 123 days, lost his own seat of Niddrie. The ABC's Alex Sinnott and Emma D'Agostino reported that he is the first sitting state leader to lose his own seat since the Second World War. A string of ministers went with him.
+
+Carroll accepted the result with grace. "As leader of the party, I take full responsibility," he said, according to the ABC. Speaking to AFP, he was blunter about the timing of his elevation, saying "you can't outrun time".
+
+It was not a swing to the right everywhere
+
+The easy reading is that Victorians lurched to the right. The numbers do not quite say that. The ABC's Richard Willingham noted that the Coalition's primary vote looked almost the same as four years ago. The big movement was away from Labor, in two directions. One Nation surged, and the ABC projected it would win its first lower house seat in Kalkallo. At the same time, the Greens were heading for what the ABC described as perhaps their best vote on record, holding Melbourne and Brunswick and picking up Pascoe Vale.
+
+In other words, a large number of former Labor voters went looking for someone who would take their concerns seriously, and they did not all go the same way. Some went to a populist protest party. Many went further left.
+
+What Labor got wrong
+
+Labor's own people were frank on Sunday. Former federal leader Bill Shorten told the ABC the result came down to cost of living and health care, and urged the party to get back to doing the basics well. Others pointed to a leadership change that came too late, a government that had grown tired, and voters who felt they were no longer being listened to. Senior figures spoke of a party that failed to show what it stood for.
+
+That is the real lesson. Voters did not reject public transport, public schools or public hospitals. They rejected a government that seemed more focused on managing itself than on the grocery bill, the rent, the wait at the emergency department and the pothole on the road home.
+
+The lesson across the Tasman
+
+For federal Labor in Canberra, the message is that a big majority is not a fortress either. Deputy Prime Minister Richard Marles said the election was fought on state issues, and that is partly true, but the same pressures on household budgets are felt nationally.
+
+For New Zealand Labour, the Greens and The Opportunity Party, now facing months of coalition bargaining, the message is just as clear. Progressive parties win when they are visibly on the side of people struggling with the cost of living, and when they deliver concrete things: cheaper power, more homes, shorter waits for care. They lose when they look tired, divided or more interested in process than results. Moving to the right is not the answer. The Greens' strong night in Melbourne shows there is a real appetite for parties that say plainly what they believe.
+
+The other side
+
+The Coalition's win was decisive and it deserves respect. Jess Wilson campaigned on a fresh start, on lowering crime and on fixing regional roads, and AFP reported that she promised about A$20 billion in debt-reduction measures and to restore fiscal discipline in a state with the highest debt in the country. Many Victorians plainly wanted a change after 12 years, and Wilson is set to become the first woman elected premier of Victoria at a state election. Her government will be judged on whether it eases the pressure on families, and whether its savings land on services people rely on.
+
+The centre-left should not sulk about Saturday. It should learn from it.
+
+This is an opinion column.
+
+Sources: ABC News (Alex Sinnott and Emma D'Agostino), "Victorian Labor's crushing election defeat leaves leaders pondering future", 29 November 2026; ABC News, "Victorian election 2026 updates: Coalition wins in landslide, Labor faces wipe-out after 12 years in power", 28 November 2026; AFP via Arab News, "Australia's conservatives win landslide victory in bellwether state", 28 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/victoria-labor-wipeout-lessons-for-the-centre-left-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
     slug: 'winston-peters-no-longer-sole-kingmaker-2026',
     publishedAt: '2026-11-27T13:05:00.000Z',
     category: 'editorial-view',
