@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '29 November 2026',
+    image: '/editorial-cartoons/2026-11-29-democracy-sausage-early-voters.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon outside a fictional school voting centre on Victorian election day, where two glum fictional volunteers run a democracy sausage stall with a tower of white sliced bread, a near-empty cash tin and a teetering stack of trays labelled 1,200 snags; one says good news, no queues, bad news, no queues, while a cheerful fictional voter with an I voted early sticker walks past with his dog saying no thanks, love, voted last week',
+    headline: 'Early to the ballot box, missing from the barbecue',
+    summary:
+      'MPNEWS reports that nearly 70,000 Mornington Peninsula residents voted early in the Victorian state election, with more than half of Nepean’s enrolled voters casting a ballot before polling day. Early voting has grown to almost half of all enrolled voters on the peninsula, which means shorter queues on the day — for the polling booth and the sausage sizzle alike.',
+    sourceUrl:
+      'https://www.mpnews.com.au/2026/11/28/over-70000-peninsula-residents-forego-democracy-sausage-to-vote-early/',
+    sourceLabel:
+      'MPNEWS — nearly 70,000 peninsula voters cast early ballots before election day',
+    question: 'Do you vote early, or is the polling-day sausage sizzle part of the tradition for you? Tell us below.',
+  },
+  {
     date: '28 November 2026',
     image: '/editorial-cartoons/2026-11-28-adelaide-cane-toad-welcome-committee.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon at night in the Grange wetlands, where an original cane toad with a tiny suitcase covered in travel stickers crouches in a spotlight beside a South Australia border sign reading declare fruit, vegetables and amphibians; two fictional biosecurity officers approach with a humane collection container and the toad says so the welcome committee was a trap',
