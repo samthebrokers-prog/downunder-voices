@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '30 November 2026',
+    image: '/editorial-cartoons/2026-11-30-harbour-bake-sale-speed-camera.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a winding harbourside road below hills of weatherboard houses, where a speed camera decorated with bunting stands above a hand-painted sign reading speed camera, proudly funded by the neighbours, four thousand dollars of cheese scones; a fictional young driver in a lowered car with a spoiler asks since when does a bake sale have a flash, while across the road at a Harbour Bake Sale stall a fictional woman in a dressing gown with earplugs on a cord holds a mug of tea and says six weeks of data, love, next fundraiser: the speed bump, beside a fictional man in a bucket hat with a clipboard',
+    headline: 'The bake sale now has a speed camera',
+    summary:
+      'Residents between Governors Bay and Lyttelton near Christchurch, tired of years of noisy late-night driving, have crowdfunded $4000 to put a speed camera on their roads for six weeks. They plan to hand the data to police, the transport agency and local authorities in the hope of lower speed limits and more enforcement.',
+    sourceUrl:
+      'https://www.1news.co.nz/2026/11/29/fed-up-residents-crowdfund-speed-camera-to-tackle-boy-racers/',
+    sourceLabel:
+      '1News — harbour residents crowdfund a speed camera to measure late-night speeding',
+    question: 'Would you chip in to fix a problem on your own street, or is that a job for the council? Tell us below.',
+  },
+  {
     date: '29 November 2026',
     image: '/editorial-cartoons/2026-11-29-sa-snail-grain-inspectors.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon at a fictional South Australian grain receival silo, where a committee of original snails in tiny hard hats inspects a truckload of wheat; the chief snail holds up one grain and tells a fictional farmer that inspectors found one grain in his snail sample, while a long slow lane of snails queues beneath a quality control sign',
