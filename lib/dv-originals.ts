@@ -31,6 +31,158 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'nz-bottom-trawling-opportunity-bottom-line-labour-greens-should-back-it-2026',
+    publishedAt: '2026-11-29T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Opportunity wants a staged end to bottom trawling. Labour and the Greens should stand with it, and National should say yes`,
+    summary: `Opportunity has made healthier oceans one of its five non-negotiable bottom lines, starting with the Hauraki Gulf. The industry warns about exports and fish prices, but the evidence points to a careful, staged transition that protects fishing communities and the sea they depend on.`,
+    body: `Of all the demands on the table as National sits down with Opportunity, one has drawn the loudest pushback: a staged end to bottom trawling. Fishing companies have warned of lost jobs and dearer fish. Some commentators have suggested it could be the issue that sinks a deal.
+
+It should not be. Opportunity's position on the oceans is moderate, carefully staged and backed by most of the public in the place where it starts. Labour and the Greens should support it without hesitation, and if National wants Opportunity's seven votes, it should accept it.
+
+What Opportunity is actually asking for
+
+The party's published bottom lines for 2026 set out five non-negotiables, and the fourth is about ocean health. It calls for "an immediate end to bottom trawling in our most damaged inshore areas", naming the Hauraki Gulf, Tīkapa Moana, before phasing the practice out in stages. The same page commits the party to working with fishers, quota owners and coastal communities on that transition.
+
+Opportunity's fisheries spokesperson, incoming MP Kayla Kingdon-Bebb, explained the sequence to 1News reporter Justin Hu on 15 November. First, stop bottom trawling in damaged inshore areas such as the Gulf. Next, keep fishing effort off seamounts. Then protect isolated critical habitats, before a longer phase-out. She said this would not happen overnight, or even within five years, and put the case this way: "A long-term transition from bottom trawling is not about job loss." She also pointed to the foraging range of the endangered hoiho, the yellow-eyed penguin, off the Otago Peninsula as an area of serious concern.
+
+According to a 17 November analysis by Bryce Edwards of the Democracy Project, the party's oceans policy would phase trawling out of inshore waters by 2030, off seamounts within three years and off other deep-sea features within five.
+
+Opportunity leader Qiulae Wong told 1News that her party's bottom lines were minimum non-negotiables, and that they were reasonable for either Labour or National to accept. On this one, she is right.
+
+Why the Gulf comes first
+
+The Hauraki Gulf is the obvious place to start because it is one of the most heavily used marine areas in the country, on Auckland's doorstep, and the damage there is well documented. Edwards reported that government observers recorded coral in the catch on 6 per cent of the Gulf tows they monitored between 2012 and 2022. Each of those tows dragged heavy gear across the seabed. Opportunity's own policy page warns that kina barrens are spreading across the Gulf, where the reefs that once held kelp forests have been stripped bare.
+
+This is not a fringe concern. Edwards cited a Horizon Research poll for WWF-New Zealand, taken in April, which found that 55 per cent of adults wanted bottom trawling banned in the Gulf. Labour's own manifesto promised to ban bottom trawling in the Hauraki Gulf Marine Park, he noted. Te Pāti Māori has backed removing trawling from inshore waters, according to the LegaSea summary Edwards cited.
+
+The deep-sea numbers are smaller than claimed
+
+The industry's strongest argument is economic, so it deserves to be tested. Figures supplied by caretaker Fisheries Minister Shane Jones's office, and put to Kingdon-Bebb by 1News, said about 70 per cent of commercially caught fish comes from bottom trawl fisheries, in an industry worth about $1.5 billion in exports and employing around 9000 people. Fisheries New Zealand estimates the share at about 68 per cent of commercial catch by volume, Edwards reported.
+
+Those are real jobs, many in provincial towns, and nobody on the centre-left should wave them away. But the scale of change in Opportunity's early stages is far smaller than the headline numbers suggest. In the Sunday Star Times on 29 November, investigative reporter Andrea Vance wrote that the often-quoted $6.4 billion figure for the seafood sector was being misused in this debate, and that closing 366 at-risk seamounts would displace only 3.5 per cent of the deepwater catch, according to the Democracy Project's summary of her reporting. Vance also reported that orange roughy on the eastern Chatham Rise is down to between 8 and 18 per cent of its original stock.
+
+A fishery at those levels is not a secure source of jobs for the next generation. Protecting the most vulnerable seamounts and inshore reefs is how you keep a fishing industry alive, not how you end it.
+
+What about fish prices?
+
+Christopher Luxon has argued that a ban would send prices soaring, telling reporters that "the price of fish is going to go through the roof", as Edwards recorded. It is a fair worry for families. But Kingdon-Bebb told 1News that 80 to 90 per cent of the fish taken by these methods is exported. A healthier Gulf with more snapper, tarakihi and crayfish benefits recreational and small commercial fishers who sell locally. A staged plan gives the market time to adjust.
+
+The Treaty must be part of the plan
+
+There is one argument that the centre-left must take especially seriously. Iwi hold substantial fishing quota under the 1992 Treaty fisheries settlement. Edwards reported that the chair of Moana New Zealand, Dean Moana, said the company would use every remedy available if settlement rights were materially undermined.
+
+That is a reason to design the transition with iwi, not a reason to avoid it. A good deal would put iwi and hapū at the centre of decisions about which areas close and when, protect the value of settlement assets through compensation or new fishing opportunities, and fund investment in lower-impact methods such as precision harvesting, potting and longlining. Opportunity's commitment to work with quota owners and communities gives that a starting point. Labour and the Greens, as Treaty partners in spirit, should insist on it.
+
+The other side
+
+The case against deserves a fair hearing. Fishing companies argue that bottom trawling is how most commercial fish are caught, that the industry is tightly regulated under the quota system, and that losing access would hit exports and regional jobs. Sanford's David Mair put it bluntly, according to Edwards: "No bottom trawling, no fish." Seafood New Zealand has written to party leaders offering its experts' advice on fisheries policy, Newsroom reported. National's own policy, as cited by Edwards, would ban commercial fishing in the Gulf's high protection areas and review trawl corridors and seamount trawling, which is a step, even if it falls short of closing any corridor. New Zealand First has received donations from fishing companies, Edwards reported, and Winston Peters has said his party knows the industry better than National does.
+
+These are serious points, and they are why the transition has to be staged, funded and done with the people affected. They are not a reason to keep trawling the most damaged parts of the Gulf.
+
+What a good deal looks like
+
+A responsible agreement on oceans would do four things. End bottom trawling in the Hauraki Gulf Marine Park within the first year, as Labour has already promised. Close the most vulnerable seamounts to trawling within the term. Set a clear, published timetable for other inshore areas, reviewed against the science. And create a transition fund, designed with iwi and fishing communities, to help crews and companies move to lower-impact methods.
+
+Opportunity has drawn a sensible line. Labour and the Greens should say publicly that they would sign up to it tomorrow. If National cannot do the same, voters will draw their own conclusions about whose interests it is protecting.
+
+This is an opinion column.
+
+Sources: Opportunity Party, "Our Bottom Lines for 2026", party website, accessed 30 November 2026; 1News (Justin Hu), "An end to bottom trawling can't happen 'overnight' - Opportunity MP", 15 November 2026; The Democracy Project (Bryce Edwards), "Democracy Briefing: Could bottom trawling decide who governs?", 17 November 2026, citing Fisheries New Zealand, Horizon Research for WWF-NZ, Labour's manifesto, National's policy, LegaSea and Newsroom reporting; The Democracy Project (Bryce Edwards), "News Briefing: 30 November 2026", 29 November 2026, summarising Sunday Star Times reporting by Andrea Vance and NZ Herald reporting by Audrey Young.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nz-bottom-trawling-opportunity-bottom-line-labour-greens-should-back-it-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'nz-snap-election-14-week-timeline-fix-electoral-commission-2026',
+    publishedAt: '2026-11-29T21:15:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A 14-week wait for a snap election is not good enough. Fix the timetable and give voters back same-day enrolment`,
+    summary: `With Parliament deadlocked at 65 seats each, the Electoral Commission's projection that a fresh election would take more than 14 weeks has been widely criticised. A snap poll is the wrong answer to a hung Parliament, but the system must be ready if one comes, and every eligible voter must be able to take part.`,
+    body: `New Zealand's final count has left a Parliament split down the middle. As 1News reported on 29 November, the House is deadlocked at 65 seats each, and National, ACT and New Zealand First need Opportunity's seven MPs to govern. Talk of a snap election has followed. So has an awkward discovery: the country does not seem ready to hold one quickly.
+
+According to the Democracy Project's 30 November briefing, The Post's political editor Henry Cooke reported that the Electoral Commission has projected a timeline of more than 14 weeks for a new election. ACT leader David Seymour called that pathetic. The Post's own editorial described it as outrageous and constitutionally dangerous, the briefing noted. For comparison, the snap election of 1984 took about four weeks to organise, and the early election of 2002 took 46 days.
+
+A snap election is the wrong answer
+
+Let us be clear about one thing first. Sending voters back to the polls a few weeks after they have spoken would be a poor outcome. Labour won the most party votes of any party in this election, and the result is a Parliament in which no bloc can govern without compromise. That is what MMP is designed to produce, and the right response is negotiation in good faith, not a second roll of the dice.
+
+Former Prime Minister Sir Bill English made a related point on Q+A, according to 1News. He warned that the public would have little patience for drawn-out talks focused on the wants of individual parties. Otago law professor Andrew Geddis told 1News: "If we get one by Christmas, I would be absolutely amazed." The pressure is on National to reach a fair arrangement with Opportunity, not on voters to try again.
+
+But the system must be ready
+
+Even so, a democracy has to be able to hold an election when it needs one. A government can fall, a confidence vote can be lost, or talks can collapse. If the Electoral Commission needs more than three months to respond, the country could be left with a caretaker government for far too long. With Parliament required to meet by 14 January, according to the same briefing, the clock is already running.
+
+The next government should ask the Commission to publish a standing snap-election plan, with a target of no more than eight weeks from the call to polling day, and give it the funding to keep that capacity ready between elections.
+
+The enrolment problem makes it worse
+
+There is a second reason the timetable matters. For this election, the government scrapped the right to enrol and vote on the same day. The Democracy Project briefing for 29 November, summarising Sunday Star Times reporting by political scientist Lara Greaves, said about 84,000 potential voters may have been affected. It also noted analysis by Grant McLachlan showing that enrolment fell to 92.9 per cent, and that special votes totalled 484,865 against a forecast of 739,870. Labour has called for an independent inquiry, the briefing said.
+
+A rushed snap election, run under the same rules, would likely lock out even more people, especially young voters, renters who move often, and anyone who only engages close to polling day. Restoring same-day enrolment is the simplest way to make any future election, early or on time, fairer.
+
+The other side
+
+The case for the current rules deserves to be put fairly. Supporters of closing enrolment before polling day argue that it lets the Commission count votes faster and reduces the administrative risk of late enrolments. The Commission is bound by statutory steps, from issuing the writ to printing and distributing ballot papers, that take time, and it must get an election right rather than simply fast.
+
+Those are reasonable aims. But a system that takes more than 14 weeks to hold a snap election, and that turns away tens of thousands of eligible people, is not delivering speed or certainty. It is delivering delay and exclusion.
+
+Labour, the Greens and Opportunity should make two simple commitments part of any arrangement this term: a fast, funded snap-election plan, and the return of same-day enrolment. Voters should never be told that their democracy cannot keep up with them.
+
+This is an opinion column.
+
+Sources: Electoral Commission, "2026 General Election official results", 27 November 2026; 1News (Justin Hu), "'Won't cut it': Sir Bill English's warning for long coalition talks", 29 November 2026; The Democracy Project (Bryce Edwards), "News Briefing: 30 November 2026", 29 November 2026, summarising reporting by The Post (Henry Cooke), The Post's editorial and The Blue Review (Liam Hehir); The Democracy Project (Bryce Edwards), "News Briefing: 29 November 2026", 28 November 2026, summarising Sunday Star Times reporting by Lara Greaves and analysis by Grant McLachlan.
+
+Photo: the Beehive and Bowen House, Parliament, Wellington, via Wikimedia Commons (free licence as shown on the file page, Bowen_House_Beehive_Parliament.JPG).`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nz-snap-election-14-week-timeline-fix-electoral-commission-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'australia-inflation-4-9-per-cent-december-update-protect-households-2026',
+    publishedAt: '2026-11-29T21:10:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Inflation has hit 4.9 per cent. Labor's December savings should come from tax breaks at the top, not from struggling families`,
+    summary: `New ABS figures show prices rising at 4.9 per cent a year, with families already squeezed after five rate rises. As Canberra prepares a pre-Christmas savings package, the fairest place to look is concessions for the well-off, not support for households doing it tough.`,
+    body: `Australians got more bad news last week. The Australian Bureau of Statistics reported on 25 November that the Consumer Price Index rose 4.9 per cent in the 12 months to October, up from 4.3 per cent in September. Underlying inflation, measured by the trimmed mean, rose to 3.8 per cent.
+
+This comes on top of five interest rate rises this year. As Sunrise reported, in a story republished by The Nightly on 4 November, the Reserve Bank's latest increase took the cash rate to 4.85 per cent, an 18-year high, and Governor Michele Bullock said the year would feel like a recession for many Australians even though the country is not in one.
+
+Now the Albanese government is preparing a fresh savings package before Christmas. How it does that will say a lot about whose side it is on.
+
+Where the pain is
+
+The ABS figures show housing costs up 6.4 per cent over the year and transport up 10.6 per cent, driven by fuel. The ABS said electricity prices rose sharply, largely because Commonwealth electricity bill rebates ended over the year. Food was up 3.5 per cent.
+
+Mortgage holders are hurting too. The Nightly's Charlton Hart reported on 8 November that, once the latest rate rise flows through, repayments on an average new $731,000 mortgage will have risen by $597 a month in nine months, or more than $7,000 a year. New home loan commitments fell 27 per cent in data released that week. And unemployment rose to 4.9 per cent in October, according to FXStreet's 24 November preview of the inflation release.
+
+For households, these numbers mean fewer choices at the checkout and the petrol bowser, and more anxiety at the end of each month.
+
+The right way to save
+
+Housing Minister Clare O'Neil told Sunrise that a new savings package would come in the December update, which she called a "mini budget". She said the savings would not touch Medicare or aged care. That is the right instinct, and it should go further.
+
+The fairest savings are not cuts to services or support for low-income families. They are the generous tax concessions that flow mostly to people who are already comfortable. The December update should trim concessions that benefit high-wealth investors and by making sure large companies profiting from high prices pay their fair share.
+
+At the same time, Canberra should look again at targeted energy relief. The broad rebates have ended, and the ABS says that is a big part of why power bills have jumped. A new, means-tested scheme for pensioners, renters and low-income families would help those who need it most without pouring fuel on inflation. Prime Minister Anthony Albanese has pointed to the 600,000 households and small businesses using the cheaper home batteries program, The Nightly reported. Expanding help for renters and apartment dwellers to cut their energy use is the kind of support that lowers bills for good.
+
+The other side
+
+The Coalition argues that government spending is part of the inflation problem. Nationals Senate leader Bridget McKenzie said Labor must not spend more than it saves, according to Sunrise, and Nationals leader Matt Canavan said the extra mortgage pain could have been avoided with tighter spending control, The Nightly reported. The government itself points to fuel prices, global conflict and strong demand as the main drivers of inflation, and says it has delivered two budget surpluses and found $180 billion in savings.
+
+There is something to the argument that Canberra should not add to demand while the Reserve Bank is raising rates. But that is a case for well-targeted savings, not for cutting support to the people who are already going backwards.
+
+Labor has a choice in December. It can ask those who can most afford it to contribute, or it can make families who are already stretched carry the load. It should choose the first.
+
+This is an opinion column.
+
+Sources: Australian Bureau of Statistics, "Consumer Price Index, Australia, October 2026", 25 November 2026; Sunrise (Aimee Edwards), republished by The Nightly, "Government promises fresh spending cuts before Christmas as Aussies warned coming months will 'feel like a recession'", 4 November 2026; The Nightly (Charlton Hart), "Anthony Albanese stands by cost-of-living support as new home loans plunge and recession fears rise", 8 November 2026; FXStreet, "Australia CPI preview", 24 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-inflation-4-9-per-cent-december-update-protect-households-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
     slug: 'gas-security-fund-todd-energy-loans-subsidy-pause-it-2026',
     publishedAt: '2026-11-28T21:25:00.000Z',
     category: 'editorial-view',
