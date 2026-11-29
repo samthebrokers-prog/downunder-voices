@@ -31,6 +31,53 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'shame-luxon-election-promises-opportunity-reality-of-power-2026',
+    publishedAt: '2026-11-29T23:20:00.000Z',
+    category: 'editorial-view',
+    title: `SHAME? When Election Promises Meet the Reality of Power`,
+    summary: `Nineteen reported refusals before the election. Now Christopher Luxon is negotiating with the very party he ruled out.`,
+    body: `Nineteen reported refusals before the election. Now Christopher Luxon is negotiating with the very party he ruled out.
+
+Before the election, Christopher Luxon repeatedly told New Zealanders that National would not work with the Opportunity Party.
+
+His position was not an isolated remark. On 19 October, Stuff compiled 19 occasions on which he ruled out forming a government with Opportunity, according to RNZ.
+
+Now the political circumstances have changed.
+
+National, ACT and New Zealand First collectively hold 65 parliamentary seats — one short of a majority. Opportunity holds seven.
+
+The party once excluded from National's governing plans is now central to its coalition negotiations.
+
+What is the value of an election commitment?
+
+New Zealanders are entitled to ask whether categorical statements made during an election campaign should be treated as firm commitments or merely negotiating positions.
+
+If circumstances justify reversing a commitment, political leaders should explain that reversal openly and acknowledge what they previously told voters.
+
+Luxon maintains that cooperation is necessary to establish a stable government and avoid another election. That is an argument worthy of consideration under New Zealand's MMP electoral system.
+
+But it does not remove the question of accountability.
+
+New Zealand faces significant economic and cost-of-living challenges. The public needs a functioning government, but it also needs confidence in the commitments made by its political leaders.
+
+Compromise is part of parliamentary democracy. So is transparency.
+
+The coalition negotiations will reveal which policy commitments survive, which are abandoned and how those decisions are explained to the electorate.
+
+Ultimately, the responsibility of judging that reversal belongs to the New Zealand people.
+
+Political power may depend on parliamentary numbers. Public trust depends on much more.
+
+Downunder Voices — Community First.
+
+Sources: RNZ, Stuff, Reuters and ABC News.
+
+Image: Satirical illustration (AI-generated). Not a real photograph.`,
+    imageUrl: 'https://www.downundervoices.com/editorial/luxon-opportunity-u-turn-shame-2026.jpg',
+    author: 'Downunder Voices Editorial',
+    importMethod: 'automated-editorial',
+  },
+  {
     slug: 'nz-bottom-trawling-opportunity-bottom-line-labour-greens-should-back-it-2026',
     publishedAt: '2026-11-29T21:20:00.000Z',
     category: 'editorial-view',
