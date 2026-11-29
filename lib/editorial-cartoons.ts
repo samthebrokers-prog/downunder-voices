@@ -12,6 +12,19 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '29 November 2026',
+    image: '/editorial-cartoons/2026-11-29-sa-snail-grain-inspectors.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon at a fictional South Australian grain receival silo, where a committee of original snails in tiny hard hats inspects a truckload of wheat; the chief snail holds up one grain and tells a fictional farmer that inspectors found one grain in his snail sample, while a long slow lane of snails queues beneath a quality control sign',
+    headline: 'One grain found in the snail sample',
+    summary:
+      'ABC Rural reports that grain growers on South Australia’s Eyre and Yorke peninsulas are dealing with some of their worst snail numbers in decades during an otherwise record-breaking harvest. Just a few snails in a half-litre grain sample can downgrade a load, forcing extra cleaning, handling and transport.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-11-28/snails-south-australia-harvest-eyre-yorke-peninsula/107420962',
+    sourceLabel:
+      'ABC Rural — snails cause harvest headaches for South Australian grain growers',
+    question: 'What is the most unexpected thing you have seen hold up a job? Tell us below.',
+  },
+  {
+    date: '29 November 2026',
     image: '/editorial-cartoons/2026-11-29-democracy-sausage-early-voters.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon outside a fictional school voting centre on Victorian election day, where two glum fictional volunteers run a democracy sausage stall with a tower of white sliced bread, a near-empty cash tin and a teetering stack of trays labelled 1,200 snags; one says good news, no queues, bad news, no queues, while a cheerful fictional voter with an I voted early sticker walks past with his dog saying no thanks, love, voted last week',
     headline: 'Early to the ballot box, missing from the barbecue',

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Downunder Voices Cartoon of the Day — One grain found in the snail sample</title>
+<desc id="desc">Original black-and-white newspaper cartoon at a fictional South Australian grain receival silo. A committee of snails in tiny hard hats inspects a truckload of wheat. The chief snail holds up one grain and tells a fictional farmer: Bad news, mate — we found one grain in your snail sample. A slow lane of snails queues under a quality control sign. Source: ABC Rural, 28 November 2026.</desc>
+<defs>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="7" stroke="#111" stroke-width="1"/></pattern>
+  <pattern id="grain" width="15" height="11" patternUnits="userSpaceOnUse"><path d="M2 7q4-6 8 0-4 4-8 0z" fill="none" stroke="#111" stroke-width="1"/></pattern>
+  <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#111"/><circle cx="8" cy="7" r=".9" fill="#111"/></pattern>
+  <filter id="ink" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="29"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter>
+  <clipPath id="panel"><rect x="31" y="100" width="1138" height="520"/></clipPath>
+</defs>
+<rect width="1200" height="760" fill="#fff"/>
+<rect x="10" y="10" width="1180" height="740" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="600" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="700" textLength="1136" lengthAdjust="spacingAndGlyphs">DOWNUNDER VOICES — CARTOON OF THE DAY</text>
+<line x1="31" y1="90" x2="1169" y2="90" stroke="#111" stroke-width="3"/>
+
+<g clip-path="url(#panel)" filter="url(#ink)" stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="31" y="100" width="1138" height="520" fill="#fff" stroke-width="2.5"/>
+  <!-- sky and distant paddocks -->
+  <circle cx="1050" cy="170" r="50" fill="#fff" stroke-width="2.5"/>
+  <path d="M31 326q130-75 260 0t260 0 260 0 358 0v294H31z" fill="url(#hatch)" opacity=".22" stroke-width="2"/>
+  <path d="M31 365q105-34 210 0t210 0 210 0 210 0 298 0M31 396q105-30 210 0t210 0 210 0 210 0 298 0" stroke-width="2"/>
+  <path d="M70 325q18-98 36 0M92 325q14-120 28 0M1080 326q17-105 34 0M1104 326q14-82 28 0" stroke-width="2"/>
+
+  <!-- grain silos -->
+  <g fill="#fff" stroke-width="3">
+    <path d="M75 176h128v252H75zM75 176q64-44 128 0"/>
+    <path d="M212 198h118v230H212zM212 198q59-40 118 0"/>
+    <path d="M340 218h103v210H340zM340 218q52-36 103 0"/>
+  </g>
+  <path d="M94 190v220M118 174v236M142 168v242M166 174v236M190 190v220M230 208v202M255 194v216M280 194v216M305 208v202M360 226v184M386 212v198M414 226v184" stroke-width="1" opacity=".7"/>
+  <text x="260" y="266" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" transform="rotate(-90 260 266)">GRAIN RECEIVAL</text>
+
+  <!-- quality-control office and sign -->
+  <path d="M860 203h270v220H860zM846 203l150-72 148 72" fill="#fff" stroke-width="3"/>
+  <rect x="896" y="244" width="198" height="92" fill="#fff" stroke-width="2.5"/>
+  <text x="995" y="274" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700">QUALITY CONTROL</text>
+  <text x="995" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="16">HALF-LITRE SAMPLE</text>
+  <text x="995" y="327" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">PLEASE JOIN THE SLOW LANE</text>
+  <path d="M884 423v99M1106 423v99" stroke-width="6"/>
+
+  <!-- truck -->
+  <g fill="#fff" stroke-width="3">
+    <path d="M174 397h388v129H174z"/>
+    <path d="M562 424h126l74 58v44H562z"/>
+    <path d="M596 444h76l42 36H596z"/>
+    <circle cx="260" cy="538" r="36"/><circle cx="260" cy="538" r="14" fill="url(#dots)"/>
+    <circle cx="650" cy="538" r="36"/><circle cx="650" cy="538" r="14" fill="url(#dots)"/>
+  </g>
+  <path d="M188 390q75-64 150-3 72-55 142 1 39-30 75 2v92H188z" fill="url(#grain)" stroke-width="3"/>
+  <text x="370" y="463" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700">BUMPER HARVEST</text>
+  <text x="370" y="494" text-anchor="middle" font-family="Arial,sans-serif" font-size="18">SA WHEAT</text>
+
+  <!-- farmer -->
+  <g fill="#fff" stroke-width="3">
+    <circle cx="785" cy="391" r="36"/>
+    <path d="M747 385q38-43 76 0zM759 351q27-18 52 0l12 18h-78z"/>
+    <path d="M749 438q38-29 76 0l15 132h-105z"/>
+    <path d="M751 453l-49 80M823 451l31 87" stroke-width="11"/>
+    <path d="M754 570l-10 45M814 570l14 45" stroke-width="13"/>
+  </g>
+  <path d="M771 392q13 9 26 0M778 408q9 6 18 0" stroke-width="2"/>
+  <path d="M752 472q33 20 73 0M769 436l16 24 18-24" stroke-width="2"/>
+  <rect x="771" y="476" width="42" height="28" fill="#fff" stroke-width="2"/><text x="792" y="495" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#111">GROWER</text>
+
+  <!-- speech balloon -->
+  <path d="M464 122q0-24 30-24h401q30 0 30 24v135q0 27-30 27H705l-52 61 15-61H494q-30 0-30-27z" fill="#fff" stroke-width="3.5"/>
+  <text x="695" y="159" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="700" fill="#111">“BAD NEWS, MATE —</text>
+  <text x="695" y="196" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="700" fill="#111">WE FOUND ONE GRAIN</text>
+  <text x="695" y="233" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="700" fill="#111">IN YOUR SNAIL SAMPLE.”</text>
+
+  <!-- chief snail inspector -->
+  <g fill="#fff" stroke-width="3">
+    <path d="M873 536q-1-59 55-59 51 0 67 49 45 0 66 27-34 28-100 15H873z"/>
+    <circle cx="922" cy="513" r="35" fill="url(#hatch)"/>
+    <path d="M947 502q7-34 16-32 10 2 6 37M975 510q14-30 23-25 9 5-2 36"/>
+    <circle cx="963" cy="469" r="6"/><circle cx="999" cy="484" r="6"/>
+    <path d="M933 480q26-30 55-1l-2 12h-57z"/>
+  </g>
+  <path d="M1002 533q30-18 47-39" stroke-width="7"/>
+  <path d="M1049 494q17-17 31-2-15 18-31 2z" fill="#fff" stroke-width="2"/>
+  <rect x="1004" y="544" width="45" height="35" fill="#fff" stroke-width="2"/><path d="M1012 553h28M1012 561h21M1012 569h25" stroke-width="1.2"/>
+
+  <!-- slow lane queue of smaller snails -->
+  <path d="M840 590q145-25 298 0" stroke-width="2" stroke-dasharray="12 8"/>
+  <g fill="#fff" stroke-width="2.2">
+    <g transform="translate(884 552) scale(.62)"><path d="M0 40q0-45 44-45 40 0 53 38 35 0 52 21-28 21-78 12H0z"/><circle cx="39" cy="22" r="27" fill="url(#hatch)"/><path d="M95 33q5-25 12-23t5 28M116 37q9-21 16-16t-2 26"/></g>
+    <g transform="translate(992 566) scale(.5)"><path d="M0 40q0-45 44-45 40 0 53 38 35 0 52 21-28 21-78 12H0z"/><circle cx="39" cy="22" r="27" fill="url(#hatch)"/><path d="M95 33q5-25 12-23t5 28M116 37q9-21 16-16t-2 26"/></g>
+    <g transform="translate(1080 574) scale(.4)"><path d="M0 40q0-45 44-45 40 0 53 38 35 0 52 21-28 21-78 12H0z"/><circle cx="39" cy="22" r="27" fill="url(#hatch)"/><path d="M95 33q5-25 12-23t5 28M116 37q9-21 16-16t-2 26"/></g>
+  </g>
+</g>
+
+<rect x="31" y="633" width="1138" height="61" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="600" y="674" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700">ONE GRAIN FOUND IN THE SNAIL SAMPLE</text>
+<rect x="31" y="703" width="102" height="29" fill="#111"/>
+<text x="82" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">SATIRE</text>
+<text x="148" y="723" font-family="Arial,sans-serif" font-size="16" fill="#111">Source: ABC Rural, 28 Nov 2026 — heavy snail contamination reported during SA’s bumper grain harvest.</text>
+</svg>
