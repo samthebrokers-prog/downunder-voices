@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { SOCIAL_POSTS, embedUrl } from '@/lib/social-posts'
+import { SOCIAL_POSTS, embedUrl, youtubeId } from '@/lib/social-posts'
+import { LiteVideo } from '@/components/lite-video'
 import { latestPoliticalVideos } from '@/lib/social-feed'
 
 // Public Facebook posts and YouTube videos about the NZ Government. Hidden when empty.
@@ -25,7 +26,11 @@ export async function SocialVoices({ limit, showLink = true }: { limit?: number;
         {posts.map(p => (
           <article key={p.url} className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3">
             <div className={`relative w-full overflow-hidden rounded-lg bg-neutral-950 ${p.platform === 'youtube' && !p.url.includes('/shorts/') ? 'aspect-video' : 'h-[500px]'}`}>
+              {p.platform === 'youtube' && youtubeId(p.url) ? (
+                <LiteVideo src={embedUrl(p, 360)!} videoId={youtubeId(p.url)!} title={p.note ?? 'YouTube video'}/>
+              ) : (
               <iframe src={embedUrl(p, 360)!} title={p.note ?? (p.platform === 'youtube' ? 'YouTube video' : 'Facebook post')} className="absolute inset-0 h-full w-full" style={{ border: 'none' }} loading="lazy" scrolling="no" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen/>
+              )}
             </div>
             {p.note && <p className="line-clamp-3 min-h-[4.5rem] text-sm leading-6 text-slate-700">{p.note}</p>}
             <a href={p.url} target="_blank" rel="noopener noreferrer nofollow" className="mt-auto text-xs font-bold text-slate-500 hover:underline">View on {p.platform === 'youtube' ? 'YouTube' : 'Facebook'} · added {p.added}</a>

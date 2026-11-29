@@ -262,6 +262,23 @@ export default async function StoryPage({
     )
     .slice(0, 4)
 
+  // "Read next" box shown straight after the article text, so readers see
+  // three more stories (with pictures) before they reach the end of the page.
+  // Our own original articles come first, then stories from the same section.
+  const inlineReadNext = [
+    ...allStories.filter(
+      (candidate) => candidate.id !== story.id && isOriginalStory(candidate),
+    ),
+    ...relatedStories,
+    ...latestStories,
+  ]
+    .filter(
+      (candidate, index, list) =>
+        candidate.id !== story.id &&
+        list.findIndex((other) => other.id === candidate.id) === index,
+    )
+    .slice(0, 3)
+
   const storyUrl =
     `${siteUrl}/story/${story.slug ?? story.id}`
 
@@ -503,6 +520,36 @@ export default async function StoryPage({
                       {paragraph}
                     </p>
                   ))}
+                </section>
+              )}
+
+              {inlineReadNext.length > 0 && (
+                <section
+                  className="mt-9 rounded-xl border-2 border-neutral-900 bg-white p-5 sm:p-6"
+                  aria-label="Read next"
+                >
+                  <p className="text-xs font-black uppercase tracking-[0.16em] text-red-700">
+                    Read next
+                  </p>
+                  <h2 className="mt-1 font-serif text-2xl font-black">
+                    More from Downunder Voices
+                  </h2>
+                  <div className="mt-5 space-y-4">
+                    {inlineReadNext.map((nextStory) => (
+                      <StoryCard
+                        key={nextStory.id}
+                        story={nextStory}
+                        variant="compact"
+                      />
+                    ))}
+                  </div>
+                  <Link
+                    href="/latest"
+                    className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-neutral-900 hover:underline"
+                  >
+                    See all the latest stories
+                    <ArrowRight className="size-4" />
+                  </Link>
                 </section>
               )}
 
