@@ -12,6 +12,19 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '30 November 2026',
+    image: '/editorial-cartoons/2026-11-30-nhulunbuy-santa-v8-toy-run.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a remote Top End road, where an original Australian summer Santa drives a vintage hot rod piled with presents toward a fictional Nhulunbuy hospital sign while motorcyclists follow; two donkeys and a buffalo watch beside an out-of-service sleigh, and Santa says reindeer in this heat, fire up the V8',
+    headline: 'Top End sleigh upgrade',
+    summary:
+      'Nhulunbuy’s annual charity toy run brought motorcyclists, hot rods and a summer-ready Santa to Gove District Hospital to deliver presents and raise money for local schools, a women’s shelter and junior riders. Organisers say the event has contributed more than $300,000 to the remote East Arnhem community over 20 years.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-11-29/nhulunbuy-annual-christmas-toy-run-fundraiser-/107438402',
+    sourceLabel:
+      'ABC News — Nhulunbuy revheads deliver Christmas presents and raise community funds',
+    question: 'What vehicle would you choose for Santa’s Australian summer run? Tell us below.',
+  },
+  {
+    date: '30 November 2026',
     image: '/editorial-cartoons/2026-11-30-harbour-bake-sale-speed-camera.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a winding harbourside road below hills of weatherboard houses, where a speed camera decorated with bunting stands above a hand-painted sign reading speed camera, proudly funded by the neighbours, four thousand dollars of cheese scones; a fictional young driver in a lowered car with a spoiler asks since when does a bake sale have a flash, while across the road at a Harbour Bake Sale stall a fictional woman in a dressing gown with earplugs on a cord holds a mug of tea and says six weeks of data, love, next fundraiser: the speed bump, beside a fictional man in a bucket hat with a clipboard',
     headline: 'The bake sale now has a speed camera',

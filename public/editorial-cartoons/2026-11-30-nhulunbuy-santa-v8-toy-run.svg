@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Downunder Voices Cartoon of the Day — Top End sleigh upgrade</title>
+<desc id="desc">Original black-and-white newspaper cartoon on a remote Top End road near Nhulunbuy. A summer Santa drives a vintage hot rod piled with presents toward a hospital sign while motorcyclists follow. Two donkeys and a buffalo watch beside an out-of-service sleigh. Santa says: Reindeer? In this heat? Fire up the V8. Source: ABC News, 29 November 2026.</desc>
+<defs>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/></pattern>
+  <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#111"/><circle cx="8" cy="7" r=".9" fill="#111"/></pattern>
+  <filter id="rough" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="2" seed="30"/><feDisplacementMap in="SourceGraphic" scale="1.7"/></filter>
+  <clipPath id="panel"><rect x="31" y="100" width="1138" height="520"/></clipPath>
+</defs>
+<rect width="1200" height="760" fill="#fff"/>
+<rect x="10" y="10" width="1180" height="740" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="600" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="700" textLength="1136" lengthAdjust="spacingAndGlyphs">DOWNUNDER VOICES — CARTOON OF THE DAY</text>
+<line x1="31" y1="90" x2="1169" y2="90" stroke="#111" stroke-width="3"/>
+
+<g clip-path="url(#panel)" filter="url(#rough)" stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="31" y="100" width="1138" height="520" fill="#fff" stroke-width="2.5"/>
+  <!-- hot Top End sky -->
+  <circle cx="1035" cy="173" r="62" fill="#fff" stroke-width="3"/>
+  <path d="M1035 89v-28M1035 285v28M951 173h-29M1148 173h29M974 112l-22-22M1096 234l22 22M1096 112l22-22M974 234l-22 22" stroke-width="3"/>
+  <path d="M31 337q105-87 205-8 95-92 190 0 105-80 210 0 100-90 205 0 125-80 328 5v286H31z" fill="url(#hatch)" opacity=".24" stroke-width="2.5"/>
+  <path d="M31 405q175-52 340 0t340 0 458 0M31 448q160-48 320 0t320 0 498 0" stroke-width="2"/>
+  <!-- gum trees -->
+  <path d="M91 363q5-85 20-177M111 186q-35-21-59 11 36 11 59-11zM111 186q37-25 70 6-37 16-70-6zM103 232q-33-18-56 10 32 12 56-10zM103 232q31-20 60 7-31 13-60-7z" fill="#fff" stroke-width="2.5"/>
+  <path d="M1110 368q-7-91-15-161M1095 207q-31-24-61 2 31 18 61-2zM1095 207q35-20 61 10-35 12-61-10zM1098 254q-29-19-53 6 29 13 53-6z" fill="#fff" stroke-width="2.5"/>
+  <!-- road -->
+  <path d="M31 510q285-85 560-31 266 51 578-18v159H31z" fill="#fff" stroke-width="3"/>
+  <path d="M31 574q260-65 525-26 274 40 613-18M420 538l76-2M615 557l78-1M823 554l75-9" stroke-width="3" stroke-dasharray="16 12"/>
+
+  <!-- hospital destination sign -->
+  <path d="M879 273h222v115H879z" fill="#fff" stroke-width="3.5"/>
+  <text x="990" y="306" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#111">NHULUNBUY</text>
+  <text x="990" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#111">HOSPITAL</text>
+  <path d="M907 361h166M990 388v83" stroke-width="7"/>
+  <path d="M1060 321h24M1072 309v24" stroke-width="5"/>
+
+  <!-- hot rod -->
+  <g fill="#fff" stroke-width="3.5">
+    <path d="M382 445q50-66 146-65h142q61 2 112 65l89 25v92H335v-75z"/>
+    <path d="M512 396h157q36 0 72 50H484q9-27 28-50z"/>
+    <path d="M527 406v40M644 399v47"/>
+    <path d="M337 488h77M804 482h65M349 515h520"/>
+    <circle cx="450" cy="558" r="54"/><circle cx="450" cy="558" r="22" fill="url(#dots)"/>
+    <circle cx="770" cy="558" r="54"/><circle cx="770" cy="558" r="22" fill="url(#dots)"/>
+    <path d="M828 469q23 10 34 34h-49z"/>
+  </g>
+  <text x="612" y="510" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="700" fill="#111">TOP END EXPRESS</text>
+  <text x="612" y="538" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#111">TOYS • COMMUNITY • V8</text>
+
+  <!-- gift load -->
+  <g fill="#fff" stroke-width="2.5">
+    <rect x="478" y="326" width="67" height="60"/><path d="M511 326v60M478 348h67"/>
+    <rect x="552" y="312" width="78" height="72"/><path d="M591 312v72M552 340h78"/>
+    <rect x="638" y="332" width="63" height="53"/><path d="M670 332v53M638 353h63"/>
+    <path d="M498 326q12-18 26 0M577 312q14-20 28 0M655 332q12-17 25 0"/>
+  </g>
+
+  <!-- original summer Santa driver -->
+  <g fill="#fff" stroke-width="3">
+    <circle cx="589" cy="394" r="37"/>
+    <path d="M554 392q35-46 73 0z"/>
+    <path d="M568 357q22-24 45 0l24 19h-84z"/>
+    <circle cx="636" cy="356" r="10"/>
+    <path d="M558 414q31 45 62 0-7 50-31 49-23 0-31-49z" fill="url(#hatch)"/>
+    <path d="M550 439q39-17 77 0l24 53h-116z"/>
+    <path d="M627 449q45-2 77 27" stroke-width="10"/>
+    <circle cx="710" cy="480" r="13"/>
+  </g>
+  <path d="M575 395q13 9 26 0M581 408q9 6 18 0" stroke-width="2"/>
+  <path d="M682 479q23-21 47 0" stroke-width="4"/>
+
+  <!-- speech balloon -->
+  <path d="M341 116q0-25 31-25h466q31 0 31 25v122q0 28-31 28H620l-65 69 21-69H372q-31 0-31-28z" fill="#fff" stroke-width="3.5"/>
+  <text x="605" y="158" text-anchor="middle" font-family="Georgia,serif" font-size="29" font-weight="700" fill="#111">“REINDEER? IN THIS HEAT?</text>
+  <text x="605" y="202" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="700" fill="#111">FIRE UP THE V8.”</text>
+  <text x="605" y="238" text-anchor="middle" font-family="Georgia,serif" font-size="18" font-style="italic" fill="#111">— Santa, Northern Territory division</text>
+
+  <!-- motorcyclist helpers -->
+  <g transform="translate(166 425) scale(.78)" fill="#fff" stroke-width="4">
+    <circle cx="42" cy="130" r="37"/><circle cx="42" cy="130" r="15"/><circle cx="211" cy="130" r="37"/><circle cx="211" cy="130" r="15"/>
+    <path d="M42 130l58-78 42 78h69l-64-78h-47M100 52h74l30 38M81 79h86"/>
+    <circle cx="143" cy="9" r="23"/><path d="M118 7q25-30 52 0zM132 30l-36 43M149 32l25 42"/>
+    <rect x="84" y="56" width="45" height="38"/><path d="M106 56v38M84 72h45"/>
+  </g>
+  <g transform="translate(66 476) scale(.48)" fill="#fff" stroke-width="5">
+    <circle cx="42" cy="130" r="37"/><circle cx="211" cy="130" r="37"/><path d="M42 130l58-78 42 78h69l-64-78h-47M100 52h74l30 38M81 79h86"/><circle cx="143" cy="9" r="23"/><path d="M118 7q25-30 52 0zM132 30l-36 43M149 32l25 42"/>
+  </g>
+
+  <!-- local animals and parked sleigh -->
+  <g transform="translate(904 454)" fill="#fff" stroke-width="2.5">
+    <path d="M0 72q20-36 49-17l22-34 14 35q19 11 13 39H18q-20 0-18-23z"/>
+    <path d="M34 55L18 22M58 52l13-38M19 22l-9-16M19 22l14-10M71 14l-8-13M71 14l15-5"/>
+    <circle cx="13" cy="76" r="4" fill="#111"/>
+  </g>
+  <g transform="translate(1014 462)" fill="#fff" stroke-width="2.5">
+    <path d="M0 66q18-31 43-15l18-28 14 29q16 10 11 34H15Q-2 86 0 66z"/>
+    <path d="M31 51L18 24M51 49l11-31M18 24l-8-13M18 24l12-8M62 18l-7-12M62 18l12-4"/>
+  </g>
+  <g transform="translate(988 539)" fill="#fff" stroke-width="2.5">
+    <path d="M0 29q17-37 58-22 29 10 29 43H9Q-5 49 0 29zM55 10q17-23 38-6 16 13 3 33l-13 7"/>
+    <path d="M83 9l-17-13M88 8l16-10M19 49v31M65 49v31"/>
+  </g>
+  <path d="M925 585h178q17 0 28-17M942 569l-22-35M1087 568l18-33M944 585q10 25 34 25M1086 585q-10 25-34 25" stroke-width="3"/>
+  <text x="1014" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#111">REINDEER ROSTER:</text>
+  <text x="1014" y="538" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#111">HEAT LEAVE</text>
+</g>
+
+<rect x="31" y="633" width="1138" height="61" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="600" y="674" text-anchor="middle" font-family="Georgia,serif" font-size="40" font-weight="700">TOP END SLEIGH UPGRADE</text>
+<rect x="31" y="703" width="102" height="29" fill="#111"/>
+<text x="82" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">SATIRE</text>
+<text x="148" y="723" font-family="Arial,sans-serif" font-size="16" fill="#111">Source: ABC News, 29 Nov 2026 — Nhulunbuy revheads deliver toys and raise funds for local causes.</text>
+</svg>
