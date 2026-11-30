@@ -31,6 +31,166 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'iwi-chairs-labour-should-open-conversation-nz-first-treaty-2026',
+    publishedAt: '2026-11-30T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 94 iwi have asked NZ First to talk to Labour. Labour should open the conversation`,
+    summary: `The National Iwi Chairs Forum warns that ACT's agenda puts durable Treaty settlements at risk. Willie Jackson is right that Labour should at least pick up the phone, with the Greens and Te Pāti Māori at the table and the Treaty off limits.`,
+    body: `Ninety-four iwi organisations have now said out loud what many people on the centre-left have been thinking since the final count. The country does not have to accept a government that depends on ACT. There may be another way, and Labour should at least find out whether it exists.
+
+On Monday 30 November the National Iwi Chairs Forum published an open letter calling on New Zealand First to begin formal negotiations with Labour, Te Ao Māori News reported. The forum, which speaks for 94 tribal entities across Aotearoa and Wharekauri Rēkohu, made its case bluntly: "We cannot afford another three years by the hard-right extremists from the ACT Party."
+
+That same day, as RNZ's Craig McCulloch reported in a story carried by the Otago Daily Times, Labour MP Willie Jackson broke ranks with his leadership and urged the party at least to start a conversation with Winston Peters. Labour Māori caucus MP Willow-Jean Prime backed him, saying the party should take the forum's letter seriously.
+
+They are right. Labour does not need to promise anything yet. But refusing even to talk, while National negotiates with everyone it once ruled out, would be a failure of nerve at exactly the wrong moment.
+
+Why iwi are worried
+
+The forum's central argument is about the Treaty. Its letter warns that any coalition involving ACT risks undermining durable Treaty settlements and escalating unnecessary legal action, according to Te Ao Māori News. The forum also claims that 170 pieces of legislation and policy affecting Māori were erased over the past three years. That figure is the forum's own claim, and Te Ao reported it as such, but the direction of travel is not in dispute.
+
+Treaty settlements were built over decades, by governments led by both major parties, through slow negotiation and hard compromise. They are meant to be final and durable. Iwi have invested settlement assets in farms, fisheries, housing and businesses that employ thousands of people, Māori and Pākehā alike. A government that treats those agreements as open for relitigation is not just a problem for Māori. It is a problem for every business partner, council and community that relies on iwi as a stable long-term investor.
+
+NZ Herald political editor Audrey Young has reported that promises from ACT and New Zealand First to abolish the Waitangi Tribunal are among the things Opportunity has said it would not accept, according to a summary by the Democracy Project's Bryce Edwards on 29 November. In other words, even inside the right-leaning talks, the Treaty agenda is a fault line.
+
+The case for picking up the phone
+
+Jackson's argument to reporters was simple. Labour ruled out New Zealand First before the election, he said, but "We ruled out New Zealand First in a normal type situation," and this result is unprecedented. He was careful to say no negotiations were under way and that Chris Hipkins should stay on as leader.
+
+That is the right tone. Labour has every reason to be wary of Peters, who ruled out working with Hipkins before the election and whose party campaigned on rolling back Treaty institutions. But the forum's letter also reminds readers of the policies Peters has championed in past governments with Labour: the Provincial Growth Fund, free doctors' visits for children under 14, better care for older people, and the SuperGold Card, Te Ao Māori News reported. Those were real gains for regional and older New Zealanders, and they were won in a Labour-led government.
+
+Tuku Morgan of the Iwi Chairs Forum, a former New Zealand First MP, described a Labour-New Zealand First arrangement as an obvious choice, according to the same RNZ report, and suggested Shane Jones and Willie Jackson should start talking. Whether or not that proves true, the conversation costs nothing and might reveal common ground on regional investment, health and keeping state assets in public hands.
+
+The numbers are not settled either. The Democracy Project's Bryce Edwards noted on 29 November that recount applications close on 2 December and that Labour's margin in Wairarapa was just 81 votes. He calculated that the left and Opportunity together would hold 61 of 120 seats under a standard allocation, against 59 for the right. Stuff columnist Verity Johnson has floated a much larger arrangement involving Labour, the Greens, Te Pāti Māori and New Zealand First, Edwards reported, and Stuff's Jenna Lynch reported that Te Pāti Māori co-leader Kiri Tamihere-Waititi shared a post making the same point.
+
+What Labour must insist on
+
+Opening a conversation is not the same as signing up to anything. If Labour talks to New Zealand First, it should do so with clear bottom lines that protect the people who voted for it.
+
+First, the Treaty is not up for trade. No abolition of the Waitangi Tribunal, no rerun of the Treaty Principles Bill, and a firm commitment to honour settlements in full. The iwi chairs have asked for that, and any Labour-led arrangement should deliver it.
+
+Second, the Greens and Te Pāti Māori must be at the table from the start. Any alternative would need their votes, and both parties represent voters who were badly let down over the last three years. Talks that sideline them would repeat the mistakes of the right.
+
+Third, the deal must be published in full. Voters deserve to know what has been agreed and what each party gave up. That is a standard Labour should apply to itself as firmly as it applies it to National.
+
+Fourth, keep the focus on the cost of living, health and housing. Those are the issues that decided this election, and they are where a centre-left arrangement can make the biggest difference.
+
+The government's case
+
+The other side deserves a fair hearing. National, ACT and New Zealand First argue that they were the governing parties and that voters returned them as the largest bloc, so they should be given the first chance to form a government with Opportunity's support. Labour's own campaign chair Kieran McAnulty ruled out working with New Zealand First the day before Jackson spoke, repeating Hipkins' pre-election position, RNZ reported. Critics of Jackson's idea, including some on the left, will say that dealing with Peters after ruling him out would be the same kind of U-turn Labour attacked Christopher Luxon for making with Opportunity. And New Zealand First's own record on Treaty institutions is a genuine obstacle that the iwi chairs' letter does not resolve.
+
+Those are fair points. Jackson's answer, that an unprecedented result calls for unprecedented flexibility, is the stronger one, but Labour will only be credible if it is open about what has changed and why.
+
+Leadership means listening
+
+Edwards also summarised reporting by Stuff's Jenna Lynch that Hipkins came close to resigning on Friday before senior colleagues persuaded him to stay. Whatever happens next, Labour's caucus now has a choice. It can stay quiet and let the right decide the next government on its own terms, or it can listen to 94 iwi, to its own Māori caucus and to voters who want a different direction.
+
+The forum put the stakes clearly. Labour does not have to agree to everything the iwi chairs propose. But it should not refuse to have the conversation. Pick up the phone, bring the Greens and Te Pāti Māori in, set firm bottom lines on the Treaty, and let the public see the result.
+
+This is an opinion column.
+
+Sources: Te Ao Māori News (Whatitiri Te Wake), "Iwi chairs urge NZ First to open talks with Labour", 30 November 2026; RNZ (Craig McCulloch), "Willie Jackson breaks ranks, urges Labour to talk with NZ First", published by the Otago Daily Times, 30 November 2026; The Democracy Project (Bryce Edwards), "News Briefing: 30 November 2026", 29 November 2026, summarising reporting by Audrey Young (NZ Herald), Jenna Lynch (Stuff) and Verity Johnson (Stuff).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/iwi-chairs-labour-should-open-conversation-nz-first-treaty-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'radiology-inquiry-severe-harm-train-radiologists-tell-patients-2026',
+    publishedAt: '2026-11-30T21:15:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: The radiology inquiry found real harm and slow fixes. Train more radiologists and tell patients the truth`,
+    summary: `An independent inquiry found no cover-up at Health NZ, but it confirmed that some patients suffered severe harm from scanning problems. The bigger story is a shortage of radiologists and ageing systems, and that needs a funded plan.`,
+    body: `The headline from Monday's radiology inquiry was that there was no cover-up at Health New Zealand. That matters, and the agency deserves credit for it. But it is not the most important finding. The most important finding is that the problems were real, that some patients suffered severe harm, and that the response was slower than it should have been.
+
+What the inquiry found
+
+The independent inquiry, led by Michael Heron KC, was sparked by a whistleblower's concerns about radiology services, with a focus on Hawke's Bay. RNZ reported on 30 November that the inquiry found the radiology problems were real and that Health NZ's responses to them were sometimes delayed. It found no serious wrongdoing and no attempt to hide the problems, but confirmed that some patients experienced severe harm. It judged the likelihood of severe harm across the country to be lower than the whistleblower had feared.
+
+The inquiry pointed to two big pressures: a shortage of radiologists, and technology problems in the systems that move scan images and reports between hospitals and clinics. RNZ reported that a national programme to upgrade radiology systems has been running since 2024. The report made recommendations to improve how clinicians' concerns are raised and acted on.
+
+A second RNZ report the same day said the inquiry concluded Health NZ had responded reasonably and did not have to warn the public about the systemic problems. Heron's view, as reported in RNZ's headline, was that a public warning "could frighten people away" from seeking care. A medical union disputed the inquiry's conclusion, RNZ reported, saying problems remain and accountability is lacking.
+
+This is not new
+
+Hawke's Bay has been here before. In August 2023 RNZ reported that Te Whatu Ora had released a damning report on the region's radiology services, after earlier using whistleblowing law to keep it out of public view. Three years on, a clinician again had to go outside normal channels before the system took the issues seriously enough to commission an independent review.
+
+That is the pattern the centre-left should focus on. When doctors raise a red flag, they should not have to wait years, or blow the whistle, to get a response.
+
+The real issue is capacity
+
+An inquiry can find that managers acted reasonably within the resources they had. That is a finding about management. It is not a finding that the resources were adequate. If the country does not train, hire and keep enough radiologists, and if its scanning systems are a patchwork that struggles to pass reports between hospitals, then no amount of good intent will stop delays and the harm that follows from them.
+
+Labour and the Greens have long argued that the public health system needs stable, long-term funding and a properly planned workforce rather than restructures and cost-cutting. Radiology is a clear test of that argument. Scans sit at the start of almost every serious diagnosis, from cancer to stroke to injury. A delay in reading one is a delay in treatment.
+
+So the response needs to go beyond accepting the recommendations. It should include a funded plan to train and recruit more radiologists and radiographers, with clear targets published each year. It should include a firm, public deadline for finishing the national radiology IT upgrade, with regular progress reports released to the public rather than held back. And it should give senior clinicians a direct, protected route to the Health NZ board when patient safety is at risk.
+
+Trust needs openness
+
+We understand the concern that warnings could put people off getting care. Nobody wants patients to skip a scan out of fear. But the better answer is honesty paired with action. People can handle the truth that a service is under strain, if they are also told what is being done and how long it will take. What damages trust is learning about problems years later, from a whistleblower or an inquiry.
+
+The other side
+
+Health NZ and the caretaker government can fairly point out that the inquiry found no cover-up, that the problems were inherited from the old district health boards, and that an upgrade programme is already under way. The inquiry itself said the risk of severe harm nationally was lower than feared. Those points are true, and they should be acknowledged.
+
+But a finding of no wrongdoing is a low bar for a health system. Patients were seriously hurt. Whoever forms the next government should treat this report as a warning about capacity, not as a clean bill of health.
+
+This is an opinion column.
+
+Sources: RNZ, "No cover-up but some patients experienced 'severe harm', radiology inquiry finds" (also headlined "Radiology problems real and Health NZ's responses to them delayed, inquiry finds"), 30 November 2026; RNZ, "Warning public of systemic Health NZ deficiencies 'could frighten people away' - lawyer", 30 November 2026; RNZ, "Te Whatu Ora releases damning report it previously used whistleblowing laws to keep secret", 15 August 2023.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/radiology-inquiry-severe-harm-train-radiologists-tell-patients-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'australia-house-price-slide-protect-jobs-renters-build-homes-2026',
+    publishedAt: '2026-11-30T21:10:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Australian house prices are sliding fast. Protect jobs and renters, and build the homes we need`,
+    summary: `Cotality says values have fallen 8.5 per cent since April, the biggest downturn in at least 40 years. Cheaper homes help first buyers, but the real risk is job losses and forced sales, and the answer is building homes, not new handouts to buyers.`,
+    body: `For years Australians were told that house prices only go one way. This month's figures should end that idea for good. According to property data firm Cotality, the country is now in its biggest housing downturn in at least 40 years, the ABC reported on 1 December.
+
+The numbers are stark. National values fell 1.7 per cent in November alone, and are now 8.5 per cent below their April peak, Cotality's index shows. That has taken about $81,000 off the median dwelling, which has dropped from $948,551 to $867,835. Brisbane fell 3 per cent in a single month and Perth 2.5 per cent. Sydney is down 11.7 per cent over the year. Sales have collapsed too: about 113,600 homes changed hands in the three months to November, 28 per cent fewer than a year earlier.
+
+Who wins and who loses
+
+A fall in prices is not all bad news. For young Australians who have been locked out for a decade, cheaper homes are a long overdue correction. Renters saving for a deposit may finally see a door open.
+
+But the speed of this fall is the problem. Cotality's head of research Gerard Burg told the ABC the slump is being driven by affordability pressures, rising interest rates and the cost of living. "It has hit the economy very, very rapidly," he said. Fewer sales mean less work for removalists, furniture shops and renovation businesses, and less stamp duty for state budgets. Burg warned that if unemployment rises significantly, forced sales could become a real risk, and the ABC noted that job losses are already rising quickly. Cotality expects prices could fall a further 5 to 9 per cent.
+
+That is the scenario that should worry everyone: families who bought at the peak, losing a job, and being forced to sell into a falling market. Housing downturns turn into recessions when ordinary households are pushed to the wall.
+
+What should be done
+
+The centre-left answer is to protect people, not prices.
+
+First, protect jobs and household income. If unemployment rises, the safety net needs to work fast. Banks should be expected to offer genuine hardship arrangements to borrowers who lose work, rather than moving straight to repossession, and the regulators should make that expectation clear.
+
+Second, use the slowdown to build. When private construction stalls, skilled tradespeople are at risk of leaving the industry. That is exactly the moment for governments to step in with public and community housing projects, keeping builders employed and adding homes for people on waiting lists. Australia has spent years complaining about a shortage of tradies and homes. A slump in private demand is the chance to fix both.
+
+Third, keep the focus on renters. Renters gain nothing from tax breaks aimed at buyers or investors. Stronger tenancy rights and investment in affordable rentals help far more people than another round of incentives to buy.
+
+Be careful with quick fixes
+
+In Victoria, the Liberal Party has promised to abolish stamp duty for first-home buyers on homes up to $1 million, the ABC reported. Burg said a change like that could support demand in Victoria, and auctioneer Sam Babalis hoped it would help the market. It may well lift prices a little. But that is the point: policies that push money into buyers' hands tend to end up in the sale price. A first-home buyer who saves on stamp duty but pays more for the house is not better off, and the state is left with less revenue for schools and hospitals.
+
+The other side
+
+Supporters of buyer incentives argue they help young people get a foothold and keep a shaky market from falling too far, which protects the wealth of existing owners and the jobs that depend on construction and sales. Those concerns are fair, especially in a fast downturn. But the long-run lesson of the last 20 years is that demand-side handouts have added to prices without fixing supply.
+
+The bottom line
+
+Burg expects values to stay subdued into 2027 and not to rise until the Reserve Bank cuts rates. That gives policymakers time to make a choice. They can try to prop up prices for those who already own, or they can protect jobs, build homes and give renters a fair go. Labor should choose the second path, and choose it now.
+
+This is an opinion column.
+
+Sources: ABC News (Nassim Khadem), "House prices see biggest slide in at least 40 years, with further falls ahead", 1 December 2026, citing Cotality's Home Value Index.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-house-price-slide-protect-jobs-renters-build-homes-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
     slug: 'shame-luxon-election-promises-opportunity-reality-of-power-2026',
     publishedAt: '2026-11-29T23:20:00.000Z',
     category: 'editorial-view',
