@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '1 December 2026',
+    image: '/editorial-cartoons/2026-12-01-flathead-name-protection.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon inside a small seaside fish shop, where a flathead lying on crushed ice wears novelty glasses, bushy eyebrows, a big nose and a moustache, with a sticker reading hello, my name is Sandperch; a fictional woman with a shopping basket points and asks are you quite sure that is not a flathead, the fish replies never heard of him, lady, and a fictional fishmonger leans on the counter beneath a chalkboard where flathead is crossed out and sandperch written underneath at the same price',
+    headline: 'A fish in name protection',
+    summary:
+      'The national Fish Names Committee is consulting on renaming the imported “South American flathead”, a fish caught off Brazil and Argentina, as “South American sandperch”. South East NSW trawl fishers welcome the move, saying the current name can mislead shoppers about what they are buying.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-11-30/south-east-nsw-local-news-briefing/107441066',
+    sourceLabel:
+      'ABC News — South East NSW trawl fishers welcome a proposed new name for an imported fish',
+    question: 'Do you check where your fish comes from before you buy it? Tell us below.',
+  },
+  {
     date: '30 November 2026',
     image: '/editorial-cartoons/2026-11-30-nhulunbuy-santa-v8-toy-run.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a remote Top End road, where an original Australian summer Santa drives a vintage hot rod piled with presents toward a fictional Nhulunbuy hospital sign while motorcyclists follow; two donkeys and a buffalo watch beside an out-of-service sleigh, and Santa says reindeer in this heat, fire up the V8',
