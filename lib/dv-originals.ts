@@ -31,6 +31,490 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'kaitaia-last-timber-mill-closes-wood-processing-jobs-plan-2026',
+    publishedAt: '2026-12-01T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Kaitāia is losing its last timber mill. New Zealand needs a real plan to process its own wood`,
+    summary: `About 160 jobs will go when Juken closes the Triboard mill by mid-March, after a $5 million rescue loan request was left undecided. Kaitāia deserves better, and so does every timber town watching its logs leave on ships.`,
+    body: `Kaitāia has had a hard year, and on Tuesday it got the news it had been dreading. Juken New Zealand confirmed it will close all operations at the Triboard mill, the town's last timber mill, with the wind-down to be finished by mid-March 2027, 1News reported.
+
+About 160 people work there, according to RNZ's report republished by Farmers Weekly. In August the company's other Kaitāia site, the Northland veneer mill, closed with the loss of 60 jobs. In a town of roughly 6,000 people, that is not a statistic. It is the wages that keep the bakery, the mechanic, the sports club and the local school roll going.
+
+This column argues that these closures were not inevitable, that the decisions made in Wellington this year made them more likely, and that the next government must treat onshore wood processing as a national priority rather than a problem to be deferred.
+
+What happened
+
+Juken put both Kaitāia mills up for sale in March. Woodcentral reported in July that the company's sale process found no viable buyer for the veneer mill, and that local leaders had asked for public backing for an investor consortium. That plan combined an upgraded timber processing operation with a woody biomass fuel plant that would have kept some of the workforce employed. Northland Regional Council chair Pita Tipene was candid that the model "would require investment by the Government." According to Woodcentral, the then acting Prime Minister, David Seymour, turned it down.
+
+The Triboard mill then became the town's last hope. RNZ reported that a consortium led by Wayne Brown asked for a $5 million loan from the Regional Infrastructure Fund to buy the mill. Ministers reportedly decided the request had come too close to the election and left the decision to the next government, which is still not formed weeks after polling day. A separate request for a $20 to $25 million loan to repurpose the veneer mill also failed.
+
+Mr Brown accused the Government of "dropping the ball", RNZ reported. Northland's regional development agency, Northland NZ, called the failure of the two rescue deals "tragic". The Workers First Union's Marcus Coverdale described the closure as devastating for workers and for the Kaitāia businesses that depend on their wages.
+
+Juken says it is still negotiating with a prospective buyer for the land, buildings and other assets, and that buyer intends to restart the mill if a sale goes ahead, according to 1News. That is a thin thread, but it is the reason the decision on the $5 million loan still matters.
+
+Not one mill, but eight
+
+Kaitāia is not an isolated case. The Workers First Union told RNZ that the two Kaitāia mills are the seventh and eighth wood-processing plants to close in two years. The list includes the paper line at Kinleith in Tokoroa, with about 230 jobs, Eves Valley Sawmill near Nelson with about 140, and the Karioi pulp mill and Tangiwai sawmill in the central North Island with about 200 between them.
+
+When the veneer mill closed, the union's Mr Coverdale told Woodcentral that around two-thirds of the wood arriving at that site would now be sent overseas unprocessed. That is the heart of the problem. New Zealand grows enormous volumes of plantation pine, and increasingly we cut it down, put it on a truck and ship it offshore as raw logs. Other countries then capture the jobs and value that come from turning it into timber, panels, packaging and engineered building products.
+
+A small loan was the cheap option
+
+The striking thing about the Triboard decision is the size of the sum. A $5 million loan, not a grant, was the difference between a credible rescue attempt and a closure notice. Set that against what the region now faces: redundancy, families leaving town, lost spending in local shops, and higher welfare costs. Ministers had a fund designed for exactly this kind of regional investment. They chose to leave the call to whoever governs next, knowing that coalition talks could drag on for weeks.
+
+A government that says it is focused on growth and the regions should be able to make a modest, time-limited decision when a town's biggest employer is at risk. Caution about spending public money in an election period is understandable. Caution that costs 160 jobs is not.
+
+What a centre-left plan would do
+
+The centre-left has already set out pieces of a better approach. The Green Party's 2026 manifesto commits to backing local firms that turn plantation timber into higher-value products such as cross-laminated timber for construction, and solid biofuels made from forestry slash, explicitly to keep jobs and development in the regions. It also commits to partnering with Māori-led forestry organisations on whenua Māori, which matters in Te Tai Tokerau.
+
+The Greens have also argued for public ownership where the private market walks away. In 2025, Woodcentral reported, the party proposed that the Kinleith mill be brought into state ownership and used to make cross-laminated timber and biomass products. The previous Labour-led government had supported a feasibility study by Wood Beca, which found in late 2023 that Kinleith could produce cross-laminated timber after a significant upgrade.
+
+Labour should build on that work and put it at the centre of any agreement it is part of. That means three things.
+
+First, a standing regional processing fund with clear rules, so that a viable rescue bid is assessed in weeks, on its merits, whatever the political calendar says. Loans with conditions on local jobs and wages should be the default tool.
+
+Second, using the state's own building programme to create demand. Public housing, schools and hospitals can specify New Zealand-made engineered timber, giving mills the long-term orders that banks want to see before they lend.
+
+Third, a genuine partnership with iwi and local councils. Northland's councils and iwi leaders brought forward a plan for Kaitāia that combined processing with biomass energy. They were not asking for a handout; they were asking for a partner.
+
+The other side
+
+The case against intervention deserves a fair hearing. Juken has pointed to difficult market conditions, falling demand and rising costs, according to earlier 1News reporting, and those pressures are real. Mr Seymour's refusal of the earlier rescue plan reflected a familiar view on the right: that taxpayers should not prop up businesses that cannot pay their way. And ministers reportedly judged that a loan decision so close to the election should wait for a new government with a fresh mandate. Those are serious arguments. But the alternative to a small, conditional loan is not a free market success story. It is a town that loses its last mill and a country that keeps exporting jobs along with its logs.
+
+The test for the next government
+
+Whoever forms the next government will inherit the $5 million question on its first day. If a buyer is still willing to restart the Triboard mill, ministers should make that decision quickly and transparently. And whatever happens in Kaitāia, Labour, the Greens and The Opportunity Party should make onshore wood processing a test of any new government: fewer raw logs on ships, more skilled jobs in timber towns.
+
+This is an opinion column.
+
+Sources: 1News, "Owners of Kaitāia Triboard mill confirm closure of all operations", 1 December 2026; RNZ, report republished by Farmers Weekly, "Kaitāia loses its last timber mill as 160 jobs face the axe", 1 December 2026; Woodcentral, Northland Mill closure report, 21 July 2026; Otago Daily Times/RNZ, Kaitāia mill closure report, 14 July 2026; Green Party of Aotearoa New Zealand, 2026 manifesto, "Food, fibre and forestry"; Woodcentral, "Kinleith Mill must be state-owned and produce mass timber — Greens", 2 May 2025.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/kaitaia-last-timber-mill-closes-wood-processing-jobs-plan-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'acc-ai-claim-suspensions-open-the-black-box-2026',
+    publishedAt: '2026-12-01T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: ACC is suspending more claims with help from AI. Injured people deserve to see how it works`,
+    summary: `Lawyers and doctors say people are losing ACC cover unfairly as suspensions rise and artificial intelligence helps pick which claims to review. The scheme should publish how its tools work, speed up reviews and keep paying people while disputes are heard.`,
+    body: `New Zealand's accident compensation scheme rests on a simple promise: if you are hurt, the community will look after you while you recover, and you give up the right to sue. That promise only holds if people trust the way decisions are made. Right now that trust is being tested.
+
+On Tuesday, RNZ's Morning Report examined a sharp rise in ACC decisions to suspend claims, and the possibility that artificial intelligence is playing a part in identifying which claims to suspend. Lawyers and doctors told the programme they were worried people were losing cover unfairly. ACC disputes much of that criticism. It says the increase reflects changes in reporting, and that decisions involving AI always remain subject to human oversight, RNZ reported.
+
+The numbers behind the worry
+
+This did not come out of nowhere. In October 2025 RNZ reported that nearly 8,000 long-term clients had been removed from ACC's long-term claims pool in the year to June 2025, a 20 per cent increase on the year before. ACC Minister Scott Simpson had asked the agency, in his letter of expectations, to focus on long-term claimants. He described the figures as a "huge result", according to RNZ.
+
+Official Information Act figures reported by Insurance Business NZ in December 2025 show why advocates are uneasy about what that result means. Of 10,682 exits including re-entries, 1,941 people were later reclassified as long-term claimants again. Only 13 per cent of those who left had returned to their pre-injury role, and 3.6 per cent had been retrained for other work. For 5,333 exits, ACC could not accurately determine the main reason without reviewing files by hand.
+
+The same report described how ACC uses AI models to scan long-term claims data and flag cases for closer review by staff. ACC says the tools make recommendations and people make the decisions. Advocate Daniel Wood said independent reviews of disputed decisions could take six to eight months, causing serious financial hardship for clients while they wait.
+
+What should change
+
+Human oversight is necessary, but it is not enough on its own. If a system decides who gets looked at first, it shapes who gets cut off. Injured people, their doctors and their lawyers need to know how that works.
+
+First, ACC should publish a plain-English description of every automated tool it uses in claims management: what data goes in, what the tool flags, and how often staff overrule it. Independent auditors should test those tools for errors and bias, and publish the results.
+
+Second, anyone whose weekly compensation is stopped should be told whether an automated tool was involved in flagging their case, and given the evidence relied on.
+
+Third, payments should continue while a review is under way, with a firm time limit on reviews. When a reviewer overturns a decision months later, a person who has already lost income, or their home, cannot simply be put back where they were.
+
+Fourth, ACC should report every quarter how many people leave the long-term pool and why: returned to work, retrained, recovered, or cut off on causation grounds. A target to reduce numbers is meaningless unless we know whether people are actually better.
+
+Labour, the Greens and The Opportunity Party should make these safeguards a condition of any support for the next government's ACC policy. Transparency costs little, and it protects the scheme's legitimacy as well as the people who depend on it.
+
+The government's case
+
+ACC and the minister have a reasonable case to make. Weekly compensation was never meant to be permanent for people who can work, and ACC says its new case management teams help people return to work and independence. ACC's chief executive, Megan Main, has said decisions are made case by case using clinical evidence, that a review process exists for people who disagree, and that levy-funded treatment has to be limited to injury-related care. The agency says its AI tools only identify cases for a person to assess.
+
+Those are fair points. But a scheme funded by every worker, employer and motorist in the country cannot ask for trust while keeping its methods out of view. Open the black box, and let the evidence show whether the rise in suspensions is about recovery or about cost.
+
+This is an opinion column.
+
+Sources: RNZ Morning Report, "ACC defends growing use of AI in claims decisions", 1 December 2026; RNZ, "ACC stops payments to record numbers of long-term clients", 28 October 2025; Insurance Business NZ, "ACC faces scrutiny over long-term exits and AI use", 10 December 2025.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/acc-ai-claim-suspensions-open-the-black-box-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'hobart-council-scraps-short-stay-limits-renters-pay-2026',
+    publishedAt: '2026-12-01T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Hobart has the tightest rental market in Australia. Scrapping its short-stay limits was a mistake`,
+    summary: `Hobart City Council has voted 5-4 to drop planned limits on turning whole homes into short-stay rentals, in a city with a 0.4 per cent vacancy rate. Renters will pay for it, and the council should think again.`,
+    body: `If any Australian city needed to protect its supply of long-term rental homes, it is Hobart. In October the city's rental vacancy rate was 0.4 per cent, the lowest of any capital, according to SQM Research figures reported by the ABC. Only 114 homes were available to rent across the whole city. A healthy market usually sits at 2 to 3 per cent.
+
+On Monday night, Hobart City Council voted 5-4 to withdraw the previous council's plan to restrict new conversions of whole homes into short-stay accommodation in residential areas outside the CBD, the ABC reported. Existing short-stay properties would not have been affected. The limits had been approved only in August.
+
+Why the limits mattered
+
+Tenants' Union of Tasmania principal solicitor Ben Bartl told the ABC that Hobart lost about two homes every three weeks to short-stay conversions over the past five years, and that the city has one of the highest densities of short-stay accommodation in the country. He said the council had "squibbed" a chance to stop the loss.
+
+That steady drain matters in a city where, according to an SGS Economics and Planning report published in November and cited by the ABC, rental affordability is at a record low. Hobart is now the second least affordable city in Australia, behind Perth. Mr Bartl said the average renting household spends about $36,000 a year on rent.
+
+Every house that becomes a holiday let is one fewer home for a nurse, an apprentice or a family on a waiting list. A cap on new conversions does not take anything away from current owners. It simply stops the problem getting worse while new homes are built.
+
+Shelter Tasmania said it was highly disappointed, and had urged councillors to keep the policy because the market will not look after long-term renters by itself. The Tasmanian Greens called the reversal a step backwards that would mean fewer homes and more pain for renters. They are right.
+
+The other side
+
+Supporters of the reversal made their case openly. The motion's movers, councillors Simon Behrakis and Louise Elliot, argued that short-stay homes house mobile workers, people repairing their own homes, and patients and carers, and called the original decision ideologically motivated. Lord Mayor Charles Wooley said he did not want to force homeowners to use their property in a particular way. Councillor Harvey Lennon, a former head of Hobart City Mission, said the greatest need on the social housing waiting list is for one- and two-bedroom homes, which short-stay limits would not deliver, and argued for converting existing spaces and building medium-density units. The Short Term Accommodation Association Australia called for a balanced, evidence-based approach, and the Tasmanian Chamber of Commerce and Industry said the vote showed Hobart was open for business.
+
+Councillor Lennon's point about building more small homes is a good one. But it is not an argument against protecting the homes Hobart already has. New supply takes years. Losing an existing house to the short-stay market takes a few weeks.
+
+What should happen now
+
+The council should reinstate a cap on new whole-home conversions in residential zones, with sensible exemptions for genuine medical and worker accommodation, and review it after two years against hard data on rents and vacancies.
+
+The Tasmanian Government should also stop leaving this to individual councils. A statewide framework, with a register of short-stay properties, a fair levy on whole-home holiday lets that funds social housing, and consistent rules across council boundaries, would stop the problem simply moving from one suburb to the next.
+
+Labor and the Greens around the country have argued that housing is first a home and only second an investment. Hobart, with the tightest rental market in Australia, is where that principle should be easiest to defend. The council has made the wrong call, and renters will feel it.
+
+This is an opinion column.
+
+Sources: ABC News, "Hobart council reversal of short-stay restrictions draws ire", 2 December 2026, citing SQM Research (October 2026) and SGS Economics and Planning (November 2026).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/hobart-council-scraps-short-stay-limits-renters-pay-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 2 December: Rain denies Black Caps in Christchurch, Pallister breaks world record`,
+    summary: `Rain washed out the final day of the second Test in Christchurch, leaving the Black Caps and India to share a drawn series, while Australian swimmer Lani Pallister set a 400m freestyle world record in Beijing.`,
+    body: `Rain in Christchurch, a world record in the pool and a busy week of selection talk in Australian cricket lead today's sport news. Here is what happened, and why it matters to fans on both sides of the Tasman.
+
+Rain ends Black Caps' hopes against India
+
+The Black Caps were denied a chance to win the second Test against India at Hagley Oval when rain wiped out the final day, Al Jazeera and Sky Sports reported on Tuesday. New Zealand made 356 and 307 for five declared, while India replied with 246 and were 150 for one in their second innings, chasing a target of 418, when play was abandoned. With the first Test in Wellington also drawn, the two-match series finished level.
+
+Rachin Ravindra was named player of the match for his second-innings 120, and India's KL Rahul, unbeaten on 62 when the rain came, was player of the series, according to Al Jazeera. Captain Tom Latham called it "Obviously frustrating to finish an exciting series in this fashion." Stuff also reported the draw on Tuesday. Al Jazeera noted both sides had wanted a win to boost their World Test Championship hopes, and that New Zealand now head to Australia for a four-Test series starting in Perth on 9 December.
+
+Pallister breaks world record in Beijing
+
+Australian swimmer Lani Pallister won the women's 400m freestyle at the World Short Course Championships in Beijing in a world record of 3:49.35, the ABC reported. She became the first woman to swim the event in under 3 minutes 50 seconds, beating the mark Summer McIntosh set in 2024 by 0.9 seconds. Jenna Forrester took silver in 3:53.95, giving Australia first and second.
+
+The ABC said Sam Short won the men's 1500m in 14:09.38, an Australian record that broke Grant Hackett's 2001 mark, and the men's 4x100m freestyle relay team won bronze in an Australian record of 3:02.67. Short said: "Winning is so fun; competition is so fun."
+
+Nathan Lyon to play on after Test axing
+
+Nathan Lyon, left out of Australia's squad for the New Zealand series, wants to keep playing and was expected to turn out for New South Wales in the Sheffield Shield against Western Australia this week, AAP reported. Uncapped Western Australian off-spinner Corey Rocchiccioli has taken his place for the first Test.
+
+The 39-year-old has played 145 Tests and is second on Australia's list of Test wicket-takers, according to AAP. Chair of selectors George Bailey said the selectors wanted Lyon to keep playing ahead of a coming tour of India, adding: "I hope it's not the end." The decision affects one of the longest-serving members of the Test side.
+
+Hussey defends young T20 picks
+
+Former Test batter Mike Hussey, now a consultant coach with Australia, has rejected criticism from Allan Border of the national T20 selections, the ABC reported, using AAP copy. Border had said some picks defied belief and questioned choosing players on potential rather than performance.
+
+Hussey said the series against England was a good chance to give emerging players international experience, and that the crowded schedule makes it hard for players to perform in all three formats. "I don't think we are devaluing it," he said. England led the five-match series 3-1 before the final game in Canberra.
+
+Jordie Barrett named world's best player
+
+All Blacks centre Jordie Barrett has been named World Rugby's men's 15s player of the year for 2026, ESPN reported on Monday. He is the seventh All Black to win the award, and he and his brother Beauden, who won in 2016 and 2017, are the only siblings to do so, according to an AFP report published by rugby.com.au.
+
+ESPN said Barrett co-captained the Hurricanes to the Super Rugby title and led the All Blacks for the first time in their final Test of the year, against England. Head coach Dave Rennie said: "Jordie is an incredibly deserving recipient of this award." The rugby.com.au report noted New Zealand No 8 Kaipo Olsen-Baker had already been named women's player of the year in October.
+
+Sources: Al Jazeera, 1 December 2026; Sky Sports, 1 December 2026; Stuff, 1 December 2026; ABC News, 2 December 2026 (swimming); AAP, 30 November 2026; ABC News/AAP, 2 December 2026 (cricket); ESPN, 30 November 2026; rugby.com.au/AFP, 30 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-2-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 2 December: Heatwave grips Australia as Kaitāia mill closure confirmed`,
+    summary: `An early-summer heatwave is pushing temperatures to 40C in every mainland Australian state, while Kaitāia in Northland is losing its last timber mill and about 160 jobs.`,
+    body: `Summer has started hot on both sides of the Tasman. Here are the local and regional stories affecting communities in Australia and New Zealand over the past two days.
+
+Heatwave hits mainland Australia
+
+An early-summer heatwave is set to push temperatures to 40C in every mainland state and as high as 46C in the interior, the ABC reported on 2 December. ABC meteorologist Tom Saunders wrote that the peak would bring temperatures "up to 14 degrees Celsius above average for December".
+
+According to the ABC, Sydney faces a severe to extreme heatwave from Wednesday to Sunday, with 37C forecast in the city and above 40C in the western suburbs on Friday. Western Queensland, northern South Australia, inland Western Australia and the Northern Territory face low-intensity to severe heatwaves lasting into next week, and some outback towns may stay above 30C overnight. The ABC noted that severe heatwaves are hardest on older people and those with medical conditions, and that warm nights make it harder for the body to recover.
+
+Dry summer and fire risk ahead for New Zealand
+
+Earth Sciences New Zealand expects a hotter and drier summer than usual for much of the country, 1News reported on 1 December. The eastern North Island, from Gisborne to Wairarapa, is the biggest drought concern, and wildfire risk is raised in Northland, Auckland, Hawke's Bay and Wairarapa, according to the report.
+
+Chief scientist Chris Brandolino told 1News the El Niño pattern had not yet peaked and its effects could last into autumn. The west and south of the South Island may instead get heavy rain, strong wind and cool spells, 1News reported. Farmers, councils managing water supplies and holidaymakers are all likely to feel the effects.
+
+Kaitāia to lose its last timber mill
+
+Juken New Zealand has confirmed it will close its Triboard mill in Kaitāia, 1News reported on 1 December, with operations to wind down by mid-March 2027. RNZ, in a report republished by Farmers Weekly, said about 160 jobs would go after the company failed to reach a binding deal to sell the site.
+
+According to RNZ, workers are being offered financial advice, wellbeing support and help finding new jobs, and a union described the closure as devastating for the town's businesses as well as for staff. A Juken director told 1News the company's focus was on helping affected employees. RNZ reported that the town's veneer mill closed in August with the loss of 60 jobs.
+
+Bushfire worries in a Margaret River town
+
+Residents of Gracetown, north-west of Margaret River in Western Australia, are increasingly worried about bushfire risk, the ABC reported on 1 December. They told a council meeting that long grass and low town water reserves left the hilltop town exposed.
+
+The Shire of Augusta Margaret River said maintenance had been held up by late spring rain and would be done as soon as possible, and that the water tank at the local brigade shed was full, according to the ABC. The shire also plans to trial a seasonal village this summer for seasonal workers and people caught camping illegally, the ABC reported.
+
+Huntsman spiders likely settled in Napier
+
+Australian grey huntsman spiders have probably established a local population in Napier, an expert told 1News on 1 December, after a hand-sized spider was filmed on a street near the port. Stuff also reported the sighting.
+
+Lincoln University entomologist Cor Vink told 1News the spider was "definitely an invasive species", but said grey huntsmen are not aggressive and people who find one at home should leave it alone. He said the spiders have been recorded in the same parts of Napier for three or four years, according to 1News.
+
+Auckland park could close for years under tunnel plan
+
+Building a new road tunnel under the Waitematā Harbour could close Auckland's Victoria Park for seven years, according to NZTA documents released by the Government, 1News reported on 1 December. The park would be used as a construction laydown area, the report said.
+
+Cost estimates in the released papers remain redacted, 1News reported. Cabinet has not adopted NZTA's tunnel recommendation, has ordered a new business case and has deferred a decision on a second harbour crossing to 2027, according to 1News.
+
+Around the regions
+
+In Queensland, South Burnett Regional Council says vandalism of toilets, memorials and playground equipment in Kingaroy, Murgon and Nanango is costing ratepayers thousands of dollars, the ABC reported on 1 December. Bundaberg Regional Council has started its annual mosquito surveillance and is filling empty shop windows in the city centre with large prints of local artworks, according to the ABC.
+
+Sources: ABC, 1 December 2026 (South West and Great Southern WA briefing; Wide Bay briefing); ABC, 2 December 2026; 1News, 1 December 2026 (three reports); Stuff, 1 December 2026; RNZ via Farmers Weekly, 1 December 2026.
+
+Photo: Stoke Main Road in Stoke, Nelson, by Ulrich Lange via Wikimedia Commons (CC BY 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Stoke%2C_Stoke_Main_Road.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 2 December: Week-long emergency wait at Westmead, ACC's use of AI questioned`,
+    summary: `A mental health patient waited more than 169 hours in a Sydney emergency department before getting a ward bed, the ABC reported, while RNZ examined a rise in ACC claim suspensions and the agency's use of artificial intelligence.`,
+    body: `Mental health care, accident compensation, maternity services and harm reduction lead today's social issues news from both sides of the Tasman. Here is what was reported over the past two days, and why it matters.
+
+Week-long emergency wait at Westmead
+
+The ABC reported on Monday that a mental health patient spent more than 169 hours, about seven days, in the emergency department at Sydney's Westmead Hospital before being admitted to a ward. Western Sydney Local Health District apologised to patients who had faced long waits and said it would formally review the case. According to the ABC, NSW Mental Health Minister Rose Jackson and Health Minister Ryan Park met the district's leaders about waiting times.
+
+The report said the state is building a new Westmead Centre for Mental Health, and that health ministers will meet next month to negotiate the next national mental health and suicide prevention agreement. Giancarlo de Vera of the consumer group BEING told the ABC: "He isn't broken, the system is". For families, the case shows how long people in crisis can wait when there are not enough beds.
+
+ACC's use of AI under scrutiny
+
+RNZ's Morning Report has been looking at a sharp rise in decisions by ACC, New Zealand's accident compensation scheme, to suspend claims, and whether artificial intelligence is helping to identify claims for suspension. RNZ reported that lawyers and doctors are worried people are losing cover unfairly.
+
+ACC disputes much of the criticism and says the rise reflects changes in how claims are reported, RNZ said. According to RNZ, ACC says decisions involving AI always remain subject to human oversight. Deputy chief executive Michael Frampton was interviewed on the programme. Because ACC covers injuries for everyone in New Zealand, how it decides who keeps support matters to many households.
+
+Homebirth insurance change worries regional families
+
+From 1 January 2027, an exemption that let privately practising midwives attend homebirths without indemnity insurance will end, the ABC reported. Only endorsed midwives, about 5 per cent of registered midwives, can use the Commonwealth-backed insurance product, and only two private midwives in Darwin qualify, according to the report.
+
+Darwin midwife Helena Ruane told the ABC that "insurance doesn't ensure safety", and advocates fear more women in regional areas will give birth without professional help. Federal Health Minister Mark Butler has defended the insurance requirement, the ABC said, while the Northern Territory's health minister has asked for the exemption to be extended.
+
+Cheaper medicine for women after repeated miscarriage
+
+From 1 December, the progesterone medicine Utrogestan is listed on the Pharmaceutical Benefits Scheme for women who have had at least three miscarriages and are bleeding in a new pregnancy, the ABC reported. The cost falls from about $200 to $25 a script, and about 1,800 women a year are expected to benefit.
+
+Mr Butler said the listing "offers a new affordable option to help reduce risk", according to the ABC. The Pharmaceutical Benefits Advisory Committee recommended the change in July.
+
+Drug-checking service warns of cuts
+
+The drug-checking charity Know Your Stuff may have to reduce its services unless it secures more funding, RNZ reported on Tuesday. The service tests thousands of substance samples at festivals and clinics and already receives some public money. General manager Casey Spearin discussed the charity's future on Morning Report. The service aims to let people know what is actually in the substances they plan to take.
+
+Sources: ABC News, 30 November 2026; RNZ Morning Report, 1 December 2026; ABC News, 30 November 2026 (homebirth insurance); ABC News, 30 November 2026 (Utrogestan); RNZ Morning Report, 1 December 2026 (Know Your Stuff).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-2-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 2 December: EU trade deal clears Senate hurdle, dairy prices slide`,
+    summary: `The Australia–EU free trade agreement is set to be ratified after the Greens agreed to back it in the Senate, while global dairy auction prices fell 3.6 per cent. New figures also show data centre equipment imports drove Australia's current account deficit to $37.7 billion.`,
+    body: `A long-awaited trade deal between Australia and the European Union moved closer to ratification this week, New Zealand dairy exporters faced lower prices at the latest global auction, and official figures showed a surge in imports for data centres widening Australia's external deficit. Here are the main trade and logistics stories from the past 48 hours.
+
+Australia–EU free trade deal set to pass parliament
+
+The Australian Greens, who hold the balance of power in the Senate, will support the Australia–EU free trade agreement, clearing the way for it to pass federal parliament, Politico reported on 30 November. Greens trade spokesperson Sarah Hanson-Young said "this is a deal that delivers for Australians", according to SBS News. Politico reported the Coalition opposed the deal, citing its Paris climate commitment and the need for better access for farmers.
+
+According to SBS News, more than 99 per cent of Australian goods will eventually enter the 27-nation EU market duty-free, and tariffs on exports such as wine, seafood and critical minerals will be removed once the deal takes effect. Politico said the share of Australian goods entering the EU tariff-free would rise from 37 per cent to 98 per cent on implementation. Beef, lamb and sugar will get expanding lower-tariff quotas over the next decade, SBS reported, but the National Farmers' Federation told Politico the deal offers little real improvement for beef, dairy and sugar compared with the offer Australia rejected in 2023. SBS said the EU is expected to vote on the agreement in mid to late 2027, meaning it would likely take effect in late 2027 or early 2028. Business groups including the Australian Industry Group and the Business Council of Australia back the deal, Politico said.
+
+Global dairy prices drop 3.6 per cent
+
+Prices at the latest Global Dairy Trade auction fell 3.6 per cent, the largest fall in five months, Farmers Weekly reported. Whole milk powder dropped 5.2 per cent, skim milk powder slipped 0.8 per cent and butter fell 6.1 per cent, according to Farmers Weekly. The fall followed a flat result at the previous auction, FX.co reported.
+
+NZX Dairy Insights head Cristina Alvarado told Farmers Weekly that "reduced seasonal supply alone may not be sufficient to support prices". Auction prices feed into the farmgate milk price paid to New Zealand dairy farmers, so a sustained fall can affect rural incomes and the country's export earnings.
+
+Data centre imports widen Australia's current account deficit
+
+Australia's current account deficit widened to $37.7 billion in the September quarter, the Australian Bureau of Statistics said on Tuesday. The ABS said imports of automated data processing equipment rose a record 84.2 per cent in the quarter, driven by processing units for data centres, while imports of travel services rose 16.9 per cent. ABS head of international statistics Jonathon Khoo said "The current account deficit continued to widen in the September quarter."
+
+AAP reported the deficit was the largest since the 2011 mining boom. The ABS said net trade fell $6.2 billion in volume terms and is expected to subtract 0.9 percentage points from September-quarter economic growth, with the GDP figures due on Wednesday. A wider deficit means Australia is spending more overseas than it earns from exports and income, and the data highlights how quickly investment in artificial intelligence infrastructure is changing the country's import bill.
+
+Sources: Politico via Yahoo News, 30 November 2026; SBS News, 1 December 2026; Farmers Weekly NZ, 1 December 2026; FX.co, 1 December 2026; Australian Bureau of Statistics, 1 December 2026; AAP via Michael West Media, 1–2 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-2-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 2 December: house prices' steepest fall in 40 years, RBA governor's inflation warning`,
+    summary: `Australian home values fell 1.7 per cent in November, the steepest monthly drop in at least 40 years, while Reserve Bank Governor Michele Bullock warned there is no painless way to bring inflation down. In New Zealand, house values kept easing.`,
+    body: `Australia's housing downturn deepened in November, the Reserve Bank governor gave a blunt message on inflation ahead of next week's final rate decision of the year, and shares in both countries rose. Here are the main business and cost-of-living stories from the past 24 hours.
+
+Australian home values post biggest monthly fall in decades
+
+National home values fell 1.7 per cent in November, according to Cotality's Home Value Index, as reported by the ABC on Tuesday. The ABC said values are now 8.5 per cent, or about $81,000, below their April peak, after falling 4.5 per cent over the quarter and 5.8 per cent over the year. Brisbane led the monthly decline with a 3.0 per cent fall, followed by Perth (2.5 per cent), Sydney (2.0 per cent) and Melbourne (0.9 per cent). Cotality's Gerard Burg told the ABC the slump "has hit the economy very, very rapidly", and the firm expects values to fall a further 5 to 9 per cent.
+
+Sales have also dropped sharply. AAP reported that about 113,600 homes sold nationally in the three months to November, 28 per cent fewer than a year earlier, and separate Australian Bureau of Statistics figures showed the total value of residential property fell $397 billion to $12.2 trillion in the three months to September. For home owners, falling values reduce household wealth; for buyers, AAP noted that saving a 20 per cent deposit on a median-priced house still takes an average of 11.9 years.
+
+RBA governor says no painless path on inflation
+
+Speaking at the Australian Business Economists' annual dinner in Sydney on Tuesday night, Reserve Bank Governor Michele Bullock said inflation had been too high for at least five years, AAP reported. According to AAP, she said the bank may need to keep policy tight enough that unemployment rises further, adding: "I've got interest rates, and that's what I'm using."
+
+The Reserve Bank has raised rates five times this year, including in September and November, and AAP said markets fully expect the board to hold rates at its meeting on 7 and 8 December. Crikey reported that Bullock also sought to play down fears of recession or stagflation. September-quarter GDP figures are due from the ABS on Wednesday; Commonwealth Bank economists expect growth of 0.6 per cent for the quarter and 2.3 per cent over the year, AAP said.
+
+Shares rise on bets of a rate pause
+
+The S&P/ASX 200 rose 69.2 points, or 0.78 per cent, to 8,998.2 on Tuesday, its fourth straight daily gain, AAP reported. Reuters said it was the index's highest close in two weeks, as investors bet the housing downturn could persuade the Reserve Bank to stop raising rates; real estate stocks rose 2.1 per cent. Across the Tasman, the S&P/NZX 50 closed 0.6 per cent higher at 14,032.31, according to Reuters. Share market moves feed through to the superannuation and KiwiSaver balances of millions of workers.
+
+New Zealand house values keep sliding
+
+New Zealand's average property value fell 1.8 per cent, or $17,000, over the past year to $945,000, according to the OneRoof-Valocity House Value Index published on Tuesday. OneRoof reported values fell 0.9 per cent over the three months to the end of November, with Auckland down 4.1 per cent ($52,000) over the year and Wellington down 3 per cent ($25,000). OneRoof expects the national average to drop below its previous post-boom low of $943,000 before the New Year, which would help buyers but erode equity for recent purchasers.
+
+Sources: ABC News, 1 December 2026; AAP (aapnews.aap.com.au), 1 December 2026; AAP via Michael West Media, 1–2 December 2026; Starts at 60, 2 December 2026; Crikey, 2 December 2026; Reuters via Business Recorder, 1 December 2026; AAP via CommBank Newsroom, 1 December 2026; OneRoof, 1 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-2-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 2 December: Israel's coalition talks, Russian strikes on Kyiv`,
+    summary: `Israel's opposition leader Gadi Eisenkot is racing to form a government after unity talks with Benjamin Netanyahu failed, while Russian missile and drone strikes killed at least five people in Kyiv. Duterte's ICC trial has opened and Spain's election has handed the far right a path to power.`,
+    body: `A government is taking shape in Israel without, for now, Benjamin Netanyahu, Russia has again struck Ukraine's capital, and a former Asian leader is on trial at the International Criminal Court. Here are the main international stories of the past two days and why they matter to Australians and New Zealanders.
+
+Israel: unity talks fail as Eisenkot tries to form a government
+
+A two-hour meeting between Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot ended on Sunday without agreement on a unity government, SBS News reported, citing the Associated Press. Netanyahu had wanted to serve first as prime minister in a rotating arrangement. Eisenkot, who has been asked to form a government, must do so by Friday or seek an extension to 20 December. Neither bloc won the 61 seats needed for a majority in the 120-seat Knesset at the 27 October election.
+
+Hebrew University political scientist Gayil Talshir told AP that "Netanyahu doesn't know how to lose with respect". A change of leader in Israel could reshape the region's diplomacy, including talks over Gaza and tensions with Iran, which Australia and New Zealand watch closely.
+
+Ukraine: Russian strikes kill at least five in Kyiv
+
+Russia launched drones and ballistic missiles at Kyiv and other cities on Tuesday, killing at least five people and injuring more than 30, according to preliminary figures reported by Radio Free Europe/Radio Liberty. Debris hit a 25-storey apartment building and a hospital was among buildings damaged in the city's north, Kyiv's mayor said. A bridge in the Cherkasy region was also hit, and Kyiv briefly suspended traffic on all of its bridges. Russia had not commented, and it denies deliberately targeting civilians.
+
+The strikes came as Ukraine continued talks on security guarantees. Euronews reported that President Volodymyr Zelenskyy discussed options with the commander of US forces in Europe, who was making his first visit to Kyiv, and said any peace deal must include guarantees from the United States and Europe. Zelenskyy also said a shortage of air defences was leaving gaps that Russia was exploiting.
+
+Philippines: Duterte pleads not guilty as ICC trial opens
+
+Former Philippine president Rodrigo Duterte pleaded not guilty to three counts of crimes against humanity as his trial opened in The Hague on Monday, SBS News reported, citing AFP. He is the first former Asian leader to face the court. The charges relate to killings during his anti-drugs campaign, first as mayor of Davao City and later as president. Prosecutors have chosen 84 alleged murders to illustrate what they call a systematic attack. The defence argues the killings do not meet the legal threshold and questions whether Duterte, 81, can reliably recall the period. The trial could run for months or years. It will be followed closely by the large Filipino communities in Australia and New Zealand.
+
+Spain: far right gains a route to national power
+
+Spain's conservative People's Party appears to have won the most seats in Sunday's snap election, but the far-right Vox party won 52 of 350 seats, giving it a possible path into national government for the first time since the death of Francisco Franco, SBS News reported, citing Reuters. Prime Minister Pedro Sánchez's gamble on an early poll failed, ending his eight years in power. Analysts told Reuters a coalition between the two parties would most likely bring tighter immigration rules and a harder line towards Morocco. Overseas votes are still to be counted.
+
+Mexico: strong earthquake rattles the south
+
+A magnitude 6.8 earthquake struck Chiapas state in southern Mexico on Monday and was felt as far away as Mexico City and Guatemala, the Associated Press reported. Officials said there were no early reports of deaths or major damage, though parts of at least one church fell and the state oil company briefly halted a refinery. The quake followed a magnitude 7.4 earthquake in Alaska the evening before. All lie on the Pacific Ring of Fire, the same seismic belt that runs through New Zealand.
+
+Sources: SBS News/AP, 30 November 2026; Radio Free Europe/Radio Liberty, 1 December 2026; Euronews, 1 December 2026; SBS News/AFP, 30 November 2026; SBS News/Reuters, 30 November 2026; Associated Press via Boston 25 News, 30 November 2026.
+
+Photo: United Nations headquarters, New York, by USAID via Wikimedia Commons (public domain).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_Headquarters_%285012419941%29.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 2 December: Coalition talks grind on as Labour backs Hipkins for now`,
+    summary: `Caretaker Prime Minister Christopher Luxon says talks to form a government are going well and he expects to meet Winston Peters soon, while Labour's caucus has kept Chris Hipkins as leader until a government is formed.`,
+    body: `More than three weeks after the 7 November election, New Zealand still has no new government. Here is where things stood on Wednesday, plus the other national stories of the past 48 hours.
+
+Luxon expects to meet Peters soon
+
+Caretaker Prime Minister Christopher Luxon said negotiations were going well and that he expected to meet NZ First leader Winston Peters soon, 1News reported on 2 December. Luxon met Opportunity leader Qiulae Wong on Sunday 29 November, and his office described that meeting as constructive, according to 1News.
+
+The Spinoff reported on 1 December that Luxon's chief of staff had also met his counterparts from ACT and NZ First. According to The Spinoff, Opportunity wants to negotiate with National first, while ACT leader David Seymour would prefer one agreement signed by all four parties. The Spinoff also reported that Opportunity wants the Waitangi Tribunal left alone, which conflicts with ACT's campaign pledge to wind it up. For voters, the outcome will decide who governs for the next three years, and whether the country goes back to the polls.
+
+Peters breaks his silence
+
+Winston Peters made his first public comment since the final results in a social media post, The Spinoff reported on 2 December. He said NZ First was working with its coalition partners on a "stable and lasting centre-right government". The Spinoff noted that the post named National and ACT but not Opportunity, whose votes a right-leaning government would need, and reported that Peters and Wong had not met. 1News reported that Peters declined to comment further to RNZ.
+
+Labour caucus keeps Hipkins, for now
+
+Labour's caucus confirmed its support for Chris Hipkins as leader after a meeting of about three hours on Tuesday 1 December, according to The Spinoff and 1News. No vote was taken. Hipkins said he would consider his future once a government had been formed.
+
+1News, citing RNZ, reported that Hipkins had been prepared to step down and that caucus asked him to stay while it settled on a successor. Under party rules, a leadership vote must be held within three months of an election, according to both outlets. Wairarapa MP Kieran McAnulty has ruled himself out of the leadership, The Spinoff reported.
+
+Iwi leaders urge NZ First to talk to Labour
+
+The National Iwi Chairs Forum, which represents 94 tribal entities, released an open letter urging NZ First to open formal negotiations with Labour, Te Ao Māori News reported on 30 November. The letter praised Peters' record in government and was strongly critical of ACT, according to the report.
+
+Labour MP Willie Jackson took the letter to Tuesday's caucus, but caucus upheld its pre-election decision not to work with NZ First, 1News reported. Earlier that day Hipkins told 1News "There's nothing to rule out", adding that Labour's position had not changed. Luxon also dismissed the idea of a Labour-NZ First arrangement, according to 1News. The episode shows how much pressure smaller groups are putting on the parties while no deal is in place.
+
+Electoral Commission readies for a possible new election
+
+The Electoral Commission is not taking its usual steps to wind down after an election, Stuff reported on 30 November. The chief electoral officer told Stuff "We are in new territory." Stuff reported the commission might not need the 14 weeks that had been estimated for a re-run.
+
+1News reported that Chief Electoral Officer Karl Le Quesne said the arrangements already in place from November could speed up a new vote. Hipkins told 1News that another election was the most likely result if the four negotiating parties could not reach a deal. A second election would mean more months without a fully formed government and further cost to taxpayers.
+
+Four men charged over alleged money-laundering syndicate
+
+Police allege a transnational syndicate set up fake New Zealand companies and bank accounts and sold them to money launderers and organised crime groups, 1News and Stuff reported on 1 December. According to 1News, police allege the scheme helped move hundreds of millions of dollars and exploited migrant workers paid in cash.
+
+Four men have appeared in the Auckland District Court on charges that include money laundering, fraud and taking part in an organised criminal group, 1News reported. The charges have not been tested in court. The investigation, called Operation Wainwright, involved police, the Companies Office, Immigration New Zealand, Customs and Inland Revenue, according to 1News, and police have not ruled out further arrests.
+
+Sources: 1News, 30 November 2026; Te Ao Māori News, 30 November 2026; Stuff, 30 November 2026; 1News, 1 December 2026 (two reports); Stuff, 1 December 2026; The Spinoff, 1 December 2026; The Spinoff, 2 December 2026; 1News, 2 December 2026 (two reports).
+
+Photo: Wellington city, February 2019, by Bengt Nyman via Wikimedia Commons (CC BY 2.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_NZ7_3367.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-2-december-2026',
+    publishedAt: '2026-12-01T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 2 December: Victoria's new government, charges over Dezi Freeman`,
+    summary: `Victoria's new Coalition government has been sworn in after Labor's heaviest state defeat, and the result is reverberating in Canberra and Sydney. Police have also charged eight people in three states accused of helping Dezi Freeman while he was on the run.`,
+    body: `Victoria's change of government continues to dominate national politics this week, with new questions about who will form the state Opposition and what the result means for Labor elsewhere. Police have charged eight people over alleged help given to Dezi Freeman, and a new visa charge has started to bite for some migrant families. Here is a summary of the main national stories.
+
+Jess Wilson sworn in as Victorian premier
+
+Liberal leader Jess Wilson was sworn in as Victoria's 51st premier on Monday, days after the Coalition won Saturday's state election in a landslide, SBS News reported. Wilson, 36, is the state's first female Liberal premier and its youngest leader since Federation. She will also serve as treasurer, and Nationals leader Danny O'Brien becomes deputy premier.
+
+According to SBS, the Coalition had won at least 58 of the 88 lower house seats, with Labor holding three seats called so far. One Nation took about 20 per cent of the primary vote, ahead of Labor on 18 per cent, but had not won a lower house seat. It could win up to eight upper house seats, which may give it real influence over the new government. Monash University's Zareh Ghazarian told SBS that Labor had "essentially gone from being an irresistible political force to being decimated". Wilson plans to recall parliament before Christmas to bring in tougher bail and sentencing laws. The Victorian Electoral Commission says confirming every lower house result could take up to two weeks, and upper house results are expected from 16 December.
+
+Greens could become the official Opposition
+
+Because the Greens may finish with more lower house seats than Labor, they could become the official Opposition in an Australian parliament for the first time, SBS News reported. That status brings extra staff, funding, speaking time and questions in parliament. Political scientists told SBS it would lift the party's profile but could also expose it to criticism if it broadens its pitch.
+
+Federal and NSW Labor weigh the damage
+
+Federal Labor figures disagreed on what the result means for the Albanese government, SBS News reported. Deputy Prime Minister Richard Marles and other Victorian MPs blamed state issues, while Tanya Plibersek pointed to the perception that the state government was slow to act on alleged corruption in the construction sector. Opposition Leader Angus Taylor said voters would turn to the federal government next, while former NSW premier Bob Carr rejected predictions of the government's demise. NSW Premier Chris Minns, who faces an election in March, called One Nation's success an "important warning" and said "the bill came due yesterday in Victoria". NSW uses optional preferential voting, which can change how minor-party votes flow.
+
+Eight charged over alleged help to Dezi Freeman
+
+Police arrested five people in Victoria, two in Western Australia and one in New South Wales on Tuesday, and all eight have been charged, SBS News reported. Seven face charges including assisting an offender and attempting to pervert the course of justice. Victoria Police Commissioner Mike Bush said the group was associated with the sovereign citizen movement and said "obviously there was a relationship" with Freeman. The allegations have not been tested in court. Police say Freeman shot dead two officers at Porepunkah in August 2025; he was killed by police in March after seven months on the run, SBS reported. One of those charged was granted extradition from NSW and was due before a magistrate in Wodonga on Wednesday.
+
+Treaty's future in doubt
+
+The new government has promised to repeal Victoria's Statewide Treaty Act within its first 100 days, SBS's NITV reported. The law set up Gellung Warl, a permanent First Peoples' body. Its co-chair said she had asked to meet the new government early, pointing to shared goals in health, education and jobs. The Coalition says repeal would save almost $1 billion over ten years. One Nation, likely to hold the balance of power in the upper house, wants a broader rollback, while the Greens have pledged to oppose repeal.
+
+New $1,500 charge on some onshore visa applications
+
+A new $1,500 Onshore Application Charge applies from 28 November to some visa applications lodged inside Australia, including partner, parent, child, student and Temporary Graduate visas, SBS News reported. The charge can apply to each family member in an application. The Department of Home Affairs told SBS it aims to encourage offshore applications and reduce long stays on bridging visas. Migration agents warned it could keep families apart and weigh most on lower-income households. One former graduate visa holder told SBS: "People will have to think much more carefully before making a decision."
+
+Sources: SBS News, 30 November 2026 (Jess Wilson sworn in); SBS News, 30 November 2026 (Labor figures on the Victorian result); SBS News, 30 November 2026 (Chris Minns on One Nation); SBS News, 30 November 2026 (Greens and the Opposition role); SBS News, 1 December 2026 (Dezi Freeman arrests); SBS NITV, 1 December 2026 (Victorian Treaty); SBS News, 1 December 2026 (onshore visa charge).
+
+Photo: Parliament House and Old Parliament House, Canberra, by Dietmar Rabich via Wikimedia Commons (CC BY-SA 4.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Canberra_%28AU%29%2C_Parliament_House_and_Old_Parliament_House_--_2019_--_1767.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'iwi-chairs-labour-should-open-conversation-nz-first-treaty-2026',
     publishedAt: '2026-11-30T21:20:00.000Z',
     category: 'editorial-view',

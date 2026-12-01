@@ -12,7 +12,7 @@ export async function GET() {
   const failed: { slug: string; error: string }[] = []
 
   // Only the newest entries need checking; older ones are already in the database.
-  for (const a of DV_ORIGINALS.slice(0, 15)) {
+  for (const a of DV_ORIGINALS.slice(0, 40)) {
     try {
       const found = await dbRequest<Array<{ id: string }>>('stories', {
         query: `?select=id&slug=eq.${encodeURIComponent(a.slug)}&limit=1`,
