@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '2 December 2026',
+    image: '/editorial-cartoons/2026-12-02-terrigal-dog-park-none-of-these.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a grassy clifftop reserve called The Haven, with Norfolk Island pines, the sea and a headland behind; a council board headed Off-leash area — have your say shows three dog-park concepts all crossed out and a results chart where None of these is by far the longest bar; a puzzled fictional council officer in a hard hat asks so which design did they actually pick, and a smiling fictional dog owner with a labrador points at the open lawn and says this one, it’s called grass, while another labrador chases a ball and a scruffy terrier sits proudly; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The winning design was already there',
+    headline: 'The winning design was already there',
+    summary:
+      'Central Coast Council has been asked to consider shelving plans for a fenced off-leash dog area at The Haven in Terrigal. Of about 1,000 people who answered a survey on the design options, nearly half picked “none of these concepts”, so the reserve is expected to stay as it is.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-01/central-coast-local-news-briefing/107445362',
+    sourceLabel:
+      'ABC News — Terrigal dog park plans may be shelved after survey favours “none of these concepts”',
+    question: 'Where does your dog love to run — a fenced dog park or open space? Tell us below.',
+  },
+  {
     date: '1 December 2026',
     image: '/editorial-cartoons/2026-12-01-ross-dark-sky-lights-out.png',
     alt: 'Black-and-white pen-and-ink newspaper cartoon of the historic Tasmanian village of Ross at night, where an original fictional council worker pulls a giant light switch as delighted residents, a child with a telescope and a surprised owl look up at a sky packed with stars; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Ross’s brightest idea: turn everything off',
