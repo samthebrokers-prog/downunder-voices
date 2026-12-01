@@ -19,3 +19,25 @@ export function isOriginalStory(story: Pick<Story, 'author' | 'sourceName' | 'so
     !story.sourceUrl
   )
 }
+
+/** Words of real text a story needs before we ask Google to list it. */
+export const MIN_INDEXABLE_WORDS = 120
+
+function wordCount(text: string | undefined) {
+  return (text ?? '').trim().split(/\s+/).filter(Boolean).length
+}
+
+/**
+ * Should Google list this story page? It must be our own work AND have a
+ * real body. Near-empty pages (a headline plus one line) are flagged by
+ * Google as "Soft 404" and count as low-value content for AdSense, so they
+ * stay readable on the site but are hidden from Google and the sitemaps.
+ */
+export function isIndexableStory(
+  story: Pick<Story, 'author' | 'sourceName' | 'sourceUrl' | 'category' | 'summary' | 'communityAngle'>,
+) {
+  return (
+    isOriginalStory(story) &&
+    wordCount(story.summary) + wordCount(story.communityAngle) >= MIN_INDEXABLE_WORDS
+  )
+}
