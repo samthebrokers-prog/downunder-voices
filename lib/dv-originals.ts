@@ -31,6 +31,506 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'auckland-entrust-power-trust-keep-vector-public-not-one-off-cheque-2026',
+    publishedAt: '2026-12-02T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Auckland's power trust belongs to its people. Don't swap it for a one-off cheque and a fire sale`,
+    summary: `Mayor Wayne Brown wants to wind up Entrust decades early and pay households a lump sum of up to $7280. The money is tempting, but Aucklanders should be asked a bigger question: who will own the city's power lines in 20 years?`,
+    body: `Every September, hundreds of thousands of households in central, east and south Auckland get a small payment that most people barely think about. This year's Entrust dividend was $377, 1News reported. It comes from the trust's 75.1 per cent stake in Vector, the company that owns the poles and wires carrying electricity to their homes.
+
+Auckland Mayor Wayne Brown now wants to end that arrangement decades early. Under his draft long-term plan, reported by 1News on 30 November, the council would ask the next Government for a law change to wind up Entrust long before its scheduled end in 2073. Eligible households would get a one-off payment instead, and the rest of the value would go into the council's future fund.
+
+This column argues that Aucklanders should look past the size of the cheque. The real question is whether a critical piece of public infrastructure stays in public hands, and the mayor's plan does not yet answer it.
+
+What is on the table
+
+1News set out two payout options. The larger one, $7280 per eligible beneficiary, is based on the present value of projected dividends out to 2073. It would leave about $0.8 billion in the council's future fund. The smaller one, $3770, is ten times this year's dividend and would leave about $2.1 billion in the fund. The council could keep a controlling or blocking stake in Vector through that fund, according to 1News, but the report presents this as a possibility, not a commitment.
+
+The mayor makes a fair point about how the dividend works. 1News quoted him saying that paying out dividends means less is available for Vector to invest. He has framed the whole plan around hard choices, saying: "There's no magic money tree so the choice is simple."
+
+Under Entrust's own rules, the people who get the dividend are Vector electricity customers in the district whose name is on the power bill, and the local authorities of the district become the owners of the trust's assets when it is wound up in 2073. In other words, the long-term owners are meant to be Aucklanders, through their council.
+
+Why the cheque is the wrong place to start
+
+A lump sum of several thousand dollars would be welcome in many homes, especially with the cost of living still squeezing families. Nobody should pretend otherwise. But the payout is the least important part of the decision.
+
+Electricity lines are a natural monopoly. There is only one set of poles and wires running down each street, and every household and business has to pay to use them. When a monopoly like that is owned by its customers, the profits come back to the community. When it is owned by private investors, the profits go to them, and the pressure is to lift returns.
+
+That is why the detail about the council's stake matters so much. A plan that pays households out, then gradually sells down the Vector shares to fund other spending, would turn a community asset into a one-off windfall. The money would be spent once. The asset, and the income it earns, would be gone for good.
+
+Nothing in the 1News report says the mayor intends to sell Vector. But the same draft plan includes an asset sales target of $300 million over the decade. Aucklanders are entitled to a clear, written answer before any law change: will the council promise to keep at least a controlling stake in Vector, and will it rule out selling the lines business?
+
+The jobs question
+
+The Entrust proposal sits inside a wider long-term plan that also leans hard on savings. 1News reported that the savings target would rise by $60 million a year, to $166 million by 2029/30. The Public Service Association says the staffing plan puts more than 360 council jobs at risk, and the mayor himself acknowledged to 1News that cutting that many jobs would affect services.
+
+Those cuts and the Entrust payout should be seen together. A council that pays out a windfall with one hand while cutting library hours, park maintenance and frontline staff with the other is not making a simple choice. It is shifting costs from today's ratepayers onto tomorrow's.
+
+There is plenty in the plan worth backing, including $1.1 billion for more City Rail Link trains, $200 million to plan flood protection and three new public pools, according to 1News. Investment in transport and climate resilience is exactly what a growing city needs. The best way to pay for it over the long term is a steady income from assets Aucklanders already own, not a one-off sale.
+
+What a centre-left approach would look like
+
+Labour, the Greens and The Opportunity Party should treat any request for a law change with care. If the next Government is asked to legislate, it should set conditions that protect the public interest.
+
+First, keep Vector in public hands. Any law winding up Entrust early should require the council to hold a controlling stake in the lines company and should make any future sale subject to a binding public vote.
+
+Second, choose the smaller payout. The 1News figures show the lower option leaves about $1.3 billion more in the future fund. That is money that keeps earning for every Aucklander, including renters who never had their name on a power bill and so never got the dividend.
+
+Third, fix the fairness gap. Under the current rules, a landlord or body corporate that pays the power bill gets the dividend instead of the people living in the home. Any transition should make sure tenants are not left out again.
+
+Fourth, protect services. A long-term plan should not rely on hundreds of job losses while it hands out a windfall. If savings are needed, they should come from better procurement and shared services first.
+
+The mayor's case
+
+There is a serious argument on the other side. Mayor Brown says the dividend model holds back investment in the network and that a smaller payout leaves more money invested to earn income for the whole city. Supporters of winding up Entrust also point out that the current system only benefits people in part of Auckland, and that a council-owned fund could spread the gains across the whole region. They argue that rates rises are painful and that some asset recycling is a responsible way to fund new trains, pools and flood defences. Those points deserve a fair hearing in the consultation.
+
+The test
+
+Councillors are due to settle which options go out for public consultation in December, with a committee decision scheduled for 10 December, 1News reported. That gives Aucklanders a real chance to have their say.
+
+When they do, they should ask one question above all: in 2073, or 2040, or 2030, who will own the wires that power our homes? If the honest answer is still "we do", the plan may be worth considering. If it is "whoever buys them", a few thousand dollars today is a poor trade.
+
+This is an opinion column.
+
+Sources: 1News, "Mayor's plan to end Auckland power dividend moots $7000 lump sum", 30 November 2026; Entrust, "Who qualifies" (2026 dividend eligibility), accessed 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/auckland-entrust-power-trust-keep-vector-public-not-one-off-cheque-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'act-maori-seats-referendum-fix-the-overhang-instead-2026',
+    publishedAt: '2026-12-02T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: ACT wants a referendum on the Māori seats. Fix the overhang instead, and leave the seats alone`,
+    summary: `As coalition talks continue, ACT and NZ First are pushing a binding referendum on abolishing the Māori electorates. The overhang problem is real, but there are fairer fixes that do not take representation away from Māori voters.`,
+    body: `This year's election produced an unusually large overhang. On preliminary results, The Spinoff reported, Parliament would have had 11 overhang seats, six for National and five for Te Pāti Māori, taking the House to 131 MPs instead of the usual 120. That is a real problem for MMP, because it weakens the link between the party vote and the make-up of Parliament.
+
+ACT's answer is to abolish the Māori seats. Leader David Seymour told RNZ, as reported by 1News on 24 November, that a binding referendum would need to be held by November 2027 for any change to apply at the 2029 election. He argued that "the proximal cause of the current overhang is the Māori seats". NZ First also backs a binding referendum, according to 1News. With ACT and NZ First now in talks with National and The Opportunity Party about the next Government, this is no longer an abstract debate.
+
+This column argues that the overhang should be fixed, but that scrapping the Māori seats is the wrong way to do it.
+
+The problem is the rule, not the seats
+
+Overhangs happen when a party wins more electorate seats than its party vote entitles it to. That can happen to any party in any electorate. This year, on preliminary figures, National's overhang was larger than Te Pāti Māori's. Abolishing the Māori seats would not have touched National's six.
+
+The Spinoff's guide to fixing MMP, published on 19 November, sets out ten options. Several deal directly with overhangs: capping Parliament at 120, adding compensation seats for other parties, or letting the party vote take priority over electorate wins. Each has trade-offs. But all of them address the rule that creates the overhang, rather than removing one group of voters' electorates.
+
+The independent review already gave us a path
+
+New Zealand has already done the hard thinking. The 2023 Independent Electoral Review recommended removing the overhang and keeping Parliament at 120 seats, The Spinoff reported. RNZ reported in January 2024 that the same review recommended lowering the party vote threshold to 3.5 per cent and entrenching the Māori seats so they would be harder to repeal.
+
+That is a balanced package. It deals with the distortions in MMP while recognising that the Māori seats have a unique place in our constitution. At the time, RNZ reported, Seymour said ACT would block recommendations including what he called "special protection for Māori interests". That is his right. But it means ACT's current push is not a neutral technical fix. It is a long-standing political goal that has found a new justification.
+
+Why the seats matter
+
+The Māori seats were created in 1867. Te Pāti Māori co-leader Debbie Ngarewa-Packer told 1News that removing them would breach Te Tiriti o Waitangi. Co-leader Rawiri Waititi put the party's position simply: "Fix the overhang rule. Leave our electorates alone."
+
+Whether to keep the seats is a decision Māori themselves have been able to influence, by choosing whether to enrol on the Māori roll. Taking that choice away through a national referendum, where Māori are a minority of voters, would be a poor way to settle a question that goes to the heart of the Treaty partnership.
+
+Labour, the Greens and The Opportunity Party should say clearly that the Māori seats are not a bargaining chip in coalition talks. If The Opportunity Party is asked to agree to a referendum as part of any deal, it should ask for the Independent Electoral Review's package instead: a fix for overhangs, a lower threshold, and protection for the seats.
+
+The other side
+
+ACT's case is not without logic. Seymour points out that Te Pāti Māori deliberately asked supporters to give it only their electorate vote, which helped create its overhang, and 1News noted Te Pāti Māori's party vote fell to about 0.6 per cent. The 1986 Royal Commission that recommended MMP also suggested abolishing the Māori seats, The Spinoff reported. ACT argues that equal citizenship means one roll for everyone. Those are arguments voters can weigh. But an honest debate should start from the evidence that overhangs are a problem with the rules, not with Māori representation.
+
+This is an opinion column.
+
+Sources: 1News, "ACT calls for Māori seats to go as MMP overhang fight heats up", 24 November 2026; The Spinoff, "Ten ways to fix MMP, explained", 19 November 2026; RNZ, "Government rejects four voting changes as review lands", 16 January 2024; ODT/RNZ, NZ First and ACT leaders' talks in Wellington, 1 December 2026.
+
+Photo: Bowen House, the Beehive and Parliament House, Wellington, by Midnighttonight via Wikimedia Commons (CC BY-SA 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bowen_House_Beehive_Parliament.JPG?width=1280',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'myefo-savings-dont-switch-off-home-batteries-target-ev-perk-2026',
+    publishedAt: '2026-12-02T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Labor's mid-year savings hunt should not switch off home batteries. Trim the EV tax perk for high earners first`,
+    summary: `Jim Chalmers has left the door open to scaling back battery and electric car subsidies in next week's budget update. If savings are needed, start with the tax break that mostly helps high earners, not the program cutting power bills.`,
+    body: `Jim Chalmers has made it clear that next week's Mid-Year Economic and Fiscal Outlook will be about savings, not new help for households. The ABC reported on 2 December that the Treasurer ruled out any further cost-of-living relief beyond extending the freeze that caps some medicines at $25 until 2030. He also left the door open to scaling back the home battery and electric vehicle subsidies, which have cost more than expected.
+
+This column argues that if the Government has to find savings, it should be careful where it cuts. Home batteries are doing what they were meant to do. The electric car tax break is a more obvious target.
+
+A program that worked too well
+
+The Cheaper Home Batteries Program launched in July 2025. According to Finder, more than 600,000 batteries have been installed since then, and SolarQuotes reported that about 35,000 more are still going in every month. That is a remarkable response from households.
+
+The cost has grown with it. Funding started at $2.3 billion and was lifted to $7.2 billion in December 2025, SolarQuotes reported. Treasury is reportedly looking at options such as lower upfront subsidies or making the discount depend on joining a virtual power plant, which lets the grid draw on stored power at peak times.
+
+The program already has cuts built in. Finder reported that the discount shrinks every six months until 2030, with the next scheduled reduction on 1 January 2027. In May this year the Government also cut the incentive for very large batteries, and SolarQuotes reported the average installed size fell from 36 kWh in April to 23 kWh by June. In other words, the scheme is already being tightened.
+
+Energy Minister Chris Bowen argues that household storage is helping lower electricity costs, including for people who do not own a battery, SolarQuotes reported. That matters. When thousands of homes store solar power during the day and use it in the evening peak, it reduces demand for the most expensive power on the grid.
+
+Where to look instead
+
+The electric car tax break is a different story. Introduced in 2022, it was expected to cost $205 million over four years. A government review found it cost about $2 billion in its first three years, SolarQuotes reported. The same reporting cited an industry study showing about 48 per cent of EV buyers using it earn more than $150,000, compared with only 35 per cent of drivers.
+
+Changes are already scheduled. From April 2027, cars over $75,000 get a smaller discount, and from 2029 all EVs do. If the Government needs more savings now, bringing those dates forward or capping the benefit for the highest earners would be a fairer place to start than cutting the battery discount for a family in the outer suburbs.
+
+Prime Minister Anthony Albanese has declined to rule out means-testing both subsidies, SolarQuotes reported. Means-testing the EV perk makes sense. For batteries, a better reform would be to reward households that join a virtual power plant with a larger discount, rather than simply cutting the subsidy for everyone.
+
+The other side
+
+Critics have a case. Inflation is high, and the Coalition argues that big subsidies are adding to price pressure. Shadow energy minister Dan Tehan has blamed what he calls a "batteries blowout" for inflation pressure, SolarQuotes reported, and the Opposition has said it would scrap both programs if it wins the 2028 election. Rohan Martin of the National Automotive Leasing and Salary Packaging Association argues the EV tax break helps outer-suburban families, not just wealthy city dwellers. Spending discipline matters, and the Government is right to review programs that have run far over budget.
+
+But savings should be judged by who pays and what is lost. Cutting a program that is lowering power bills, while protecting a tax break that mainly helps high earners, would be the wrong trade.
+
+This is an opinion column.
+
+Sources: ABC News, federal politics live blog, 2 December 2026; SolarQuotes, "Showdown over battery rebate and EV incentive cuts", 10 November 2026; Finder, "Is the federal home battery rebate being cut? Here's what we know", 9 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/myefo-savings-dont-switch-off-home-batteries-target-ev-perk-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 3 December: TVNZ wins A-League rights, All Blacks limit Super Rugby minutes`,
+    summary: `TVNZ has taken New Zealand's A-League rights from Sky for five seasons, and the All Blacks will cap players at five Super Rugby games in a row in World Cup year. The Matildas closed 2026 with a late draw.`,
+    body: `A shake-up in football broadcasting, a plan to keep the All Blacks fresh for the World Cup and a frustrating finish for the Matildas lead today's sport news from both sides of the Tasman.
+
+TVNZ takes the A-League from Sky
+
+TVNZ has won exclusive New Zealand rights to the A-Leagues for five seasons, from 2027-28 to 2031-32, 1News reported on 2 December. The deal covers both the men's and women's competitions. Sportcal reported that it ends Sky's run as rights holder, which began with the league's first season in 2005.
+
+Every match will be on TVNZ+ through an Event Pass, with the price still to be set. Two matches each week will be free to air, and both Grand Finals will be free, according to 1News. TVNZ will also produce home games for Wellington Phoenix and Auckland FC. For fans who do not have a Sky subscription, that means far more football they can watch without paying. 1News is TVNZ's own news service.
+
+All Blacks to cap Super Rugby runs at five games
+
+All Blacks coach Dave Rennie says players will be limited to five Super Rugby games in a row next season, not counting playoffs, 1News reported. Speaking in London after the final Test of 2026, he said the aim was to have the best players fresh for the business end of the competition and for the World Cup.
+
+The All Blacks played 13 Tests this year and could play up to 15 in 2027, according to 1News. Super Rugby Pacific starts on 12 February. For fans, it means some star players will sit out games, but the national side hopes it will pay off in Australia next spring.
+
+Matildas end the year with a late draw
+
+The Matildas drew 1-1 with Colombia in Geelong on 2 December, the ABC reported. Amy Sayer scored in the 65th minute before Linda Caicedo equalised in the 90th with a strike from outside the box. Australia had beaten Colombia in Canberra a few days earlier.
+
+Sam Kerr was rested, and Teagan Micah returned in goal after a year away, according to Matildas.com.au. Coach Joe Montemurro was honest after the game, telling reporters it "wasn't one of our best performances". The team's next big target is the 2027 World Cup in Brazil.
+
+Wallaroos still waiting on contracts
+
+The Wallaroos are due to go full-time in early January, but players still do not know what their contracts will look like, the ABC reported on 3 December. Their collective bargaining agreement expired at the end of October and part-time deals end this month.
+
+Rugby Australia says it has offered twice as many professional women's contracts and World Cup bonuses in 2029 matching what the Wallabies get in 2027. The players' union wants higher minimum pay, workload protections and private health insurance, according to the ABC. Each side accuses the other of refusing to negotiate. Professional status was meant to be a big step forward for women's rugby in Australia, so a deal matters to the game's growth.
+
+Black Caps turn to Perth
+
+After their drawn home series against India, the Black Caps now head to Australia for four Tests, starting at Perth Stadium on 9 December, cricket.com.au reported. Tom Latham captains a 16-man squad with fast bowler Will O'Rourke back from injury, while Mitchell Santner and Blair Tickner are out injured. New Zealand have not beaten Australia in a Test in 15 years, giving the series extra edge for fans on both sides of the Tasman.
+
+Sources: 1News, "'Game-changer' - TVNZ secures A-League rights for five years", 2 December 2026; Sportcal, "TVNZ ends Sky's long run as A-League rightsholder with five-year deal", 2 December 2026; 1News, "All Blacks outline player management strategy for World Cup year", 1 December 2026; ABC News, Matildas v Colombia live coverage, 2 December 2026; Matildas.com.au, "CommBank Matildas end 2026 with 1-1 draw against Colombia", 2 December 2026; ABC News, "Wallaroos in the dark over contract expectations with professionalism weeks away", 3 December 2026; cricket.com.au, "New Zealand pick seven quicks for Aussie Test tour", 28 November 2026; cricket.com.au, round six Sheffield Shield squads, December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 3 December: Kaiteretere reserve returned, Flinders Island fire flares again`,
+    summary: `Legal title to Kaiteretere Recreation Reserve has passed to Te Here-ā-Nuku Trust, while Flinders Island residents were told to leave immediately as a bushfire flared again. A beach blockade in Waikato will stay for summer.`,
+    body: `A Treaty settlement milestone in Tasman, a renewed bushfire threat off Tasmania and local arguments over beaches, lakes and rubbish lead today's community news.
+
+Kaiteretere reserve returned to Te Here-ā-Nuku Trust
+
+Legal title to Kaiteretere Recreation Reserve, near Motueka, passed from the Crown to Te Here-ā-Nuku Trust on 1 December, 1News reported. The return comes under the Te Here ā Nuku (Nelson Tenths) Act passed in August, which returns land in Te Tauihu, provides $420 million in compensation and corrects the spelling of the name from Kaiteriteri to Kaiteretere.
+
+For families planning a summer holiday, nothing changes: the reserve stays a public recreation reserve and existing bookings continue, according to 1News. Trust chair Jamie Tuuta said the place has "always remained a site of deep cultural significance" for the trust's people. The settlement addresses a promise made in the 1830s that Māori would keep a tenth of land sold to the New Zealand Company, a promise that was never kept.
+
+Flinders Island told to leave immediately
+
+A bushfire that has burned more than 17,000 hectares on Flinders Island, off Tasmania's north-east coast, flared again on 2 December, the ABC reported. Tasmania Fire Service issued a Leave Immediately warning for Wingaroo and surrounding areas as drier and windier weather returned.
+
+The fire has burned for more than a week and residents were forced from their homes the week before, according to the ABC. An evacuation centre is open at the Flinders Arts and Entertainment Centre, and relocated residents can apply for grants of $250 per adult and $125 per child, up to $1,000 per family. The warning comes as much of mainland Australia faces its first major heatwave of the summer.
+
+Kāwhia beach blockade to stay all summer
+
+A pole barrier stopping vehicles on Kāwhia Beach in Waikato will stay in place over summer after talks failed to reach agreement, 1News reported on 1 December. The Onepū Charitable Trust put up the barrier, saying vehicles damage shellfish beds, dunes and bird habitat.
+
+A meeting with Ōtorohanga District Council, Waikato Regional Council and police ended without a deal, and the next meeting is not until February, according to 1News. Mayor Rodney Dow and a councillor suggested removing some poles or allowing quad bikes, but the trust rejected both and wants a permanent legal ban. The district council is considering a bylaw. The dispute shows how hard it can be to balance beach access with protecting the coast.
+
+Iwi warn Rotorua council over wastewater plan
+
+Te Arawa iwi groups have warned Rotorua Lakes Council that any discharge of treated wastewater into Lake Rotorua or its streams is unacceptable, 1News reported on 2 December. Te Tatau o Te Arawa and Te Arawa Lakes Trust say they are prepared to challenge consents if necessary.
+
+A $60 million upgraded treatment plant is due to start early next year, and the current discharge into Whakarewarewa Forest is ending, according to 1News. Councillors will decide on 15 December which disposal options go out for public consultation. Te Arawa Lakes Trust chair Wallace Haumaha said: "Consultation does not mean consent."
+
+Hamilton's dumping bill passes $200,000
+
+Hamilton City Council has spent $226,884 cleaning up illegal dumping between January and November, up 26.7 per cent on last year, 1News reported on 3 December. Litter fines doubled, from 98 to 201, and the council has hired a full-time enforcement officer.
+
+Councillor Sarah Thomson linked the rise to population growth, the cost of living and higher dump fees, according to 1News. The council's resource recovery manager, Trent Fowles, warned dumpers that "you are now more likely to get caught". For ratepayers, every dollar spent on clean-ups is a dollar not spent on other services.
+
+Sources: 1News, "'Significant day': Kaiteretere reserve returned to Te Here-ā-Nuku Trust", 2 December 2026; ABC News, "Drier weather sees bushfire threat return on Flinders Island, off Tasmania's north-east coast", 2 December 2026; 1News, "Waikato beach blockade to stay for summer as talks hit deadlock", 1 December 2026; 1News, "'Unacceptable': Keep treated wastewater out of Lake Rotorua, iwi warns", 2 December 2026; 1News, "Hamilton's illegal dumping clean-up bill soars past $200k", 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 3 December: Super appeal over "close friends", coroner urges joined-up care for young people`,
+    summary: `Two Wellington retirees lost an appeal after claiming they were not a couple for NZ Super, and a coroner found agencies missed warning signs before a teenager's death. In Australia, new school data and a report card on children's fitness were released.`,
+    body: `Pension rules, care for vulnerable young people, school results and children's health lead today's social issues news.
+
+Retirees lose NZ Super appeal
+
+Two retirees who said they were "close friends" rather than a couple have lost an appeal over their NZ Super payments, 1News and the ODT reported on 2 December. The Social Security Appeal Authority agreed with the Ministry of Social Development that they were in a de facto relationship.
+
+The difference matters: at the time, a single person sharing accommodation received $466.03 a week before tax, while each member of a couple received $384.46, according to 1News. The authority found the pair were emotionally committed and financially linked beyond ordinary flatmates, even though they largely kept their money separate. MSD urged anyone unsure of their status to contact it. With more older people sharing homes to cope with living costs, the case is a reminder of how the rules are applied.
+
+Coroner finds warning signs were missed
+
+A coroner has found that several agencies missed red flags before the death of a 16-year-old in 2020, 1News reported on 2 December. Coroner Ian Telford said Oranga Tamariki repeatedly closed cases with no further action, sometimes without speaking to the children, and that no agency had a full picture of her situation. Her health records did not follow her when she moved between health districts.
+
+The coroner recommended that a senior leader review every Oranga Tamariki decision to close a report of concern without action, and that Oranga Tamariki and Health NZ build a joint plan for young people who need both care and mental health support, according to 1News. Oranga Tamariki said it had improved its practice and that the teenager and her whānau deserved better care. If this story raises concerns for you, you can free call or text 1737 in New Zealand, or call Lifeline on 13 11 14 in Australia.
+
+School data shows what disadvantaged schools can do
+
+Campsie Public School in Sydney's west, where about 98 per cent of students speak a language other than English at home, rated above or well above similar schools in four of five Year 3 areas in newly released My School data, the ABC reported on 2 December. The ABC noted that in 2025 Geelong Grammar spent $51,682 per student, against $23,515 at Campsie.
+
+The release covers about 10,000 schools. Some writing results were withheld because of a technical outage during testing in March, according to the ABC. National attendance rose slightly to 89.1 per cent but remains below the 2019 level of 91.4 per cent, which is also the 2030 target. Principals have urged parents to use the data responsibly rather than as league tables, EducationHQ reported.
+
+Most children not active enough
+
+About three in four Australian children are not getting the recommended daily physical activity, according to the 2026 Active Healthy Kids Australia Report Card, reported by the ABC on 3 December. The rate has not improved since 2014.
+
+Co-author Sam Cassar of CQUniversity told the ABC that children should be doing an average of 60 minutes of activity a day. The report card looks at active play, fitness, school, the environment and government policy. Low activity in childhood is linked to poorer health later in life, which is why researchers want a stronger national response.
+
+International Day of People with Disability
+
+Today, 3 December, is the International Day of People with Disability. The ABC profiled one of Australia's 2026 ambassadors, 19-year-old Jye Swinson from the Redlands, who is non-verbal, communicates by iPad and signs, and performs in musical theatre. "People with disabilities have dreams, talents and so much to offer," he said. The other ambassadors are author Gayle Kennedy and creator Bill Cooper, according to the ABC.
+
+Sources: 1News, "Pair of retirees claimed they weren't a couple to boost their Super", 2 December 2026; ODT, "Couple living like 'close friends' lose appeal over Super", 2 December 2026; 1News, "Multiple red flags missed in lead-up to teen's death - coroner", 2 December 2026; ABC News, "Underprivileged school celebrates NAPLAN success, beats most expensive in some areas", 2 December 2026; EducationHQ, principals call for responsible use of 2026 My School data, 1 December 2026; ABC News, "Three-quarters of Australian children do not meet daily exercise standards", 3 December 2026; ABC News, International Day of People with Disability ambassador, 1 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 3 December: US sheep farmers seek 40% lamb tariff, Tasmanian freight help extended`,
+    summary: `American sheep farmers want much higher tariffs on New Zealand and Australian lamb, and Canberra has extended boosted freight assistance for Tasmania to 2028. A mānuka honey product exported to Australia has been recalled.`,
+    body: `A tariff threat to lamb exporters, longer freight support for Tasmania, a honey recall and fresh debate over the Australia–EU trade deal lead today's trade and logistics news.
+
+US sheep farmers seek much higher lamb tariffs
+
+American sheep farmers are asking for tariffs of up to 40 per cent on lamb from New Zealand and Australia, Farmers Weekly reported on 3 December. The American Sheep Industry Association wants imports above about 86,000 tonnes a year to face a 40 per cent tariff for 12 months, with 20 per cent on imports within that quota.
+
+Those rates would come on top of the existing 1 per cent standard tariff and a 12.5 per cent tariff already in place, according to Farmers Weekly. The US International Trade Commission has found imports cause serious injury to American producers and is due to make recommendations on 24 December, with a decision by President Trump not expected until March. Greenstone Meats, a US importer owned by New Zealand and Australian exporters, estimates a US$43 million tariff bill on its rack sales alone. For sheep farmers in both countries, the US is a high-value market, so a big tariff rise would hit farm incomes.
+
+Tasmanian freight assistance extended
+
+The Albanese Government has extended a 25 per cent boost to Tasmanian Freight Equalisation Scheme rates until 30 June 2028, a year longer than planned, the ABC and Tasmanian Country reported on 2 December. The scheme helps cover the cost of shipping goods across Bass Strait and cost $183.7 million in 2024-25.
+
+An independent review of the scheme was delivered in July but has not been released, despite a Senate order to table it, according to Tasmanian Country. Prime Minister Anthony Albanese said: "Tasmania has unique transport challenges." For Tasmanian farmers, manufacturers and retailers, the extension provides certainty on costs while the review's findings remain unknown.
+
+Mānuka honey recalled over suspected illegal additive
+
+New Zealand Food Safety has recalled Airborne Manuka Honey Multifloral MGO 50+ in 250g and 500g jars from specific batches because of a suspected illegal additive, MPI and 1News reported on 2 December. Information suggests a synthetic compound, DHA, was added before Airborne received the honey from a supplier.
+
+The honey was sold at Four Square, New World and Pak'nSave, and also exported to Australia and Singapore, according to MPI. Food Safety rates the health risk as low and is working with authorities in those countries. Deputy director-general Vincent Arbuckle said this kind of illegal addition "is very rare". Mānuka honey is a premium export, and its reputation depends on trust in its authenticity.
+
+Nationals keep up pressure on EU deal over dairy
+
+Nationals deputy leader Darren Chester has renewed his criticism of the Australia–EU free trade agreement, saying it threatens dairy farmers, the ABC reported on 2 December. He urged Labor and the Greens to visit dairy farms before telling farmers the deal is good for them.
+
+The ABC noted that the deal is expected to widen access to European markets, but the dairy industry believes EU farmers will gain more than Australian ones. In an earlier statement, Chester said Australia imported $858 million of EU dairy in 2025-26 and exported $28 million. The debate is likely to continue as the deal moves towards coming into force.
+
+Sources: Farmers Weekly, "NZ lamb faces the prospect of a fourfold increase in US tariffs", 3 December 2026; ABC News, federal politics live blog, 2 December 2026; Tasmanian Country, "Tasmanian freight assistance boost extended to 2028", 2 December 2026; MPI, "Airborne mānuka honey recalled due to a possible illegal addition to the product", 2 December 2026; 1News, "Airborne mānuka honey recall over possible illegal addition", 2 December 2026; Darren Chester MP, statement on the EU trade deal, 6 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 3 December: Australian growth slows to 0.3%, Auckland median value dips below $1 million`,
+    summary: `Australia's economy grew just 0.3 per cent in the September quarter and the Treasurer says no new cost-of-living relief is coming. In New Zealand, Auckland's median home value fell below $1 million for the first time since 2020.`,
+    body: `Slower growth in Australia, a symbolic milestone for Auckland house prices and big decisions for two well-known businesses lead today's business and cost of living news.
+
+Australia's growth slows
+
+Australia's economy grew 0.3 per cent in the September quarter and 1.9 per cent over the year, the Australian Bureau of Statistics reported on 2 December. That was below market expectations, the ABC reported. GDP per person was flat in the quarter.
+
+Household spending rose 0.5 per cent, driven by essentials, while discretionary spending fell slightly and the household saving ratio slipped to 5.1 per cent, according to the ABS. Business investment was strong, led by data centre construction. Treasurer Jim Chalmers said the result was consistent with government forecasts, while Opposition Leader Angus Taylor called it "lacklustre". For households, softer growth may reduce pressure for another interest rate rise, economist Isaac Gross wrote in The Conversation.
+
+No new relief in mid-year update
+
+Jim Chalmers has told Australians not to expect new cost-of-living relief in next week's mid-year budget update, the ABC reported on 2 December. The only new relief will be extending the freeze that caps some medicines at $25 until 2030. He described the update as a savings exercise and left open the possibility of scaling back the home battery and electric vehicle subsidies, which have cost more than expected.
+
+Auckland's median home value falls below $1 million
+
+Auckland's median home value has fallen to $999,787, the first time it has been below $1 million since August 2020, 1News reported on 3 December, citing Cotality's November index. Values fell 0.6 per cent in the month and 4.7 per cent over the year.
+
+Nationally, values fell 0.4 per cent in November, the eighth monthly fall in a row, to a median of $786,669, about 19 per cent below the January 2022 peak, according to 1News and Stuff. Cotality's Kelvin Davidson said, "Prices aren't collapsing." First-home buyers made up about 30 per cent of recent Auckland purchases, a sign that lower prices are helping some people into the market.
+
+David Jones reaches a critical point
+
+Bids for department store chain David Jones closed on 1 December, AAP reported. The company entered voluntary administration on 5 November. Interested parties reportedly include current owner Anchorage Capital, New Zealand's James Pascoe Group, Brett Blundy, Solomon Lew, Myer and Allegro Funds.
+
+Eighteen of the chain's 37 Australian stores will close, along with its only overseas store at Westfield Newmarket in Auckland, and more than 1,700 jobs will go, according to AAP and 1News. Chief executive Erica Berchtold told 2GB there was "a lot of interest" from varied parties.
+
+SkyCity hotel sale goes unconditional
+
+SkyCity has told the NZX that all conditions for the $221 million sale of its five-star Grand hotel in Auckland have been met or waived, 1News reported on 2 December. Settlement is due on 15 December. The proceeds will help pay down debt as SkyCity sells assets.
+
+Home consents up over the year
+
+New Zealand consented 3,159 new homes in October, down 11.5 per cent on September, interest.co.nz reported on 2 December, citing Stats NZ. Over the year to October, 40,730 new homes were consented, up 14.6 per cent and the highest for that period since 2022.
+
+Builders say state rules add billions
+
+Builders say different state, territory and local rules add more than $2.2 billion a year to housing costs, the ABC reported on 3 December, citing a Policy Institute Australia report based on a survey of about 400 builders. One modular builder called the separate accreditation rules "utterly insane". Industry groups want more national standards to make homes cheaper to build.
+
+Sources: Australian Bureau of Statistics, Australian National Accounts, September 2026, 2 December 2026; ABC News, markets live blog, 2 December 2026; ABC News, federal politics live blog, 2 December 2026; The Conversation (Isaac Gross), via Yahoo News Australia, 2 December 2026; 1News, "Entrenched fall takes Auckland median house value below $1 million", 3 December 2026; Stuff, "Auckland home values fall below $1m for first time since 2020", 3 December 2026; AAP, "Critical juncture for Aussie retail icon David Jones", 1 December 2026; 1News, "Buyer snaps up SkyCity's five-star Auckland hotel for $221m", 2 December 2026; interest.co.nz, residential building consents for October, 2 December 2026; ABC News, "Industry frustration at 'utterly insane' regulations making housing more expensive", 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 3 December: Iran threatens Gulf oil, Warren Buffett and Michael Caine die`,
+    summary: `Iran has threatened to block Gulf oil exports if the US naval blockade continues, and two giants of business and film, Warren Buffett and Sir Michael Caine, have died. NATO heard a stark warning about Russia's war.`,
+    body: `Rising tension in the Gulf, the deaths of two famous figures and new warnings about the war in Ukraine lead today's world news.
+
+Iran threatens Gulf oil exports
+
+Iran's parliament speaker and chief negotiator, Mohammad Bagher Ghalibaf, said Iran would block oil exports from Gulf countries if the US naval blockade of Iranian ports continues, Al Jazeera and Reuters reported on 2 December. Iran's Revolutionary Guards said three tankers had hit naval mines in the Strait of Hormuz.
+
+US President Donald Trump said he no longer believed an agreement with Iran was needed, according to Al Jazeera. The ABC reported that attacks on shipping in the Strait of Hormuz have been running at record levels. Any disruption to Gulf oil can push up fuel prices in Australia and New Zealand, which rely on imported fuel.
+
+Warren Buffett dies aged 96
+
+Warren Buffett, the American investor who built Berkshire Hathaway into a conglomerate of close to 200 businesses, has died aged 96, the ABC and Al Jazeera reported. Berkshire said he passed away peacefully.
+
+Buffett took control of a failing textile firm in 1965 and turned it into one of the world's most valuable companies, according to the ABC. He gave more than US$76 billion of Berkshire stock to charity and pledged to give away 99 per cent of his fortune. His successor as chief executive, Greg Abel, called him "the greatest investor of all time".
+
+Sir Michael Caine dies aged 93
+
+British actor Sir Michael Caine has died aged 93, the ABC and SBS reported on 2 December. His family said he died peacefully at home, surrounded by loved ones.
+
+Born Maurice Micklewhite in south London in 1933, Caine rose to fame in Zulu and starred in The Ipcress File, Alfie, The Italian Job and Get Carter, according to the ABC. Younger audiences knew him as Alfred in the Dark Knight films. He won two Academy Awards and was knighted in 2000. Prince William called him "a true giant of the big screen".
+
+Nvidia's Jensen Huang questioned by Congress
+
+Nvidia chief executive Jensen Huang spent nearly 11 hours answering questions from two US House committees, the ABC and SBS reported on 2 December. He denied passing sensitive information to a woman US authorities reportedly suspect of links to Chinese intelligence, which Beijing denies. Committee chair Brian Mast called his answers "certainly not satisfactory". Huang is due before a Senate committee later this week. Nvidia's chips power much of the world's artificial intelligence, so the case is being watched closely by markets.
+
+Gaza camps flooded
+
+Heavy rain flooded or damaged about 20,000 tents in Gaza's displacement camps, according to Gaza authorities, the ABC and Reuters reported on 3 December. Nasser Hospital in Khan Younis suspended its emergency and radiology units. The UN humanitarian coordinator said about 150,000 tents were waiting outside Gaza for Israeli approval, while Israel's aid agency COGAT said it had let in more than 103,000.
+
+Rubio warns NATO as Russia strikes Kyiv
+
+US Secretary of State Marco Rubio warned NATO foreign ministers in Brussels that the war in Ukraine risked "metastasising" into NATO territory, the ABC reported on 3 December. On the same day, Russian strikes on central Kyiv damaged the National Opera and hit the entrance of the German embassy. President Zelenskyy said 10 people were killed in Kyiv, and a strike on a bus station in Kharkiv killed at least six more, according to the ABC and Al Jazeera.
+
+Sources: Al Jazeera/Reuters, "Iran threatens Gulf oil exports as Trump says he's not looking for a deal", 2 December 2026; ABC News, "With attacks in the Strait of Hormuz at record highs, could we see a return to war?", 1 December 2026; ABC News, "Investor and philanthropist Warren Buffett dies aged 96", 2 December 2026; Al Jazeera, "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96", 1 December 2026; ABC News, "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93", 2 December 2026; SBS News, Michael Caine obituary, 2 December 2026; ABC News, "Nvidia CEO denies sharing sensitive information with alleged Chinese spy", 2 December 2026; SBS News, "Nvidia's Jensen Huang denies leaking 'sensitive' information during affair", 2 December 2026; ABC News/Reuters, "Heavy rain floods tents, hospitals in war-battered Gaza", 3 December 2026; ABC News, "Marco Rubio warns Russia's war on Ukraine risks 'metastasising' into NATO", 3 December 2026; ABC News, "Russia strikes heart of Kyiv, damaging historic opera house and German embassy", 3 December 2026; Al Jazeera, "Russian attacks across Ukraine kill at least 17, including eight in Kyiv", 2 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 3 December: National seeks recounts in two seats, Gas Security Fund put on hold`,
+    summary: `National has asked for judicial recounts in Wairarapa and Hamilton East, delaying the formal return of the election writ. The caretaker Government has also paused its $200 million Gas Security Fund.`,
+    body: `Recounts in two close seats, the state of coalition talks and a pause on a controversial fund lead today's New Zealand news.
+
+National seeks recounts in Wairarapa and Hamilton East
+
+National has applied for judicial recounts in Wairarapa and Hamilton East, two seats it led on election night but lost after special votes were counted, 1News reported on 2 December. Labour's Kieran McAnulty won Wairarapa by 81 votes over National's Mike Butterick, and Labour's Georgie Dansey won Hamilton East by 173 votes over Ryan Hamilton.
+
+The Electoral Commission had planned to return the writ on 3 December, but that will now wait until both recounts finish, according to 1News. The commission says no judicial recount in New Zealand has ever changed a result by more than 38 votes, and National said it does not expect the outcome to change. The recounts matter because National, ACT and NZ First hold 65 seats, one short of a majority on their own. McAnulty said he would have done the same "if the shoe was on the other foot".
+
+Coalition talks: Peters signals a centre-right deal
+
+ACT leader David Seymour met NZ First leader Winston Peters and Shane Jones in Wellington on 1 December, the ODT reported, republishing RNZ. Seymour called the meeting "very positive". Peters said on social media that NZ First was working with its coalition partners on a plan for a "stable and lasting centre-right government".
+
+National leader Christopher Luxon was not at the meeting but described "good, constructive conversations" when he arrived in Wellington, according to RNZ. Any centre-right government still needs The Opportunity Party's seven MPs to reach a majority.
+
+Opportunity keeps its options open
+
+Opportunity leader Qiulae Wong says the party has five bottom lines for either a coalition or a confidence and supply deal, and that abstaining remains possible if they are not met, 1News reported on 3 December. She said "all of those options are on the table, including abstaining".
+
+National, ACT and NZ First have 65 seats, Labour, the Greens and Te Pāti Māori have 58, and Opportunity has seven, according to 1News. If no government can be formed, the caretaker prime minister would likely advise the Governor-General to dissolve Parliament and call a fresh election.
+
+$200 million Gas Security Fund put on hold
+
+The caretaker Government has paused its $200 million Gas Security Fund for review, 1News reported. Associate Resources Minister Shane Jones made the decision after officials advised that the fund's investments were likely to be treated as fossil fuel subsidies.
+
+Green co-leader Chlöe Swarbrick cited Parliamentary Library research showing ministers told Parliament at least 21 times that the fund was not a subsidy, according to 1News. Trade Minister Todd McClay said decisions on the fund were consistent with New Zealand's trade obligations.
+
+Chief Archivist finds record-keeping failure in PM's office
+
+The Chief Archivist has found that the Prime Minister's Office did not keep full and accurate records of briefings from Fonterra and Z Energy about a climate lawsuit, 1News reported on 2 December, republishing RNZ. One note proposed a short amendment to climate law before the Government announced it would change the law to block such lawsuits.
+
+Archives New Zealand treated the mishandling of records by a former adviser in 2024 as an isolated incident and is taking no further action, according to the report. The Environmental Law Initiative, which requested the information, says questions remain.
+
+Sources: 1News, "National candidates expect little from recounts in two close seats", 2 December 2026; ODT/RNZ, "NZ First working to ensure 'lasting centre-right government' after 'positive' talks with Seymour", 1 December 2026; 1News, "Opportunity's options decoded: From coalition to the cross-benches", 3 December 2026; 1News, "Govt's $200m Gas Security Fund being put on hold", 1 December 2026; 1News/RNZ, "Prime Minister's Office failed to keep accurate records for official information", 2 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-3-december-2026',
+    publishedAt: '2026-12-02T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 3 December: Extreme heat warning for Sydney, Labor orders review of Victorian wipe-out`,
+    summary: `An extreme heatwave warning is in place for Sydney and the NSW coast as a heat dome settles over the continent, and Labor's national secretary will review the party's Victorian election defeat.`,
+    body: `Dangerous heat, Labor's soul-searching after Victoria, and new reports on terrorism laws, organised crime and power bills lead today's Australian news.
+
+Extreme heatwave warning for Sydney and the coast
+
+The Bureau of Meteorology has issued an extreme heatwave warning for Sydney, the Illawarra and the NSW South Coast, according to ABC Emergency. The ABC reported that temperatures could reach 40 degrees in every mainland state, with Penrith, Parramatta and Nowra forecast to hit 41 on Friday and Birdsville up to 46 on the weekend.
+
+A heat dome over central Australia could stay in place for more than a week, the ABC said, with some outback towns not dropping below 30 degrees overnight. Extreme heat is dangerous even for healthy people and especially for older Australians and people with medical conditions, so authorities urge people to stay cool, drink water and check on neighbours.
+
+Labor orders review of its Victorian defeat
+
+Labor's national secretary Paul Erickson will lead a joint review with the Victorian branch into the party's heavy defeat in the Victorian election, the ABC reported on 2 December. State Labor won fewer lower house seats than the Greens.
+
+The result has sparked unusually open criticism inside federal Labor. Senator Michelle Ananda-Rajah described the caucus as "dangerously acquiescent", SBS reported, and Ed Husic said MPs should not fear payback for speaking up. Prime Minister Anthony Albanese rejected claims of a culture of fear, saying: "Anyone who calls me in the caucus gets a call back."
+
+Monitor wants "religion" out of terrorism definition
+
+The Independent National Security Legislation Monitor, Jake Blight, has recommended removing religion from the legal definition of terrorism, SBS and the ABC reported on 2 December. He told the National Press Club that 17 terrorist-act charges have been laid this year, about two-thirds of them against children, far above the historic average of four or five a year.
+
+Blight said the conviction rate for Islamic State-type cases is about 84 per cent, compared with about 50 per cent for other categories, according to the ABC. Attorney-General Michelle Rowland said her department, the AFP and ASIO support the current definition, but the Government will consider the report closely.
+
+Organised crime costing up to $95 billion
+
+Organised crime cost Australia up to $94.9 billion in 2024-25, more than 3 per cent of GDP, according to Australian Institute of Criminology estimates reported by the ABC on 1 December. Financial crime schemes are now the most lucrative source of income for criminal groups, and illicit tobacco alone cost the economy $10.3 billion. Australian Criminal Intelligence Commission chief Heather Cook warned that artificial intelligence is making scams "faster, cheaper, more convincing".
+
+Data centres could push up power bills
+
+A boom in data centres could add hundreds of dollars a year to household power bills by 2030 if new energy supply does not keep up, according to Oxford Economics Australia modelling reported by the ABC on 3 December. The modelling estimates an extra $800 a year for a Queensland family of four. The modelling assumes more data centre demand than the industry body Data Centres Australia expects. The federal government is drafting rules that would require large data centres to supply their own energy, which Queensland opposes.
+
+US eyes Cairns Airport for jet fuel storage
+
+The US Defense Department has sought tenders for military jet fuel storage and refuelling services at Cairns International Airport, the ABC reported on 3 December. The plan involves 11 million litres of storage at a civilian airport. Cairns Airport said it had received no formal approach before the ABC contacted it but would welcome a discussion.
+
+Sources: ABC News, "Mainland swelters as Australian summer begins with severe heatwave", 2 December 2026; ABC Emergency, Bureau of Meteorology heatwave warning, 2 December 2026; ABC News, federal politics live blog, 2 December 2026; SBS News, "'Dangerously aquiescent': Why Labor MPs are suddenly breaking ranks over Albanese's leadership", 2 December 2026; SBS News, "'Deeply disturbing': Surging number of children linked to terrorism prompts rethink", 2 December 2026; ABC News, "New figures suggest organised crime is costing Australians $95b a year", 1 December 2026; ABC News, "Power bills could spike if data centre surge outstrips new energy supply, report says", 3 December 2026; ABC News, "US set to grow military presence in northern Australia, earmarking Cairns Airport", 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-3-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'kaitaia-last-timber-mill-closes-wood-processing-jobs-plan-2026',
     publishedAt: '2026-12-01T21:30:00.000Z',
     category: 'editorial-view',
