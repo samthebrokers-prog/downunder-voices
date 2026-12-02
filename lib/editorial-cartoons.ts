@@ -11,6 +11,18 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '3 December 2026',
+    image: '/editorial-cartoons/2026-12-03-napier-huntsman-lifestyle.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on Napier’s Art Deco waterfront: a large hairy grey huntsman spider in sunglasses, holding a small suitcase, clings to the facade of a fictional Art Deco building called Marine Court and says G’day! Just here for the Art Deco; a startled fictional local woman in a cardigan holds out an empty glass jar while its lid rolls on the footpath, and a delighted fictional older man in a bucket hat and jandals photographs the spider, saying Hold still — you’re going on iNaturalist; Norfolk pines, the sea and port cranes are behind them; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Another Aussie moves to Napier for the lifestyle',
+    headline: 'Another Aussie moves to Napier for the lifestyle',
+    summary:
+      'A runner filmed a large huntsman spider near Napier Port, and a Lincoln University entomologist says Australian grey huntsmen have probably set up a breeding population in the city. The spiders are mostly active at night and are not aggressive, and people who spot one are encouraged to log a photo on iNaturalist.',
+    sourceUrl: 'https://www.kiwikidsnews.co.nz/giant-spiders-likely-living-in-napier/',
+    sourceLabel:
+      'Kiwi Kids News (reporting 1News) — expert says Australian grey huntsman spiders are likely living in Napier',
+    question: 'Have you ever had an unexpected eight-legged visitor at home, and what did you do? Tell us below.',
+  },
+  {
     date: '2 December 2026',
     image: '/editorial-cartoons/2026-12-02-lower-murray-frog-power.png',
     alt: 'Black-and-white pen-and-ink newspaper cartoon of a restored Lower Murray wetland at Currency Creek, where an original southern bell frog in a tiny racing helmet raises a fist from a chequered lily-pad starting grid while smaller frogs queue behind with a chequered flag and a fictional conservation worker watches from the bank; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Currency Creek swaps horsepower for frog power',
