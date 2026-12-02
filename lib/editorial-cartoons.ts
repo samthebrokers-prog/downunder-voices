@@ -12,6 +12,19 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '2 December 2026',
+    image: '/editorial-cartoons/2026-12-02-lower-murray-frog-power.png',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon of a restored Lower Murray wetland at Currency Creek, where an original southern bell frog in a tiny racing helmet raises a fist from a chequered lily-pad starting grid while smaller frogs queue behind with a chequered flag and a fictional conservation worker watches from the bank; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Currency Creek swaps horsepower for frog power',
+    headline: 'Currency Creek swaps horsepower for frog power',
+    summary:
+      'About 40 threatened southern bell frogs have been released into a restored wetland at Currency Creek in South Australia, returning the species to the Lower Murray for the first time since the Millennium Drought. Students, conservationists and Indigenous community leaders helped transform the site from a former jet-sprint track into frog habitat.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024',
+    sourceLabel:
+      'ABC News — southern bell frogs return to the Lower Murray after decades',
+    question: 'What former site near you would you most like to see restored for wildlife? Tell us below.',
+  },
+  {
+    date: '2 December 2026',
     image: '/editorial-cartoons/2026-12-02-terrigal-dog-park-none-of-these.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a grassy clifftop reserve called The Haven, with Norfolk Island pines, the sea and a headland behind; a council board headed Off-leash area — have your say shows three dog-park concepts all crossed out and a results chart where None of these is by far the longest bar; a puzzled fictional council officer in a hard hat asks so which design did they actually pick, and a smiling fictional dog owner with a labrador points at the open lawn and says this one, it’s called grass, while another labrador chases a ball and a scruffy terrier sits proudly; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The winning design was already there',
     headline: 'The winning design was already there',
