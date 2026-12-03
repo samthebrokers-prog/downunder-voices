@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '4 December 2026',
+    image: '/editorial-cartoons/2026-12-04-christmas-ham-priced-like-2014.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon of an Australian backyard Christmas ham taste test: a fictional older man in a paper cracker crown and a blindfold sits behind a gingham-covered trestle table, happily chewing a forkful of ham, beside a glazed clove-studded ham tagged $$$ and a plain ham with a winner’s rosette tagged $8 a kilo; a fictional woman in a polka-dot dress and apron holds a clipboard and asks which one is the fancy ham, and he says this one, it tastes expensive; a weatherboard house with tinsel, a Hills hoist, bunting, a gum tree, a magpie and an esky fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The only thing still priced like 2014 is the ham',
+    headline: 'The only thing still priced like 2014 is the ham',
+    summary:
+      'A CHOICE taste test of supermarket Christmas hams, puddings and mince pies put an $8-a-kilo bone-in half leg ham at the top of the ham category. The retailer says that price is the same as it was in 2014, while some dearer smoked hams scored lower.',
+    sourceUrl:
+      'https://au.lifestyle.yahoo.com/woolworths-coles-aldi-iga-battle-for-best-supermarket-christmas-ham-pudding-mince-pies-in-major-choice-test-211245808.html',
+    sourceLabel:
+      'Yahoo Lifestyle Australia — CHOICE taste test finds an $8-a-kilo ham beats dearer Christmas hams',
+    question: 'What is the one thing that has to be on your Christmas table this year? Tell us below.',
+  },
+  {
     date: '3 December 2026',
     image: '/editorial-cartoons/2026-12-03-pilliga-creaky-door.png',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in the Pilliga forest, where three original glossy black cockatoos return through an old wooden door built between regenerating she-oaks while a fictional bird counter watches beside a dam; the counter says that creak is the best doorbell they have heard in years, the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The Pilliga’s creaky door swings open again',
