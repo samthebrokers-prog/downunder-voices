@@ -31,6 +31,446 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'act-youth-training-wage-minimum-wage-freeze-coalition-talks-2026',
+    publishedAt: '2026-12-03T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Young workers' pay must not become small change in the deal-making`,
+    summary: `ACT wants a $14.37 training wage for under-20s and a three-year freeze on the minimum wage. With a deal still being negotiated behind closed doors, Opportunity, and every party that says it cares about fairness, should rule both out.`,
+    body: `A week after the special votes were counted, New Zealand still does not know who will govern it. The four parties in talks, National, Opportunity, NZ First and ACT, have said very little in public, and RNZ's Jo Moir wrote in an analysis published by 1News on 4 December that there is little sign of progress. Chiefs of staff have been meeting in Wellington all week. The leaders have mostly kept their heads down.
+
+That silence matters, because coalition agreements are where policies that were never properly tested on the campaign trail quietly become law. One of them should worry every family with a teenager in a first job.
+
+What ACT is asking for
+
+ACT's small business package, released in September, would freeze the adult minimum wage at $23.95 an hour for three years and bring in a "training wage" for workers under 20, NEWS WIRE reported on 15 September. The training wage would be 60 per cent of the adult rate, or $14.37 an hour, for a young person's first 12 months with any employer.
+
+Today a young worker starting out is paid at least $19.16 an hour. ACT's rate would cut that by $4.79 an hour, or $191.60 for a 40-hour week before tax, according to NEWS WIRE's calculations. The Council of Trade Unions worked out that a full-time worker on the training wage would earn $29,889.60 a year, almost $20,000 less than an adult doing exactly the same job.
+
+There is a further catch. Because the training rate would apply to the first year with each new employer, the CTU warned that a young person could be pushed back onto it every time they changed jobs. A 17-year-old who moves from a café to a supermarket to a warehouse could spend years on the lowest legal pay in the country.
+
+ACT leader David Seymour has been open about his aims on the adult rate. Of the freeze, he said: "this time I suspect it might get us zero increases."
+
+Why this is the wrong answer
+
+Supporters will point to youth unemployment, and the problem is real. Unemployment among 15 to 19-year-olds reached 25.3 per cent in the June 2026 quarter, up from 23 per cent a year earlier, NEWS WIRE reported. One in four teenagers looking for work cannot find it.
+
+But a teenager's bus fare, phone bill and share of the rent do not fall by a quarter because they are 18. Many young workers are not earning pocket money. They are paying board, supporting siblings, saving for study or living independently. Cutting their pay does not remove those costs. It moves them onto families, onto food banks and onto the welfare system.
+
+The weakness in the job market for young people comes from a slowing economy, not from a minimum wage that is already low. The CTU says the minimum wage has fallen about 4 per cent in real terms since 2023 and sits around 20 per cent below the Living Wage. A full-time minimum wage worker this year earns about $2,076 less than if the rate had kept up with prices, by the CTU's estimate. A three-year freeze on top of that would leave a full-time worker about $3,877 a year worse off by 2029, using Reserve Bank inflation forecasts, the union calculated.
+
+New Zealand already has a starting-out wage set at 80 per cent of the adult rate. It was designed as a balance: a lower rate for genuinely new workers, without letting employers churn through teenagers indefinitely. ACT's plan throws that balance away. It also hands a cost advantage to businesses that rely on young staff over those that pay properly, which is not a level playing field for the many small employers who do the right thing.
+
+Labour's Kieran McAnulty warned in September that a National-led government with ACT would freeze wages and set back under-20s, NEWS WIRE reported. That warning now has a deadline. Whatever goes into a coalition agreement over the next few weeks will shape the pay packets of many thousands of low-paid workers for years.
+
+Where Opportunity comes in
+
+This is where The Opportunity Party has real power. Opportunity has set out bottom lines for any deal, and The Post reported this week that its list of objections to the outgoing coalition's record goes well beyond them, covering pay equity, smokefree laws, the school lunch model, same-day enrolment and the Treaty Principles Bill, according to the Democracy Project's summary of that report.
+
+Opportunity built its brand on evidence-based policy and fairness between generations, including for young people locked out of home ownership. A wage cut aimed only at teenagers fits badly with that message. If Opportunity is serious about giving young New Zealanders a fair go, it should say clearly, before any agreement is signed, that it will not support a youth training wage at 60 per cent or a multi-year freeze of the minimum wage.
+
+Labour and the Greens should keep this issue in front of voters too, inside Parliament and outside it. Low-paid work is not a side issue in a cost of living crisis. It is the cost of living crisis for the people living it.
+
+The other side
+
+ACT argues that higher pay has to come from businesses that are able to grow, and that a cheaper first job is better for a young person than no job at all. "Truly higher wages require businesses that can grow," ACT's small business spokesperson Laura McClure said when the policy was launched. ACT also points to the rise in youth unemployment as evidence that the current settings are not working, and says small firms need lower costs to take a chance on inexperienced staff.
+
+Those concerns deserve a serious response. That response should be better training, apprenticeships, support for employers who take on young people, and an economy that creates jobs, not a pay cut written into a back-room coalition deal that no young voter was ever asked to approve.
+
+What to watch
+
+The next government's agreement will be published once talks finish, and 1News reported the uncertainty could run into the new year. When it is, the first thing to check is the minimum wage clause. If it contains a youth training wage or a freeze, every party that signed it will own that decision. Young workers will remember it.
+
+Sources: 1News/RNZ, "What we learnt in the first week of 'coalition talks'", 4 December 2026; NEWS WIRE, "ACT's minimum wage freeze and training wage", 15 September 2026; New Zealand Council of Trade Unions release via The National Tribune, "$14.37 an hour: ACT's pay cut for young workers", 15 September 2026; Democracy Project news briefing (summarising The Post, "Beyond the bottom lines"), 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/act-youth-training-wage-minimum-wage-freeze-coalition-talks-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'health-nz-primary-care-underspend-put-money-back-into-gps-2026',
+    publishedAt: '2026-12-03T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Health NZ left $430 million of community care money unspent. Put it back into GPs`,
+    summary: `Health NZ's annual report shows primary and community services finished hundreds of millions under budget while hospitals ran far over. That is backwards, and the money should be ring-fenced for family doctors, mental health and outreach.`,
+    body: `Ask almost anyone who has tried to book a GP appointment this year and they will tell you the same thing: the wait is too long and the cost is too high. So it is hard to explain why Health New Zealand's own accounts show that money meant for care in the community went unspent.
+
+Health NZ's 2025-26 annual report shows primary and community services finished with a surplus of almost $430 million, while hospital and specialist services ran a deficit of $853 million, RNZ reported this week, as summarised by The Brief on 3 December. The Otago Daily Times put the community underspend at $429 million.
+
+In plain terms, money set aside for family doctors and community health was used to cover hospital overspending.
+
+"Robbing Peter to pay Paul"
+
+GP leaders are angry, and they have a point. Dr Angus Chambers, who chairs GenPro, a group representing more than 500 GP practice owners, said Health NZ was "robbing Peter to pay Paul", according to The Brief's summary of RNZ's report. He dismissed the report's statements about early diagnosis and prevention as "words of wind" until they are backed with action.
+
+Chambers argued that spending on general practice reduces hospital admissions and emergency department visits at a lower overall cost. He named aged care, outreach and mental health as areas that could use more investment. WellSouth, the primary health organisation for Otago and Southland, also criticised what the ODT described as a "money-go-round", according to the Democracy Project's summary of that report.
+
+Why this matters
+
+Hospitals are under real pressure, and nobody wants surgery cancelled to balance a spreadsheet. But a system that keeps raiding community care to plug hospital holes is building tomorrow's hospital queue today.
+
+When people cannot afford or cannot get a GP visit, small problems become big ones. Infections become admissions. Unmanaged diabetes becomes amputations and kidney failure. Mental distress that could have been treated early ends up in an emergency department at 2am. Every one of those outcomes costs far more than the GP visit that would have prevented it.
+
+The burden falls hardest on the people with the least: rural communities with no local doctor, Māori and Pacific families, older people on fixed incomes, and working households who put off care because of the fee.
+
+What should happen next
+
+The answer is simple to state. Money allocated to primary and community care should stay there. The next government should ring-fence it in law or in Health NZ's funding rules, so that unspent community money is carried over to expand GP capacity, extend free and low-cost visits, and fund nurse-led clinics, outreach and mental health services, rather than disappearing into hospital deficits.
+
+That approach is consistent with what Labour and the Greens have long argued: that a strong public health system starts in the community. It is also the approach most health economists would recognise as value for money.
+
+The government's case
+
+Health NZ is required to live within its budget, and hospital demand is relentless. From that point of view, moving money to where patients are waiting is sensible management rather than a raid. Health NZ's report also sets out commitments to prevention and early diagnosis.
+
+But commitments are not care. If the underspend reflects services that could not be bought because there are not enough GPs and nurses, the fix is to train and recruit them, not to let the money slip away. Either way, patients deserve a clear account of why $430 million meant for their local clinic ended up somewhere else.
+
+Sources: The Brief (summarising RNZ), "GP group chair says Health NZ is 'robbing Peter to pay Paul'", 3 December 2026; Democracy Project news briefing (summarising the Otago Daily Times, "HNZ 'money-go-round' slammed by primary care providers"), 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/health-nz-primary-care-underspend-put-money-back-into-gps-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'hunter-valley-coal-extension-2045-wrong-call-in-record-heat-2026',
+    publishedAt: '2026-12-03T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Approving coal until 2045 in the hottest year on record is the wrong call. Workers need a real plan instead`,
+    summary: `A massive Hunter Valley coal mine extension has been cleared to run into the 2040s. Hunter jobs matter, but locking in hundreds of millions of tonnes of emissions is not the way to protect them.`,
+    body: `As Sydney braced for 40-degree heat this week, the federal government approved a massive coal mine extension in New South Wales.
+
+The new federal Environment Protection Authority has cleared the extension of Hunter Valley Operations near Singleton, owned by Glencore and Yancoal, the ABC reported on 3 December. The approval allows the mine to dig 429 million tonnes of mostly thermal coal, largely for export. Burning that coal is expected to produce more than 800 million tonnes of carbon emissions, more than seven times NSW's average annual emissions.
+
+HVO North, which was due to stop operating this month, can now continue for another 19 years. HVO South, which was scheduled to close in 2030, can run to 2042.
+
+The case being made
+
+Environment Minister Murray Watt said the project would deliver a net economic benefit to NSW of almost $5.7 billion, the ABC reported. It supports about 1,500 existing jobs and 600 construction jobs over five years. The approval comes with conditions: a greenhouse gas mitigation plan, a plan to manage emissions from burning the coal overseas, and a requirement that the operator show it is limiting exports to countries with emissions policies consistent with the Paris Agreement. Watt also noted that the NSW Independent Planning Commission approved the project in September.
+
+The Mining and Energy Union called the decision a major win for its members' job security, and Singleton's mayor welcomed it, according to the ABC.
+
+Why it is still a mistake
+
+Those jobs matter, and the people in them deserve certainty. But the conditions attached to this approval do not survive much scrutiny. As the Climate Council's Ben McLeod pointed out to the ABC, nearly every country on Earth has signed the Paris Agreement. Signing it does not mean a country has a plan consistent with it. A condition that almost every buyer can meet is not a real limit.
+
+The NSW Net Zero Commission said last year that new mine expansions are "not consistent with NSW's legislated emissions reduction targets", the ABC reported. More than 500 academics signed an open letter asking for this one to be stopped.
+
+The timing is hard to ignore. Copernicus reported that global temperatures in November averaged more than 2.05 degrees above pre-industrial levels, according to the ABC. Heatwave warnings have covered much of eastern Australia this week. The decision also came only weeks after Climate Change Minister Chris Bowen's unsuccessful push for consensus at COP31.
+
+Australia cannot ask the world to cut emissions faster while approving decades more coal for export. Other countries notice. So do Pacific neighbours, for whom rising seas and stronger storms are not a debate.
+
+What a better deal looks like
+
+The Greens and climate groups have argued for years that the honest choice is not between coal jobs and no jobs, but between a planned transition and an unplanned collapse when export markets dry up. McLeod told the ABC that Hunter workers deserve "a long-term and serious plan" for that transition.
+
+That means public investment in the industries the Hunter already has the skills for: renewable energy manufacturing, transmission, green metals, hydrogen where it makes sense, and the maintenance and engineering work that comes with them. It means guaranteed retraining, income support and early-retirement options for coal workers, negotiated with their union rather than imposed on them. And it means a clear national rule that no new coal expansions are approved, so that communities and investors can plan.
+
+Labor came to office promising stronger climate action than its predecessors. Approving coal to 2045 is not consistent with that promise. Voters who backed Labor, the Greens and the climate independents expected better.
+
+The other side
+
+Supporters of the decision say Australia's coal exports will simply be replaced by coal from other countries if Australian mines close, so cutting supply here would cost jobs without cutting global emissions. They also point to the billions in royalties and tax that fund schools and hospitals. Those arguments carry weight in the Hunter, and any transition has to take them seriously. But they are arguments for planning the end of thermal coal carefully, not for extending it by two decades.
+
+Sources: ABC News, "Massive Hunter mine extension will allow coal extraction until 2045", 3 December 2026; ABC News, federal politics live blog, 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/hunter-valley-coal-extension-2045-wrong-call-in-record-heat-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 4 December: Scorchers win super over thriller, Piastri's McLaren eyes $14m F1 decider`,
+    summary: `Perth Scorchers are into the WBBL final after beating Brisbane Heat in a super over, and McLaren and Red Bull go into the Abu Dhabi finale level on points. The Black Caps are counting down to the first Test in Perth.`,
+    body: `A WBBL classic, a multi-million-dollar Formula One finale and a Test series five days away lead today's sport from both sides of the Tasman.
+
+Scorchers into WBBL final after super over
+
+Perth Scorchers beat Brisbane Heat in a super over to reach the Women's Big Bash League final, 1News reported on 4 December. Captain Beth Mooney made an unbeaten century as Perth posted 199 for two from their 20 overs. Brisbane needed 24 from the last over and got there, with Annie O'Neil hitting five boundaries in a row to tie the match.
+
+New Zealand star Sophie Devine scored 47, took two wickets and bowled the final over. In the super over, Perth needed 11 and Devine hit a six and a four before she was out. Mikayla Hinkley struck the winning runs off the penultimate ball. Perth will play Sydney Sixers in Saturday's final, according to 1News.
+
+McLaren and Red Bull level before Abu Dhabi
+
+Oscar Piastri says he is "feeling good" ahead of Sunday's Abu Dhabi Grand Prix, the ABC reported on 4 December. McLaren and Red Bull are tied on 456 points in the constructors' championship, behind champions Mercedes and second-placed Ferrari. The difference between third and fourth is worth about A$14 million in prize money, based on estimates reported by the ABC.
+
+Piastri has finished third in each of the last two races, in Las Vegas and Qatar, and will end the season seventh in the drivers' standings. The race starts at midnight AEDT on Sunday night.
+
+Black Caps five days from Perth
+
+The Black Caps' four-Test tour of Australia begins at Perth's Optus Stadium on 9 December, followed by Adelaide from 17 December, the Boxing Day Test at the MCG and Sydney from 4 January, Sportnation reported. Tom Latham leads a 16-player squad that welcomes back fast bowlers Will O'Rourke, Matt Fisher and Michael Rae.
+
+Latham is on track to play his 100th Test at the MCG, according to Sportnation. O'Rourke told Stuff he was primed for a "bloody exciting" first Test in Perth. Injuries and a heavy schedule have pushed the selectors deep into their seam-bowling stocks, Stuff reported.
+
+Langer weighs in on Sandpapergate statement
+
+Former Australian coach Justin Langer says a 2021 statement from fast bowlers Pat Cummins, Mitchell Starc and Josh Hazlewood and spinner Nathan Lyon created "angst" in the game, the ABC reported on 3 December. The four players denied knowing about the 2018 ball-tampering plan after Cameron Bancroft suggested the bowling group was aware of it.
+
+Langer said it was unusual that the statement was issued without going through Cricket Australia, but added: "They clearly had their reasons." The comments come as Cricket Australia prepares a forum on the scandal. Former England assistant coach Paul Farbrace told the ABC he doubted it would reach a "definitive truth".
+
+Sources: 1News, "Devine earns Super Over redemption as Scorchers book WBBL final spot", 4 December 2026; ABC News, "Piastri finds form ahead of $14m F1 showdown between McLaren and Red Bull", 4 December 2026; Sportnation, "Three quicks return as Blackcaps name Test tour squad", 28 November 2026; Stuff, "Towering Black Caps seamer Will O'Rourke primed for 'bloody exciting' first test", 2 December 2026; ABC News, "Justin Langer accuses Australian bowlers of causing 'angst' with 2021 statement", 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 4 December: Orange warnings and fire risk across NZ, Sydney opens cooling hubs`,
+    summary: `MetService has issued orange rain and wind warnings for much of the South Island and Wairarapa, with extreme fire risk in Northland. In Sydney, councils have opened cooling spaces as the heatwave peaks.`,
+    body: `Wild weather in New Zealand, a heat peak in Sydney and a setback for Bougainville's independence hopes lead today's community news.
+
+Heavy rain, gales and heat alerts across New Zealand
+
+MetService has issued orange heavy rain warnings for the Westland ranges and the headwaters of Canterbury and Otago lakes and rivers, and orange strong wind warnings for Wairarapa and parts of Canterbury, 1News reported on 4 December. A gust of 166km/h was recorded at Cape Turnagain on the North Island's east coast, and Milford Sound had already had more than 60mm of rain.
+
+At the same time, heat alerts are in place for Christchurch and Napier. Hawke's Bay is forecast to reach 32 degrees on Saturday. MetService meteorologist Heather Keats said Monday was "the biggest concern", with a new system expected to bring stronger winds to Southland. She linked the conditions to El Niño.
+
+Extreme fire risk in Northland
+
+Northland faces extreme fire risk on Saturday, and the risk is very high in Gisborne, Hawke's Bay, Wairarapa, Marlborough and Southland, according to 1News. Keats warned that recent burn-offs could flare up in the wind, saying "any sort of little spark can be a nightmare." People in rural areas should check Fire and Emergency's rules before lighting any outdoor fire and keep an eye on local warnings.
+
+Sydney councils open cooling spaces
+
+Several Sydney councils have opened libraries and community centres as places to cool down, the ABC reported on 4 December, as an extreme heatwave peaked across the city. Western suburbs were forecast to reach about 40 degrees on Friday. A cooling hub in Belmore Park near Central Station is offering fans, shade, cold water and kits with sunscreen and hats. St Vincent's Hospital said people experiencing homelessness are especially vulnerable in extreme heat.
+
+A southerly change late on Friday was expected to bring some relief to the coast, but heat inland is forecast to continue into next week, according to the ABC. Checking on older neighbours and people living alone is one of the simplest ways to prevent heat illness.
+
+PNG parliament rejects Bougainville independence
+
+Papua New Guinea's parliament has rejected Bougainville's bid for independence, SBS News reported on 3 December, even though almost 98 per cent of voters backed independence in the 2019 referendum. The vote needed the support of about three-quarters of PNG's MPs. Prime Minister James Marape has suggested another 15 years of self-government for the region.
+
+Bougainville's leaders say they will push ahead with plans to declare independence themselves next year, according to SBS. Lowy Institute analyst Oliver Nobetau described the result as "a major setback for Bougainville leaders." Bougainvillean communities in Australia and New Zealand will be watching closely.
+
+Sources: 1News, "Warm, windy and wet: Kiwis warned of wild weather ahead", 4 December 2026; ABC News, "Heatwave felt in NSW as people search for ways to keep cool this summer", 4 December 2026; SBS News, "What now for Bougainville after PNG rejects bid for independence", 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 4 December: Diet advice puts fruit juice with soft drinks, COVID's summer bump`,
+    summary: `Australia's first update to its dietary guidelines since 2013 groups fruit juice with soft drinks and urges as little processed meat as possible. COVID cases are rising again, and low vaccination among older Australians is a health concern heading into summer.`,
+    body: `New national diet advice, a summer rise in COVID and a look at why housing has become unaffordable across the developed world lead today's social issues news.
+
+Fruit juice joins soft drinks in new diet advice
+
+The National Health and Medical Research Council has released draft new dietary guidelines for public consultation, the first update since 2013, SBS News reported on 3 December. The draft groups fruit juice with soft drinks, cordial and energy drinks as drinks to limit, and says people should eat as little processed meat as possible, if any.
+
+Plant foods are described as foods to eat "plenty" of, while dairy, eggs, fish and lean poultry are described as "moderate" and lean red meat as "small". The draft also flags that drinks with non-sugar sweeteners may not help with healthy weight. For the first time, sustainability is built into the guidelines, and there is separate advice for people from age 65, or from 50 for Aboriginal and Torres Strait Islander people, with more emphasis on protein. Tim Gill of the Nutrition Society of Australia told SBS: "What we know we should be eating really hasn't changed a lot."
+
+COVID rising again, but vaccination is low
+
+COVID-19 notifications in Australia rose 12.6 per cent in the fortnight to 1 November, SBS News reported on 3 December, although total notifications for the year are about half last year's. In NSW, the share of positive PCR tests at three labs nearly doubled in the week to 22 November.
+
+Adelaide University epidemiologist Adrian Esterman described the rise as a summer bump. "I wouldn't call it a wave," he told SBS. The bigger concern is protection: only 16.9 per cent of Australians aged 75 and over had a COVID vaccine in the six months to 1 November, according to SBS. Older people and those with health conditions can check with their GP or pharmacist about whether they are due for a booster.
+
+Why homes are unaffordable from Sydney to Toronto
+
+A global look at housing by SBS News on 3 December found that house prices relative to incomes have climbed across much of the world, from 9.3 years of household income in 2010 to 11.2 years in 2023. Australian house prices rose more than 50 per cent over the past decade, SBS reported.
+
+Social housing makes up only about 4 per cent of Australia's housing stock, which the Grattan Institute considers low by international standards, according to SBS. Canada, with a similar share, plans to roughly triple its non-market housing starts. In Vienna, 20 to 30 per cent of homes are in the non-market sector, and Finland cut homelessness by 68 per cent between 2008 and 2022.
+
+The federal government told SBS it is investing $47 billion in housing and aims to deliver 55,000 new social and affordable homes by the end of the decade. Opposition housing spokesperson Cameron Caldwell said the key was unlocking supply, adding: "let's not overcook the population."
+
+Sources: SBS News, "No more fruit juice? What's in and what's out in Australia's diet advice shake-up", 3 December 2026; SBS News, "One virus has had an unusually quiet year in Australia. Here's what summer could bring", 3 December 2026; SBS News, "What do Australia, Canada and much of Europe now have in common?", 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 4 December: More tanker blasts near Hormuz, critical minerals deal slow to deliver`,
+    summary: `Iran says another oil tanker hit a sea mine leaving the Strait of Hormuz, keeping pressure on fuel shipping. A year after the Australia-US critical minerals deal, less than $1 billion of $6 billion in promised finance has flowed.`,
+    body: `Danger in the world's most important oil shipping lane, slow progress on critical minerals and attacks on Black Sea cargo ships lead today's trade and logistics news.
+
+Another tanker hit near the Strait of Hormuz
+
+Iran's Revolutionary Guards say an oil tanker exploded and caught fire after hitting a sea mine while leaving the Strait of Hormuz by a southern route that Iran considers unauthorised, Reuters reported on 3 December, as summarised by Just Security. The Guards claimed the ship was under US military aircraft protection.
+
+US Central Command has disputed earlier Iranian claims about mines, saying in an earlier case that a tanker was hit by an Iranian missile and drone instead, the South China Morning Post reported. Whatever the cause, every incident raises insurance costs and risk for ships carrying fuel to Asia. Both Australia and New Zealand rely heavily on refined fuel shipped from Asian refineries, so prolonged disruption flows through to prices at the pump. Brent crude was trading at about US$92.87 a barrel on Friday morning, according to the ABC's markets coverage.
+
+Critical minerals deal: big promises, slow money
+
+A year after Australia and the United States signed their critical minerals deal, the two governments have offered more than $6 billion in conditional financing for Australian projects, the ABC reported on 4 December. But less than $1 billion has actually been delivered, according to UTS researcher Marina Zhang, and none of the seven US Export-Import Bank letters of interest had become signed financing agreements as of November.
+
+Only six of the 58 mining projects promoted by Austrade are producing or under construction, according to the ABC, and processing in Australia costs more than double what it does in China. Projects moving ahead include Alcoa's Wagerup gallium refinery in WA and Arafura's Nolans rare earths project in the NT. Wood Mackenzie's Charles Cooper told the ABC that "public finance is essential to de-risk projects."
+
+Russia strikes cargo ships near Odesa
+
+Russia's Defence Ministry says it struck two cargo vessels south-west of Odesa that it claimed were carrying military equipment for Ukraine, Reuters reported on 3 December, as summarised by Just Security. Attacks on shipping near Ukraine's Black Sea ports add to risks and costs on routes that carry grain and other bulk commodities to world markets, including markets where Australian and New Zealand exporters compete.
+
+US moves against Pakistani bank branches over Iran
+
+The US Treasury has moved to cut the UAE branches of Pakistan's United Bank Limited off from US correspondent banking and dollar access, alleging they helped Iran evade sanctions, Reuters reported on 2 December, according to Just Security. Banks and traders that handle Gulf and South Asian trade, including importers and exporters in Australia and New Zealand, may face tighter checks on payments routed through the region.
+
+Sources: Just Security, "Early Edition: December 3, 2026" (summarising Reuters); South China Morning Post, "Oil tanker has exploded in Strait of Hormuz, says Iran's IRGC", 2026; ABC News, markets live blog, 4 December 2026; ABC News, "China still dominates critical minerals processing a year on from Australia-US deal", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 4 December: Revenue downgrades ahead in MYEFO, row over Labor's tax changes`,
+    summary: `Next month's federal budget update will include revenue downgrades as unemployment rises, Mark Butler says. Former Labor figures want a rethink of the tax changes, while the Commonwealth Bank's chief backs them.`,
+    body: `A tougher budget update, an argument over tax that has spilled into Labor's own ranks, and uncertainty for New Zealand businesses lead today's business and cost of living news.
+
+Budget update to show revenue downgrades
+
+The mid-year budget update due later this month will include revenue downgrades because unemployment is rising, Health Minister Mark Butler said, according to the ABC's federal politics coverage on 4 December. Butler said the update would not "slash and burn". Treasurer Jim Chalmers said on 3 December that "substantial" savings would be part of the update, the ABC reported.
+
+For households, the key questions are which programs are trimmed and whether cost of living support survives. Liberal MP Simon Kennedy did not rule out supporting delays to some infrastructure spending, according to the ABC.
+
+Labor figures urge a rethink on tax
+
+Former Queensland premier Peter Beattie has urged the government to revisit its budget tax changes, saying they had been a "dampener" on the economy, the ABC reported on 3 December. Union veteran Bill Kelty had earlier called for the changes to discretionary trusts to be scrapped. Chalmers replied: "We don't intend to walk them back."
+
+Chalmers said 1.4 million businesses had been created since Labor took office, according to the ABC on 4 December. Opposition Leader Angus Taylor has promised to repeal the changes if elected.
+
+Commonwealth Bank chief backs tax changes
+
+Commonwealth Bank chief executive Matt Comyn has defended the government's changes to negative gearing, capital gains tax and trusts, the ABC's markets coverage reported on 4 December. He said the fall in house prices had put the market on a "more sustainable footing". For first home buyers, lower prices are welcome. For recent buyers with large mortgages, the slide is a source of stress.
+
+Bitcoin slump and a softer dollar
+
+Bitcoin fell more than 11 per cent in a sharp sell-off linked to security worries about quantum computing and AI, according to the ABC's markets coverage on 4 December. The Australian dollar slipped to about 66.2 US cents. The ASX 200 was expected to open flat after Wall Street finished mixed. Anyone holding crypto through a super fund or online platform should remember how quickly its value can swing.
+
+Supermarket giveaway draws complaints
+
+Woolworths is facing criticism over a container giveaway that some shoppers missed out on, with concerns raised about bait advertising, the ABC reported. Customers who believe they were misled by a promotion can contact the store first and then their state fair trading agency or the ACCC.
+
+New Zealand businesses wait on a government
+
+In New Zealand, businesses are feeling the pinch as nervous consumers hold back while there is no certainty about the next government, 1News and RNZ reported on 4 December. Coalition talks have made little visible progress a week after the official result, and the uncertainty could last into the new year. Retailers heading into the Christmas season will be hoping for a deal sooner.
+
+Sources: ABC News, federal politics live blog, 4 December 2026; ABC News, federal politics live blog, 3 December 2026; ABC News, markets live blog, 4 December 2026; 1News/RNZ, "What we learnt in the first week of 'coalition talks'", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 4 December: Russian strikes kill 24 and hit German embassy, Eisenkot back on track in Israel`,
+    summary: `Russian drone and missile attacks killed at least 24 people across Ukraine and damaged Germany's embassy in Kyiv. In Israel, Gadi Eisenkot's bid to replace Benjamin Netanyahu is back on track.`,
+    body: `War in Ukraine, a change of government in Israel, a push to release more Epstein records and a record El Niño lead today's world news.
+
+At least 24 killed in Russian strikes on Ukraine
+
+Russian drone and missile attacks killed at least 24 people across Ukraine and injured 90, according to Ukraine's interior minister, SBS News reported on 3 December. Ten people died in the Kyiv region and six in a strike on Kharkiv's main bus station. An attack cut power to the whole city of Chernihiv, home to more than 200,000 people.
+
+A drone attack in Kyiv damaged the German embassy and blew out its windows while staff sheltered, SBS reported. Germany summoned Russia's ambassador, Reuters and the BBC reported, according to Just Security. President Volodymyr Zelenskyy said: "'Friendship' with these murderers will not change anything for the better." Prime Minister Anthony Albanese reaffirmed Australia's support for Ukraine in a speech in Canberra, the ABC reported.
+
+Eisenkot's bid to oust Netanyahu back on track
+
+Israel's prime minister-elect Gadi Eisenkot appeared back on track to replace Benjamin Netanyahu after six lawmakers allied with Naftali Bennett agreed to negotiate directly with him, Reuters reported on 3 December, as summarised by Just Security. Bennett had rejected a minority government that would rely on Arab parties, briefly stalling the talks.
+
+US Congress votes to force release of more Epstein files
+
+The US Senate has passed a bill to strengthen the law requiring the release of government records on Jeffrey Epstein, SBS News reported on 3 December, a day after the House passed it 419 to 4. The bill would let Epstein's victims, members of Congress and state prosecutors sue the Justice Department over records they believe were wrongly withheld. It now goes to President Donald Trump, who has not said whether he will sign it. The White House and Justice Department oppose the bill, saying about three million pages have already been released.
+
+Record El Niño expected to last into 2027
+
+The World Meteorological Organization has confirmed this year's El Niño is the strongest since records began in the 1950s and expects it to last until at least March 2027, the BBC and the WMO reported, according to Just Security's 3 December summary. El Niño usually brings hotter, drier conditions to much of eastern Australia and more westerly winds to New Zealand, raising fire risk and drought pressure on farmers.
+
+Nepal flood toll rises above 5,000
+
+Nearly 4,000 people listed as missing after Nepal's August floods are now confirmed dead, bringing the overall death toll to 5,366, the BBC reported, as summarised by Just Security on 3 December.
+
+Sources: SBS News, "German embassy in Kyiv hit as Russian strikes on Ukraine leave 24 dead", 3 December 2026; SBS News, "US Congress passed a bill to force the release of more Epstein files. Will Trump sign it?", 3 December 2026; Just Security, "Early Edition: December 3, 2026" (summarising Reuters, BBC News and the WMO); ABC News, federal politics live blog, 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 4 December: Coalition talks stall, Luxon skips NZ-US summit`,
+    summary: `A week after the official result, there is little sign of progress in talks between National, Opportunity, NZ First and ACT. Christopher Luxon sent a recorded video to the NZ-US business summit while Winston Peters spoke in person.`,
+    body: `Slow coalition talks, a summit the caretaker prime minister did not attend, and new arguments over who was able to vote lead today's New Zealand news.
+
+Little sign of progress in coalition talks
+
+A week after special votes were counted, there is very little evidence that the four parties negotiating a government, National, Opportunity, NZ First and ACT, are any closer to a deal, RNZ's Jo Moir wrote in an analysis published by 1News on 4 December. Opportunity said on 29 November that its team was ready for "a week of progress" and that updates would follow, but none had been given since.
+
+ACT leader David Seymour and NZ First leader Winston Peters met briefly on 1 December, and Christopher Luxon met Peters on 2 December, according to the analysis. The leaders are in Auckland, while their chiefs of staff have been meeting in Wellington. At the same stage of the 2017 talks, Peters already had full offers from both National and Labour. A Cabinet reshuffle cannot happen until the election writ is returned, which has been delayed by National's requests for recounts in Wairarapa and Hamilton East.
+
+Luxon sends a video to NZ-US summit
+
+Luxon did not attend the NZ-US business summit in Auckland on Friday and gave his opening address by pre-recorded video, 1News reported. NZ First leader Winston Peters spoke to the summit in person, 1News reported, after keeping a low profile since the election.
+
+The analysis noted that Luxon must strike a deal with NZ First, a party he once said he would never work with, and repair relations with Seymour and Peters after a bruising campaign.
+
+Labour wants inquiry into enrolment changes
+
+Labour wants an inquiry into the outgoing coalition's changes to enrolment rules, including the end of same-day enrolment, The Post reported, according to the Democracy Project's 4 December news briefing. A Post report earlier this week said tens of thousands of potential voters may have been affected. ACT and NZ First oppose an inquiry, while Te Pāti Māori is conditionally supportive, according to the summary.
+
+Swarbrick takes Gas Security Fund to Auditor-General
+
+Green co-leader Chlöe Swarbrick has asked the Auditor-General to check whether the $200 million Gas Security Fund followed Cabinet's rules, The Post reported, according to the Democracy Project's summary. The Audit Office is evaluating the complaint. Treasury and the Ministry of Foreign Affairs and Trade had flagged loans to Todd Energy as possible subsidies. The caretaker government paused the fund earlier this week.
+
+Mayors question "voluntary" council mergers
+
+Wellington-region mayors dispute the government's description of its Head Start council amalgamation process as voluntary, The Post reported, according to the Democracy Project. A separate New Zealand Initiative report, covered by the NZ Herald, argues against forced amalgamation and for giving councils more revenue and more power.
+
+Sources: 1News/RNZ, "What we learnt in the first week of 'coalition talks'", 4 December 2026; 1News, "Watch live: Winston Peters makes business speech as negotiations drag on", 4 December 2026; Democracy Project, "News Briefing: 4 December 2026" (summarising The Post and the NZ Herald).
+
+Photo: Bowen House, the Beehive and Parliament House, Wellington, by Midnighttonight via Wikimedia Commons (CC BY-SA 3.0).`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-4-december-2026',
+    publishedAt: '2026-12-03T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 4 December: Jess Wilson's Victorian cabinet sworn in, ASIO warns of copycat threat`,
+    summary: `Victoria's new Coalition cabinet is being sworn in, with the Greens forming the official opposition for the first time. ASIO has warned Jewish groups of a risk of copycat attacks around the Bondi anniversary and Hanukkah.`,
+    body: `A new government in Victoria, a security warning ahead of a painful anniversary, a Victoria Cross and a warning about fake news lead today's Australian news.
+
+Wilson's cabinet sworn in
+
+Premier Jess Wilson's new Victorian cabinet is being sworn in on 4 December after the Coalition's landslide win, the ABC reported. Wilson named a 21-member ministry including herself as Premier and Treasurer, SBS News reported, with Nationals leader Danny O'Brien as Deputy Premier and Minister for Roads and Regional Development, and Matthew Guy as Minister for Transport, Ports and Freight and Local Government.
+
+The new government has abolished the climate action portfolio, which environment groups have criticised, according to the ABC. Farming groups welcomed the appointment of Lowan MP Emma Kealy as Agriculture Minister.
+
+Greens become the first minor party opposition
+
+The Greens won eight lower house seats and 14.5 per cent of the primary vote, enough to become the official opposition, SBS reported. Greens leader Ellen Sandell formally claimed the role after a party room meeting, making the Greens the first minor party to form an opposition in Australian history. Labor, which held office for 12 years, was reduced to a handful of seats.
+
+ASIO warns of copycat attack risk
+
+ASIO has warned Jewish groups of a risk of copycat attacks around the first anniversary of the Bondi Beach mass shooting and the start of Hanukkah, the ABC reported on 4 December. Fifteen people were killed at Bondi on 14 December 2025 and a sixteenth victim died in hospital last month. SBS reported that police are stepping up security for Hanukkah. The antisemitism royal commission is due to report on 18 December.
+
+Victoria Cross for former soldier David Hore
+
+David Hore will receive the Victoria Cross, Australia's highest award for bravery in wartime, for his actions in Afghanistan on 13 August 2010, the ABC reported on 3 December. Trooper Jason Brown was critically wounded and died in that action. It is only the seventh Victoria Cross for Australia. Prime Minister Anthony Albanese said: "Because of what he did, people lived." Hore said he was honoured and humbled. The investiture will take place in 2027.
+
+Fake stories target Helen Haines
+
+Independent MP Helen Haines's office has warned about deepfakes and false stories about her circulating online, the ABC and SBS News reported. Haines was hit by a car outside her electorate office in October, in what police are treating as a targeted attack, and had both legs amputated. Readers who see suspicious posts about public figures should check them against reliable news sources before sharing.
+
+Sources: ABC News, "Victorian election results live updates: Jess Wilson's new cabinet to be sworn in", 4 December 2026; SBS News, "See the full list: Victoria's new premier has named her cabinet", 3 December 2026; ABC News, federal politics live blog, 4 December 2026; SBS News, "Police step up Hanukkah security", 3 December 2026; ABC News, federal politics live blog, 3 December 2026; SBS News, "Fake stories about Helen Haines are circulating online. Here's the reality", December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-4-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'auckland-entrust-power-trust-keep-vector-public-not-one-off-cheque-2026',
     publishedAt: '2026-12-02T21:30:00.000Z',
     category: 'editorial-view',
