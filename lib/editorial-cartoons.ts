@@ -12,6 +12,19 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '3 December 2026',
+    image: '/editorial-cartoons/2026-12-03-pilliga-creaky-door.png',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in the Pilliga forest, where three original glossy black cockatoos return through an old wooden door built between regenerating she-oaks while a fictional bird counter watches beside a dam; the counter says that creak is the best doorbell they have heard in years, the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The Pilliga’s creaky door swings open again',
+    headline: 'The Pilliga’s creaky door swings open again',
+    summary:
+      'Threatened glossy black cockatoos have returned to eastern parts of the Pilliga Forest where none had been recorded since the 2023 bushfire. The annual Great Inland Glossy Count also recorded some of the strongest numbers in seven years across the Pilliga, Goonoo and Goobang forests, although rainfall can affect how many birds gather at surveyed dams.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-02/threatened-glossy-black-cockatoo-western-nsw/107446326',
+    sourceLabel:
+      'ABC News — threatened glossy black cockatoos return to eastern Pilliga habitat',
+    question: 'Which Australian bird call always makes you stop and listen? Tell us below.',
+  },
+  {
+    date: '3 December 2026',
     image: '/editorial-cartoons/2026-12-03-napier-huntsman-lifestyle.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on Napier’s Art Deco waterfront: a large hairy grey huntsman spider in sunglasses, holding a small suitcase, clings to the facade of a fictional Art Deco building called Marine Court and says G’day! Just here for the Art Deco; a startled fictional local woman in a cardigan holds out an empty glass jar while its lid rolls on the footpath, and a delighted fictional older man in a bucket hat and jandals photographs the spider, saying Hold still — you’re going on iNaturalist; Norfolk pines, the sea and port cranes are behind them; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Another Aussie moves to Napier for the lifestyle',
     headline: 'Another Aussie moves to Napier for the lifestyle',
