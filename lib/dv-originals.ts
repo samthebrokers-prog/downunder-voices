@@ -31,6 +31,496 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'nz-fresh-election-poll-opportunity-hold-bottom-lines-2026',
+    publishedAt: '2026-12-04T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Nearly half the country would back a fresh election. Opportunity should not be afraid of one`,
+    summary: `A Horizon poll found 47 per cent support for a new election, and the Electoral Commission says one could be run in six weeks. Opportunity should hold to its bottom lines rather than sign a fragile one-seat deal.`,
+    body: `A month after New Zealand voted, and more than a week after the official count, the country still has no new government. What it does have is a clear message from voters about how much patience they have left.
+
+A Horizon Research poll of 1,127 adults, taken on 1 and 2 December and published by The Spinoff on 4 December, found 47 per cent of respondents support holding a fresh election. Among Green voters the figure was 74 per cent. Among Labour voters it was 70 per cent. Even 52 per cent of ACT voters and 57 per cent of NZ First voters said yes. Only National voters, at 35 per cent, and Opportunity voters, at 29 per cent from a small sample of 68, were clearly against.
+
+That is not a fringe view. It is close to half the country saying that if the deal on offer is a bad one, they would rather be asked again.
+
+A deal made in the slow lane
+
+The talks themselves have done little to build confidence. The Spinoff reported that insiders describe the negotiations as slow-paced and lethargic, with very little contact between leaders. Stuff's live coverage on 4 December carried claims from unnamed sources that the Prime Minister had "gone to ground" and that the talks had stalled. National has disputed the picture of inactivity, telling RNZ there have been nearly a dozen meetings.
+
+Opportunity, for its part, has said publicly that it was ready to meet National every day of the week, according to RNZ's reporting republished by the Otago Daily Times. NZ First and Opportunity have not held talks at all, The Spinoff reported. And the formal process is on hold while National's requested recounts in Wairarapa, which it lost by 81 votes, and Hamilton East, which it lost by 173, are completed. The Spinoff reported that National itself concedes the recounts are unlikely to change the result.
+
+So the arrangement being discussed would rely on four parties, two of which are not speaking to each other, to hold together a one-seat majority. Commentator Matthew Hooton has pointed out, as The Spinoff noted, that a 66 to 64 split would leave any such government exposed to a single defection, a by-election or a falling-out.
+
+That is not stable government. It is a government one bad week away from collapse.
+
+A second election is not the disaster it is made out to be
+
+For years, the threat of a second election has been used to push smaller parties into deals they did not want. The argument goes that voters will punish whoever forces them back to the polls, that it will cost a fortune and that the country will drift for months.
+
+The facts are now different. Electoral Commission chair Simon Moore has said a fresh election could be organised in about six weeks rather than the 14 weeks some had assumed, The Spinoff reported, citing The Post. On that timetable, an election called in early February could be held by 20 March, with advance voting included. The Spinoff reported that the commission is preparing for that possibility, at a cost of up to $180 million.
+
+That is real money. But set it against the cost of a fragile government that spends three years managing its own divisions, passes rushed laws to keep partners happy and then falls apart anyway. Set it against coalition clauses on wages, the Treaty or the environment that no voter was ever asked to approve. A second election is the safety valve MMP gives us when the numbers do not produce a workable, honest deal. It should be treated as a legitimate option, not a punishment.
+
+What Opportunity should do
+
+The Opportunity Party now holds the balance of power, and with it a responsibility to the people who voted for it. Those voters chose a party that promised evidence-based policy, fairness between generations and a new way of doing politics. They did not vote to prop up the same coalition arrangements that many of them were voting against.
+
+The Spinoff reported that Opportunity regards its five bottom lines as a floor, not a ceiling, that leader Qiulae Wong has described a commitment to Te Tiriti as a foundational condition, and that the party is prepared to walk away. That is the right stance. It should hold to it.
+
+The Horizon poll gives Opportunity useful guidance. Only 12 per cent of all respondents wanted it to enter a formal coalition, and nearly half of Opportunity's own voters preferred a crossbench role. Confidence and supply, or voting issue by issue from the crossbench, would let Opportunity back good policy on its merits without signing up to the full programme of ACT and NZ First. If National will not accept that, and will not meet Opportunity's conditions, the honest course is to go back to the voters.
+
+Labour and the Greens are ready
+
+The centre-left has also shown it can be grown-up about this moment. Green co-leader Chlöe Swarbrick has said her party is prepared for a second election, and reminded everyone that "a conversation is not a coalition", The Spinoff reported. Any Green deal would need a vote of its members. Co-leader Marama Davidson described working with NZ First as a long shot.
+
+That realism matters. Labour, the Greens and Opportunity share a great deal: a commitment to Te Tiriti, serious action on climate change, a fairer tax system and a public health system that is properly funded. If this election did not produce a stable centre-right government, the conversation between those parties should not stop. A second election would give voters the chance to give a clearer answer, one way or the other.
+
+Confidence in the result is already fragile
+
+There is a deeper reason to take the poll seriously. Asked whether the result was legitimate, only 32 per cent of Horizon's respondents said completely, and 29 per cent said mostly. Fourteen per cent said partly and 11 per cent said not very much. Just 9 per cent wanted MMP kept exactly as it is.
+
+When trust in the outcome is that soft, a government stitched together in private, with a one-seat majority and promises nobody campaigned on, will struggle to earn the public's confidence. Openness would help. Every party in the talks should publish its bottom lines, say what it has been offered and explain what it will not trade away.
+
+The government's case
+
+National argues that New Zealand voted for change from the centre-right, that the recounts must run their course before the writ is returned, and that a stable four-party arrangement is achievable with patience. It says talks are under way and that the meetings have been more frequent than critics suggest. Supporters of a deal also point out that most Opportunity voters in the Horizon poll did not want a new election, that a second campaign would delay decisions on the economy and cost up to $180 million, and that there is no legal deadline for forming a government. The longest negotiation under MMP, in 1996, took 59 days.
+
+Those are fair points. Patience is reasonable. But patience is not the same as accepting any deal at any price.
+
+What to watch
+
+The recounts will finish within days. Once the writ is returned, Parliament must meet within six weeks. That gives the parties a natural deadline. If National cannot offer Opportunity a deal that respects its bottom lines by then, nobody should be afraid to let the voters decide. Nearly half of them are already saying they would welcome the chance.
+
+Sources: The Spinoff, "New poll reveals appetite for a second election", 4 December 2026; The Spinoff, "How are coalition talks going? And who wants a second election?", 4 December 2026; The Spinoff, "Wtf is going on and other burning post-election questions, answered", 4 December 2026; Stuff, "Live: Luxon's 'gone to ground', negotiations have stalled", 4 December 2026; RNZ (via Otago Daily Times), "National says there's been nearly dozen meetings, as Opportunity takes a dig", 3–4 December 2026.
+
+Photo: central Wellington at night from Mount Victoria, by Donovan Govan via Wikimedia Commons (CC BY-SA 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_City_Night.jpg?width=1280',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'ocr-rise-households-need-government-cost-of-living-plan-2026',
+    publishedAt: '2026-12-04T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A rate rise is due on Wednesday. Households need a cost of living plan, not months of limbo`,
+    summary: `Banks expect the Reserve Bank to lift the OCR to 3 per cent on 9 December as fuel-driven inflation bites. The parties negotiating a government should put a paid-for plan to lower everyday costs first.`,
+    body: `On Wednesday the Reserve Bank is widely expected to raise the official cash rate again. For thousands of families already stretched by petrol, power and grocery bills, that will mean higher mortgage repayments in the new year. And right now, there is no new government in place to do anything about the other side of the ledger.
+
+What is coming
+
+The OCR sits at 2.75 per cent after a split decision at the last review. ASB and Westpac both expect a quarter-point rise to 3 per cent at the Monetary Policy Statement on 9 December, and markets were pricing odds of better than 85 per cent of a hike, the trade publication MPA NZ reported on 30 November. ASB expects two more increases in 2027.
+
+The reason is inflation, and much of it is not made in New Zealand. Westpac economists warned in October that sharply higher global fuel prices and a weaker New Zealand dollar would push annual inflation to a three-year high of 4.2 per cent by the end of this year, interest.co.nz reported. Chief economist Kelly Eckhold summed up the outlook as "all gas, no brakes". Petrol had risen about 50 cents a litre in a month, with 91 reaching a record average price.
+
+The dollar has not recovered. interest.co.nz reported on 4 December that the kiwi was trading near 17-year lows at under 54 US cents. A weak dollar makes every imported litre of fuel, every container of goods and every piece of farm machinery dearer.
+
+Households are already pulling back
+
+The pain is visible in the spending figures. ANZ data showed card spending in November was up just 3.2 per cent on a year earlier, which interest.co.nz noted is below the rate of inflation, meaning people are buying less in real terms. New home lending in October was down 18.6 per cent on a year earlier. ASB's Mark Smith has pointed to what he called "the lack of oomph in the NZ economy".
+
+Put simply, families are being squeezed from both ends. Prices driven by a fuel shock overseas are rising, and the Reserve Bank's only tool is to make borrowing dearer too. That tool works by slowing spending. It does nothing to lower the price of petrol, and it hits mortgage holders and, through rents, tenants hardest.
+
+This is where fiscal policy matters
+
+The Reserve Bank is right to guard against inflation becoming entrenched. But it should not have to do the job alone. A government can lower everyday costs directly, in targeted ways that ease pressure on households rather than pouring fuel on the fire.
+
+Labour went into the election with a fully costed plan built around exactly that idea, 1News reported in October. It included capping weekly public transport fares at $20 in Auckland, Wellington and Christchurch and $10 elsewhere, bringing back free prescriptions, freezing fuel tax for three years and offering three free GP visits a year, paid for by a targeted capital gains tax on investment property rather than new borrowing. Cheaper buses and trains are one of the few ways to give people a real choice when petrol prices spike.
+
+The Greens and Opportunity bring their own tax and housing ideas to the table. Whatever the next government looks like, a serious, paid-for plan to lower household costs deserves a place in its first 100 days.
+
+The problem with limbo
+
+Instead, the country is in a caretaker period, with coalition talks moving slowly and few new decisions likely until a government is formed. A rate rise lands in that vacuum. Every week without a government is a week without any new help for the households carrying the cost of the Reserve Bank's medicine.
+
+The parties negotiating a deal should make the cost of living their first item of business, not their last. Mortgage holders and renters cannot wait until the new year to find out whether anyone in Wellington has a plan.
+
+The other side
+
+Supporters of the outgoing government argue that restraint in public spending is itself the best help a government can give the Reserve Bank, and that new spending programmes risk adding to inflation at the worst possible time. They also point out that the Reserve Bank is independent, that its decisions are rightly kept separate from coalition politics, and that two-year inflation expectations have eased to 3.9 per cent, the lowest since early 2025, which suggests the bank's approach is working. Those are serious points. But spending that lowers people's costs directly, and is paid for, is not the same as spending that fuels demand.
+
+Sources: MPA NZ, "Banks tip December OCR hike, but split on how far rates go next", 30 November 2026; interest.co.nz, "'All gas, no brakes': Westpac NZ now expects annual inflation to hit 4.2% by end of 2026", 9 October 2026; interest.co.nz, "What happened today", 4 December 2026; 1News, "Labour reveals much-vaunted fiscal plan - here's the key details", 4 October 2026.
+
+Photo: Mount Eden Road, Auckland, by russellstreet via Wikimedia Commons (CC BY-SA 2.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Eden_Road.jpg?width=1280',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'nsw-end-native-forest-logging-right-call-job-guarantee-must-be-real-2026',
+    publishedAt: '2026-12-04T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: NSW is right to end native forest logging. Now the job guarantee has to be real`,
+    summary: `NSW Labor will end public native forest logging by 2030 if re-elected, protecting 1.56 million hectares. The policy is right, but its success depends on how the 800 to 1,000 affected workers are treated.`,
+    body: `New South Wales has finally made the call that Western Australia and Victoria made two years ago. If re-elected in March, the Minns Labor government will end logging in public native forests by July 2030. It is the right decision, for nature, for taxpayers and, if it is done properly, for timber workers too.
+
+What has been promised
+
+Under the plan announced on 4 December, the state will not renew the wood supply agreements between Forestry Corporation of NSW and mill operators, the ABC reported. Most of them, 85 per cent, run out at the end of 2028, including every agreement on the North Coast. Logging on the South Coast around Eden and in the Riverina red gum country would stop by 30 June 2030.
+
+About 1.56 million hectares of native forest would move into the national reserve system, the ABC reported. The government says a $310 million package will fund a Forestry Transition Office, better redundancy payments, retraining and Free TAFE places, help for mills to retool, and a guarantee that every affected Forestry Corporation worker is offered another job, first within the corporation and then across other government agencies. A further $500 million would expand publicly owned softwood plantations and local timber manufacturing, according to the government's release.
+
+The numbers never added up
+
+Native forest logging in NSW has been losing public money for years. Forestry Corporation's latest annual report shows an $18 million loss from its native forests division, and over six years the native side lost $123 million while softwood plantations made $184 million, the ABC reported. A 2024 review by the independent pricing regulator, IPART, found native logging was not economically viable and suggested shutting it down after 2028.
+
+Premier Chris Minns has acknowledged this, saying the hardwood industry is heavily subsidised by taxpayers. In other words, the people of NSW have been paying to cut down forests that are home to koalas and other wildlife, while getting a loss in return.
+
+Plantations already supply about 90 per cent of Australia's harvested timber by volume, according to both the ABC and the government's release. The future of the industry is already there. This decision simply stops pretending otherwise.
+
+The test is how workers are treated
+
+The ABC reported that 800 to 1,000 jobs in mills, harvesting and haulage are affected. Those are real jobs in real towns, often in regions with few other options. For a worker in Eden or on the Mid North Coast, a promise made in Sydney is not worth much unless it turns into a job, a pay packet and a future for their family.
+
+That is why the job guarantee and the transition office matter more than any headline about hectares. The lesson from Victoria, where native logging ended in 2024, is that transitions go badly when workers feel they are an afterthought. NSW has given itself a longer runway. It should use it to sit down with workers, unions and mill owners now, not in 2029, and to put new plantation jobs in the same regions that lose native forest work.
+
+This is also the right model for the wider fight over climate and jobs, from coal to forestry. Workers should not be asked to carry the cost of change alone. A fair transition is not a cost of protecting the environment. It is the reason people will support it.
+
+The other side
+
+The timber industry is angry. Timber NSW president Andrew Hurford told the ABC the industry was blindsided and that the decision reverses an earlier government commitment to a sustainable hardwood industry, describing it as an attempt to win inner-city seats under pressure from the Greens. There are also fair questions about how the forests will be looked after once logging stops; the government says they will still be managed for bushfire prevention, conservation and public access. From the other direction, the Greens have welcomed the goal but questioned the timing, with NSW Greens spokesperson Sue Higginson accusing Labor of holding forests hostage to win preferences.
+
+Those concerns, particularly on jobs and fire management, deserve clear answers before March. But the direction is right. Conservation groups have called it the biggest nature commitment in the state's history. Nature Conservation Council chief executive Jacqui Mumford called it "an extraordinary gift to future generations".
+
+It will be, as long as the people who work in the bush are not left behind.
+
+Sources: ABC News, "NSW Labor commits to end native forest logging by 2030", 4 December 2026; NSW Government, "Minns Labor Government to phase out public native forest logging by 2030 and invest in the future of NSW's softwood timber industry", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nsw-end-native-forest-logging-right-call-job-guarantee-must-be-real-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 5 December: Sixers host Scorchers in WBBL final, Piastri sees 'potential' in Abu Dhabi`,
+    summary: `Sydney Sixers and Perth Scorchers meet in the WBBL final at North Sydney Oval on Saturday night, while Lando Norris topped Friday practice in Abu Dhabi and Oscar Piastri finished seventh. Cameron Bancroft's Shield century comes as Australia prepare to add a 14th player for the Perth Test.`,
+    body: `A WBBL final in Sydney, a strong Friday for McLaren in Abu Dhabi and a Test hopeful's century lead today's sport from both sides of the Tasman.
+
+Sixers and Scorchers meet in WBBL final
+
+Sydney Sixers host Perth Scorchers in the Women's Big Bash League final at North Sydney Oval on Saturday night, with the first ball due at 7.20pm AEDT, according to cricket.com.au. Sunday is a reserve day. The Sixers are chasing a third title and their first since WBBL|03, while the Scorchers are bidding for a second crown after their WBBL|07 win.
+
+The Sixers have won nine of their last ten games, cricket.com.au reported, while Perth reached the final through a super over win against Brisbane Heat. Ellyse Perry has scored 861 runs against Perth over the years, while Beth Mooney leads the Scorchers. New Zealand all-rounder Sophie Devine, a star of the Challenger win, is also in Perth's line-up. The forecast is for a partly cloudy evening of about 24 degrees at the start of play.
+
+Norris quickest as McLaren push for third
+
+Lando Norris topped second practice for Sunday's Abu Dhabi Grand Prix, 0.141 seconds ahead of Red Bull's Max Verstappen, Formula1.com and RaceFans reported on 4 December. Oscar Piastri finished seventh after a lap fast enough for third was deleted for exceeding track limits. RaceFans reported that he also had to take to the run-off area late in the session to avoid Lance Stroll's Aston Martin, and that stewards would investigate.
+
+Piastri said "the potential is definitely there", Formula1.com reported. McLaren and Red Bull went into the weekend level on points in the fight for third in the constructors' championship, a place worth millions in prize money.
+
+Bancroft century as Australia weigh a 14th Test player
+
+Cameron Bancroft made 100 for Western Australia against New South Wales at the SCG on Friday, the ABC and AAP reported, his second Sheffield Shield century of the summer. He and Nathan Lyon had a frosty exchange before Lyon dismissed him and finished with three for 74. WA were four for 227 at stumps on day two, replying to 410.
+
+The innings comes as Australia prepare to add a 14th player, most likely a spare batter, for the first Test against the Black Caps in Perth from 9 December once this Shield round ends, the ABC reported. AAP said Bancroft has 490 runs at 54.44 this season. Lyon, left out of the squad for the New Zealand series, remains in contention for next year's tour of India, according to chief selector George Bailey.
+
+Leishman one shot off the lead at the Australian Open
+
+Marc Leishman is second at the Australian Open at Kingston Heath, one shot behind Chile's Joaquin Niemann after two rounds, the ABC reported on 4 December. Rory McIlroy is six shots back in a tie for 17th. New Zealand's Ryan Fox slipped into the same group after a 73, while Cameron Smith made the cut on one over. Leishman said simply: "It was tough out there."
+
+NZ Cricket to hear dispute over NZ20 league
+
+New Zealand Cricket has agreed to investigate a complaint from nine life and honorary members, including Sir Richard Hadlee and Jeremy Coney, over its decision to back a privately funded T20 franchise competition called NZ20, 1News reported on 4 December. The group has threatened to seek a High Court injunction to halt talks with investors.
+
+NZC has proposed former Solicitor-General Michael Heron KC to hear the dispute but will keep negotiating, 1News reported. The board said pausing talks "would put that work at risk and cause unjustifiable delay". The outcome will shape where New Zealand's best players compete in the summer.
+
+Team New Zealand start last home training block
+
+Emirates Team New Zealand have begun their final training block on Auckland's Waitematā Harbour before defending the America's Cup in Naples, 1News reported. The match starts on 11 July, after the Louis Vuitton Challenger Cup in late May. Skipper Nathan Outteridge said the crew had learned "a lot about dealing with adversity" in a season in which they finished second to Luna Rossa at both preliminary regattas.
+
+Sources: cricket.com.au, "Sixers v Scorchers, WBBL|12 Final: All you need to know", December 2026; Formula1.com, "'The potential is definitely there': Piastri encouraged by McLaren's pace in Abu Dhabi as Norris tops FP2", 4 December 2026; RaceFans, "Norris leads second practice as Piastri narrowly avoids crash with Stroll", 4 December 2026; ABC News, "Cam Bancroft scores Sheffield Shield ton in tense battle with Nathan Lyon", 4 December 2026; AAP, "Bancroft makes statement in battle with Blues spinner", 4 December 2026; ABC News, "Marc Leishman stays in Australian Open hunt as Rory McIlroy looks to his Masters wins", 4 December 2026; 1News, "NZ Cricket to investigate dispute but stands up to court threat", 4 December 2026; 1News, "Team NZ in crucial final home training ahead of America's Cup defence", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-5-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 5 December: Worst of Australian heat still to come, NZ fire risk rises`,
+    summary: `Australia's heatwave is set to peak in southern states on Sunday with extreme fire danger before a sharp cold change, while New Zealand's east coast faces heat alerts and rising wildfire risk. Wellington's rail network charge could jump 42 per cent.`,
+    body: `Heat on both sides of the Tasman, a big rise in the cost of running Wellington's trains, a reversal for student-visa families in Queensland and a new way to borrow library books in Canberra lead today's community news.
+
+Worst of Australia's heat still to come
+
+The heatwave gripping Australia is set to intensify, with outback temperatures forecast to reach 47C, ABC meteorologist Tom Saunders wrote on 5 December. A heat dome over the interior is expected to stay put until at least the middle of next week. Sydney was the hottest capital this week, with Sydney Airport reaching 41.7C on Friday, and Bellambi near Wollongong set a December record of 39.8C.
+
+Saturday brings relief to the NSW coast, but the ABC said Sunday is likely to be the hottest day of the week in much of southern Australia, with mid-40s in northern South Australia, the low 40s in northern Victoria and 35C to 39C in western Sydney and Adelaide's suburbs. Extreme fire danger is forecast for parts of South Australia and north-west Victoria on Sunday, ahead of a cold change that could cut temperatures by up to 15C in a day. Residents in fire-prone areas should check their bushfire plans and local warnings this weekend.
+
+Hot weekend and rising fire risk in New Zealand
+
+MetService has put Christchurch on a heat alert, and Napier was forecast to reach 31C on Friday and 32C over the weekend, 1News reported on 3 December. Warm, muggy nights of 18C to 20C were expected around Wellington, Kāpiti, Manawatū and Wairarapa. MetService meteorologist Madeline Neal told Newstalk ZB that above a certain threshold "the heat can become dangerous".
+
+Fire and Emergency New Zealand warned on 3 December that eastern parts of both islands could face higher wildfire risk for the next two to three weeks. Restricted fire seasons are in place in coastal Hawke's Bay, Wairarapa, South Marlborough, inland Otago and on all conservation land, with a prohibited season on Auckland's Hauraki Gulf islands. Wildfire manager Tim Mitchell said the weather was "the first part of what El Niño has in store". People should check checkitsalright.nz before lighting any outdoor fire.
+
+Wellington faces 42 per cent rise in rail network charge
+
+KiwiRail has proposed a 42 per cent increase in the track access charge that Metlink pays to use and maintain Wellington's rail network, Local Democracy Reporting said on 4 December, in a story also carried by RNZ. The first proposal for 2027 to 2030 is about $211 million, up from about $149 million for 2023 to 2026. KiwiRail pointed to higher renewal, electricity and insurance costs, and talks are continuing.
+
+Greater Wellington councillors said the rise came with no promise of better service. Councillor Tom James said: "We don't have an independent regulator to check these prices are fair." Committee chair Ros Connelly contrasted the government's 4 per cent rates cap with a 42 per cent rise in the council's own costs. How the final figure is met could affect fares, rates or services for commuters.
+
+Queensland reverses kindy change for student-visa families
+
+Queensland's Department of Education has reversed a planned change that would have removed free kindergarten for children of parents on student visas, ABC News reported on 4 December. Providers had been told such children would not be eligible for Free Kindy in 2027. One Brisbane kindergarten director said families could have faced fees of up to $8,000 a year and about a third of her enrolments would have been affected.
+
+After questions from the ABC, the department said the letter was an "administrative error" and that nothing had changed for student visa holders. Greens MP Michael Berkman welcomed the reversal but said the notice should never have been sent. The episode matters for international student families, many of whom rely on free kindy while studying.
+
+Canberra libraries trial 24/7 book lockers
+
+From Monday 7 December, Canberra residents can collect reserved library items around the clock from lockers at Civic, Erindale, Gungahlin, Kippax and Woden libraries, the ABC reported on 5 December. Members get an email when items are ready and have 48 hours to collect them. Some lockers will also hold books that can be borrowed straight away.
+
+Libraries ACT's Emily Springett said the lockers do not replace staff or opening hours, according to the ABC. Civic Library also reopens on Monday after repairs to water damage in October. The trial follows community concern over cuts to library opening hours earlier this year.
+
+Sources: ABC News, "Worst of summer weather still to come as 40C heat returns to southern states", 5 December 2026; 1News, "Heat alerts: Parts of NZ are going to get very warm this weekend", 3 December 2026; NZCity/Newstalk ZB, "The first weekend of summer is expected to be a scorcher for several regions", 5 December 2026; Fire and Emergency New Zealand, "Warm weekend means possible fire risk rise, Fire and Emergency warns", 3 December 2026; Local Democracy Reporting via InfrastructureNews and RNZ, "Wellington's Metlink faces fee hike to use rail network", 4 December 2026; ABC News, "Queensland education department backflips on free kindy changes for children of parents on student visas", 4 December 2026; ABC News, "From Monday, book lockers will be located at five libraries across Canberra", 5 December 2026.
+
+Photo: Fire station building in Albury, NSW, via Wikimedia Commons (CC BY-SA 4.0, Thennicke).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fire_Station_building%2C_Albury_NSW.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 5 December: Record NSW housing wait list, IVF patient data stolen`,
+    summary: `The NSW social housing waiting list has hit a record 73,121 households, and WA has offered grants for granny flats to add rentals. Monash IVF says cybercriminals stole patient health data, and a Stats NZ report gives a new picture of disabled Māori.`,
+    body: `A record social housing waiting list in New South Wales, new help for renters in Western Australia, rising youth homelessness, a data breach at a major IVF provider and new figures on disabled Māori lead today's social issues news.
+
+NSW social housing waiting list hits a record
+
+The NSW social housing register reached a record 73,121 households in October, up from fewer than 55,000 three years earlier, ABC News reported on 5 December. In 2025-26, 1,757 new social homes were built in the state while the register grew by more than 4,000 households, according to the ABC. Public construction has fallen from about 10 per cent of new NSW homes in the mid-1980s to about 1.5 per cent.
+
+Martin Kennedy of community housing provider Home In Place told the ABC that falling public investment has left supply unable to keep up with population growth. Housing Minister Rose Jackson said earlier governments had underinvested and the state would keep building and fixing homes. The ABC profiled a Dubbo woman, Sarah Macrae, who has moved between a motel and a women's refuge since losing her community housing rental. "It's not just about losing a house," she said.
+
+WA offers grants for granny flats
+
+The WA government has announced a $9.2 million package that includes grants of $5,000 to $10,000 for owners who build or convert a granny flat to rent out, ABC News reported on 4 December. Together with reopened schemes to bring vacant homes back onto the market, the government expects up to 1,000 extra rentals. It also extended the WA Rent Relief Program for 12 months at a cost of $14.7 million.
+
+Advocates were cautious. Make Renting Fairer WA said the package did not address rent levels or security, and repeated calls for rent caps. Anglicare WA chief executive Mark Glasson told the ABC: "Granny flats will fix a problem today, but they won't be a long-term solution." Planned laws to ban no-grounds evictions remain stalled in the upper house.
+
+Youth homelessness up by a third
+
+The number of young people experiencing homelessness has risen by a third since 2018, ABC's AM program reported on 3 December, drawing on the Australian Institute of Health and Welfare's specialist homelessness services report. Advocates from the Home Time campaign and Upstream Australia said young people are getting stuck in a system that lacks housing and services built for them. The ABC reported more than 20,000 young people are in long-term homelessness.
+
+IVF patients' medical data stolen
+
+Monash IVF, Australia's second-largest fertility provider, says cybercriminals stole patient data after a breach detected on 1 and 2 December, ABC News reported on 4 December. For some patients, health and treatment records were copied, along with names, contact details, dates of birth, Medicare numbers and bank details. The company has not said how many people were affected. Chief executive Victoria Atkinson apologised, and the company said stored embryos, eggs and sperm were not affected, according to the ABC and SBS News. Current and former patients are being warned to be wary of unexpected emails, calls or texts that claim to come from the company.
+
+New picture of disabled Māori
+
+About 184,000 Māori living in New Zealand households are disabled, including about 38,000 children under 15, according to a Stats NZ report released on 3 December using the 2023 Household Disability Survey. Stuff reported that more than a third of disabled Māori miss out on healthcare or equipment they need. Stats NZ spokesperson Nicolette Edgar said tāngata whaikaha Māori were likely to face difficulties with daily activities and in getting support. She also noted that many have strong connections to te reo Māori and are active in their communities.
+
+Disability agency Whaikaha also highlighted on 3 December survey results showing disabled secondary students are far more likely than their peers to report severe depressive symptoms (30.5 per cent against 9 per cent) and bullying (46.5 per cent against 21.5 per cent). The figures come from the Ministry of Social Development's Youth Health and Wellbeing Survey 2025.
+
+Sources: ABC News, "Record number of households on NSW social housing waiting list", 5 December 2026; ABC News, "WA government moves to ease rental market pressure, but advocates aren't convinced", 4 December 2026; ABC AM, "Sharp rise in youth homelessness", 3 December 2026; ABC News, "Medical data stolen in 'alarming' cyberattack on major fertility provider", 4 December 2026; SBS News, "SBS News in Easy English 4 December 2026", 4 December 2026; Stats NZ (via The National Tribune), "Tāngata whaikaha Māori: Experiences of disabled Māori", 3 December 2026; Stuff, "More than a third of disabled Māori miss out on healthcare or equipment", 3 December 2026; Whaikaha, "Disabled young people experience poorer health and wellbeing", 3 December 2026.
+
+Photo: Bathurst Base Hospital, New South Wales, via Wikimedia Commons (CC BY 2.0, Ian Sutton).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bathurst_Base_Hospital.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 5 December: Iran claims three more tankers hit near Hormuz, Australia's trade surplus narrows`,
+    summary: `Iran says three tankers struck mines in the Strait of Hormuz, as the UN chief warns shipping disruption is lifting fuel and food prices. Australia's goods trade surplus nearly halved in October as fuel imports jumped.`,
+    body: `More mine claims in the Strait of Hormuz, a narrower Australian trade surplus, New Zealand's new role in the CPTPP and an expanded ironsand mine lead today's trade and logistics news.
+
+Three more tankers reported hit near Hormuz
+
+Iran's Revolutionary Guards navy says three oil tankers struck naval mines in the Strait of Hormuz from Thursday night, causing explosions and fires, Reuters and the Associated Press reported on 4 December. According to Reuters, two were hit north of Oman's Khasab port and a third off Musandam, while two other tankers travelling with them turned back. The ships were not named, and neither agency could independently verify the claims.
+
+At the UN Security Council, Secretary-General António Guterres warned that lasting shipping disruption in the Middle East is pushing up fuel, food and fertiliser prices, The National reported. He said: "Navigational rights and freedoms must be fully restored and fully respected." The International Maritime Organization has confirmed 150 attacks on commercial ships in the region this year, according to The National. Brent crude was around US$92 a barrel on Friday, the ABC reported. Australia and New Zealand import most of their fuel, so prolonged disruption feeds through to pump prices and freight costs.
+
+Australia's goods trade surplus narrows
+
+Australia's goods trade surplus fell to $1.54 billion in October from $2.78 billion in September, the Australian Bureau of Statistics reported on 3 December. Exports fell 0.9 per cent, mainly because of lower metal ore and mineral shipments, while imports rose 1.8 per cent, mainly because of fuel. Reuters reported that iron ore and gold exports fell while fuel imports rose sharply. A higher fuel import bill is one way the Middle East conflict shows up in Australia's national accounts.
+
+New Zealand to lead UAE's bid to join CPTPP
+
+Members of the CPTPP trade pact have agreed to begin membership talks with the United Arab Emirates, Indonesia and the Philippines, and New Zealand will chair the working group on the UAE's bid, Trade Minister Todd McClay announced on 3 December, as reported by Inside Government NZ and The Brief (citing RNZ). McClay called it "a good step forward for CPTPP and for New Zealand exporters."
+
+New Zealand already has a free trade agreement with the UAE, in force since August 2025, under which about 98.5 per cent of New Zealand goods exports enter duty free, rising to 99 per cent in January. Indonesia and the Philippines together have about 400 million people, a large potential market for New Zealand and Australian food exporters.
+
+Ironsand mine expansion fast-tracked
+
+The Government has granted fast-track approval to expand Taharoa Ironsands' mine near Kāwhia in Waikato, Infrastructure Minister Chris Bishop announced on 4 December. The company plans to lift output from about 3 million to 5 million tonnes of titanomagnetite a year within five years, mostly for export to China and Japan for steelmaking. An expert panel estimated the operation would add $125 million to $200 million a year in regional spending, and the approval carries conditions on hydrology and ecology. Bishop said: "New Zealand has a wealth of mineral resources and we need to make better use of them."
+
+Strong farm export prices, but costs bite
+
+Rabobank's 2027 agribusiness outlook expects tight global supply to keep returns firm for beef, sheepmeat, venison and dairy, interest.co.nz reported on 4 December. But energy, fertiliser, feed, freight and finance costs are expected to stay high through 2027, partly because of Middle East disruption. Separately, the ANZ World Commodity Price Index rose 2 per cent in November, led by beef and milk powders, according to interest.co.nz.
+
+Labor pushes EU trade deal
+
+In Australia, Labor is pushing to ratify the free trade agreement with the European Union, with Prime Minister Anthony Albanese criticising Coalition figures who oppose it, the ABC reported on 4 December. Dairy groups remain concerned that European producers will gain more from the deal than Australian farmers.
+
+Sources: gCaptain (Reuters), "Iran's Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz", 4 December 2026; Associated Press via KSAT, "Iran says 3 tankers struck mines in Strait of Hormuz, and other Mideast news", 4 December 2026; The National, "UN chief warns Middle East shipping disruptions could lead to new conflicts", 4 December 2026; ABC News, markets live blog, 4 December 2026; Australian Bureau of Statistics, International Trade in Goods, October 2026, 3 December 2026; Reuters via TradingView, "Australia surplus on goods trade narrows to A$1.5 billion in October", 3 December 2026; Inside Government NZ, "CPTPP opens door to UAE, Indonesia, Philippines", 3 December 2026; The Brief, "New Zealand to chair CPTPP working group on UAE bid to join", 3 December 2026; Beehive.govt.nz, "Expansion of NZ's largest ironsand mine fast-tracked", 4 December 2026; interest.co.nz, "Bright outlook for NZ agriculture, but cost clouds linger over 2027", 4 December 2026; interest.co.nz, "What happened today", 4 December 2026; ABC News, federal politics live blog, 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-5-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 5 December: Woolworths loses fake discounts case, budget update to bring savings`,
+    summary: `The Federal Court has found Woolworths misled shoppers with 'Prices Dropped' discounts, as the supermarket also deals with a breach of up to 14 million rewards records. The Treasurer says the coming budget update will be like a mini-budget for savings.`,
+    body: `A court ruling and a data breach at Woolworths, signs of a tougher federal budget update and fresh lending and spending figures from New Zealand lead today's business and cost of living news.
+
+Court finds Woolworths misled shoppers on discounts
+
+The Federal Court has found that Woolworths misled shoppers with its "Prices Dropped" promotions, the ABC and the ACCC reported on 4 December. Justice Michael O'Bryan ruled that all 12 sample products tested at trial carried misleading discount claims, because they had not been sold at the higher "was" price for long enough before the price cut, according to the ABC.
+
+The ACCC said its case covered 266 everyday products, including pasta, pet food and laundry powder, between September 2021 and May 2023. The regulator alleged that prices were briefly raised by at least 15 per cent before being "dropped" to a level equal to or above the original price. Penalties have not yet been set, and the ACCC says it will seek an amount large enough to deter other businesses. ACCC chair Gina Cass-Gottlieb called the ruling "an excellent outcome for consumers", the ABC reported. A similar finding was made against Coles in May, with penalties in that case also still to come.
+
+Everyday Rewards data breach
+
+Woolworths has also restricted access to its Everyday Rewards app and website after hackers gained access to a customer database, the ABC reported on 4 December. Up to 14 million customer records may have been accessed, including names, dates of birth, home addresses, emails, phone numbers and rewards card numbers. Woolworths said payment card details, bank details and passwords were not affected and no ransom demand had been received.
+
+Chief executive Amanda Bardwell said: "I want to begin by offering a sincere apology to our customers." Shoppers can still scan their cards in store. Anyone affected should be alert to scam emails, texts and calls that use their personal details.
+
+Budget update described as a "mini-budget" for savings
+
+Treasurer Jim Chalmers said the mid-year budget update (MYEFO), due before Christmas, would be "a bit like a mini-budget when it comes to new savings", the ABC's federal politics coverage reported on 4 December. Tax collections are expected to be $14 billion lower over the four-year budget estimates than forecast in the May budget, according to the ABC.
+
+Prime Minister Anthony Albanese declined to say what would be cut. Shadow minister James Paterson said Australians were losing living standards through inflation and job losses. The detail of any savings, and whether existing support for households is trimmed, will only be known when the update is released.
+
+RBA expected to hold next week
+
+Financial markets were pricing a 98.4 per cent chance that the Reserve Bank will leave interest rates unchanged at its meeting next week, the ABC's markets coverage reported on 4 December. NAB said combined capital city home prices were about 10 per cent below their recent peak after eight months of falls, and expects a further decline before a low point in the June quarter of 2027, according to the ABC.
+
+New Zealand: business borrowing jumps ahead of rate decision
+
+New lending in New Zealand rose 13.8 per cent in October to $14.1 billion, driven by a 60 per cent jump in business lending, interest.co.nz reported on 4 December, citing Reserve Bank figures. New residential mortgage lending was 18.6 per cent lower than a year earlier.
+
+The Reserve Bank's last monetary policy decision of the year is due next Wednesday, and economists expect a 0.25 percentage point increase in the Official Cash Rate from 2.75 per cent, according to interest.co.nz. A rise would push up floating and short-term fixed mortgage rates for many households.
+
+Spending flat as the kiwi dollar slides
+
+ANZ card spending in New Zealand rose just 0.2 per cent in November from October and 3.2 per cent on a year earlier, which interest.co.nz described as below inflation. The New Zealand dollar was trading at about 53.9 US cents, close to its lowest level in 17 years, according to the same report. A weaker dollar helps exporters but makes imported goods, travel and fuel more expensive.
+
+Sources: ABC News, "Woolworths misled customers with fake discounts, Federal Court finds", 4 December 2026; ACCC, "Woolworths misled customers over 'Prices Dropped' claims, Federal Court rules", 4 December 2026; ABC News, "As it happened: Woolworths boss apologises as Everyday Rewards access limited after hack", 4 December 2026; ABC News, "Federal politics: PM says 'we're not complacent' and lessons to be learnt from Victorian election — as it happened", 4 December 2026; interest.co.nz, "Business borrowing helped drive October lending growth", 4 December 2026; interest.co.nz, "What happened today", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-5-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 5 December: Five killed at Russian nuclear weapons centre, UK and France reject 'fake' transcript`,
+    summary: `Five workers died in an explosion at Russia's main nuclear weapons research centre in Sarov, with officials saying no radiation was released. Britain and France have dismissed a Russian-published transcript of a supposed Macron-Burnham call as fake.`,
+    body: `A deadly blast inside Russia's main nuclear weapons research centre, a diplomatic row over a transcript that Britain and France say was faked, and dozens of deaths in Indonesia's Papua region lead today's world news.
+
+Five killed at Russian nuclear weapons centre
+
+Five employees of the Russian Federal Nuclear Centre died after an explosion and fire at a site in the closed city of Sarov, about 400 kilometres southeast of Moscow, Reuters reported on 4 December. According to Reuters, the centre's own investigators concluded that a powder charge had detonated by itself during a routine procedure at a workshop making conventional, non-nuclear ammunition. No nuclear material was stored in the area.
+
+Russia's Emergency Situations Ministry confirmed the deaths, and officials said radiation levels were normal and the public was not at risk. The Associated Press also reported that officials said the blast "released no radiation". Reuters noted that Ukrainian drones hit two industrial sites elsewhere in the Nizhny Novgorod region overnight, but Russian officials did not link those strikes to Sarov. Five Sarov scientists were also killed in a rocket test accident in 2019.
+
+Britain and France reject Russian "transcript"
+
+The British and French leaders have rejected a transcript published by Russia that claimed to record a call between French President Emmanuel Macron and British Prime Minister Andy Burnham, the Associated Press reported on 4 December. The document suggested the two leaders had discussed prolonging the war in Ukraine until 2029 and blockading Kaliningrad and Crimea. It first appeared on a little-known blog with no previous posts.
+
+In a joint statement, Mr Macron and Mr Burnham said they "vehemently deny the existence of this call" and accused Moscow of reaching a new low, AP reported. Kremlin spokesman Dmitry Peskov said Russia had no doubt the transcript was genuine, but no evidence has been offered. Russia summoned the British and French ambassadors on Friday to register its concern. The ABC also covered the row.
+
+Rubio tells NATO that Russia is not serious about peace
+
+US Secretary of State Marco Rubio told a closed meeting of NATO foreign ministers in Brussels that Russia has not been serious about a deal to end the war, Reuters reported, citing four unnamed sources. The sources said Mr Rubio called the invasion a major mistake by Vladimir Putin and said Ukraine needed continued support to strengthen its hand in talks. The State Department did not comment.
+
+Reuters said the assessment contrasts with statements from President Donald Trump and his envoys Jared Kushner and Steve Witkoff that Moscow wants a deal. The comments matter for Australia and New Zealand, which both back Ukraine and have sanctions on Russia, because a stalled peace process means continued pressure for military and humanitarian help.
+
+At least 62 dead in Papua riots
+
+At least 62 people have been killed in riots across Indonesia's Papua region since Tuesday, police said on Friday, according to the ABC and Al Jazeera. The worst violence was in Wamena, in Highland Papua, where police said 39 people died. Buildings were set alight there and in Sorong, and more than 11,000 people were evacuated, Al Jazeera reported. Police said rioters targeted people who were not native Papuans.
+
+The ABC reported that the unrest followed protests marking the anniversary of Papua's 1961 independence declaration, and that rumours that Papuan students had been killed in Sulawesi, which police called a hoax, fuelled the riots. President Prabowo Subianto has ordered a full investigation. Papua shares a border with Papua New Guinea and lies just north of Australia, and Canberra and Wellington watch stability there closely.
+
+Life sentences in Hong Kong murder case
+
+A Hong Kong jury has found the ex-husband, former father-in-law and former brother-in-law of model and influencer Abby Choi guilty of her murder in February 2023, Al Jazeera reported on 4 December, citing AFP and AP. Judge Brian Keith sentenced all three men to life in prison. The three had earlier admitted preventing her lawful burial but denied murder. Prosecutors told the court the killing was linked to a dispute over a luxury property.
+
+Sources: Reuters (via Devdiscourse), "Five dead at Russian nuclear arms research facility after ammunition explosion", 4 December 2026; Associated Press (via Local10), "Blast at Russia's main nuclear arms research center kills 5, but officials say no radiation leaked", 4 December 2026; Associated Press (via PBS NewsHour), "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake", 4 December 2026; Reuters (via Daily Maverick), "Rubio says Russia not serious about Ukraine peace deal, sources say", 4 December 2026; ABC News, "At least 62 people killed in Indonesia's Papua region following independence anniversary protests", 4 December 2026; Al Jazeera, "Indonesian police report at least 62 people killed in Papua unrest", 4 December 2026; Al Jazeera, "Hong Kong court convicts ex-husband, in-laws of Abby Choi's gruesome murder", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-5-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 5 December: Poll backs fresh election, recounts begin`,
+    summary: `A Horizon poll found 47 per cent of New Zealanders support a fresh election, and the Electoral Commission chair says one could be run in six weeks. Recounts began in Wairarapa and Hamilton East while Opportunity criticised the pace of talks with National.`,
+    body: `A poll showing strong public appetite for a fresh election, word that a second vote could be organised within six weeks, the start of recounts in two close seats and a fresh cyber attack on a New Zealand media outlet lead today's New Zealand news.
+
+Nearly half want a fresh election, poll finds
+
+A Horizon Research poll published by The Spinoff on 4 December found 47 per cent of respondents support holding a new election after November's close result. Support was highest among Green voters (74 per cent) and Labour voters (70 per cent), and lowest among Opportunity voters (29 per cent), although that last figure is based on only 68 respondents. The online poll of 1,127 adults was taken on 1 and 2 December and has a maximum margin of error of 2.9 percentage points, The Spinoff reported.
+
+The poll also asked what Opportunity should do. Only 12 per cent wanted the party to join a formal coalition, while 49 per cent of Opportunity's own voters preferred it to work from the crossbench. Asked about the result itself, 32 per cent called it completely legitimate and 29 per cent mostly legitimate, and only 9 per cent wanted MMP kept in its current form. The Spinoff's Toby Manhire noted the poll cannot say whether voters would punish a party blamed for forcing a second election.
+
+Second election could be run in six weeks
+
+Electoral Commission chair Simon Moore told The Post that a second election could be run in six weeks rather than the 14 weeks previously suggested, according to The Spinoff's 4 December politics newsletter. On that timeline, a vote called on Waitangi Day could be held by 20 March. The Spinoff reported that the commission has confirmed it is preparing for the possibility, at a cost of up to $180 million.
+
+A separate Spinoff explainer noted there is no legal deadline for forming a government. The longest MMP negotiation, in 1996, took 59 days. A second election would need the caretaker prime minister to consult the other parties and win their agreement.
+
+Opportunity says it is ready to meet every day
+
+Opportunity has signalled frustration with the pace of talks with National. A spokesperson told RNZ the party had been "ready to meet National every day this week" and that staff from the two parties had met when National was available, in a report republished by the Otago Daily Times and Farmers Weekly. RNZ reported that NZ First had not met Opportunity at any level, and that Christopher Luxon and Opportunity leader Qiulae Wong had not met in person since Sunday. National, for its part, told RNZ there had been nearly a dozen meetings.
+
+The Spinoff and Stuff both reported unnamed sources describing the talks as slow, with Stuff's live blog reporting sources saying Luxon had "gone to ground". Neither National nor Luxon has confirmed that description. Opportunity has said its five bottom lines are a starting point, and that it is prepared to walk away, according to The Spinoff.
+
+Recounts begin in Wairarapa and Hamilton East
+
+Judicial recounts requested by National began on Friday, with Hamilton East starting at 9am and Wairarapa at 10am, according to the District Courts website as reported by RNZ. National's candidates lost Wairarapa by 81 votes and Hamilton East by 173, RNZ reported earlier. The Spinoff reported that National concedes the recounts are unlikely to change the result.
+
+The recounts delay the formal return of the writ, which was due on 3 December. Once it is returned, ministers who have left Parliament lose their warrants and Luxon must reassign their portfolios, including finance, which The Spinoff expects to happen next week. Parliament must then meet within six weeks of the writ's return.
+
+The Spinoff hit by cyber attack
+
+The Spinoff said on 4 December its systems had been accessed without authorisation, making it the latest New Zealand media company hit in a run of attacks. It said Allied Media, which publishes the Otago Daily Times, NZME and RNZ had all been targeted in the previous 10 days. About 2 per cent of Spinoff user accounts were affected. Usernames, email addresses, donation details and the last four digits of card numbers may have been seen, but not full card numbers or passwords. The Spinoff said the risk was low, the problem had been fixed and affected people had been contacted. Readers of any affected outlet should watch for suspicious emails that use their details.
+
+Sources: The Spinoff, "New poll reveals appetite for a second election", 4 December 2026; The Spinoff, "How are coalition talks going? And who wants a second election?", 4 December 2026; The Spinoff, "Wtf is going on and other burning post-election questions, answered", 4 December 2026; RNZ (via Otago Daily Times and Farmers Weekly), "'Ready to meet all week': Opportunity takes dig at National's availability for talks" / "National says there's been nearly dozen meetings, as Opportunity takes a dig", 3-4 December 2026; RNZ (via Otago Daily Times), "Big dates loom in parliamentary timeline", 29 November 2026; Stuff, "Live: Luxon's 'gone to ground', negotiations have stalled", 4 December 2026; The Spinoff, "The Spinoff is latest media company to be hit by cyber attack", 4 December 2026.
+
+Photo: Queen Street, Auckland, early morning, via Wikimedia Commons (CC BY-SA 4.0, Sleeps-Darkly).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Street%2C_Auckland%2C_2023-05-27.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-5-december-2026',
+    publishedAt: '2026-12-04T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 5 December: NSW to end native forest logging, Victoria's new government sets course`,
+    summary: `NSW Labor has promised to end public native forest logging by 2030 if re-elected, and Victoria's new Coalition government is signalling its first big decisions, including Treaty repeal. NDIS price limits for unregistered providers will fall from January.`,
+    body: `A landmark decision on native forests in New South Wales, the new Victorian government's early moves and changes to NDIS pricing lead today's Australian news.
+
+NSW Labor promises to end native forest logging by 2030
+
+The Minns government has announced that a re-elected NSW Labor government would end logging in public native forests by July 2030, according to a NSW Government media release and ABC News on 4 December. The ABC reported that wood supply agreements, most of which expire at the end of 2028, will not be renewed, and about 1.56 million hectares of native forest will move into the national reserve system. A $310 million package will support affected mill operators, workers and communities, with a further $500 million for publicly owned plantations and timber manufacturing.
+
+Premier Chris Minns called it "a very difficult call", the ABC reported, arguing the hardwood industry relies heavily on taxpayer support. The Nature Conservation Council welcomed the plan, while Timber NSW said the industry was caught off guard. The ABC said about 800 to 1,000 hardwood jobs are affected. Western Australia and Victoria ended native logging in 2024, leaving Tasmania as the only state with a large native logging industry if the policy goes ahead. The pledge comes ahead of the March state election.
+
+Victoria's new government sets its course
+
+Premier Jess Wilson's first week has begun to show the shape of her government, the ABC reported on 5 December. After initial briefings, Wilson said the previous government had been counting on revenue from a Port of Melbourne lease extension that had not been finalised. Former Liberal leader John Pesutto was not given a ministry and has been nominated as Speaker. The ABC said the biggest pending decision is the Suburban Rail Loop, with an independent review due and scrapping the project reportedly among the options.
+
+The government's promise to repeal Victoria's Treaty within its first 100 days continues to draw a strong response. In a separate report on 5 December, the ABC spoke to Aboriginal elders who lived through the era of missions and child removals. Wilson has said replacing the elected Treaty body with a government department would save about $1 billion over 10 years. Gunditjmara woman Aunty Charmaine Clarke, who helped shape the Treaty, told the ABC: "This won't stop us."
+
+NDIS sets lower prices for unregistered providers
+
+From 1 January 2027, NDIS providers that are not registered with the NDIS Quality and Safeguards Commission will have to charge less than registered providers for some supports, according to a Department of Health release on 4 December and the ABC's federal politics coverage. The price limits will be 20 per cent lower for social, economic and civic participation supports and 6 per cent lower for help with daily living.
+
+NDIS Minister Jenny McAllister said the change recognises the extra regulatory costs registered providers face and is meant to encourage more providers to register, the ABC reported. Several categories are exempt, including supported independent living, disability-related nursing and therapy supports. Participants who use unregistered providers may want to check with them how their charges will change in the new year.
+
+Sources: ABC News, "NSW Labor commits to end native forest logging by 2030", 4 December 2026; NSW Government, "Minns Labor Government to phase out public native forest logging by 2030 and invest in the future of NSW's softwood timber industry", 4 December 2026; ABC News, "Jess Wilson prepares Victorians for potholes as she gets into the driver's seat", 5 December 2026; ABC News, "As Victorian Premier Jess Wilson prepares for Treaty's repeal, elders watch in shock", 5 December 2026; Department of Health (via National Tribune), "Pricing changes to improve quality and accountability in the NDIS", 4 December 2026; ABC News, federal politics live blog, 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-5-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'act-youth-training-wage-minimum-wage-freeze-coalition-talks-2026',
     publishedAt: '2026-12-03T21:30:00.000Z',
     category: 'editorial-view',
