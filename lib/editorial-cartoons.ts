@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '5 December 2026',
+    image: '/editorial-cartoons/2026-12-05-free-containers-empty-stand.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a supermarket aisle under a hanging banner reading Free Containers: a fictional shopper beside a full trolley holds up her phone showing 128 points and says she has saved up 128 points for her free containers, while a cheerful fictional staff member in a cap and apron gestures at a completely empty display stand, with every tag reading 0 left, one lonely lid, a cobweb and a tiny card saying while stocks last, and says great news, the stand is still fully available; a stack of boxes marked Empty and a wet-floor sign stand nearby; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says 128 points and nothing to put them in',
+    headline: '128 points and nothing to put them in',
+    summary:
+      'Shoppers who earned points in a supermarket rewards promotion for free food storage containers say many stores ran out of stock weeks before the redemption deadline. Consumer advocates have raised concerns about the promotion, while the supermarket says the containers were offered while stocks last and more than 1.5 million customers have redeemed credits.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-04/bait-advertising-concerns-woolworths-container-giveaway/107450752',
+    sourceLabel:
+      'ABC News — shoppers left empty-handed by a supermarket’s free-container rewards promotion',
+    question: 'Have you ever collected points for a reward that was gone by the time you got there? Tell us below.',
+  },
+  {
     date: '4 December 2026',
     image: '/editorial-cartoons/2026-12-04-bluebottle-forecast.png',
     alt: 'Black-and-white pen-and-ink newspaper cartoon at an Australian east-coast beach, where an original bluebottle character in a bow tie presents a weather map while a fictional family follows a pool sign and a fictional lifesaver relaxes nearby; the bluebottle says sunny, with a chance of bluebottles, the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The forecast now comes with tentacles',
