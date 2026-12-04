@@ -12,6 +12,19 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '4 December 2026',
+    image: '/editorial-cartoons/2026-12-04-bluebottle-forecast.png',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon at an Australian east-coast beach, where an original bluebottle character in a bow tie presents a weather map while a fictional family follows a pool sign and a fictional lifesaver relaxes nearby; the bluebottle says sunny, with a chance of bluebottles, the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The forecast now comes with tentacles',
+    headline: 'The forecast now comes with tentacles',
+    summary:
+      'Bluebottle Watch, a new AI model, provides three-day forecasts of bluebottle activity at patrolled beaches along the NSW and Queensland coasts. Developed using more than 15 years of sting records plus wind, ocean-temperature and beach data, the forecasts will be available through Surf Life Saving Australia’s Beachsafe app.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-03/ai-bluebottle-forecast-tool-predicts-beach-presence/107453914',
+    sourceLabel:
+      'ABC News — AI-powered Bluebottle Watch gives three-day east-coast beach forecasts',
+    question: 'Would a bluebottle forecast change which beach you visit? Tell us below.',
+  },
+  {
+    date: '4 December 2026',
     image: '/editorial-cartoons/2026-12-04-christmas-ham-priced-like-2014.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon of an Australian backyard Christmas ham taste test: a fictional older man in a paper cracker crown and a blindfold sits behind a gingham-covered trestle table, happily chewing a forkful of ham, beside a glazed clove-studded ham tagged $$$ and a plain ham with a winner’s rosette tagged $8 a kilo; a fictional woman in a polka-dot dress and apron holds a clipboard and asks which one is the fancy ham, and he says this one, it tastes expensive; a weatherboard house with tinsel, a Hills hoist, bunting, a gum tree, a magpie and an esky fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The only thing still priced like 2014 is the ham',
     headline: 'The only thing still priced like 2014 is the ham',
