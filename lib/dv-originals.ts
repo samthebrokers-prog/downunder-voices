@@ -31,6 +31,510 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'bendigo-ophir-gold-mine-fast-track-otago-water-treaty-fix-the-law-2026',
+    publishedAt: '2026-12-05T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Fast-track has said yes to a giant Otago gold mine. The law that got it there needs fixing`,
+    summary: `A fast-track panel has given draft approval to Santana Minerals' Bendigo-Ophir gold mine near Cromwell. The jobs case is real, but local people, Ngāi Tahu rūnanga and the environment deserve a fairer process than the one this law offers.`,
+    body: `Central Otago is about to become the test case for how New Zealand weighs a quick economic win against water, landscape and promises made under Treaty settlements. On the evidence so far, the fast-track law is weighing them badly.
+
+An expert panel set up under the fast-track consenting regime has given draft approval to Santana Minerals' Bendigo-Ophir gold mine near Cromwell, 1News and the Otago Daily Times reported on 5 December. The panel backed the main application by five votes to two, under strict conditions, while turning down two smaller exploration and access requests in a 526-page draft decision. The draft is now open for comment, and a final decision is expected on 20 January, according to the ODT.
+
+The caretaker Resources Minister, Shane Jones, called it a "Goldzilla" moment, 1News reported. That tells you a lot about how the outgoing coalition sees this project: as a trophy. It should be seen as what it is, a huge and permanent change to a much-loved landscape, decided through a process built to say yes.
+
+The jobs case deserves a fair hearing
+
+Let us start with what supporters get right. The company estimates the mine would add $5.8 billion to GDP and support 814 jobs, the ODT reported. In a slow economy, with household budgets stretched and regional towns needing work, those numbers matter. Nobody on the centre-left should pretend that good, well-paid jobs in the regions are unimportant. They are exactly what a fair economy needs.
+
+But those figures are the company's own estimates. They have not been tested in the way a full, open hearing would test them. And a fair economy is one where the costs are counted as carefully as the benefits.
+
+What locals and mana whenua are saying
+
+The costs here are not small. Local group Sustainable Tarras says the environmental harm is well documented, and the ODT reported that it is weighing its options, including legal action. Opponents have raised the risks of a large tailings dam, the effects on waterways, and possible harm to the district's vineyards and tourism, 1News reported.
+
+Then there is the Treaty. Kā Rūnaka, a group of four Ngāi Tahu rūnanga, opposes the mine and says a lack of consultation breached the requirements of the Ngāi Tahu Treaty settlement, according to the ODT. That is a serious claim. Treaty settlements were hard-won, full and final agreements between the Crown and iwi, negotiated over decades. If a fast-track process can move ahead while mana whenua say their settlement rights have not been honoured, every settlement in the country is weaker for it.
+
+A two-vote dissent on the expert panel is also worth noticing. This was not a unanimous view that the mine stacks up. It was a split decision on a project that will reshape the land for generations.
+
+A law built for speed, not trust
+
+The Fast-track Approvals Act was passed in December 2024 by the National, ACT and NZ First coalition. Labour, the Greens and Te Pāti Māori voted against it. The law was sold as a way to cut red tape for nationally significant projects. In practice it narrows the voices that are heard, shortens the time to hear them, and tilts the scales towards development from the start.
+
+The problem is not that big projects should never be approved. Some should. The problem is that a good decision on a project like this needs time, full evidence and the confidence of the community that has to live with it. A process that leaves local residents talking about court action, and iwi talking about breaches of their settlement, has not built that confidence. Projects that are rushed through on a narrow process are more likely to end up in long legal fights, which is the very delay the law was meant to avoid.
+
+The Greens have called on the next government to scrap fast-track and revoke consents issued under it, and Green co-leader Chlöe Swarbrick has opposed this mine. That is a clear and honest position. At the very least, any new government should reform the law so that:
+
+Treaty settlement obligations are checked and met before a panel can approve a project, not argued about afterwards.
+
+Local communities get a proper chance to test the developer's economic claims, with independent advice paid for by the applicant.
+
+Long-term risks such as tailings dams carry bonds large enough to cover clean-up if a company fails or walks away.
+
+Environmental bottom lines for water and biodiversity cannot be traded away for a headline jobs number.
+
+These are not radical ideas. They are the kind of safeguards that make good projects stronger and bad ones easier to spot.
+
+What a better economic plan looks like
+
+There is a bigger question here too. Labour, the Greens and The Opportunity Party all argue, in different ways, that New Zealand's long-term prosperity depends on a high-value, low-emissions economy that protects the land and water our exports and tourism rely on. Central Otago's wine, food and visitor industries are part of that story. They depend on clean water and a landscape people want to visit.
+
+A short burst of mining activity, however profitable, should not be allowed to put those long-term industries at risk without a full and fair test. If the mine can show it is safe, fair to mana whenua and good for the region, it will survive a tougher process. If it cannot, the country is better off finding out now.
+
+The other side
+
+Supporters of the mine and of fast-track, including the caretaker minister, say the process was thorough, that the expert panel attached strict conditions, and that the mine would bring hundreds of jobs and billions of dollars of activity to the region at a time when the economy needs it. They argue that New Zealand has made it too hard to build anything, that overseas investors watch these decisions closely, and that delays in consenting have cost the country dearly. They also point out that two of the company's requests were declined, which they say shows the panel did not simply rubber-stamp the application.
+
+Those arguments deserve to be heard. But speed is not the same as good judgement.
+
+What happens next
+
+The draft decision is open for comment until the final ruling in January. Anyone with a stake in Central Otago, from orchardists and winemakers to rūnanga and residents, should use that window. And whoever forms the next government should commit, clearly and early, to a consenting law that is fast where it can be and fair where it must be. Otago's water and the Crown's Treaty promises should not be the price of a headline.
+
+Sources: 1News, "Jones hails provisional mine approval as 'Goldzilla' moment for NZ", 5 December 2026; Otago Daily Times, "Santana granted approval, with conditions, for Bendigo-Ophir gold mine", 5 December 2026; New Zealand Parliament, Fast-track Approvals Act 2024 (third reading, December 2024).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/bendigo-ophir-gold-mine-fast-track-otago-water-treaty-fix-the-law-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'nz-tenth-covid-wave-booster-push-before-christmas-2026',
+    publishedAt: '2026-12-05T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A tenth Covid wave is building. A booster push before Christmas would protect those most at risk`,
+    summary: `Wastewater shows Covid at its highest level since April, driven by the PJ.2.1 variant. A caretaker period is no excuse for a quiet summer: older people, Māori and Pacific families need a clear booster campaign now.`,
+    body: `Most New Zealanders have stopped thinking about Covid-19. The virus has not stopped thinking about us.
+
+University of Otago public health professor Michael Baker told RNZ, in a report republished by the Otago Daily Times on 4 December, that New Zealand may be entering its tenth wave, driven by a variant called PJ.2.1. It now makes up about 30 per cent of the strains found in wastewater, and overall Covid levels are the highest since early April. Baker said the variant has a "growth advantage" over other sub-variants. Stuff reported on 5 December that wastewater levels are climbing sharply across the country.
+
+What the numbers mean
+
+There is no sign that PJ.2.1 causes more severe illness, according to the report. But a variant that spreads more easily still means more people in hospital, more deaths and more long Covid, simply because more people catch it. Hospital admissions usually follow wastewater trends by about two weeks, and the wave could peak in January.
+
+That timing could hardly be worse. Christmas brings families together, older relatives included. January is when GP clinics are short-staffed, many people are on leave and hospitals are already running hot. A wave that peaks then will land on a health system with the least slack of the year.
+
+Who is most at risk
+
+Baker urged people to get boosted before Christmas, especially those aged 65 and over, Māori and Pacific people aged 50 and over, and people with weakened immune systems. Those groups were named for a reason. Through every wave of this pandemic, Māori and Pacific communities have carried a heavier burden of serious illness, often because of higher rates of other health conditions and poorer access to primary care.
+
+Equity is not a slogan here. It is the difference between a family Christmas and a hospital bed.
+
+Don't let caretaker mode mean no plan
+
+New Zealand is in a caretaker period while coalition talks drag on. Caretaker conventions sensibly limit big new policy decisions. They do not stop Health New Zealand from running a clear, well-funded public campaign using the vaccines it already has.
+
+Labour, the Greens and The Opportunity Party have long argued for a public health system that prevents illness rather than just treating it, and for primary care that reaches people where they are. A practical summer plan would include:
+
+A national reminder campaign before Christmas, in te reo Māori, Pacific languages and English, telling eligible people they can get a booster now.
+
+Funding for Māori and Pacific health providers to run pop-up clinics at marae, churches and community events over the holidays.
+
+Clear advice for employers to let sick workers stay home, so the wave does not spread through workplaces and shops.
+
+Regular public updates from the wastewater data, so families can make their own choices about visiting older relatives.
+
+None of this needs new law. It needs leadership, and a decision that preventing illness is worth a modest amount of money now.
+
+The other side
+
+Some argue that New Zealand has moved on from Covid, that the population now has broad immunity from vaccination and past infection, and that public health campaigns should be kept for genuine emergencies. They also say a caretaker administration should avoid new spending, and that people are capable of deciding for themselves whether to get a booster. There is no evidence so far that this variant is more severe.
+
+Those points are fair. But a reminder campaign is not a lockdown, and asking eligible people to get a free booster is not an emergency measure. It is ordinary public health.
+
+The bottom line
+
+A quiet, cheap campaign now could keep thousands of older New Zealanders, and many Māori and Pacific families, out of hospital in January. Whatever government emerges from the talks, it should not inherit a summer wave that could have been softened. The time to act is before Christmas, not after the peak.
+
+Sources: Otago Daily Times (RNZ), "'More infectious' wave of Covid on way, Otago public health expert warns", 4 December 2026; Stuff, "Yes, a lot of people are getting sick right now and yes, there's a lot of Covid out there", 5 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nz-tenth-covid-wave-booster-push-before-christmas-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'tasmania-bed-block-worst-in-australia-public-aged-care-beds-2026',
+    publishedAt: '2026-12-05T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Tasmania's bed block is the worst in Australia. Stop passing the buck and build public aged care beds`,
+    summary: `A McKell Institute report finds Tasmania's hospital bed block is the worst in the country, with up to 200 beds that could be freed. Hobart and Canberra should stop blaming each other and act on its practical fixes.`,
+    body: `Imagine being well enough to leave hospital, but having nowhere safe to go. Now imagine you are the person waiting in an emergency department corridor for the bed that older patient cannot leave. In Tasmania, both of those people are living the same problem, and it is worse there than anywhere else in Australia.
+
+That is the finding of a report by the McKell Institute, a Labor-aligned think tank, ABC News reported on 4 December. Bed block, where patients ready for discharge cannot leave because there is nowhere suitable for them to go, is worse in Tasmania than in any other state or territory.
+
+The scale of the problem
+
+The report's author, Marcus Atkinson, estimated that relatively low-cost changes could free up 150 to 200 hospital beds. He compared that to the size of the North West Regional Hospital. In other words, Tasmania could gain the equivalent of a whole regional hospital without building one.
+
+The state did add 413 public hospital beds in the decade from 2014, the report found, but that has not kept up with admissions. The Tasmanian government told the ABC that 125 patients were bed-blocked on Monday, and that about 150 people were waiting for aged care places.
+
+Those are not abstract numbers. Every blocked bed is an older Tasmanian stuck in a ward that is not designed for them, losing strength and independence by the day, while ambulances wait outside and elective surgery lists grow longer.
+
+Practical fixes, not just more blame
+
+The report makes 25 recommendations. Among them: publicly run aged care homes with about 100 beds in total, more sub-acute facilities for patients who are not quite ready to go home, and expanded regional hospitals that combine aged care and sub-acute care.
+
+The idea of public aged care deserves particular attention. Where the market does not provide enough places, the public sector should. A modest network of publicly run beds, built where the need is greatest, would give hospitals somewhere to send patients and give families confidence about where their parents will be cared for.
+
+The state government's response has been to point at Canberra. Health Minister Nick Duigan said the state would consider the ideas, but added: "We need the Commonwealth to be taking its responsibility seriously." Aged care is indeed mainly a federal responsibility. But patients do not care which level of government signs the cheque. They care that the bed exists.
+
+A job for both governments
+
+This is a chance for the Albanese government and the Tasmanian government to show that federation can work. The Commonwealth funds aged care, and the state runs the hospitals that pay the price when aged care falls short. A joint deal, with federal money for aged care places and state land and staff for public homes and step-down beds, would serve both.
+
+Federal Labor should treat Tasmania's bed block as a test of whether those reforms reach the places that need them most. The state, for its part, should start on the recommendations it controls, such as sub-acute care, rather than waiting for Canberra.
+
+The other side
+
+The Tasmanian government says it will consider the report's ideas, and that the shortage of aged care places is a federal responsibility, according to the ABC. It is also fair to note that the McKell Institute is aligned with Labor, and that its recommendations would cost money that has to be weighed against other health priorities. The report's costings deserve scrutiny.
+
+But the core finding is not in dispute: too many Tasmanians are stuck in hospital beds they no longer need, and the cost falls on everyone waiting behind them.
+
+The bottom line
+
+Tasmania does not need another round of finger-pointing between Hobart and Canberra. It needs the beds. The report offers a practical path to free up the equivalent of a regional hospital. Both governments should sit down, agree who pays for what, and start building.
+
+Sources: ABC News, "Bed block in Tasmanian hospitals worst in Australia, report finds", 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/tasmania-bed-block-worst-in-australia-public-aged-care-beds-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 6 December: Sixers win WBBL final by one wicket, Piastri starts fifth in Abu Dhabi`,
+    summary: `Sydney Sixers beat Perth Scorchers by one wicket with a ball to spare to win a record third WBBL title. Oscar Piastri qualified fifth for the Abu Dhabi Grand Prix, and Marc Leishman and Elvis Smylie trail Joaquin Niemann by four shots going into the last round of the Australian Open.`,
+    body: `A last-over finish in the WBBL final, the season-ending Formula 1 grid in Abu Dhabi and a tense build-up to the trans-Tasman Test series lead today's sport.
+
+Sixers win WBBL final with one ball to spare
+
+Sydney Sixers beat Perth Scorchers by one wicket with one ball remaining in the Women's Big Bash League final at North Sydney Oval on Saturday night, the ABC reported. It is the Sixers' third WBBL title and their first since 2018, making them the first team to win three.
+
+Captain Ash Gardner, named player of the final and player of the tournament, took three for 15 as Perth were held to nine for 123, then top-scored with 40 from 34 balls, according to the ABC. Her dismissal sparked a collapse, and the Sixers needed seven from the last over with two wickets in hand. After Courtney Sippel was run out, Lauren Cheatle and Frankie Nicklin scrambled the winning run. "It's hard to put into words," Cheatle said, the ABC reported. It was Perth's second straight final defeat.
+
+Hadjar on pole, Piastri fifth for season finale
+
+Red Bull's Isack Hadjar took his first Formula 1 pole position for the Abu Dhabi Grand Prix, ahead of the Mercedes pair Kimi Antonelli and George Russell, Formula1.com and The Race reported on 5 December. Oscar Piastri qualified fifth, 0.266 seconds off pole, with Lando Norris seventh and New Zealand's Liam Lawson tenth for Racing Bulls.
+
+"We didn't quite have the pace," Piastri said, according to McLaren, which is fighting Red Bull for third in the constructors' championship. Team principal Andrea Stella noted that points are only handed out on race day, McLaren reported. The race, the last of the season, is on Sunday evening Abu Dhabi time.
+
+Niemann four clear at the Australian Open
+
+Chile's Joaquin Niemann leads the Australian Open at Kingston Heath by four shots at 13 under par going into Sunday's final round, ESPN reported on 5 December. Australians Elvis Smylie and Marc Leishman share second at nine under, with Min Woo Lee in a tie for sixth at seven under. Rory McIlroy shot 69 to sit at four under, nine shots back, and said "it could have been lower".
+
+Bancroft still in the Test frame, says McDonald
+
+Australian coach Andrew McDonald said Cameron Bancroft remains a contender for selection, the ABC reported on 5 December. Selectors are deciding this week which reserve batter to add to the squad for the first of four Tests against New Zealand, starting in Perth on Wednesday 9 December. Bancroft, who made a Sheffield Shield century for Western Australia on Friday, is third on this season's Shield run list behind Jake Weatherald and Sam Konstas.
+
+The ABC noted that Bancroft has publicly said the 2018 Test bowling group knew about the sandpaper ball-tampering plan, which the bowlers, including captain Pat Cummins, have repeatedly denied. McDonald said "everything that's happening outside of what we do doesn't factor in", according to the ABC.
+
+Lyon five-for as WA lead NSW
+
+At the SCG, Nathan Lyon took five for 153, his first five-wicket haul since October 2024, but Western Australia made 451 in reply to New South Wales' 405, cricket.com.au reported. Kieran Elliott then took three for 15, including Konstas bowled for five, as NSW slumped to four for 64 at stumps on day three. Debutant Will Malajczuk made 50 for WA. Lyon was left out of the Test squad for the New Zealand series.
+
+Black Caps chase first Test win over Australia since 2011
+
+New Zealand have not beaten Australia in a Test since 2011, a run of five series and 11 matches, Stuff reported on 6 December ahead of the series opener. Fast bowler Will O'Rourke is back from injury, and Stuff reported that he is looking forward to a "bloody exciting" first Test at Optus Stadium. Both sides will be watching how much bounce the Perth pitch offers.
+
+Silver Ferns take netball's top ranking
+
+New Zealand have replaced Australia at the top of the netball world rankings by just 0.75 rating points, ending the Diamonds' 13-year run at number one, the ABC reported on 6 December. The Silver Ferns won the Constellation Cup 3-1 and went unbeaten to take Commonwealth Games gold in Glasgow, beating Jamaica 56-48 in the final. The draw for the 2027 Netball World Cup in Sydney, which starts on 25 August, is due on Monday.
+
+Sources: ABC News, "Sydney Sixers beat Perth Scorchers by one wicket in WBBL final", 5 December 2026; Formula1.com, "Hadjar storms to maiden pole position in Abu Dhabi from Antonelli and Russell", 5 December 2026; The Race, "Hadjar takes commanding first F1 pole in Abu Dhabi GP qualifying", 5 December 2026; McLaren, "2026 Abu Dhabi Grand Prix - Qualifying Report", 5 December 2026; ESPN, "2026 Australian Open: McIlroy's title hopes fade as Niemann takes control at Kingston Heath", 5 December 2026; ABC News, "Cameron Bancroft not ruled out of Test selection, coach Andrew McDonald says", 5 December 2026; cricket.com.au, "WA lead NSW despite Lyon's drought-breaking haul", 5 December 2026; Stuff, "The burning questions as the Black Caps seek an end to their winless run against Australia", 6 December 2026; Stuff, "Towering Black Caps seamer Will O'Rourke primed for 'bloody exciting' first test against Australia in Perth", 2 December 2026; ABC News, "Australia loses number one netball ranking ahead of home World Cup", 6 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-6-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 6 December: Extreme fire danger as heat peaks in the south, NZ split between heat and gales`,
+    summary: `Sunday brings extreme fire danger to parts of South Australia and western Victoria before a cool change, after a bushfire threatened homes in Perth's south. In New Zealand, the east swelters while the west faces heavy rain, gales and road closures.`,
+    body: `The peak of Australia's early-summer heat, a bushfire on Perth's southern fringe, a weekend of extremes in New Zealand and two Canterbury stories about water lead today's community news.
+
+Extreme fire danger as heat spreads south
+
+Sunday is expected to bring temperatures above 40C to parts of inland NSW, Queensland, Victoria, South Australia and Western Australia, ABC News reported on 6 December. Bureau of Meteorology forecaster Angus Hines called it a "baking day" as the heat moves south. Oodnadatta and Marree in SA's far north both passed 44C on Saturday. Fire weather warnings and extreme fire danger ratings cover large parts of South Australia and Victoria's Mallee and Wimmera districts, where spring rain has left heavy grass and crop growth.
+
+A cool change is due to cross SA on Sunday afternoon and reach Victoria on Sunday night, bringing a much cooler Monday to Victoria and southern NSW, the ABC said. Heat is expected to persist next week in inland Queensland, much of the Northern Territory and interior WA. In SA, four teenage boys were fined for allegedly lighting a campfire at Mount Crawford, and the Riverland Regatta has changed its program, with heat restrictions for under-16s. People in fire-prone areas should check local warnings and their bushfire plans today.
+
+Bushfire threatens homes in Perth's south
+
+An emergency warning was issued on Friday afternoon for Bertram and The Spectacles in the City of Kwinana, with residents told to leave if it was safe, ABC News reported on 4 December. The fire, about 20 hectares in thick bushland, started just after 2pm on a 38C day and was burning towards homes, the train line and the Kwinana Freeway. Sections of the freeway and Thomas Road were closed, and Mandurah Line trains were replaced by buses between Cockburn Central and Rockingham.
+
+The incident controller said the aim was to stop the fire at the freeway, and crews were expected to work through the night, the ABC reported. The fire is a reminder that bushfire risk is not limited to the bush: suburbs on the city fringe face it too.
+
+Heat in the east, gales and slips in the west of New Zealand
+
+A hot, humid northwesterly flow brought temperatures of up to 32C to the eastern North Island and 30C to Christchurch on Saturday, 1News reported on 5 December, with Napier under its second heat alert in two days. On the other side of the ranges, MetService issued an orange heavy rain warning for the Tararua Range and an orange strong wind warning for Wairarapa and Tararua District. State Highway 6 between Makarora and Haast was closed after multiple slips. MetService said another active front was expected on Monday.
+
+Dry conditions also kept firefighters busy. Fire and Emergency crews from Sumner and Woolston put out a vegetation fire about 100 metres long above Peacocks Gallop near Sumner in Christchurch on Saturday, Newstalk ZB reported, and continued to monitor the awkward terrain. Stuff said the cliff-top fire prompted multiple calls to emergency services, and the blaze was reported as suspicious.
+
+Concern as Canterbury consents 108,000 more cows
+
+More than 108,000 extra dairy cows were consented in Canterbury between January 2025 and October 2026, an 11 per cent rise on the region's herd, RNZ reported in a story carried by 1News on 5 December. About 80 per cent are in Ashburton and Selwyn, districts with high nitrate levels in groundwater, and only 16 per cent are being milked so far. The change follows the end of a de facto freeze on dairy conversions in January 2025.
+
+Green MP Lan Pham called the figures "staggering", while DairyNZ said not every consent would be used. The issue matters to rural households because Environment Canterbury's own monitoring found nitrate levels worsening at 59 per cent of sites, with 10 per cent breaching the drinking water standard.
+
+Akaroa residents take wastewater fight to court
+
+A Banks Peninsula group, the Children's Bay Protection Society, has raised more than $50,000 for a High Court judicial review of Christchurch City Council's $164.3 million Akaroa wastewater scheme, the Otago Daily Times reported on 5 December. The scheme was approved in 2020 at an expected $63 million. Society chair Bruce McLean said: "The costs just keep increasing." The council will defend the case, and a preliminary hearing is expected before Christmas. The outcome could affect how much ratepayers pay and how treated wastewater is disposed of around Akaroa Harbour.
+
+Sources: ABC News, "Hot weather to cause 'baking' conditions, raise fire danger in parts of Australia", 6 December 2026; ABC News, "Residents in Kwinana urged to leave now as bushfire emergency issued", 4 December 2026; 1News, "Temperatures soar for some parts of NZ as rain warnings issued for others", 5 December 2026; Newstalk ZB via NZCity, "Christchurch fire fighters are monitoring hotspots at a suspicious clifftop blaze, near Sumner", 5 December 2026; Stuff, "Firefighters battling cliff top fire in Christchurch", 5 December 2026; RNZ via 1News, "'Staggering': Concern as Canterbury consents 108,000 more cows", 5 December 2026; Otago Daily Times, "Residents raise $50k for legal challenge over multi-million dollar wastewater scheme", 5 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-6-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 6 December: NZ heads into new Covid wave, Tasmania's hospital bed block worst in nation`,
+    summary: `A new Covid-19 variant is driving New Zealand towards a tenth wave, and a report finds Tasmania's hospital bed block is the worst in Australia. A Queensland magistrate has ordered the release of an intellectually disabled teenager, and sport costs are keeping some Kiwi children inactive.`,
+    body: `A rising Covid-19 wave in New Zealand, a report on blocked hospital beds in Tasmania, a court ruling on a teenager with an intellectual disability in Queensland and new figures on the cost of children's sport lead today's social issues news.
+
+New Zealand on course for a tenth Covid wave
+
+New Zealand may be entering its tenth wave of Covid-19, driven by a variant called PJ.2.1, University of Otago public health professor Michael Baker told RNZ in a report republished by the Otago Daily Times on 4 December. The variant now makes up about 30 per cent of strains found in wastewater, and overall Covid levels are the highest since early April. Baker said the variant has a "growth advantage" over other sub-variants. It was first identified in Canada in May and has been in New Zealand since September.
+
+There is no sign that PJ.2.1 causes more severe illness, but because it spreads more easily it could still lead to more hospital admissions, deaths and long Covid, according to the report. Admissions usually follow wastewater trends by about two weeks, and the wave could peak in January. Baker urged boosters before Christmas, especially for people aged 65 and over, Māori and Pacific people aged 50 and over, and people with weakened immune systems. Stuff reported on 5 December that wastewater levels are climbing sharply across the country.
+
+Tasmania's hospital bed block worst in Australia
+
+Bed block, where patients who are well enough to leave hospital cannot be discharged because there is nowhere suitable for them to go, is worse in Tasmania than anywhere else in Australia, according to a report by the Labor-aligned McKell Institute, ABC News reported on 4 December. Author Marcus Atkinson estimated that lower-cost changes could free up 150 to 200 beds, which he compared to the size of the North West Regional Hospital. Tasmania added 413 public hospital beds in the decade from 2014, but that has not kept up with admissions, the report found.
+
+Its 25 recommendations include publicly run aged care homes with about 100 beds in total, more sub-acute facilities for patients not ready to go home, and expanded regional hospitals that combine aged care and sub-acute care. The government said 125 patients were bed-blocked on Monday and about 150 were waiting for aged care places, which it says are a federal responsibility. Health Minister Nick Duigan said the state would consider the ideas. "We need the Commonwealth to be taking its responsibility seriously," he told the ABC.
+
+Magistrate orders release of intellectually disabled teen
+
+A Queensland magistrate has ordered the release of a 16-year-old boy with a significant intellectual disability and foetal alcohol spectrum disorder, ABC News reported on 4 December. In a written judgment, Magistrate Eoin Mac Giolla Ri of the Beenleigh Children's Court said jailing him as a deterrent would be "pointless and cruel", because the evidence showed he could not be deterred by prison in the way others might be. The boy, who has spent more than 700 days in custody over three years, is due to be released on a supervised order on 7 December so that care arrangements can be in place before Christmas.
+
+A Queensland government response said it is delivering early intervention and rehabilitation programs and blamed the previous Labor government for not putting suitable services in place, according to the ABC. It said it is also planning a secure care facility for young people with mental health needs.
+
+Sport costs keeping Kiwi kids inactive
+
+Cost is part of the reason many New Zealand children are not getting enough exercise, 1News reported on 5 December, citing the Active NZ survey for 2025/26. It found 42 per cent of children aged 5 to 11 and 46 per cent of those aged 12 to 17 do not meet the recommended 420 minutes of activity a week. The share of young people who want to be more active but say their families cannot afford it has risen to 23 per cent, nearly double the 2022 figure.
+
+Sport New Zealand's Roger Wood told 1News that club fees are only about 10 per cent of the real cost of sport for young people, and that some funding is needed to support families in hardship. New Zealand Football plans to drop junior and youth registration fees from next year, and cricket groups have donated 35,000 items of equipment to schools, 1News reported.
+
+Sources: Otago Daily Times (RNZ), "'More infectious' wave of Covid on way, Otago public health expert warns", 4 December 2026; Stuff, "Yes, a lot of people are getting sick right now and yes, there's a lot of Covid out there", 5 December 2026; ABC News, "Bed block in Tasmanian hospitals worst in Australia, report finds", 4 December 2026; ABC News, "Imprisonment of intellectually disabled teen labelled 'pointless and cruel'", 4 December 2026; 1News, "Sports costs partly to blame for inactivity among Kiwi children", 5 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-6-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 6 December: Iran says five more tankers ablaze, China opens door to seven Australian beef plants`,
+    summary: `Iran's Revolutionary Guards say five tankers caught fire in the Strait of Hormuz, and another ship was hit off the UAE. China has listed seven Australian beef plants for the first time, weeks before a new quota year begins.`,
+    body: `Fresh claims of burning tankers near Hormuz, Qatar counting the cost of the shipping disruption, a weekly fall in oil prices, new China access for Australian beef, shifting freight routes and the stink bug season lead today's trade and logistics news.
+
+Iran says five more tankers ablaze
+
+Iran's Revolutionary Guards said on Saturday that five tankers had caught fire after explosions in the Strait of Hormuz, AFP reported via Arab News. The Guards said the ships were carrying crude on what they called an unauthorised southern route and were hit while transferring cargo to supertankers in the eastern part of the waterway. The ships were not named and the claim was not independently confirmed.
+
+Separately, the UK Maritime Trade Operations agency said a vessel was hit by an "unknown projectile" early on Saturday in the Gulf of Oman, according to AFP. The fire was put out and the crew were safe. A security firm said it was an India-flagged ship anchored east of Fujairah in the UAE, a port that lets cargo bypass Hormuz, where another tanker was attacked on Friday, AFP reported. Middle East Eye, citing Iran's IRNA agency, reported that the Guards have warned shipowners that oil exports from the region will stay suspended while the US naval blockade of Iranian ports continues.
+
+Qatar counts the cost
+
+Qatar's energy minister used the Doha Forum on Saturday to call for a ceasefire in the Strait of Hormuz and a ban on attacks on energy infrastructure, International Business Times reported. Euronews reported that he said the disruption had cost Qatar "billions and billions" of dollars. Qatar competes with Australia as one of the world's biggest exporters of liquefied natural gas, so its output problems affect gas prices across Asia, where both countries sell.
+
+Oil eases over the week
+
+Brent crude ended the week at about US$92.79 a barrel, down 3.25 per cent for the week, while iron ore rose 2.1 per cent to about US$92.58 a tonne, according to FNArena's market figures for 5 December. HDFC Sky reported that a larger-than-expected 3.3 million barrel rise in US crude stocks and forecasts of a global supply surplus outweighed the tanker attacks. Brent is still about 52 per cent higher than at the start of the year, FNArena reported, which continues to weigh on fuel and freight costs in both countries.
+
+Seven Australian beef plants gain China access
+
+China's customs agency has listed seven Australian beef processing plants for export for the first time, Beef Central reported on 3 December. They are HW Greenham at Tongala, Kilcoy Global Foods near Kyneton, Midfield at Warrnambool, MC Herd near Corio and GBP Australia near Poowong in Victoria, Australian Meat Group at Cootamundra in New South Wales, and JBS at Rockhampton in Queensland. Two of the plants are approved for frozen beef only.
+
+The timing matters because Australia's 2026 China beef quota of 206,000 tonnes was used up in mid-June, leaving exporters facing a 55 per cent tariff for the rest of the year, according to Beef Central. A new quota year starts on 1 January, and an analyst told the publication that competition for that tonnage is likely to be tighter early in 2027.
+
+Freight routes shift as fuel surcharges rise
+
+Maersk and Hapag-Lloyd moved their AE2 Asia-Europe service back through the Suez Canal from 4 December, gCaptain reported in November, with more services to follow. New Zealand freight forwarder Oceanbridge said in its 2 December update that some New Zealand services are also returning to Suez, cutting transit times by 10 to 14 days, but that carriers are applying emergency fuel surcharges because of higher oil prices. It said space on trans-Tasman sailings from Sydney and Melbourne remained tight. Fracht Australia said in its December update that Maersk had reported higher fuel costs because of the Hormuz disruption.
+
+Stink bug season rules in force
+
+Importers face tighter brown marmorated stink bug rules this summer. Fracht Australia said Australia's measures apply to target goods shipped between 1 September 2026 and 30 April 2027, with changes including a new approved onshore treatment and stricter handling of breakbulk cargo. In New Zealand, a NZ Biosecurity Academy summary of MPI's December border newsletter said the stink bug season was under way and noted a recent giant African snail detection on returning empty containers. The pest can damage fruit and vegetable crops, so a breach at the border is a serious risk for growers in both countries.
+
+Sources: AFP via Arab News, "Iran's Guards say five tankers catch fire in Hormuz Strait", 5 December 2026; Middle East Eye, "Tanker carrying out ship-to-ship transfer of crude explodes in Hormuz, IRGC says", 5 December 2026; International Business Times, "Iran War Dominates Discussion At Doha Forum. Tehran's Foreign Minister Claims Country 'Defeated' U.S.", 5 December 2026; Euronews, "Qatar energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost", 5 December 2026; FNArena, "The Market In Numbers - 5 Dec 2026", 5 December 2026; HDFC Sky, "Brent Crude Falls 4% to $91.39 as 3.3 Million Barrel US Inventory Build Counters Hormuz Attacks", 5 December 2026; Beef Central, "Seven Aussie export beef plants gain China access", 3 December 2026; gCaptain, "Maersk, Hapag-Lloyd Expand Suez Canal Return With Three More Gemini Services", 16 November 2026; Oceanbridge, "View from the Bridge", 2 December 2026; Fracht Group Australia, "Logistics News - December 2026", 1 December 2026; NZ Biosecurity Academy, "Border Space December 2026: Key Biosecurity Updates", 30 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-6-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 6 December: Economists tip NZ rate rise, RBA papers flag private credit risk`,
+    summary: `Bank economists expect the Reserve Bank of New Zealand to lift the Official Cash Rate to 3 per cent on Wednesday, while internal Reserve Bank of Australia documents warn that risks in private credit are rising. David Jones is set to close its only New Zealand store with the loss of 104 jobs.`,
+    body: `A likely interest rate rise in New Zealand, warnings about private credit from inside the Reserve Bank of Australia and fresh signs of strain in the Australian economy lead today's business and cost of living news.
+
+Economists expect a New Zealand rate rise on Wednesday
+
+The Reserve Bank of New Zealand is widely expected to raise the Official Cash Rate by a quarter of a percentage point, from 2.75 to 3 per cent, at its last decision of the year on Wednesday 9 December, interest.co.nz reported on 6 December. ANZ economist Sharon Zollner said markets were pricing in a better than 85 per cent chance of a hike, according to the report.
+
+Economists at Kiwibank, ANZ, ASB and Westpac all expect a rise this week, and several see the rate peaking at 3.5 per cent in 2027. Westpac expects a split vote, and BNZ's Stephen Toplis warned that "nothing can be taken for granted", interest.co.nz reported. Annual inflation was 3.7 per cent in the September quarter, and the Reserve Bank has forecast a higher rate for the December quarter, driven mainly by oil prices. A rise would add to the cost of floating and short-term fixed mortgages for many households.
+
+Reserve Bank of Australia papers warn on private credit
+
+Internal Reserve Bank of Australia research, released to the ABC under Freedom of Information laws, says the risk of a crisis in private credit is rising, although it has not yet turned into one, the ABC reported on 6 December. The heavily redacted 153-page document was prepared before the bank's October Financial Stability Review.
+
+According to the ABC, the bank noted that some private credit funds had limited or stopped investor withdrawals, and that links between non-bank lenders and the wider financial system were growing, while bank exposures appeared contained for now. The documents state that "the extent of risk in the sector is likely under appreciated", the ABC reported. Private credit funds lend to businesses and property developers outside the banks, and many ordinary investors and super funds hold them. The bank holds its final rates meeting of the year next week; Commonwealth Bank economists expect the cash rate to stay at 4.85 per cent.
+
+Australia "flirting" with recession, economist says
+
+Betashares chief economist David Bassanese told the ABC on 4 December: "We are flirting with a potential recession." The ABC reported that unemployment is 4.9 per cent, the highest in five years, and that the Reserve Bank has raised rates five times this year, largely in response to inflation fuelled by higher global oil prices. The ABC said David Jones, Qantas, Bunnings and NAB are among large employers planning job cuts, and spoke to a South Australian cafe owner who closed after costs rose and turnover fell.
+
+Figures released by the Australian Bureau of Statistics on 2 December showed the economy grew just 0.3 per cent in the September quarter, with no growth in GDP per person. Household spending rose 0.5 per cent, but essentials such as rent, power and food drove the increase, while discretionary spending fell 0.1 per cent, the ABS said. Government and Reserve Bank officials maintain a recession can be avoided, the ABC reported.
+
+David Jones to close its only New Zealand store
+
+All 104 staff at David Jones in Newmarket, Auckland, are expected to lose their jobs, with the store due to close by 30 December, 1News reported on 4 December, citing the administrators' report. Administrators McGrathNicol have recommended liquidation, and a creditors' meeting is set for 10 December. The New Zealand business has liabilities of about $20.8 million against assets of $11.4 million, according to 1News and Inside Retail. Inside Retail reported that about $287,000 in gift cards remain unredeemed, so shoppers holding David Jones gift cards may wish to check how and where they can still use them.
+
+Woolworths warns of scams after data breach
+
+Woolworths has warned customers to watch for scam emails, texts and calls after hackers accessed a database of about 14 million Everyday Rewards records, the ABC reported on 5 December. Chief executive Amanda Bardwell emailed customers to apologise. The company said it would never ask for passwords or banking details by phone or message and urged customers to "please be extra vigilant", according to the ABC. New Zealand customers were not affected.
+
+Sources: interest.co.nz, "All economists want for Christmas is a 3% OCR", 6 December 2026; ABC News, "RBA concerned private credit could 'spread contagion' through finance", 6 December 2026; Commonwealth Bank, "Australia's economic divide widens as households feel the squeeze", 3 December 2026; ABC News, "Australia 'flirting with a potential recession' amid pressures of slowing economy", 4 December 2026; Australian Bureau of Statistics, "Australian National Accounts: National Income, Expenditure and Product, September 2026", 2 December 2026; 1News, "Over 100 David Jones NZ staff to lose jobs after Newmarket store closes", 4 December 2026; Inside Retail New Zealand, "David Jones NZ tops $20 million in debts, losing 100 jobs", 4 December 2026; ABC News, "Woolworths warns of scams after data breach that could rank among Australia's largest", 5 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-6-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 6 December: US jet lost near Hormuz, Russia strikes Kyiv and a Dnipro dam`,
+    summary: `A US F-16 went down near the Strait of Hormuz and its pilot was rescued, while Iran's foreign minister told the Doha Forum the war had made his country stronger. Russian ballistic missiles killed at least four people in Ukraine and damaged a dam on the Dnipro River.`,
+    body: `A US fighter jet lost near the Strait of Hormuz, a defiant Iranian message at the Doha Forum, fresh Russian missile strikes on Ukraine, street clashes in Lebanon, a deadly tunnel fire in China and a prison sentence for a former White House adviser lead today's world news.
+
+US F-16 lost near Hormuz, pilot rescued
+
+A US F-16 fighter jet went down near the Strait of Hormuz on Friday and its pilot was rescued, Al Jazeera reported on 5 December. President Donald Trump said the pilot was "in good shape" and that it was not yet known whether the jet had been hit or had a technical fault. Citing two sources who spoke to CNN, Al Jazeera said an uncrewed surface vessel, or drone boat, made the first pickup before a US Air Force search and rescue team took over. A US investigation is under way.
+
+Iran's joint military command claimed its air defence data showed the jet was brought down by another US F-16, Al Jazeera reported, after Iran's Mehr news agency first said Iranian air defences had shot it down and then withdrew that report. None of these claims has been independently verified.
+
+Iran's foreign minister defiant at Doha Forum
+
+Iranian Foreign Minister Abbas Araghchi made a surprise appearance at the Doha Forum in Qatar on Saturday and argued that Iran had come out of the war stronger, International Business Times reported. He said Washington had wanted regime change and "it did not happen". IBTimes described some of his claims as dubious and noted that Iran's annual inflation reached 91 per cent in November. No new US-Iran talks were announced. A settlement matters to Australians and New Zealanders because the conflict has driven up the cost of fuel and many goods.
+
+Russian missiles hit Kyiv and a Dnipro dam
+
+Russia launched ballistic missiles at Kyiv and the town of Kaniv from Friday evening into Saturday, Al Jazeera reported, with President Volodymyr Zelenskyy saying at least four people were killed. He said all 25 cruise missiles and most of 123 long-range drones were stopped, but some ballistic missiles got through because Ukraine is short of interceptors, and he called for more Patriot missiles. In Kaniv, in the Cherkasy region, a strike damaged the dam that carries the town's only road across the Dnipro River, and the crossing was closed, the regional governor said.
+
+Russia said it had struck military-industrial, transport and energy targets. Al Jazeera noted that US-led peace efforts remain deadlocked. Australia and New Zealand both support Ukraine and maintain sanctions on Russia.
+
+Hezbollah protests turn violent in Lebanon
+
+Hezbollah leader Naim Qassem has vowed to keep protests against Lebanon's government going indefinitely, AFP reported via Al-Monitor on 5 December. After five days of protests, supporters blocked a major Beirut road and the route to the international airport, burning tyres and throwing fireworks at soldiers, who responded with rubber-tipped bullets and tear gas. Prime Minister Nawaf Salam said more than 80 soldiers and security personnel had been hurt since Tuesday, and said: "This is warfare, not exercising the right to protest."
+
+The protests followed the government's referral of a case over seized Hezbollah-linked explosives to a senior judicial body, AFP reported. Events in Lebanon are followed closely by Australia's large Lebanese community.
+
+Tunnel fire kills 26 in China
+
+At least 26 people died when a truck caught fire shortly before midnight on Friday in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province, Euronews reported, citing AFP and state broadcaster CCTV. Most of the dead were on a bus carrying about 40 people that had stopped behind the truck. A preliminary investigation found the truck's tyres caught fire first and the flames spread to its load of woven bags and plastic products, which CCTV said "produced a large amount of thick smoke". Ten people were taken to hospital. UPI, citing Xinhua, reported that the truck driver and four others were taken into custody.
+
+Bolton sentenced to six months
+
+Former US national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information, the Associated Press reported on 4 December, US time. Bolton pleaded guilty in June to one felony count over diary-style notes he shared with his wife and daughter. Prosecutors sought five years. Judge Theodore Chuang said Bolton "should have known better", and counted the hacking of his personal email by an Iran-linked hacker against him, AP reported. Bolton told the court he had been wrong. The case is watched by US allies, including Australia and New Zealand, that share intelligence with Washington.
+
+Sources: Al Jazeera, "Trump says pilot of F-16 jet downed near Strait of Hormuz 'in good shape'", 5 December 2026; Al Jazeera, "Iran war live: IRGC reports tankers ablaze in Hormuz", 5 December 2026; International Business Times, "Iran War Dominates Discussion At Doha Forum. Tehran's Foreign Minister Claims Country 'Defeated' U.S.", 5 December 2026; Al Jazeera, "At least four people killed in Russian missile attacks on Ukraine", 5 December 2026; AFP via Al-Monitor, "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares", 5 December 2026; Euronews, "China tunnel fire kills 26 in world's deadliest such blaze in years", 5 December 2026; UPI via Yahoo News, "Chinese highway tunnel fire kills 26, 5 taken into custody", 5 December 2026; Associated Press via PBS NewsHour, "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified information", 4 December 2026.
+
+Photo: The UN flag above the Palais Wilson in Geneva, home of the UN human rights office, by RomanDeckert via Wikimedia Commons (CC BY-SA 4.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/UN-Palais-WoodrowWilson_Geneva_15112020.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 6 December: Labour keeps both seats after recounts, gold mine gets draft approval`,
+    summary: `Judicial recounts confirmed Labour's wins in Wairarapa and Hamilton East, clearing the way for the election writ to be returned and coalition talks to move on. A fast-track panel has given draft approval to a large gold mine in Central Otago.`,
+    body: `Recounts that confirmed Labour's hold on two close electorates, a careful word from Winston Peters on coalition talks, and draft approval for a contested Central Otago gold mine lead today's New Zealand news.
+
+Recounts confirm Labour in Wairarapa and Hamilton East
+
+Judicial recounts requested by National have confirmed that Labour won both Wairarapa and Hamilton East. In Wairarapa, Labour's Kieran McAnulty finished on 19,683 votes to National's Mike Butterick on 19,612, a margin of 71, down from 81 in the official count, 1News reported on 5 December. Ballots were checked by hand in Masterton on Friday and Saturday in front of District Court Judge K D Kelly, who said the differences were minor and could all be explained. He said New Zealanders "can be confident about the integrity of the vote counting process", according to 1News. Because some differences were found, he ruled the recount application was justified and ordered Butterick's $1,000 deposit returned.
+
+In Hamilton East, Labour's Georgie Dansey increased her lead over National's Ryan Hamilton from 173 to 189 votes, with 16,223 votes to 16,034, Newstalk ZB reported. Stuff also reported that Labour held both seats. National had said beforehand that it did not expect the recounts to change the outcome, 1News reported.
+
+What the result means for the next steps
+
+With both seats settled, the election writ can be returned. The Spinoff reported on 4 December that the recounts had pushed the return back by about a week. Once it is returned, caretaker ministers who lost their seats, including Nicola Willis, Chris Bishop and Paul Goldsmith, can no longer hold their portfolios, and Christopher Luxon is expected to hand their work to other ministers, according to The Spinoff. Parliament must then meet within six weeks, even if no government has been formed by then.
+
+Peters says little as talks continue
+
+NZ First leader Winston Peters gave only a brief hint of his approach when he spoke at a business summit in Auckland, interest.co.nz reported on 4 December. "You're going to find out that experience does matter," Peters said, adding that keeping your own counsel can be a winning card. He left without taking questions from reporters.
+
+The negotiations involve National, ACT, NZ First and Opportunity. Opportunity said its staff and National's had made a constructive start, while interest.co.nz reported that Opportunity and NZ First had not met at all, and that ACT and Opportunity staff had met but had not yet negotiated. National has previously said there had been nearly a dozen meetings. A Stuff review of the first week of talks, published on 4 December, concluded that little visible progress had been made. The Spinoff noted that Labour, the Greens and Te Pāti Māori would not have enough seats for a majority even with Opportunity's support, so a National-led deal or a fresh election remain the main options.
+
+Draft approval for Central Otago gold mine
+
+An expert panel under the fast-track consenting law has given draft approval to Santana Minerals' Bendigo-Ophir gold mine near Cromwell, 1News and the Otago Daily Times reported on 5 December. The panel backed the main application by five votes to two, under strict conditions, but declined two smaller exploration and access requests in its 526-page draft decision. The draft is open for comment, and a final decision is expected on 20 January, according to the ODT. The company estimates the mine would add $5.8 billion to GDP and support 814 jobs.
+
+Resources Minister Shane Jones, who is in a caretaker role, called it a "Goldzilla" moment and said the fast-track process had been thorough, 1News reported. Local group Sustainable Tarras said the environmental harm was well documented and that it is weighing other options, including legal action, the ODT reported. Green co-leader Chlöe Swarbrick opposed the mine, and the Greens called on the next government to scrap fast-track and revoke consents issued under it. Kā Rūnaka, a group of four Ngāi Tahu rūnanga, also opposes the mine, saying a lack of consultation breached Treaty settlement requirements, according to the ODT.
+
+Ihumātao campaigner has no regrets
+
+Pania Newton, who co-founded the campaign to stop a housing development at Ihumātao in Māngere, told 1News she has "absolutely no regrets" about the occupation, seven years after the 2019 stand-off with police. The Government later bought the land from Fletcher Building for about $30 million, and it is now being replanted under a 200-year plan, 1News reported on 5 December.
+
+Sources: 1News, "McAnulty holds Wairarapa after recount trims margin to 71 votes", 5 December 2026; Newstalk ZB (via NZCity), "Labour's Georgie Dansey says she's grateful - after her lead in Hamilton East strengthened", 6 December 2026; Stuff, "Labour holds both seats in recounts requested by National - as judge singles out orange pens", 5 December 2026; The Spinoff, "Wtf is going on and other burning post-election questions, answered", 4 December 2026; interest.co.nz, "Winston Peters says 'experience does matter', with no meetings between Opportunity and NZ First yet", 4 December 2026; Stuff, "Here's what happened in the first week of coalition negotiations", 4 December 2026; 1News, "Jones hails provisional mine approval as 'Goldzilla' moment for NZ", 5 December 2026; Otago Daily Times, "Santana granted approval, with conditions, for Bendigo-Ophir gold mine", 5 December 2026; 1News, "'Absolutely no regrets': Pania Newton reflects on Ihumātao occupation", 5 December 2026.
+
+Photo: Bowen House, the Beehive and Parliament House, Wellington, by Midnighttonight via Wikimedia Commons (CC BY-SA 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bowen_House_Beehive_Parliament.JPG?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-6-december-2026',
+    publishedAt: '2026-12-05T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 6 December: Bondi remembered under tight security, Great Koala National Park opens`,
+    summary: `Sydney's Jewish community has begun Hanukkah with an evening of remembrance for the Bondi victims while thousands of police guard events through to the anniversary on 14 December. NSW has officially opened the Great Koala National Park on the Mid North Coast.`,
+    body: `Remembrance and security in Sydney as the Bondi anniversary nears, the opening of a vast new national park in NSW, a fatal shooting in a Sydney pub, and questions over a shelved museum exhibition and a golf course business case lead today's Australian news.
+
+Bondi victims remembered as Hanukkah begins
+
+Sydney's Jewish community marked the start of Hanukkah with an evening of remembrance at Central Synagogue, almost a year after the Bondi terror attack, ABC News reported on 5 December. NSW Premier Chris Minns, Governor Margaret Beazley and former prime minister Malcolm Turnbull attended. The ABC said Michael Britvan, whose 10-year-old daughter Matilda was the youngest victim, embraced Constable Cesar Barraza, the officer who shot dead one of the gunmen. At Archer Park in Bondi, the Sharing Light installation of more than 6,000 clay pots, made by locals, survivors and first responders, is lit up, SBS News reported. A "We Are One" concert is scheduled for Sunday evening and will be broadcast on the ABC.
+
+The events are going ahead under heavy security. The ABC reported on 3 December that NSW Police's Operation Hanukkah runs until 14 December, with more than 2,000 officers deployed and the largest contingents planned for events on 6 and 14 December. Police said they had no specific threat but were taking a deterrent approach. ASIO has separately warned of a heightened risk of copycat attacks around Hanukkah and the anniversary. The royal commission into the attack is due to report on 18 December.
+
+Great Koala National Park officially opens
+
+The Great Koala National Park opened on Saturday on the NSW Mid North Coast, covering about 478,000 hectares between Kempsey and Grafton, ABC News and SBS News reported on 5 December. It joins existing national parks with more than 178,000 hectares of state forest and Crown land, making it the state's second-largest national park after Kosciuszko. Environment Minister Penny Sharpe said the forests protect over 12,000 koalas and 36,000 gliders, according to the ABC.
+
+The opening comes as the timber industry waits for detail on Labor's promise to end public native forest logging by 2030. The ABC said Nationals leader Gurmesh Singh linked the recent closure of a Kyogle mill, which cost nearly 80 families their jobs, to the park decision, and Timber NSW said the lack of an industry plan left workers in doubt. The forestry plan is due after the March state election.
+
+Man shot dead in Canley Heights pub
+
+A man in his 40s was shot dead inside the Canley Hotel in Canley Heights, in Sydney's south-west, at about 11:45am on Friday, ABC News reported. Superintendent Craig Middleton described it as a targeted attack with "all the hallmarks of organised crime", the ABC said, adding that the man was about to sit down to eat when he was shot. SBS News also reported that police believe the attack was targeted, and the ABC said the homicide squad is working to identify those involved. Local federal MP Dai Le said the area needs more policing.
+
+Queensland Museum shelves frontier violence exhibition
+
+The Queensland Museum has put on hold an exhibition about the Native Mounted Police that was due to open in September, ABC News reported on 5 December. The show followed about six years of work and $2.5 million in research. The museum said the exhibition was paused until traditional owners could be properly consulted. Lead archaeologist Professor Lynley Wallis and historian Henry Reynolds criticised the decision.
+
+The ABC reported that Professor Wallis said she had been told the show was politically unpalatable, which the museum denies. The ABC said it found no evidence of political pressure, and a former board chair said there was none.
+
+Questions over North Adelaide golf course advice
+
+Documents released to the South Australian parliament show the Department of the Premier and Cabinet hired 54, a firm with a small shareholding in LIV Golf, to prepare the business case for the $45 million North Adelaide Golf Course redevelopment, ABC News reported on 5 December. Liberal upper house leader Nicola Centofanti said the arrangement did not pass the pub test and called for the full business case to be published.
+
+State Development Minister Chris Picton said LIV Golf and the redevelopment were separate projects and that KPMG had reviewed the business case, according to the ABC. LIV Golf's planned Adelaide event was cancelled in November, but the government says the redevelopment will go ahead.
+
+Sources: ABC News, "Father of youngest Bondi terror attack victim embraces police officer as Jewish seniors to be honoured", 5 December 2026; SBS News, "Jewish leaders embrace Hanukkah light amid dark warnings", Saturday Bulletin, 5 December 2026; ABC News, "Police presence heightened during Hanukkah and Bondi terror attack anniversary", 3 December 2026; ABC News, "Great Koala National Park opens on NSW mid north coast as timber industry faces uncertain future", 5 December 2026; SBS News, "NSW opens Great Koala National Park in major conservation milestone", 5 December 2026; ABC News, "Man shot dead in targeted attack at Canley Heights pub in south-west Sydney", 4 December 2026; ABC News, "Queensland Museum 'pause' on frontier violence exhibition labelled 'censorship'", 5 December 2026; ABC News, "Opposition questions LIV Golf backer's involvement in North Adelaide Golf Course re-development", 5 December 2026.
+
+Photo: Parliament House, Brisbane, historical photograph from the State Library of Queensland via Wikimedia Commons (no known copyright restrictions).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_House_Brisbane_1891_%287960199232%29.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'nz-fresh-election-poll-opportunity-hold-bottom-lines-2026',
     publishedAt: '2026-12-04T21:30:00.000Z',
     category: 'editorial-view',
