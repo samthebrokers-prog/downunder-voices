@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '6 December 2026',
+    image: '/editorial-cartoons/2026-12-06-spare-tyre-does-the-driving.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a hot country road in regional South Australia: a weary fictional farmer in an akubra and checked shirt stands by his jacked-up ute with a flat front tyre, holding a wheel brace with another tyre at his side, while the ute tray carries a roped stack of tyres tagged spares — this week; a cheerful fictional woman in a sun hat holds a road map, points down the road and says left at the duck pond, right at the crater, and we’re nearly home; the road is full of potholes, ducks paddle in a huge water-filled one with a sign reading fixed, covered, and a rough surface sign says next 80 km; gum trees, a windmill, sheep, fences, a magpie, a discarded tyre and a bent rim fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Out here, the spare tyre does most of the driving',
+    headline: 'Out here, the spare tyre does most of the driving',
+    summary:
+      'Drivers in South Australia’s South East say worn country roads and potholes are costing them hundreds of dollars a time in blown tyres and bent rims, with a local repairer reporting one or two such jobs every week. Local representatives say maintenance funding is not keeping up, while the state’s transport department says heavy rain has sped up road wear and points to repair projects in the region.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-06/sa-drivers-bear-cost-of-pothole-pain/107455732',
+    sourceLabel:
+      'ABC News — regional South Australian drivers count the cost of potholes in tyres and rims',
+    question: 'How many tyres have the roads near you cost you this year? Tell us below.',
+  },
+  {
     date: '5 December 2026',
     image: '/editorial-cartoons/2026-12-05-original-hop-on-ferry.png',
     alt: 'Black-and-white pen-and-ink newspaper cartoon of an original wallaby family riding safely in an ancient outrigger canoe across choppy open sea toward a distant island; an adult wallaby stands at the bow, another sits beside a woven travel bundle, and an impatient joey peeks from a pouch asking are we there yet; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The original hop-on ferry',
