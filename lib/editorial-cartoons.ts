@@ -12,6 +12,19 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '5 December 2026',
+    image: '/editorial-cartoons/2026-12-05-original-hop-on-ferry.png',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon of an original wallaby family riding safely in an ancient outrigger canoe across choppy open sea toward a distant island; an adult wallaby stands at the bow, another sits beside a woven travel bundle, and an impatient joey peeks from a pouch asking are we there yet; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The original hop-on ferry',
+    headline: 'The original hop-on ferry',
+    summary:
+      'An ANU-led international research team has found evidence that people transported live wallabies more than 100 kilometres across open sea to Fordata Island about 42,000 years ago. Bones of an agile wallaby and a pademelon were found in archaeological layers associated with the island’s earliest known human occupation, pushing back the earliest known animal sea transport by about 20,000 years.',
+    sourceUrl:
+      'https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago',
+    sourceLabel:
+      'Australian National University — wallabies were carried across the sea 42,000 years ago',
+    question: 'What would you pack for a 100-kilometre canoe trip with a family of wallabies? Tell us below.',
+  },
+  {
+    date: '5 December 2026',
     image: '/editorial-cartoons/2026-12-05-free-containers-empty-stand.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a supermarket aisle under a hanging banner reading Free Containers: a fictional shopper beside a full trolley holds up her phone showing 128 points and says she has saved up 128 points for her free containers, while a cheerful fictional staff member in a cap and apron gestures at a completely empty display stand, with every tag reading 0 left, one lonely lid, a cobweb and a tiny card saying while stocks last, and says great news, the stand is still fully available; a stack of boxes marked Empty and a wet-floor sign stand nearby; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says 128 points and nothing to put them in',
     headline: '128 points and nothing to put them in',
