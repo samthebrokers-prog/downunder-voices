@@ -31,6 +31,480 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'rates-cap-library-pool-closures-councils-need-funding-not-a-straitjacket-2026',
+    publishedAt: '2026-12-06T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A 4% rates cap is already closing libraries and pools. Councils need a funding fix, not a straitjacket`,
+    summary: `From Hutt City to Palmerston North, councils are drawing up lists of libraries, pools and community services to cut so they can live within a proposed 4% cap on rates rises. The cap should be rethought before it becomes law.`,
+    body: `A rates cap sounds like a gift to every household. Nobody enjoys opening a rates bill that has jumped by ten per cent. But the plan to limit council rates rises to 4% a year is starting to show its real price, and it is being paid in library hours, swimming pools and community halls.
+
+What has been proposed
+
+In August the Local Government Minister, Simon Watts, announced a target range of 2% to 4% for annual rates rises, with 4% as the hard limit. According to the Otago Daily Times and interest.co.nz, the cap would apply from 1 July 2029 if the next Parliament passes it, though councils must already take the range into account when they prepare long-term plans. Spending on water services, and fees and charges, would sit outside it. An independent regulator would oversee the system, councils could seek exemptions after disasters or where there is a "justified need", and the range would be reviewed every six years. The bill passed its first reading before the election and now waits for whoever forms the next government.
+
+Mr Watts described the cap as "a brake on excessive increases". He has said the average household would save around $34 a year.
+
+Thirty-four dollars. Keep that number in mind.
+
+What councils are now proposing
+
+In November, 1News reported on the options in Hutt City Council's draft long-term plan. Under the option that keeps rates rises to 4%, the council would close all of its summer pools and reduce its community hubs and libraries from eight to five, selling the sites in Naenae, Eastbourne and Petone. Options that keep all eight communities served needed rates rises of around 7% to 8%, and even then with fewer opening days. The mayor, Fauono Ken Laban, put it simply: "Nobody wants to close a pool, nobody wants to close a library."
+
+This month Palmerston North became the latest council reported to be looking at closing libraries. The Post has reported that the city council is searching for about $16 million in savings as its projected rates rise tops 10%, and RNZ reported that closing libraries is among the options being considered.
+
+These are not isolated cases. Earlier this year Tauranga City Council stopped Sunday opening at Greerton and Pāpāmoa libraries and at Ōtūmoetai Pool to save, according to 1News, roughly $140,000 a year between them. Whangārei closed its central library on Sundays, prompting one resident to call it "cultural vandalism". Those decisions were made before any cap was in force. A hard legal limit will make them routine.
+
+Why the maths does not work
+
+Local Government New Zealand's president, Rehette Stoltz, warned when the cap was announced that "the maths just doesn't add up and something will have to give." She was right, and we can now see what gives first.
+
+Councils are not running up costs for fun. They are paying for roads, pipes, flood protection and resilience after years of storms, for insurance premiums that have soared, and for construction costs that rose sharply after the pandemic. Their main source of income is rates. Unlike central government, they cannot borrow without limit, cannot tax income or spending, and do not collect a share of GST from the new homes and businesses their infrastructure makes possible.
+
+Put a ceiling on the one revenue tool councils have, without giving them any other, and the result is predictable. The costs that cannot be cut, such as debt servicing, insurance, roading and legal duties, stay put. The services that can be cut, such as libraries, pools, community centres and parks, are the ones that go.
+
+Those are exactly the services that matter most to people without much money. A library is where a child without a laptop does homework, where a pensioner reads the paper, where a new migrant gets help with a CV, and where people come in out of the heat or the cold. A public pool is where kids learn to swim in a country surrounded by water. Swapping those for a saving of about $34 a year on an average bill is a bad trade for most families.
+
+A better approach
+
+Wanting rates kept under control is reasonable. Ratepayers deserve value for money, and councils should be pushed to justify every increase. But the answer is a funding partnership, not a straitjacket.
+
+First, the next Parliament should not pass the cap in its current form. A limit set in Wellington without any new funding for councils simply moves the pain from the rates bill to the library door.
+
+Second, councils need a fairer share of the growth they enable. When a council builds the pipes and roads for a new subdivision, the Crown collects GST, income tax and company tax from the activity that follows, while the council is left with the debt. Sharing some of that revenue back would ease pressure on rates without cutting services.
+
+Third, central government should stop handing councils new duties without the money to carry them out, and should take a bigger share of the cost of climate resilience. Flood protection for a small district is a national problem, not one for a few thousand ratepayers to fund alone.
+
+Fourth, if a cap of some kind survives, core community services such as libraries and pools should be protected, so that councils are not pushed into closing them first because they are the easiest line to cut.
+
+The parties now negotiating
+
+The bill's future now sits with the parties forming the next government. Opportunity, which is in talks with National, has long argued for evidence-based policy and fairer ways to fund public services. It has a real chance to insist that any rates reform comes with proper funding tools rather than closures. Labour and the Greens, from opposition, should keep making the case that local services are part of the social fabric, not optional extras.
+
+The government's case
+
+Supporters of the cap argue that rates have risen far faster than incomes in recent years and that households, especially retired people on fixed incomes, cannot keep absorbing double-digit increases. They say councils have too often spent on vanity projects and bloated back offices, and that a firm limit will force better discipline. Mr Watts has also said that how councils prioritise their spending is a matter for them.
+
+There is something in that. Some councils have spent poorly, and every ratepayer has a story about a project that went over budget. But the first wave of proposals tells its own story. When councils are given a hard limit and no new tools, they reach for the services people use every day.
+
+What happens next
+
+Hutt City, Palmerston North and many other councils will consult on their plans over the summer. Anyone who values a local library or pool should make a submission. And the parties now deciding the shape of the next government should be honest with voters: a 4% cap without a funding fix is not a free saving. It is a decision to close things.
+
+Sources: Otago Daily Times, "Govt puts 4% cap on council rates rises", 25 August 2026; interest.co.nz, "Government moves to cap council rates increases as 'a brake on excessive increases'", 25 August 2026; 1News, "'Nobody wants to close a pool' - councils struggle with proposed rates cap", 23 November 2026; The Post, "Palmerston North council seeks $16m in savings as rates rise tops 10%", December 2026; RNZ, "Palmerston North becomes latest city to consider closing libraries to cut costs", December 2026; 1News, "'Shocking situation': Two Tauranga libraries, pool lose Sunday hours", 13 May 2026; 1News, "'Cultural vandalism': Whangārei residents fume over Sunday library closure", 19 March 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/rates-cap-library-pool-closures-councils-need-funding-not-a-straitjacket-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'nicotine-pouches-pause-legalisation-protect-young-people-2026',
+    publishedAt: '2026-12-06T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Nicotine pouches are spreading fast. Pause the plan to legalise them and protect young people first`,
+    summary: `Use of oral nicotine pouches among New Zealand smokers has jumped in a year, and most users buy them from shops where sale is illegal. Health experts say the plan to open up the market should wait for the evidence.`,
+    body: `New Zealand has seen this film before. A new nicotine product arrives, it is sold in bright packs and sweet flavours, adults are told it will help smokers quit, and within a few years teenagers are hooked. That was vaping. Health experts are now warning that nicotine pouches could be the sequel, and the country should listen before the law is changed to open up the market.
+
+What the numbers show
+
+Oral nicotine pouches are small sachets placed under the lip. Under current law, according to the Ministry of Health, it is illegal to import them for distribution or retail sale unless they are approved as a medicine or psychoactive substance. People may import tobacco-based pouches for their own use.
+
+Yet pouches are clearly being sold here. In October, Health Coalition Aotearoa and the Public Health Communication Centre published survey findings from adults who smoke. Awareness of pouches rose from 22% in 2025 to 37% in 2026. Current use rose from 1% to 14%. Of current users, 68% said they bought pouches from a dairy, petrol station, vape shop or tobacco store, and 95% said promotions were available. Both the sales and the promotions, the researchers noted, are illegal.
+
+That is a market growing in plain sight, ahead of the law and ahead of enforcement.
+
+The plan to legalise
+
+The coalition government has been working to change that law. Reform of vaping, smokeless tobacco and oral nicotine products was part of the 2023 coalition agreement, and according to the Public Health Communication Centre in November, Cabinet material shows legislation is being prepared to allow commercial sale of oral nicotine products, with over-the-counter sales targeted for 2027. The centre says the Cabinet paper offered no supporting evidence and left out earlier Ministry of Health advice warning of harm, dependence and uptake by children and adolescents.
+
+Calvin Cochran, a University of Otago researcher, has warned that New Zealand "risks repeating the experience of youth vaping" if pouches are widely marketed. Professor Janet Hoek of Health Coalition Aotearoa has urged the incoming government to pause legalisation until independent research shows the products are safe and effective, and warned that the change could open the door to other new tobacco products.
+
+The World Health Organization warned in May that pouches are being aggressively marketed to young people. Australia has banned personal importation, and other countries have added safeguards.
+
+A record that should worry us
+
+This is the same government that, in February 2024, repealed under urgency Labour's world-leading smokefree generation law, the cut in the number of tobacco retailers, and the plan to lower nicotine in cigarettes. Polling at the time found most New Zealanders opposed the repeal. Those measures were built on evidence and aimed at ending smoking for good. Replacing them with a looser market for new nicotine products is the wrong direction.
+
+The centre-left approach is straightforward. If a product genuinely helps adults quit smoking, prove it. As Calvin Cochran has pointed out, companies already have a path: seek approval as a cessation medicine through Medsafe. That route puts the burden of proof where it belongs, on the companies selling the product.
+
+What should happen now
+
+First, enforce the law that exists. If pouches are being sold in dairies and petrol stations, the Ministry of Health needs the resources to stop it, and fines should be large enough to bite.
+
+Second, the incoming government should pause the legalisation plan until there is independent evidence on harms, benefits and youth uptake.
+
+Third, if pouches are ever allowed, they must come with strict limits on flavours, nicotine strength, advertising and where they can be sold, set in law before the first legal pack goes on a shelf, not years later.
+
+The other side
+
+Supporters of legal pouches argue that regulated sale is better than an unregulated grey market, and that pouches are far less harmful than cigarettes. They point to Sweden, where use of oral nicotine products is common and smoking rates are very low. They say setting clear rules now is the best way to avoid a repeat of the unregulated arrival of vapes.
+
+Those are fair points, and nobody disputes that a pouch is less dangerous than a cigarette. But the lesson from vaping is that harm reduction for adult smokers can quickly become a new addiction for young people who never smoked. New Zealand should get the evidence and the safeguards first.
+
+Sources: Ministry of Health, "Overview of tobacco-based and synthetic-based oral nicotine products" (accessed 7 December 2026); Health Coalition Aotearoa, "Awareness and use of nicotine pouches rising in New Zealand", 7 October 2026; Public Health Communication Centre, "Rapid rise in oral nicotine pouch use highlights need for vigilance", 7 October 2026; Public Health Communication Centre, "Government moves to legalise nicotine pouches despite health warnings", 5 November 2026; Health Coalition Aotearoa, "Legalising oral nicotine products could open door to new tobacco products", 12 November 2026; 1News, "Smokefree laws: Govt to repeal legislation under urgency", 27 February 2024.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nicotine-pouches-pause-legalisation-protect-young-people-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'victoria-mental-health-supported-housing-fund-the-support-now-2026',
+    publishedAt: '2026-12-06T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Victoria promised homes with support for people with mental illness. Fund the support now`,
+    summary: `Documents show promised support funding for mental health housing in Victoria was quietly pushed back to 2028-29. Homes built on that promise are at risk of standing half-empty, and the money should be restored without delay.`,
+    body: `Housing alone does not keep someone with serious mental illness well. A home with the right support around it can. That was the simple, powerful idea behind one of the key recommendations of Victoria's Royal Commission into the Mental Health System, and it is now at risk because the support money did not arrive.
+
+What happened
+
+According to documents obtained by the ABC under freedom of information, funding for the wraparound support attached to new social housing for Victorians living with mental illness was deferred to 2028-29. The decision sat inside the 2024-25 state budget and was not announced.
+
+The royal commission had recommended 2,000 homes with tailored support, with the first 500 expected by 2026-27. The ABC reports that about $40 million that had been set aside for support was never delivered. Community housing providers built and financed homes on the understanding that support funding would follow. Some homes are now harder to fill, partly because people's NDIS plans have been reduced.
+
+Professor Patrick McGorry, one of the country's best-known mental health experts, told the ABC: "Reading those documents, I believe we were deceived."
+
+Why this matters
+
+People living with serious mental illness are far more likely than others to cycle between hospital, unstable housing and homelessness. Every time that happens it costs them their health and it costs the public in emergency department visits, inpatient beds, police time and crisis services. Supported housing breaks that cycle. A tenant has a secure home, and a support worker helps with medication, appointments, budgeting and connection to the community.
+
+Without the support, a new unit is just a unit. Providers cannot safely house people with complex needs without staff, so homes sit empty or go to other tenants while the people the royal commission was meant to help keep waiting.
+
+The deferral was a mistake. A progressive government should be judged on whether it keeps its word to the most vulnerable people, and it is fair to say this decision fell short. Those who believe in strong public services should say so plainly when a promise is broken, whoever breaks it.
+
+What should happen now
+
+Victoria's new Coalition government has promised to review how the royal commission's recommendations are being put into practice. That review should not become another reason to wait. Three steps would make a difference quickly.
+
+First, restore the deferred support funding in the next budget update, so homes already built can be filled with the people they were designed for.
+
+Second, give community housing providers a firm, multi-year funding commitment, so they can hire and keep skilled staff instead of operating year to year.
+
+Third, Canberra and the states should settle who pays for psychosocial support for people outside the NDIS, a gap that has been left open for too long and that this case shows clearly.
+
+The other side
+
+Defenders of the former government can point out that it faced heavy budget pressure, high debt and competing demands across health and housing, and that it had already funded a large mental health reform program, including a dedicated levy on large employers. Some will also say that reforms on this scale take time and that timelines often shift.
+
+Budgets are hard, and no government can do everything at once. But this was a specific promise made in response to a royal commission, homes were built on the strength of it, and the support was the part that made the policy work. Restoring it is the least that people with mental illness, and the organisations that trusted the commitment, should expect.
+
+Sources: ABC News, "Former Labor government quietly deferred promised mental health support funding", 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/victoria-mental-health-supported-housing-fund-the-support-now-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 7 December: Piastri second in Abu Dhabi finale, Niemann wins Australian Open in playoff`,
+    summary: `Oscar Piastri finished second to Max Verstappen in the last Formula 1 race of the season as Kimi Antonelli took the world title. Joaquin Niemann won the Australian Open golf in a playoff, and the Black Ferns Sevens thrashed Australia in Cape Town.`,
+    body: `A big weekend of sport ended with an Australian on the podium in Abu Dhabi, a playoff finish at Kingston Heath and another title for New Zealand's women's sevens side. Attention now turns to Perth, where Australia and New Zealand open a four-Test series on Wednesday.
+
+Piastri second as Antonelli takes the title
+
+Oscar Piastri finished second in the Abu Dhabi Grand Prix, the last race of the 2026 Formula 1 season, 1.672 seconds behind Red Bull's Max Verstappen, according to Sky Sports. Mercedes driver Kimi Antonelli finished third and was crowned world champion.
+
+Piastri started fifth and was leading his McLaren teammate Lando Norris at half distance, the ABC reported, but lost time when the team let Norris pit first, and Verstappen passed him with under two laps left. Norris was later given a five-second penalty for gaining a lasting advantage at Turn 6, dropping him to fifth. Sky Sports reported that the penalty left Red Bull third in the constructors' standings, one point ahead of McLaren.
+
+Niemann wins Australian Open in a playoff
+
+Chile's Joaquin Niemann won his second Australian Open at Kingston Heath in Melbourne, the ABC reported. He three-putted the 72nd hole to fall into a playoff with Japan's Ryo Hisatsune at 14 under par, then birdied the first extra hole. Hisatsune had shot a course-record 63 in the final round.
+
+Min Woo Lee finished third at 13 under after a bogey-free 65. Marc Leishman, at 12 under, earned a place in next year's Open Championship at St Andrews, and Elvis Smylie finished tied fifth. Niemann told the ABC: "It's an amazing feeling."
+
+Australia brace for a tough Perth crowd
+
+Australia's cricketers have been preparing for the possibility of boos from their own fans when the first Test against New Zealand starts at Perth Stadium on Wednesday, The Independent reported. The ball-tampering affair of 2018 is back in the news after former coach Darren Lehmann claimed the whole team knew of the plan; Pat Cummins and the bowlers from that Cape Town Test deny any wrongdoing.
+
+Travis Head recalled West Australian crowds booing the team after Justin Langer's departure as coach in 2022, and urged fans to get behind the side, including likely debutant Corey Rocchiccioli. Cricket Australia confirmed last month that veteran spinner Nathan Lyon had been left out of the squad. The four-Test series ends at the SCG in early January.
+
+Black Ferns Sevens claim 50th title
+
+The Black Ferns Sevens beat Australia 41-10 in the final in Cape Town to win their 50th World Series tournament, 1News reported. It was New Zealand's second straight title of the season after Dubai. Kelsey Teneti and Kavanah Lene each scored two tries, and Teneti was named player of the final for the second tournament in a row.
+
+The All Blacks Sevens finished fifth, beating Australia 17-12 in their play-off, while Argentina won the men's title. The series moves to Singapore at the end of January.
+
+Adesanya reveals foot injury after fifth straight loss
+
+New Zealand's Israel Adesanya lost a unanimous decision to Roman Kopylov in the main event of UFC Saudi Arabia in Riyadh, Yahoo Sports reported. Kopylov took the fight on three days' notice after Shara Magomedov withdrew through illness. Adesanya said he hurt his foot early in the fight, adding: "But I kept on throwing it." It was his fifth defeat in a row.
+
+Phoenix bounce back
+
+In the A-League Men, Wellington Phoenix came from behind to beat Adelaide United 2-1 at home, according to the club. Corban Piper and Rafael Durán scored after Juan Muñiz had given Adelaide an early lead. The win follows the Phoenix's first loss of the season and sets up a top-of-the-table clash with Western Sydney.
+
+Sources: Sky Sports, 6 December 2026; ABC News, 6 December 2026 (two reports); The Independent via Yahoo Sports, 6 December 2026; cricket.com.au, 27 November 2026; 1News, 7 December 2026; Yahoo Sports, 6 December 2026; Wellington Phoenix, 6 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-7-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 7 December: Gales up to 140km/h for the South Island, memorial for Auckland's forgotten ashes`,
+    summary: `A fast-moving front is bringing severe gales and heavy rain to the South Island and lower North Island. In Auckland, a memorial now marks the grave of nearly 2,000 people whose ashes were moved without their families knowing.`,
+    body: `Wild weather is the main concern for many New Zealand communities this week, while in Australia crews are still fighting fires in Tasmania. Here are the community stories that matter today.
+
+Severe gales and heavy rain sweep in
+
+A fast-moving front is reaching the south of the South Island today and central New Zealand on Tuesday, 1News reported. MetService has forecast gusts of up to 120km/h across the south and east of the South Island and in Wellington and Wairarapa, and up to 140km/h in exposed parts of the Canterbury High Country, where there is a moderate chance of a red warning.
+
+Orange wind warnings cover a large area, from Fiordland and Southland to Otago, Canterbury High Country, Marlborough and Wellington, with heavy rain warnings for the West Coast, western Southland and the Tararua Range. Strong winds are the main risk on Arthur's Pass and Lewis Pass, and drivers are being told to check NZTA updates. On Saturday slips closed State Highway 6 between Makarora and Haast for several hours. MetService meteorologist Gerard Bellam said: "I wouldn't be travelling myself in those sort of conditions."
+
+Memorial for nearly 2,000 forgotten people
+
+A memorial has been unveiled at Auckland's Waikumete Cemetery for almost 2,000 people whose ashes were moved in 1978, mostly without their families' knowledge, 1News reported. Families had paid for individual vaults in the crematorium between 1920 and 1970. When the ashes were later sealed in underground vaults, the council of the day relied on newspaper notices rather than contacting next of kin.
+
+Surveyors found the grave about 15 metres from where records said it was. A QR code linking to the names will be added and families can order individual plaques. Campaigner Terry Fergusson-Hughes said: "These people were searched for, spoken for and remembered."
+
+Health agencies warn on HIV tests for Pacific travellers
+
+The World Health Organization and UNAIDS have warned Pacific countries against mandatory HIV testing linked to travel, after Nauru introduced a law requiring people travelling from Fiji to be tested, the Fiji Sun and UNAIDS reported. The agencies say forced testing does not work as public health policy and can increase stigma and discourage people from getting tested. Their joint statement said: "People living with HIV do not pose a public health threat simply because they cross borders." The issue matters for Pacific families and workers who travel regularly between the islands, New Zealand and Australia.
+
+Tasmania's fire crews battle the wind
+
+On Tasmania's East Coast, an uncontrolled fire near Triabunna had burnt about 2,125 hectares by Sunday, the ABC reported. Around 70 firefighters from the Tasmania Fire Service, Parks and Wildlife and Sustainable Timber Tasmania were working on it, but winds gusting to around 100km/h disrupted back-burning. A smoke alert covered Triabunna and Maria Island.
+
+On Flinders Island, a fire that has burned since 19 November caused no new property losses, and thermal imaging aircraft are due to arrive on Tuesday. Incident controller Aaron Blizzard urged residents: "Stay informed, please don't be alarmed, but monitor conditions."
+
+Fire truck catches fire inside Melbourne station
+
+A 21-year-old fire truck caught fire inside Clayton fire station in Melbourne's south-east late on Saturday, the ABC reported. Crews put it out in about ten minutes; one firefighter suffered smoke inhalation but did not need hospital treatment. The firefighters' union said the incident showed the state of the fleet. An auditor-general report in October found almost 60% of Fire Rescue Victoria's 184 trucks were more than 15 years old, and the new state government has promised $160 million over four years.
+
+Sources: 1News, 5, 6 and 7 December 2026; UNAIDS Asia-Pacific, 4 December 2026; Fiji Sun, 5 December 2026; ABC News, 6 December 2026 (two reports).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-7-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 7 December: Lower Hutt protest over state home sales, Meta removes 750,000 more teen accounts`,
+    summary: `Residents in Lower Hutt are protesting against the sale of 29 Kāinga Ora homes while hundreds of local households wait for social housing. Meta has removed another 750,000 accounts belonging to Australians under 16.`,
+    body: `Housing, children's safety online and family violence lead today's social issues news on both sides of the Tasman.
+
+Lower Hutt residents protest state home sales
+
+Residents of Fairfield in Lower Hutt have held their second protest in two weeks against Kāinga Ora's plan to sell 29 state homes, 1News reported. They want the sale paused until a new government is formed. There are 339 Lower Hutt households on the social housing waitlist, and Labour leader Chris Hipkins has written to Kāinga Ora asking for the sale to be put on hold.
+
+Kāinga Ora's Wellington regional director, Sarah Wilson, said the sale is part of a national review of older homes that are expensive to maintain, that redeveloping the site did not offer good value, and that every home sold will be replaced with a new one in the region. The Reverend Martin Robinson said: "To sell off prime public land where great houses could be built, it's a tragedy."
+
+Meta removes 750,000 more under-16 accounts
+
+Meta has removed another 750,000 accounts belonging to Australians under 16, taking its total to 1.5 million as the social media minimum age law nears its first anniversary, the ABC reported. More than a million of those were on Instagram.
+
+The eSafety Commissioner opened investigations into Meta, Snapchat, TikTok and YouTube in March, but nine months later no findings or penalties have been announced. Parliament has doubled the maximum fine to $109 million. An eSafety survey found 81% of under-16s were still using at least one restricted platform in March, only slightly down from before the law. Communications Minister Anika Wells said: "We know there are still far too many kids on social media."
+
+Domestic violence programs reaching boys as young as 12
+
+Programs that work with domestic violence offenders in Queensland are now seeing boys as young as 12 who are struggling with hostility towards women, the ABC reported. The Domestic Violence Action Centre in Ipswich and Toowoomba supported more than 9,000 victims last year, and nearly half had experienced non-lethal strangulation. University of Melbourne research cited by the ABC found boys aged 13 to 17 are the group most likely to hold hostile attitudes towards women, yet fewer than 2% of men who use violence against partners take part in behaviour change programs.
+
+The centre's Amie Carrington said: "The prevalence of the use of non-lethal strangulation is increasing year on year."
+
+Health NZ keeps review of troubled GP operator secret
+
+Health New Zealand has refused to release a review of Omnihealth, the operator of about 15 medical practices, including the troubled Tararua Health Group, the Otago Daily Times reported, republishing RNZ. Health NZ and the primary health organisation that commissioned the desktop review withheld it under the Official Information Act, citing confidentiality and commercial sensitivity.
+
+Health NZ took over Dannevirke Community Hospital in October after safety concerns. In Pahīatua the medical centre was sold after seven staff resigned, and another practice lost its last onsite GP in November and now relies on telehealth. For Tararua residents, it means less local access to doctors and few answers about what went wrong.
+
+Sources: 1News, 7 December 2026; ABC News, 6 December 2026; ABC News, 7 December 2026; Otago Daily Times (RNZ), 5 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-7-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 7 December: US disables tanker in Gulf of Oman, Fonterra admits milk-dumping wording was wrong`,
+    summary: `US forces disabled an Angola-flagged tanker trying to get around the blockade of Iranian oil, keeping pressure on fuel and freight costs. Fonterra's chief executive says its application to dispose of up to 22 million litres of milk was poorly worded.`,
+    body: `Conflict in the Gulf continues to shape shipping and fuel costs for Australia and New Zealand, while closer to home Fonterra has moved to calm a row over milk disposal and Western Australia has finished the first stage of a major port upgrade.
+
+US disables tanker in the Gulf of Oman
+
+A US military aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman on Sunday after warning its crew, Anadolu Agency reported, citing US Central Command. CENTCOM said the vessel had left an Iranian port, ignored directions and repeatedly tried to evade US forces. No injuries to the crew were reported.
+
+Since July, US forces have redirected 166 ships and disabled seven as part of the blockade on Iranian oil, according to CENTCOM. With the Strait of Hormuz effectively shut, Brent crude was about US$91.63 a barrel, the ABC reported on Monday. Both countries import nearly all their refined fuel, so the conflict keeps pressure on petrol, diesel and freight prices.
+
+Fonterra says milk-dumping wording was "not quite right"
+
+Fonterra chief executive Richard Allen has conceded the co-operative got the wording wrong in its application to Canterbury's regional council to dispose of up to 22 million litres of raw milk, 1News reported. The application's technical memo had said surplus milk would require disposal during the peak of the 2027 financial year because of South Island processing limits.
+
+On TVNZ's Q+A, Mr Allen said the consent was intended only as a last resort for floods, storms or major mechanical failures, and that Fonterra would fix the wording. "We just weren't consistent in our language," he said.
+
+Australia and New Zealand back shadow fleet crackdown
+
+Australia and New Zealand were among about 40 countries that signed a statement in Paris on Friday promising a tougher crackdown on Russia's "shadow fleet" of ageing tankers, Al Jazeera reported. The measures include more boarding and inspections in line with international law, sanctions on more vessels, closing loopholes around false flags, and targeting companies that provide flags, insurance and port services. Uninsured, poorly maintained tankers pose a pollution and safety risk for shipping lanes worldwide.
+
+Dampier port upgrade reaches first milestone
+
+Pilbara Ports has finished building the Dampier Bulk Handling Facility, the first of three stages of the Dampier Cargo Wharf projects, Daily Cargo News reported. The Australian and Western Australian governments are jointly funding the work with $494 million, and the Northern Australia Infrastructure Facility committed $160 million to this stage. Perdaman, which is building a urea plant nearby, is the foundation customer and plans to start exporting next year. WA Ports Minister Stephen Dawson called it "a significant milestone for the Port of Dampier". Work has started on the next stage, a link bridge.
+
+Panama Canal cuts ship draught after record dry month
+
+The Panama Canal will reduce the maximum draught at its largest locks from 15.24 metres to 14.94 metres from 27 December, after the driest November on record in its watershed, Splash247 reported. Daily capacity stays at 34 ships, but heavier vessels will need to carry less. Combined with the disruption in the Gulf, it adds to pressure on global shipping costs that flow through to goods arriving in Australian and New Zealand ports.
+
+Sources: Anadolu Agency, 6 December 2026; ABC News, 7 December 2026; 1News, 6 December 2026 and 24 November 2026; Al Jazeera, 4 December 2026; Daily Cargo News, 4 December 2026; Splash247, December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-7-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 7 December: RBA tipped to hold the cash rate, Wall Street slides on AI sell-off`,
+    summary: `Most economists expect the Reserve Bank of Australia to hold the cash rate at 4.85% on Tuesday after five increases this year. Wall Street fell sharply on Friday as AI stocks were sold off and US jobs data disappointed.`,
+    body: `Mortgage holders on both sides of the Tasman have a big week ahead, with the Reserve Bank of Australia meeting on Tuesday and the Reserve Bank of New Zealand on Wednesday. Here is the rest of the day's business and cost of living news.
+
+RBA expected to hold after five increases
+
+Thirty-five of 37 experts surveyed by Finder expect the Reserve Bank of Australia to leave the cash rate at 4.85% when it meets on Tuesday. The rate has gone up five times this year and is at its highest level in about 18 years. Headline inflation is 4.9% and unemployment is 4.9%.
+
+Finder estimates a borrower with an average loan of about $735,000 is paying around $540 a month more than in January. Six of the experts expect another rise early next year, while 12 expect at least one cut by June. Economist Saul Eslake described policy as in "restrictive territory".
+
+Wall Street slides on AI sell-off and weak US jobs
+
+US shares fell on Friday, with the S&P 500 down 1.5% and the Nasdaq down 2.4% as investors sold artificial intelligence and chip stocks, the ABC reported. US employers cut 6,000 jobs in November when economists had expected growth, Axios reported, though the US Federal Reserve is still expected to lift interest rates this week. The Australian dollar fell 0.6% to about 65.8 US cents, which can push up the price of imported goods. Gold rose and oil eased.
+
+Fletcher Building keeps housing arm, up to 60 jobs at risk
+
+Fletcher Building says a full sale of its residential and development division is unlikely after bids did not offer appropriate value, according to a statement to the NZX. The division will move to a lower-capital model and sell land over time, and up to 60 roles are affected by a proposed restructure. Consultation with staff is starting. Chair Peter Crowley said: "We won't sell the business for less than fair value."
+
+SkyCity to pay A$21 million to settle Adelaide review
+
+SkyCity has signed a binding agreement with South Australia's consumer affairs minister and gambling regulator to settle all outstanding matters from an independent review of its Adelaide casino, the company told the NZX. It will pay a A$21 million penalty in three instalments and has committed to stronger governance and compliance at the casino.
+
+600 Australians lose $160 million in super
+
+About 600 Australians lost a combined $160 million in retirement savings after the collapse of Australian Fiduciaries, the ABC reported. Many were encouraged by advisers and lead-generation firms to move their super out of regulated funds into self-managed funds, which then invested in three schemes run by the company. ASIC cancelled its licence in July and the Federal Court ordered the schemes wound up in October. Investors may be able to seek up to $150,000 each through the Australian Financial Complaints Authority and the Compensation Scheme of Last Resort. One investor told the ABC: "The emotional toll that this takes on you is immense."
+
+The cost of putting your rubbish out
+
+New Zealand councils spent $820 million on rubbish in 2025, more than double the $330 million spent in 2015, according to Stats NZ figures reported by RNZ and published in the Otago Daily Times. Costs vary widely: some Far North households pay just under $770 a year for a private wheelie bin, while five rubbish bags cost $23 in central Christchurch and just over $21 in Wellington. Local Government New Zealand said a truck can empty hundreds of bins on a compact city route, so costs are higher in spread-out rural areas.
+
+Sources: Finder, 4 December 2026; ABC News, 7 December 2026 (two reports); Axios, 4 December 2026; NZX (Fletcher Building), 6 December 2026; NZX (SkyCity), 7 December 2026; Otago Daily Times (RNZ), 6 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-7-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 7 December: Eisenkot says he has formed a government to unseat Netanyahu, tunnel fire kills 26 in China`,
+    summary: `Israeli opposition leader Gadi Eisenkot says he has formed a government that could end Benjamin Netanyahu's time in power, though it still needs a confidence vote. A truck fire in a tunnel in southern China has killed 26 people.`,
+    body: `Israel faces a possible change of government, China is counting the cost of a tunnel disaster, and the leader of the US Senate Democrats has announced his retirement plans. Here are the main world stories.
+
+Eisenkot says he has formed a government
+
+Israeli opposition leader Gadi Eisenkot told President Isaac Herzog late on Sunday, just before a midnight deadline, that he had formed a government, Al Jazeera and the Associated Press reported. The new government still needs to win a confidence vote in the 120-seat Knesset, where 61 votes are a majority.
+
+According to AP, Eisenkot's core partners hold 47 seats, and talks with the ultra-Orthodox United Torah Judaism party were unresolved, so he may need Arab-led parties to abstain for a minority government to survive. Benjamin Netanyahu's bloc won 53 seats at the October election. Netanyahu has called any partnership with Arab-led parties a betrayal. Eisenkot said: "I am working to form the broadest possible government." If he fails, Israel could face another election as early as January.
+
+Tunnel fire in China kills 26
+
+A truck fire in the Jikeng tunnel in Ningde, in China's Fujian province, has killed 26 people, the ABC reported, citing Chinese state media. Most of the victims were passengers on a bus trapped behind the burning truck. A preliminary investigation found the truck's tyres caught fire about 600 metres from the exit; the driver unhooked the cab and drove out, leaving the trailer of plastic goods burning and filling the tunnel with thick smoke. The driver has been detained, and ten people were in hospital.
+
+Schumer to retire in 2028
+
+US Senate Democratic leader Chuck Schumer, 76, will not seek re-election in 2028, Reuters reported. He will become majority leader in January after Democrats won a 56-44 majority in the midterm elections, but some in his party want new leadership. Schumer said: "I wanted to do it on my own terms." US politics matters to Australia and New Zealand through trade, security and the AUKUS partnership.
+
+Death toll in Papua unrest reaches 62
+
+At least 62 people have been killed in unrest in Indonesia's Papua region following protests around an independence anniversary, the ABC reported. Thirty-nine of the deaths were in Wamena. The violence was sparked by false rumours that Papuan students had been killed in Sulawesi, and two people have been arrested for spreading them. President Prabowo Subianto has ordered a full investigation. The region is a close neighbour of Australia and the wider Pacific.
+
+Sources: Al Jazeera, 6 December 2026; ABC News (US)/Associated Press, 6 December 2026; ABC News, 5 December 2026; Reuters via Yahoo News, 6 December 2026; ABC News, 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-7-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 7 December: Luxon denies talks are stalling, five ministers leave in caretaker reshuffle`,
+    summary: `Christopher Luxon has rejected reports that coalition talks are moving slowly and will take over the finance portfolio as five ministers leave office. The election writ is due back today, and a coal rail blockade on the West Coast has ended with an arrest.`,
+    body: `The race to form New Zealand's next government enters a more serious phase this week, as caretaker ministers change and the official election result is formally confirmed. Here are the main national stories.
+
+Luxon rejects reports of slow talks
+
+National leader Christopher Luxon has dismissed reports that coalition negotiations are moving slowly, calling them "utter rubbish and total fabrication", 1News reported. Four parties are in the talks. Luxon said negotiators will work through the harder issues this week with ministers involved, and that he would love to have a deal done by Christmas, although that would be tight.
+
+Luxon and ACT leader David Seymour are due to meet in person in Wellington today, their first sit-down since the final result. Seymour told 1News the parties were "right on the start line", and said NZ First leader Winston Peters had been clear his party would go with the right. Late last week the Opportunity Party said its staff had met National "when National was available", a remark 1News described as a veiled dig.
+
+Luxon takes finance as five ministers depart
+
+Five ministers lose their warrants at the end of Tuesday, 1News and The Spinoff reported. Nicola Willis, Chris Bishop, Paul Goldsmith and Mike Butterick are leaving Parliament because National's large overhang left no list places for them, and Brooke van Velden did not seek re-election. Between them they held 22 portfolios, according to The Spinoff.
+
+Luxon will be acting Finance Minister from Wednesday. Tama Potaka takes housing and Treaty negotiations, Simon Watts takes infrastructure and resource management reform, James Meager takes transport, and Todd McClay takes defence and the security agencies, among other changes. The government said the moves are interim and do not signal who will hold portfolios in the next government, and caretaker rules still apply.
+
+Writ due back, Parliament clock starts
+
+The Electoral Commission expects to return the writ for the general election today, 1News and the Otago Daily Times reported. The return was delayed by National's requests for judicial recounts in Wairarapa and Hamilton East, which confirmed Labour wins in both seats. Kieran McAnulty kept Wairarapa by 71 votes and Georgie Dansey won Hamilton East by 189.
+
+The official result, released by the Electoral Commission on 27 November, gives National 40 seats, Labour 36, the Greens 17, ACT 13, NZ First 12, Opportunity 7 and Te Pāti Māori 5, in a 130-seat Parliament with an overhang of ten. Parliament must meet within six weeks of the writ being returned.
+
+Arrest ends West Coast coal rail blockade
+
+Police have removed a climate protester who spent four days in a tree blocking the rail line that carries coal from the Stockton mine on the West Coast, the Otago Daily Times reported, republishing RNZ. The man, from the group Climate Liberation Aotearoa, was taken into custody on Sunday and was due in court today. Police said the operation put people, including the protester, at risk. The group said: "We do not take this kind of action lightly." Bathurst Resources' plan to mine 20 million tonnes of coal over 25 years on the Denniston and Stockton plateaux was recently accepted into the fast-track consent process.
+
+Jones says mine opponents must accept it
+
+Caretaker Resources Minister Shane Jones says opponents of Santana Minerals' provisionally approved Bendigo-Ophir gold mine near Cromwell need to accept it as necessary, the Otago Daily Times reported. He suggested the next government could review how fast-track panel members are appointed. Opponents say the mine could pollute waterways and harm vineyards and tourism. The approval is still provisional, with a final decision due in January.
+
+Sources: 1News, 6 and 7 December 2026 (three reports); The Spinoff, 7 December 2026; Electoral Commission, 27 November 2026; Otago Daily Times (RNZ), 5, 6 December 2026 (three reports).
+
+Photo: Wellington city, February 2019, by Bengt Nyman via Wikimedia Commons (CC BY 2.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_NZ7_3367.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-7-december-2026',
+    publishedAt: '2026-12-06T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 7 December: Albanese to lead Labor to 2028 election, Australian killed in Pakistan mine attack`,
+    summary: `Anthony Albanese says he will lead Labor to the next federal election, expected in 2028, after a difficult year. An Australian army veteran was among the hostages killed in an attack on a mine in Pakistan.`,
+    body: `Federal politics, a death overseas and two tragedies on the coast lead today's Australian news.
+
+Albanese says he will lead Labor into 2028
+
+Prime Minister Anthony Albanese has said he will lead Labor to the next federal election, which he expects to be held in May 2028, and ruled out an early poll next year, the ABC reported. Speaking on Insiders, he described his government as "good" but not "perfect" and flagged a cabinet reshuffle next year because of likely retirements. He said Labor had taken lessons from its heavy defeat in the Victorian election.
+
+It has been a hard year for the government, with an inflation surge and five interest rate rises. Treasurer Jim Chalmers will release the mid-year budget update on Friday, and the ABC reported it will include more than 100 savings measures and little new cost of living relief. The federal government may also claw back some of its funding for Melbourne's Suburban Rail Loop after the new Victorian government paused the project.
+
+One Nation wants a free speech referendum
+
+One Nation has proposed a referendum to write protection for free speech into the Constitution, the ABC reported. Barnaby Joyce defended the idea, saying of online content laws: "This concerns people because it closes down the public square." He was also questioned about One Nation barring some journalists from its press conferences. Social Services Minister Tanya Plibersek called the plan a "complete distraction" and questioned spending about half a billion dollars on a referendum.
+
+Australian veteran killed in Pakistan mine attack
+
+An Australian army veteran, Shane Hudson, was among hostages killed after militants attacked the Reko Diq copper and gold mine in Pakistan's Balochistan province, where he worked as security manager, the ABC reported. The Balochistan Liberation Front claimed the attack, which began late on Friday and led to a siege lasting about a day. Prime Minister Anthony Albanese said: "Australia unequivocally condemns this terrorist attack."
+
+A spokesman for Pakistan's prime minister said his government was "profoundly sad and sorry" and promised a full investigation and a review of security at the mine. The Australian government is helping other Australians caught up in the attack and advises against all travel to the province.
+
+Two dead after charter boat capsizes off Barwon Heads
+
+Two people have died after a charter boat carrying eight people capsized off Thirteenth Beach at Barwon Heads, on Victoria's Bellarine Peninsula, on Sunday morning, the ABC reported. One person was rescued by a member of the public on a jet ski and five others by police. Six people were taken to hospital in Geelong in a stable condition. Victoria Police's marine investigation unit is investigating and will prepare a report for the coroner.
+
+Surfer killed in suspected shark attack at Narooma
+
+A man in his 20s has died in a suspected shark attack at Handkerchief Beach near Narooma on the NSW south coast, the ABC reported. Friends saw the attack from the beach early on Sunday. Scientists believe a white shark of about three metres was responsible. Beaches from Dalmeny to Bermagui were closed. Acting Inspector Clinton Oxenbridge said: "Our thoughts are with the family, friends and everyone affected by this tragic incident."
+
+Sources: ABC News, 6 December 2026 (four reports); ABC News, 7 December 2026 (two reports).
+
+Photo: Parliament House and Old Parliament House, Canberra, by Dietmar Rabich via Wikimedia Commons (CC BY-SA 4.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Canberra_%28AU%29%2C_Parliament_House_and_Old_Parliament_House_--_2019_--_1767.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'bendigo-ophir-gold-mine-fast-track-otago-water-treaty-fix-the-law-2026',
     publishedAt: '2026-12-05T21:30:00.000Z',
     category: 'editorial-view',
