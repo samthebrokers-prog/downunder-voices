@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '6 December 2026',
+    image: '/editorial-cartoons/2026-12-06-mulletfest.jpg',
+    alt: 'Black-and-white newspaper cartoon of a mullet fish sporting a mullet haircut on a winners’ podium as a fictional judge holds up a 10. Marked Satire, with the Downunder Voices masthead and a Mulletfest source note.',
+    headline: 'A mullet with an unfair advantage',
+    summary:
+      'Mulletfest listed its grand final for 5 December at Hebburn Motorsport Park in Kurri Kurri, New South Wales. The competition scores entrants on their haircut, presentation and stage presence. The fish and its perfect score are fictional.',
+    sourceUrl: 'https://www.mulletfest.com.au/venue-map/',
+    sourceLabel: 'Mulletfest Australia — 2026 grand final venue and date',
+  },
+  {
+    date: '6 December 2026',
     image: '/editorial-cartoons/2026-12-06-spare-tyre-does-the-driving.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a hot country road in regional South Australia: a weary fictional farmer in an akubra and checked shirt stands by his jacked-up ute with a flat front tyre, holding a wheel brace with another tyre at his side, while the ute tray carries a roped stack of tyres tagged spares — this week; a cheerful fictional woman in a sun hat holds a road map, points down the road and says left at the duck pond, right at the crater, and we’re nearly home; the road is full of potholes, ducks paddle in a huge water-filled one with a sign reading fixed, covered, and a rough surface sign says next 80 km; gum trees, a windmill, sheep, fences, a magpie, a discarded tyre and a bent rim fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Out here, the spare tyre does most of the driving',
     headline: 'Out here, the spare tyre does most of the driving',
