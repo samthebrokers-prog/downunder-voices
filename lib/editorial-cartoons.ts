@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '7 December 2026',
+    image: '/editorial-cartoons/2026-12-07-pipeline-springs.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a dry wheatbelt farm in Western Australia’s Midwest: a weary fictional farmer in an akubra, work shirt, shorts and boots holds an empty bucket beside a dry garden tap that gives a single drip and says tap’s off again; behind him an old rusty water pipeline on concrete stands, patched with giant sticking plasters, sprays leaks into a brand-new pond with ducks, reeds, lily pads, a frog and a drinking sheep, and a hand-painted sign in the pond reads Pipeline Springs — Est. Tuesday; a cheerful fictional woman in a sun hat and polka-dot dress sits in a deckchair with her feet in the water, raising a cup of tea and calling bring the bucket to the springs, love — the pipe’s been flowing all week; a farmhouse, rainwater tank, windmill, gum tree, fence, galah and a kelpie fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The pipeline waters everything except the house',
+    headline: 'The pipeline waters everything except the house',
+    summary:
+      'Residents around Perenjori in Western Australia’s Midwest say an ageing water pipeline keeps breaking, leaving homes and farms without water as often as once a week while leaks form pools in nearby paddocks. Local shire leaders want a long-term replacement plan, while the Water Minister says Water Corporation has stepped up inspections and maintenance.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332',
+    sourceLabel:
+      'ABC News — Midwest WA communities call for better water security after repeated pipeline outages',
+    question: 'How reliable is the water supply where you live? Tell us below.',
+  },
+  {
     date: '6 December 2026',
     image: '/editorial-cartoons/2026-12-06-mulletfest.jpg',
     alt: 'Black-and-white newspaper cartoon of a mullet fish sporting a mullet haircut on a winners’ podium as a fictional judge holds up a 10. Marked Satire, with the Downunder Voices masthead and a Mulletfest source note.',
