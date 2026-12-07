@@ -11,6 +11,19 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '8 December 2026',
+    image: '/editorial-cartoons/2026-12-08-boat-ramp-sure-catch.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon at a Coromandel boat ramp: a grinning fictional fisherman in a bucket hat, fish T-shirt, board shorts and jandals holds a rod and waves up at a licence plate camera on a tall pole, while a ute backs a trailer and tinny down the ramp; a fictional woman in a cap and life jacket sits in the boat, points at the camera and says well, one of us is guaranteed a catch; dashed lines run from the camera to the trailer number plate, a seagull stands on the camera, and a sign reads Smile! Plate cameras in operation, $36 a day; a pōhutukawa tree, bush-clad hills, a pay-here board, a jetty, a moored yacht and shags on a post fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Boat ramp cameras: the only sure catch on the Coromandel',
+    headline: 'Boat ramp cameras: the only sure catch on the Coromandel',
+    summary:
+      'Thames-Coromandel District Council is considering licence plate cameras at 11 pay-to-use boat ramps to make sure launch fees are paid, at about $22,880 per camera. Some local board members say the fees already frustrate boaties and want to discuss simpler pay-per-launch options before anything is installed.',
+    sourceUrl:
+      'https://www.1news.co.nz/2026/12/04/revenue-leakage-licence-plate-cameras-eyed-for-coromandel-boat-ramps/',
+    sourceLabel:
+      '1News / Local Democracy Reporting — Coromandel council looks at plate cameras for boat ramp fees',
+    question: 'Should boat ramps charge a fee, and how should it be collected? Tell us below.',
+  },
+  {
     date: '7 December 2026',
     image: '/editorial-cartoons/2026-12-07-pollen-roster.jpg',
     alt: 'Black-and-white newspaper cartoon: a bee in a headset works on a large roster at a desk while bees with satchels queue in a flowering orchard. Marked Satire, with the Downunder Voices masthead and ABC News source note.',
