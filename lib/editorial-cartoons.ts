@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '7 December 2026',
+    image: '/editorial-cartoons/2026-12-07-pollen-roster.jpg',
+    alt: 'Black-and-white newspaper cartoon: a bee in a headset works on a large roster at a desk while bees with satchels queue in a flowering orchard. Marked Satire, with the Downunder Voices masthead and ABC News source note.',
+    headline: 'The pollen roster',
+    summary:
+      'ABC News reported on 6 December that Queensland Fruit and Vegetable Growers is recruiting a pollination coordinator to connect growers with beekeepers as varroa mites reduce bee numbers. The cartoon imagines the bees running their own dispatch desk.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-06/pollination-coordination-becomes-full-time-job/107461134',
+    sourceLabel: 'ABC News — Queensland growers recruit a crop pollination coordinator',
+  },
+  {
+    date: '7 December 2026',
     image: '/editorial-cartoons/2026-12-07-pipeline-springs.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a dry wheatbelt farm in Western Australia’s Midwest: a weary fictional farmer in an akubra, work shirt, shorts and boots holds an empty bucket beside a dry garden tap that gives a single drip and says tap’s off again; behind him an old rusty water pipeline on concrete stands, patched with giant sticking plasters, sprays leaks into a brand-new pond with ducks, reeds, lily pads, a frog and a drinking sheep, and a hand-painted sign in the pond reads Pipeline Springs — Est. Tuesday; a cheerful fictional woman in a sun hat and polka-dot dress sits in a deckchair with her feet in the water, raising a cup of tea and calling bring the bucket to the springs, love — the pipe’s been flowing all week; a farmhouse, rainwater tank, windmill, gum tree, fence, galah and a kelpie fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The pipeline waters everything except the house',
     headline: 'The pipeline waters everything except the house',
