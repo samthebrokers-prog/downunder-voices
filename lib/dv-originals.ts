@@ -31,6 +31,418 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'abuse-in-care-redress-serious-offender-exclusion-next-government-should-drop-it-2026',
+    publishedAt: '2026-12-07T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Abuse survivors with criminal records were failed twice. The next government should drop the redress exclusion`,
+    summary: `Newly released briefings show officials offered the government a fairer way to handle redress claims from survivors with serious convictions, and it kept the default exclusion anyway. Whoever forms the next government should follow the Royal Commission and open redress to every survivor.`,
+    body: `New Zealand spent six years listening to people who were abused in state and faith-based care. The Royal Commission of Inquiry heard how children taken into care were beaten, sexually abused, isolated and stripped of their culture, and how many of them went on to lives marked by trauma, addiction and prison. Then, when it came time to build a redress system, the outgoing government decided that some of those same survivors should be shut out by default.
+
+Briefings released by the Crown Response Office on 2 December, and reported by RNZ this week, show the government was given a fairer option and chose not to take it. That decision should not survive the change of government that is now being negotiated.
+
+What the rule does
+
+Under the Redress System for Abuse in Care Bill, a survivor who was convicted of a serious violent or sexual offence and sentenced to five years or more in prison is presumed ineligible for a redress payment. They can still receive an apology, their records and support services, but to get any money they must persuade an independent decision-maker, such as a retired judge or senior lawyer, that paying them would not bring the scheme into disrepute.
+
+The Cabinet papers behind the rule, published on the Crown's abuse in care response website, are candid about what it is for. The stated aim is to avoid bringing the system into disrepute and to protect public confidence, because some people would find payments to serious offenders repugnant. Officials estimated that about 5% of claimants would fall into the serious-offender group, or roughly 600 claims over four years out of about 12,000.
+
+The same papers record that officials did not recommend this option. Their preferred approach was to deduct any unpaid court-ordered reparation from a redress payment, which they described as the lower-cost and lower-risk choice. Cabinet chose the presumption instead.
+
+The advice that was set aside
+
+According to RNZ's report on the newly released briefings, officials went back to the minister responsible, Erica Stanford, early this year after the select committee had heard from the public. The Brief, summarising that report, said 144 submitters opposed the bill. Officials set out a neutral starting point modelled on Scotland's redress scheme, in which a survivor's convictions are weighed case by case rather than counting against them from the start.
+
+The presumption stayed. Ms Stanford's response, as reported, is that the rule was a Cabinet decision made while the bill was being developed, and that seeking further advice after submissions is normal. She did make one change: survivors who are presumed ineligible can now ask for reconsideration more than once, rather than only once after three years. That is welcome, but it leaves the basic unfairness in place.
+
+Why this matters
+
+The Royal Commission was clear. Its redress recommendations said the scheme should be open to all survivors, including those in prison or with a criminal record, and its final report, Whanaketia, said survivors should not be unduly penalised for previous convictions, especially where their offending followed abuse in care. The government's own Cabinet paper acknowledges that its approach departs from the first of those recommendations.
+
+This is not an abstract point. The commission's work showed a direct line, for many survivors, from what was done to them as children to what they later did as adults. A boy sent to a boys' home, abused by the adults responsible for him, and released with no education and no family support was set up to fail. The state that did that to him is now telling him that his later crimes make him less deserving of an apology backed by money.
+
+Nobody is arguing that serious crimes do not matter. Victims of those crimes deserve justice and support too. But redress is not a reward for good behaviour. It is the state paying for harm it caused, to children it was supposed to protect. A government that sued a negligent company would not accept the defence that the injured party later broke the law. The Crown should not give itself that defence either.
+
+There is also a practical argument. Every survivor already has to declare their criminal history and have it checked, which is why officials said a neutral starting point would make little practical difference to outcomes. What it would change is the message. A presumption tells hundreds of survivors that they start out as unworthy and must prove otherwise to a lawyer. For people whose trust in the state was broken in childhood, that is a reason not to apply at all.
+
+What the next government should do
+
+The talks now under way between National, ACT, New Zealand First and Opportunity will decide who governs, and the Labour, Green and Te Pāti Māori benches will hold that government to account. Either way, this is an issue that the next Parliament can and should fix quickly.
+
+First, drop the default exclusion and replace it with a neutral, case-by-case approach of the kind officials described. Decision-makers would still be able to take serious offending into account where it genuinely matters, but survivors would not start from a position of being shut out.
+
+Second, if the concern is that victims of crime should not be left out of pocket, use the option officials originally preferred: deduct unpaid reparation from a redress payment so that victims are paid first.
+
+Third, publish the reasons ministers rejected the neutral model. Those reasons were withheld when the briefings were released. Survivors are entitled to know why their government went against both the Royal Commission and its own officials.
+
+Opportunity has built its brand on evidence-based policy. Here the evidence, the official advice and the Royal Commission all point the same way. It should raise this in its negotiations. Labour, the Greens and Te Pāti Māori should make clear from opposition that they will support a fix.
+
+The government's case
+
+Supporters of the presumption say public money is limited and that many New Zealanders, including victims of serious crime, would be upset to see taxpayer-funded payments go to people who committed grave offences. They point out that the rule is not an absolute ban, because an independent officer can still approve payment, and that Australia's national redress scheme also restricts payments to some people with serious convictions. Ms Stanford has also noted that survivors in this group still receive apologies, records and support.
+
+Those are real concerns, and they deserve a respectful answer. But the answer the Royal Commission gave, after hearing thousands of survivors, was that the state's duty to repair the harm it caused does not depend on how the survivor's life turned out. The Crown apologised to survivors in Parliament in 2024. Redress that quietly excludes some of them by default makes that apology smaller than it should be.
+
+Sources: RNZ, "Serious criminals excluded from default abuse in care redress despite opposing advice", 7–8 December 2026; The Brief, summary of the RNZ report, 7 December 2026; Crown Response to the Abuse in Care Inquiry, Cabinet papers on serious offenders and redress (proactive release), 2025; Royal Commission of Inquiry into Abuse in Care, redress recommendations and Whanaketia final report.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/abuse-in-care-redress-serious-offender-exclusion-next-government-should-drop-it-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'lng-import-terminal-treasury-panel-case-thin-opportunity-should-scrap-it-2026',
+    publishedAt: '2026-12-07T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Treasury's own panel found the LNG terminal case thin. Scrapping it should be part of any coalition deal`,
+    summary: `Documents released under the Official Information Act show a Treasury panel found the early case for a $1 billion-plus gas import terminal lacked information in every area it tested. Labour, the Greens and Opportunity all oppose the project, and Opportunity is now at the negotiating table.`,
+    body: `When a government asks power users to pay for a billion-dollar piece of infrastructure, the least it owes them is a solid case. On the evidence released so far, the case for a liquefied natural gas (LNG) import terminal at Port Taranaki is anything but solid.
+
+What the documents show
+
+B2B News reported on 6 December that the Ministry of Business, Innovation and Employment had released, under the Official Information Act, a Treasury Investment Panel review dated 29 April 2026. The panel found the project's strategic assessment had insufficient information in all three categories it tested. Under "key dependencies", the answer recorded was simply "Nil". The reasons behind the panel's high and very high risk ratings were blacked out, and a June Gateway review and the detailed business case were withheld in full. MBIE says the business case will be released soon, without giving a date.
+
+The same report noted that the Ombudsman had found MBIE wrongly withheld a summary suggesting LNG imports were unlikely to shift average power prices, and that Lawyers for Climate Action had raised concerns about whether Treasury's earlier answers to it were complete.
+
+A big bill with unclear benefits
+
+The Spinoff, in its October explainer, reported that a market study put construction at upwards of $1 billion, plus up to $210 million a year to operate. The government first proposed recovering the cost through a levy of about $2 to $4 per megawatt hour, which Consumer NZ estimated would add $15 to $30 a year to most household power bills. Energy Minister Simeon Brown dropped the levy in June but said the electricity sector would still pay, which in practice means customers.
+
+The supposed benefit is lower prices in dry years, when hydro lakes run low and gas becomes scarce. But the experts are far from agreed. The Parliamentary Commissioner for the Environment, Simon Upton, said the plan "most likely won't reduce electricity prices overall", according to The Spinoff. Meridian Energy has told Parliament an LNG terminal is not necessary from an electricity perspective, and Frontier Economics and Sapere have both pointed to cheaper alternatives. The Sustainable Energy Association says there is no empirical evidence that access to LNG reduces the risk premium built into wholesale prices.
+
+A better way to keep the lights on
+
+Dry-year security is a real problem. The winter of 2024, when wholesale prices spiked, hurt households and closed some factories. But the answer should be the cheapest, cleanest reserve the country can buy: more grid-scale batteries, demand response that pays big users to cut back when supply is tight, better use of existing hydro storage and faster consenting of wind and solar. Locking in a new fossil-fuel import facility, paid for by power users for decades, runs against New Zealand's climate commitments and against the interests of the households who would carry the cost.
+
+The negotiations
+
+Labour, the Greens and Opportunity all opposed the terminal before the election. Labour leader Chris Hipkins said his party would "not proceed with an LNG import facility if there is any way to stop it", The Spinoff reported. Opportunity's published bottom lines include upholding climate commitments.
+
+Opportunity is now in talks with National, ACT and New Zealand First, and its votes are needed to form a government. It should insist that no contract is signed until the full business case, the Gateway review and the Cabinet papers are published and independently tested. If the case is as thin as the Treasury panel suggests, the project should be dropped and the money put into cheaper options.
+
+The other side
+
+The government and supporters such as Gas Industry Co and some large energy users argue that New Zealand's gas supply is falling fast, that a terminal would provide insurance against a dry year, and that firms need certainty to plan. The Major Electricity Users' Group has backed it, and Contact Energy has argued for a "right-sized" terminal as one part of a wider set of reserves. Those concerns about security of supply are fair. But insurance is only worth buying if it pays out, and so far the government has not shown that this policy will.
+
+Sources: B2B News, "LNG terminal OIA: Treasury review found case lacking", 6 December 2026; The Spinoff, "The government's controversial plan to build an LNG terminal in Taranaki, explained", 21 October 2026; Otago Daily Times (RNZ), "Here's what to expect from coalition talks", 27 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/lng-import-terminal-treasury-panel-case-thin-opportunity-should-scrap-it-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'woolworths-data-breach-loyalty-schemes-collect-less-keep-it-shorter-2026',
+    publishedAt: '2026-12-07T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Woolworths held data on 14 million shoppers. Loyalty schemes should collect less and keep it for less time`,
+    summary: `Personal details from Woolworths' breached customer database are now being offered for sale on the dark web. Australians should not have to hand over their birthdays and home addresses to get a few cents off their groceries.`,
+    body: `Most people who signed up for a supermarket rewards card did it to save a few dollars on the weekly shop. They did not expect their name, date of birth, home address, email and phone number to end up on a criminal marketplace. For millions of Woolworths customers, that is now the risk.
+
+What happened
+
+Woolworths told the ASX on Friday that a database holding details of about 14 million customers had been breached. On Monday the ABC reported that a seller calling itself "KrimCo" had listed data said to cover 10.3 million customers on the dark web, asking between US$100,000 and US$200,000. According to the ABC, the listing includes full names, dates of birth, home addresses, emails, phone numbers and Everyday Rewards card numbers. Woolworths says credit card and bank details and passwords were not affected, and it has not verified the data.
+
+Chief executive Amanda Bardwell said the company was "deeply sorry that this has occurred". Everyday Rewards accounts were logged out and access to the app and website restricted while the company worked with cybersecurity experts and government authorities. The ABC ranked the breach among the largest in Australia's history, alongside Latitude Financial in 2023 and ahead of MediSecure and Optus.
+
+Honey pots for criminals
+
+The most telling comment came from the Privacy Commissioner, Carly Kind, who warned that in the current threat environment loyalty programs "take on the appearance of honey pots for cyber criminals". Her office has renewed its call for organisations to collect and keep less personal information.
+
+That is the heart of the problem. A supermarket does not need your date of birth to give you points on a carton of milk. It does not need to keep your home address for years after you stopped shopping online. Every extra field collected and every year it is stored adds to the size of the prize when, not if, a system is breached. The same pattern was seen in the Optus and Medibank breaches in 2022: companies held far more data, for far longer, than their customers would have expected.
+
+Consumers have noticed. The ABC cited CHOICE research showing concern about data collection rising from 58% to 68%, while only 6% now trust companies to use their data responsibly.
+
+What should change
+
+Australia's privacy rules have improved since 2022, when penalties for serious breaches were increased. But penalties after the event do not stop the next breach. The focus should shift to collecting less in the first place.
+
+First, the federal government should finish the job on privacy reform with a clear, enforceable duty on businesses to collect only the data they genuinely need and delete it when it is no longer needed, with the Privacy Commissioner properly funded to check.
+
+Second, loyalty schemes should be made to offer a minimal-data option. If a shopper wants points and nothing else, they should not have to hand over their birthday and address.
+
+Third, when a breach happens, customers should be told quickly and plainly what was taken and given practical help, such as free identity protection, without having to chase it.
+
+Big retailers make a great deal of money from customer data. Australian households are entitled to expect that those who profit from their information are also made responsible for keeping it to a minimum and keeping it safe.
+
+The other side
+
+Woolworths and other retailers argue that loyalty data lets them offer personalised discounts that save customers money, and that they invest heavily in cybersecurity against well-resourced criminal groups. Business groups have also warned that new privacy duties add compliance costs, especially for smaller firms. Those points deserve weight, and rules should be workable for small business. But the biggest data holders can afford to do better, and the cost of failure is borne by ordinary people who now have to watch for scams.
+
+Sources: ABC News, "Woolworths customer data listed on dark web", 7 December 2026; iTWire, Woolworths statement on dark web data, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/woolworths-data-breach-loyalty-schemes-collect-less-keep-it-shorter-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 8 December: Clayton to debut in Perth Test, Meninga charged with drink driving`,
+    summary: `Queensland batter Jack Clayton will make his Test debut when Australia meet New Zealand in Perth on Wednesday. Perth Bears coach Mal Meninga has apologised after being charged with drink driving, and two NRL clubs have lost players to knee injuries.`,
+    body: `The Test summer starts in Perth tomorrow, with a debutant confirmed at the top of Australia's order and a depleted New Zealand side. Away from the cricket, rugby league has had a rough start to the week.
+
+Clayton confirmed for Test debut
+
+Australian coach Andrew McDonald has confirmed that Queensland batter Jack Clayton will make his Test debut in the first Test against New Zealand at Perth Stadium, starting on Wednesday, cricket.com.au reported. McDonald said Clayton was "a certainty to start". Jake Weatherald, the leading run-scorer in the Sheffield Shield this season with four centuries in six innings, has been added to the squad as reserve batter, ahead of Sam Konstas and Cameron Bancroft, according to the ABC.
+
+Home-town off-spinner Corey Rocchiccioli, who replaced Nathan Lyon in the squad, is also in line for a debut. New Zealand will be without spinner Mitchell Santner, who has a fractured hand, and fast bowler Blair Tickner, who has a hamstring injury. Tom Latham is expected to lead the side. Play starts at 10.20am Perth time.
+
+Meninga charged with drink driving
+
+Perth Bears coach Mal Meninga has been charged with drink driving after returning a reading of 0.081 in a roadside breath test on Saturday, the ABC and Yahoo News reported. Meninga told the club straight away and the NRL integrity unit has been informed. The Bears board is due to meet him in the coming days. In a statement Meninga said he had made a poor decision and took full responsibility. The Bears are preparing for their first NRL season.
+
+Knee blows for Storm and Tigers
+
+Melbourne Storm centre Bronson Xerri has torn the anterior cruciate ligament in his knee in a non-contact incident at training on Monday, the club confirmed, according to Zero Tackle. The injury could rule him out of his first season with the Storm. Wests Tigers winger Taylan May suffered a suspected ACL injury at training the same day, which could also cost him the 2027 season, while Tigers second-rower Samuela Fainu has had back surgery and is expected to miss up to 10 weeks.
+
+Teenage spinner stars as WA beat NSW
+
+Nineteen-year-old leg-spinner Will Malajczuk took 5-47 on his first-class debut, including the wicket of Nathan Lyon, as Western Australia beat New South Wales by nine wickets at the SCG in the Sheffield Shield, AAP reported. Malajczuk also made 50 with the bat. WA chased down 91 for the loss of one wicket. Coach Beau Casson called it "an incredibly emotional moment" for the young player.
+
+New coach for NSW women's Origin side
+
+The NSW Rugby League has appointed Steve Georgallis as coach of the NSW Blues Women for the next two seasons. He replaces John Strange, who stepped down after two years in charge that included a 3-0 series win this year. Georgallis has coached Parramatta's NRLW team since 2024 and took Greece to their first Rugby League World Cup in 2019, according to the NSWRL.
+
+Sources: cricket.com.au, 5 and 7 December 2026; ABC News, 6 December 2026 (two reports); Yahoo News Australia, 6 December 2026; Zero Tackle, 7 December 2026; Sydney Morning Herald, 7 December 2026; AAP via Yahoo News Australia, 6 December 2026; NSWRL, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 8 December: Slips cut the only road to Milford Sound, flood alarm system for Warmun`,
+    summary: `Slips have closed the road to Milford Sound after severe gales in the South Island. In the Kimberley, the community of Warmun now has its own flood warning system built with local rangers.`,
+    body: `Wild weather in the South Island, a new flood warning system in the Kimberley and a dispute over vehicles on a Hawke's Bay beach lead today's community news from both sides of the Tasman.
+
+Milford Sound cut off by slips
+
+Slips have closed State Highway 94 between Te Anau and Milford Sound near Lake Gunn, the only road in and out of Milford Sound, the Otago Daily Times reported. Gusts reached 140km/h in parts of the South Island on Monday. State Highway 7 between Hanmer Springs and Springs Junction, including Lewis Pass, was also closed by slips and wind after already being shut on Sunday night because of a wildfire. NZTA said crews were working to reopen roads. Travellers should check road conditions before setting out.
+
+Flood warnings for Warmun
+
+The Aboriginal community of Warmun in the East Kimberley now has an early warning system for floods, the ABC reported. Known as Warrambam-Booroo, meaning "bad floodwaters", it is a network of rain and river gauges on the Turkey Creek catchment that alerts the Department of Fire and Emergency Services, which can then issue warnings through Emergency WA. DFES spent five years building it with elders and the Kija Rangers, who help maintain it. A flood in 2011 displaced 500 people and destroyed about 80% of the town's buildings, and the community had three floods last wet season.
+
+Hapū warn over beach driving
+
+Hastings District Council received more than 2,500 submissions on banning vehicles from Waimārama Beach in Hawke's Bay, with views almost evenly split, 1News reported. Councillors rejected tighter rules, including a permit plan from a working group. Days later an all-terrain vehicle rolled on the beach and one person was taken to hospital. Ngāti Kahungunu chair Bayden Barber said local hapū may "take matters into their own hands again" if nothing changes.
+
+Mauao to stay closed over summer
+
+Mauao, the mountain at Mount Maunganui, will not reopen before Christmas, the Mauao Trust says, nearly a year after the 22 January landslide that killed six people at the Beachside Holiday Park, 1News reported. The government inquiry's report has been delayed from December to February. Tauranga City Council has halved its remediation budget to about $13.1 million and set aside $500,000 to carry out a review's 10 recommendations.
+
+Battery fire warning for Christmas
+
+Queensland's fire service is urging families to take care with lithium-ion batteries in Christmas gifts such as e-scooters and e-bikes, the ABC reported. The batteries have caused more than 280 fires in the state this year. Fire investigators advise never charging devices on beds or couches, using the original charger and checking for the Australian standards mark.
+
+Sources: Otago Daily Times, 7 December 2026; ABC News, 7 and 8 December 2026; 1News, 7 December 2026 (two reports).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 8 December: Covid rises on both sides of the Tasman, abuse survivors' redress rule kept`,
+    summary: `Covid case numbers are climbing in Australia and New Zealand as a new subvariant spreads. In New Zealand, briefings show the government kept a rule excluding survivors with serious convictions from redress by default despite advice on an alternative.`,
+    body: `Covid is rising again ahead of Christmas, a rule on abuse in care redress is back under scrutiny, and legal services in regional Victoria say they are turning away family violence victims.
+
+Covid rising across the Tasman
+
+Covid cases in Australia rose by about half between October and November, from roughly 6,000 to more than 9,000, according to national surveillance figures reported by the ABC. People aged 75 and over have had the most cases this year, but only about 11% of them are up to date with vaccination. A highly mutated subvariant, PJ.2.1, makes up about a fifth of recent Australian samples and was New Zealand's most common subvariant in wastewater in late November, 1News reported. New Zealand's Ministry of Health says there is no sign it causes more severe illness. Stuff reported an outbreak at a rest home in Te Atatū, Auckland, that has infected 22 residents and staff. Epidemiologist Michael Baker said vaccination has "fallen to very low levels".
+
+Redress rule for serious offenders kept
+
+Briefings released by the Crown Response Office show officials set out a neutral, case-by-case approach for abuse in care survivors with serious criminal convictions, modelled on Scotland's scheme, RNZ reported. The government kept its rule that survivors convicted of serious offences and sentenced to five years or more are presumed ineligible for redress payments unless an independent officer decides otherwise. The Brief, summarising RNZ's report, said 144 select committee submitters opposed the bill. Minister Erica Stanford said the presumption was a Cabinet decision. Survivors who are excluded can now seek reconsideration more than once.
+
+Family violence victims turned away
+
+Women's Legal Service Victoria says early-career lawyers placed in community legal centres through its Emerging Lawyers Program have helped about 3,500 people, but regional victims of family violence are still being turned away for lack of lawyers, the ABC reported. The service is asking the new state government for $17.1 million over four years to train 60 more specialist lawyers and reach about 12,000 more people. East Gippsland has the highest rate of family violence incidents of Victoria's 79 local government areas.
+
+NSW Ebola scare ends with malaria diagnosis
+
+A traveller who had worked in the Democratic Republic of the Congo and was moved to Westmead Hospital's biocontainment unit has tested negative for Ebola but positive for malaria, which will be treated, NSW Health said, according to The Nightly. Household contacts had been monitored. Chief Health Officer Kerry Chant said the case was unusual but "not unexpected". Australia has never recorded an Ebola case.
+
+Sources: ABC News, 7 and 8 December 2026; 1News, 8 December 2026; Stuff, 7 December 2026; RNZ, 7–8 December 2026; The Brief, 7 December 2026; The Nightly, 8 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 8 December: Tanker attacks spread beyond Hormuz, truck road charge frozen again`,
+    summary: `Tankers have been hit off the UAE coast outside the Strait of Hormuz, pushing oil prices higher. Canberra has frozen the heavy vehicle road user charge for another six months.`,
+    body: `Shipping risk in the Gulf is spreading, Australian truck operators get more relief on road charges, and a global deal to cut shipping emissions has been pushed back again.
+
+Tanker attacks spread outside Hormuz
+
+Tankers anchored off Fujairah and Dibba on the UAE's east coast, outside the Strait of Hormuz, were struck on 4 and 5 December, Shipping and Freight Resource reported, and three crew from the vessel near Fujairah were taken to hospital. On Sunday Iran said four tankers were on fire after hitting mines in the strait, according to AFP via the Khaleej Times; that claim has not been independently confirmed. The UK's maritime trade agency separately reported a tanker hit by an unknown projectile inside the strait, and oil rose more than US$1 a barrel. Higher fuel and insurance costs flow through to freight rates and petrol prices in Australia and New Zealand.
+
+Heavy vehicle road charge frozen again
+
+The federal government has paused for another six months the 3% increase in the heavy vehicle road user charge that was due on 1 January, Yahoo News Australia reported. The charge is 32.4 cents a litre for vehicles over 4.5 tonnes. The government estimates the freeze will save operators and small businesses about $90 million. Transport Minister Catherine King said the freight sector "keeps Australia moving". The first deferral was made because of high fuel prices after the Middle East conflict began.
+
+Treasury panel doubted LNG terminal case
+
+Documents released under the Official Information Act show a Treasury panel found the early case for a liquefied natural gas import terminal at Port Taranaki had insufficient information in all three areas it tested, B2B News reported. The panel's review was dated 29 April. A later Gateway review and the full business case were withheld, and MBIE says the business case will be published soon. The government wants a terminal operating by mid-2028.
+
+Shipping climate deal delayed again
+
+The International Maritime Organization's environment committee, meeting in London last week, pushed its Net-Zero Framework for shipping into 2027, Mongabay reported. On the fastest timeline it would be approved early next year, adopted later in 2027 and start with a first compliance period in 2030. Shipping produces about 3% of global emissions. For Australia and New Zealand, which depend on long sea routes for almost all trade, the rules will shape future freight costs.
+
+Container rates climb
+
+The Drewry World Container Index rose 7% to US$4,308 per 40-foot container in the week to 3 December, Shipping and Freight Resource reported, led by Asia–Europe routes. Drewry expects Asia–Europe rates to keep rising and trans-Pacific rates to ease.
+
+Sources: Shipping and Freight Resource, 7 December 2026; Khaleej Times, 7 December 2026; Yahoo News Australia, 6 December 2026; B2B News, 6 December 2026; Mongabay, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 8 December: Banks tip NZ rate rise to 3%, Woolworths data offered for sale`,
+    summary: `All four big New Zealand banks expect the Reserve Bank to lift the official cash rate to 3% on Wednesday. Woolworths customer data has appeared for sale on the dark web, and Metcash has cut its dividend.`,
+    body: `Interest rates, a major data breach and a weaker result from a key supplier to independent grocers lead today's business news.
+
+Banks expect NZ rate rise on Wednesday
+
+Economists at Kiwibank, ANZ, ASB and Westpac all expect the Reserve Bank of New Zealand to raise the official cash rate by a quarter of a percentage point to 3% on Wednesday, interest.co.nz reported. The rate has been 2.75% since a split 4-3 decision to hold in October, and annual inflation was 3.7% in the September quarter. ANZ and ASB see the rate peaking at 3.5% next year. Kiwibank has already lifted its term deposit rates, with its one-year rate now 4.20%. Floating mortgage rates would be likely to rise after a hike. The Reserve Bank of Australia also announces its decision today.
+
+Woolworths data listed on dark web
+
+Data said to cover 10.3 million Woolworths customers has been listed for sale on the dark web for US$100,000 to US$200,000, the ABC reported, days after the company disclosed that a database of about 14 million customers had been breached. The listing includes names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers; Woolworths says payment details and passwords were not affected and it has not verified the data. Customers should be alert to scam calls and messages.
+
+Metcash cuts dividend
+
+Metcash, which supplies IGA supermarkets, hardware and liquor stores, cut its interim dividend to 8 cents after a lower half-year profit, the ABC reported. Revenue rose 4.5% to $10 billion but underlying profit fell to $120.7 million. Shares fell about 9%. Independent grocers rely on Metcash for supplies, so its results are watched closely by small retailers.
+
+Job ads fall
+
+ANZ-Indeed job ads fell 3.2% in November, though they remain about 12% higher than a year earlier, the ABC reported. Indeed's Callam Pickering said the fall was concentrated in New South Wales and Victoria. Australia's unemployment rate was 4.9% in October.
+
+Christmas flight disruption risk
+
+About 250 QantasLink pilots employed by National Jet Systems, a Qantas subsidiary, are threatening industrial action over pay, the ABC reported. Unions are seeking a 60% rise over four years. The pilots fly 17 Airbus A220 aircraft, about 12% of Qantas domestic flying; no start date has been set, and Qantas says it has contingency plans. A planned strike by Virgin Australia cabin crew was called off.
+
+Sources: interest.co.nz, 6 and 7 December 2026; ABC News, 7 December 2026 (four reports); The Motley Fool, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 8 December: Israel kills Hamas military chief, Zelenskyy in London`,
+    summary: `Israel says it has killed the head of Hamas's armed wing in a Gaza City strike. Volodymyr Zelenskyy visited London, where Britain announced more long-range missiles for Ukraine.`,
+    body: `The Middle East, Ukraine and the repatriation of an Australian killed in Pakistan lead today's world news.
+
+Australian's body to be repatriated from Pakistan
+
+The body of Shane Hudson, an Australian army veteran who was security manager at the Reko Diq copper and gold mine in Pakistan's Balochistan province, is being prepared for repatriation, the ABC reported. Pakistan's government says three foreigners, five Pakistani civilians and a soldier were killed in a weekend attack by separatist militants, and that all seven attackers died. The militant group has blamed Pakistani forces for the foreigners' deaths, which Pakistan denies. Mine co-owner Barrick has suspended operations. Foreign Minister Penny Wong said Australia wanted "a full investigation, full transparency".
+
+Israel kills Hamas military chief
+
+Israel says an overnight air strike on a Gaza City high-rise on 6 December killed Nafez Sabih, the head of Hamas's armed wing, the Times of Israel reported. Hamas confirmed his death. Reports of the death toll vary: Gaza's health ministry and Reuters said six people were killed, including two children. The strike came despite the ceasefire in place since October 2025; Israel says the men were rebuilding Hamas capabilities in breach of the truce. Israelis vote in an election next week.
+
+Houthi drone hits Riyadh tower
+
+A drone struck Riyadh's Al Faisaliah Tower on Sunday evening, causing limited damage and no injuries, Saudi civil defence said, according to The National. Yemen's Houthis claimed the attack a day after threatening the tower. It was the fifth Houthi strike on an office tower in the Saudi capital since November, Reuters reported via Al-Monitor.
+
+Zelenskyy in London
+
+Ukraine's President Volodymyr Zelenskyy met UK Prime Minister Andy Burnham in London, where Britain announced a new batch of Storm Shadow long-range missiles, the ABC and Reuters reported. The Netherlands announced a US$577 million package. Zelenskyy warned that Russia may target Britain's financial markets with hybrid attacks and urged the United States to send more air defence and impose tougher sanctions on Moscow. No date has been set for further talks between the US, Russia and Ukraine.
+
+US executes Fort Hood gunman
+
+The US Army executed former Army major Nidal Hasan by firing squad at Fort Hood, Texas, on Saturday, Al Jazeera reported. Hasan killed 13 people in a shooting at the base in 2009. It was the first US military execution since 1961 and the first by firing squad since 1945. The Supreme Court refused a last-minute appeal.
+
+Sources: ABC News, 8 December 2026 (two reports); Arab News Pakistan, 5 December 2026; Times of Israel, 6 December 2026; Reuters via Devdiscourse, 7 December 2026; The National, 6 December 2026; Al-Monitor/Reuters, 6 December 2026; Reuters via AOL, 6 December 2026; Kyiv Independent, 6 December 2026; Al Jazeera, 5 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 8 December: Writ returned and final seats confirmed, Luxon and Seymour finally meet`,
+    summary: `The Electoral Commission has returned the writ, formally confirming the make-up of the new Parliament. National and ACT leaders held their first formal face-to-face meeting since the official result.`,
+    body: `The 2026 election result is now formally final, and the parties trying to form a government have stepped up their meetings. Labour says it is preparing for the chance of an early election.
+
+Final result confirmed
+
+The Electoral Commission returned the writ to the Clerk of the House on Monday and declared the successful list candidates, formally closing the 2026 election. In the 130-seat House, National has 40 seats, ACT 13, New Zealand First 12 and Opportunity, in Parliament for the first time, 7, while Labour has 36, the Greens 17 and Te Pāti Māori 5. The return was delayed from 3 December by recounts in Wairarapa and Hamilton East, both held by Labour. The new Parliament must meet by 14 January, and the caretaker government stays in place until a new one is formed.
+
+Luxon and Seymour meet
+
+National leader Christopher Luxon and ACT leader David Seymour held their first formal face-to-face meeting at the Beehive since the official results, the Otago Daily Times reported, republishing RNZ. They had previously spoken only by phone. An ACT spokesperson described the meeting as constructive. Each leader has met New Zealand First's Winston Peters separately, but the three parties have not yet met together. Opportunity's votes are needed for any government on the right.
+
+Labour readies for possible early election
+
+Labour's campaign chair Kieran McAnulty says the party accepts it will be in opposition but is getting ready in case the four-party talks fail or a deal quickly collapses, RNZ reported via the ODT. "We are getting ready for the prospect of an early election," he said. Chris Hipkins remains leader for now and will consider his future once a government is formed.
+
+Te Pāti Māori presses Potaka on settlements
+
+Te Pāti Māori has urged acting Treaty Negotiations Minister Tama Potaka, who took over the role after Paul Goldsmith left Parliament, to stop the government blocking settlements over disagreements about sovereignty, The Brief reported, citing RNZ. The dispute centres on Te Whānau-ā-Apanui's unsettled claim. The party also asked that no settlement decisions be made before a new government is formed.
+
+Union wants backing for Kaitāia mill buyer
+
+First Union wants the government to back a new operator for Juken's Kaitāia Triboard Mill, which is due to close by March with the loss of about 160 jobs, The Brief reported, citing RNZ. The union said Auckland mayor Wayne Brown and business leaders could take over the mill with a government loan. Mr Brown confirmed he was working on a bid but would not comment further. Caretaker Forestry Minister Todd McClay is due to meet those involved in the coming weeks.
+
+Sources: Electoral Commission, 7 December 2026; The Brief (RNZ), 7 December 2026 (three reports); Otago Daily Times (RNZ), 7 December 2026 (two reports); 1News, 1 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-8-december-2026',
+    publishedAt: '2026-12-07T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 8 December: Bondi gathers a year on, Senator Price loses defamation case`,
+    summary: `Thousands gathered at Bondi Beach for a "We Are One" event ahead of the first anniversary of last year's attack. Senator Jacinta Nampijinpa Price has been ordered to pay damages to the head of the Central Land Council.`,
+    body: `A sombre gathering at Bondi, a Federal Court ruling against a senior Coalition senator and a national inquiry into racist violence lead today's Australian news.
+
+Bondi gathers a year on
+
+Thousands of people attended the "We Are One – From Darkness to Light" event at Bondi Beach on Sunday, the third night of Hanukkah, a week before the first anniversary of the attack on a Chanukah by the Sea celebration on 14 December last year, AAP reported via 1News. Prime Minister Anthony Albanese, NSW Premier Chris Minns, Opposition Leader Angus Taylor and Governor-General Sam Mostyn were among those present. Police used foot patrols, drones and rooftop marksmen; one man was arrested during the afternoon and bomb squad officers found a car and a fridge nearby were safe. The royal commission into antisemitism is due to deliver its final report on 18 December.
+
+Senator Price loses defamation case
+
+Federal Court Justice Michael Wheelahan found that a July 2024 press release from Senator Jacinta Nampijinpa Price's office defamed Central Land Council chief executive Lesley Turner, the ABC reported. The release was sent to more than 1,000 journalists. The judge found Senator Price did not act with malice but that publishing was unreasonable. The Nightly reported damages of $150,000 plus interest. Senator Price said she was disappointed and has until 27 January to decide whether to appeal. Costs will be argued on Friday.
+
+Inquiry into violence against First Nations people
+
+The final report of the federal inquiry into racism, hatred and violence against First Nations people, chaired by Senator Jana Stewart, is due to be released today, the ABC reported. The inquiry was set up after an attempted terror attack on Perth's Invasion Day rally. Research cited by the ABC found almost a quarter of far-right attacks in Australia between 1991 and 2019 targeted Indigenous people, more than any other group.
+
+Data centre boom lacks guardrails, report says
+
+A university report has found Australia's rapid growth in AI data centres is "seriously lacking in safeguards", the ABC reported. It counted about 165 data centres operating and 225 more proposed, mostly in Melbourne and western Sydney, with investment forecast to reach $150 billion by 2030. Data centres could use 13% of the nation's electricity by 2035, and there is no national law governing how they operate.
+
+Budget update and polls
+
+The federal government's mid-year budget update is due on Friday, with about 100 savings measures expected, six of them worth more than $1 billion each, according to the ABC. A new AFR poll has Labor and the Coalition tied on 25% of the primary vote, Labor's lowest result in that survey.
+
+Sources: 1News (AAP), 7 December 2026; SBS News, 7 December 2026; ABC News, 7 December 2026 (three reports) and 8 December 2026; The Nightly, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-8-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'rates-cap-library-pool-closures-councils-need-funding-not-a-straitjacket-2026',
     publishedAt: '2026-12-06T21:30:00.000Z',
     category: 'editorial-view',
