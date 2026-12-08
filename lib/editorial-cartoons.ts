@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '8 December 2026',
+    image: '/editorial-cartoons/2026-12-08-brisbane-koala-tree-change.jpg',
+    alt: 'Black-and-white satire cartoon of a koala with a moving box showing a joey the eucalyptus leaves: The pantry comes with the house. Brisbane skyline in the distance.',
+    headline: 'A tree change for Brisbane koalas',
+    summary:
+      'ABC News reported on 7 December that University of Queensland researchers and Brisbane City Council had re-established koalas at Pooh Corner Reserve in Wacol after more than 20 years without a sighting there. The cartoon imagines a koala family discovering an edible perk of its new home.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098',
+    sourceLabel: 'ABC News — koalas return to a Brisbane reserve',
+  },
+  {
+    date: '8 December 2026',
     image: '/editorial-cartoons/2026-12-08-boat-ramp-sure-catch.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon at a Coromandel boat ramp: a grinning fictional fisherman in a bucket hat, fish T-shirt, board shorts and jandals holds a rod and waves up at a licence plate camera on a tall pole, while a ute backs a trailer and tinny down the ramp; a fictional woman in a cap and life jacket sits in the boat, points at the camera and says well, one of us is guaranteed a catch; dashed lines run from the camera to the trailer number plate, a seagull stands on the camera, and a sign reads Smile! Plate cameras in operation, $36 a day; a pōhutukawa tree, bush-clad hills, a pay-here board, a jetty, a moored yacht and shags on a post fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Boat ramp cameras: the only sure catch on the Coromandel',
     headline: 'Boat ramp cameras: the only sure catch on the Coromandel',
