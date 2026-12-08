@@ -31,6 +31,384 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'nz-rates-rising-unemployment-11-year-high-protect-households-2026',
+    publishedAt: '2026-12-08T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Interest rates are going up while unemployment sits at an 11-year high. The next government must protect households`,
+    summary: `The Reserve Bank is widely expected to lift the official cash rate today, just as joblessness reaches its highest level in 11 years and real wages go backwards. Monetary policy can only do one job, so the parties forming the next government need a plan to shield the families who will pay for it.`,
+    body: `This afternoon the Reserve Bank of New Zealand announces its last interest rate decision of the year. Almost every bank economist in the country expects it to lift the official cash rate from 2.75% to 3%. ANZ says financial markets put the chance of a rise at more than 85%, according to interest.co.nz. Whatever the bank decides, the direction of travel is clear: the cost of borrowing for ordinary households is going up, not down.
+
+That would be hard enough in a strong economy. It is much harder in this one. Unemployment was 5.7% in the September quarter, which NZ Adviser described as an 11-year high. The same report noted that incomes are rising by about 3% a year while inflation runs closer to 4%, which means most working people are going backwards in real terms. Families are being squeezed from both ends at once: their wages buy less, and their mortgage payments are about to take a bigger share of what is left.
+
+What the numbers mean at the kitchen table
+
+The Reserve Bank's own November Financial Stability Report expects the average mortgage rate that borrowers actually pay to rise from about 4.8% to about 5.4% over the next year, NZ Adviser reported. That is before any further rise in the cash rate. Depending on whose figures you use, somewhere between 55% and 64% of mortgages are due to be refixed within 12 months. Many of those households locked in when rates were falling. They are now about to roll off onto higher rates at the same time as job security is weakening.
+
+Renters will not escape either. When landlords' interest bills rise, they look to pass the cost on, and in a market with too few homes they usually can. People already on the edge, including the growing number of New Zealanders who have lost work this year, are the least able to absorb that.
+
+Why the bank is doing it
+
+It is worth being fair to the Reserve Bank. Annual inflation rose to 3.7% in the September quarter, and the bank expected it to reach 4.4% in the December quarter. Fuel prices have been pushed up by the war in the Gulf. The New Zealand dollar has fallen, which makes everything we import dearer. Kiwibank's chief economist Jarrod Kerr summed up the mood among bank economists bluntly: "So yeah, go on, get it done." BNZ's Stephen Toplis argued the bank needs to win back credibility with investors after it surprised markets by holding in October on a 4-3 vote.
+
+The point is not that the Reserve Bank is wrong to worry about inflation. It is that the cash rate is a blunt tool. It works by slowing spending, and in practice that means it works by making some people poorer and pushing some people out of work. Westpac's own analysis of the debate inside the bank put the dovish case plainly: "3% might be justified now, but we should be cautious around signalling more than that." With unemployment already where it is, that caution deserves weight.
+
+The job for the next government
+
+This is where politics comes in, and where the outgoing government's record is weakest. For three years National and its partners told New Zealanders that tight budgets and tax cuts weighted towards higher earners would fix the cost of living. Instead, the country now has rising unemployment, falling real wages, inflation back above the target band and a central bank forced to raise rates into a weak economy. If fiscal policy had done more to tackle the causes of high living costs, from housing supply to energy prices, the Reserve Bank would have less heavy lifting to do now.
+
+There is also an awkward fact about who is running the economy this week. With Nicola Willis gone from Parliament after the election, Christopher Luxon has made himself acting Minister of Finance from today, 1News reported. The Spinoff noted that acting ministers in a caretaker government cannot make significant decisions or change policy. That is the right convention, but it means that at the moment families most need a plan, nobody is in a position to offer one.
+
+Labour, the Greens and Opportunity should use the weeks before Parliament sits to set out what a fairer response looks like. A few principles would go a long way.
+
+First, protect jobs. When the Reserve Bank is deliberately slowing the economy, the government should not be making it worse with cuts that put people out of work. Infrastructure projects that are ready to go, especially housing, should be brought forward, not shelved.
+
+Second, help people who lose their jobs keep their homes. A short-term income support scheme for people made redundant, of the kind Labour has argued for in the past, would stop a lost job turning into a lost house.
+
+Third, go after the costs government can actually influence. Building more public and affordable homes, pushing harder on competition in supermarkets and banking, and lowering power prices through more renewable generation all reduce pressure on prices without throwing people out of work.
+
+Fourth, ask those who have done best to contribute more. Opportunity has long argued for taxing land and wealth more fairly and income less. The Greens have argued for an income guarantee for those on the lowest incomes. These ideas differ, but they share a sound principle: the burden of fighting inflation should not fall hardest on the people least able to bear it.
+
+The government's case
+
+National and its supporters argue that the Reserve Bank is independent and that higher rates are its call, not the government's. They say restraint in government spending has helped the bank, not hurt it, and that the global fuel shock and the weaker dollar are beyond any minister's control. They also point out that inflation hurts low-income families most, so bringing it down quickly is in everyone's interest. Bank economists such as Mr Kerr argue that acting firmly now will mean fewer rate rises later.
+
+Those are serious arguments, and the Reserve Bank's independence should be respected. But independence does not mean the government gets to stand back. The bank can only pull one lever. Whoever forms the next government holds all the others, and New Zealanders facing higher mortgage bills and shakier jobs this Christmas will judge them by whether they use them.
+
+Sources: interest.co.nz, "Hawkish tidings: bank economists urge RBNZ to get it done", 6 December 2026; NZ Adviser (MPA), "Westpac tips OCR hike to 3% next week but 2027 path remains unclear", 3 December 2026 (updated 5 December); 1News, "Luxon steps in as acting finance minister as five ministers depart", 6 December 2026; The Spinoff, caretaker appointments report, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nz-rates-rising-unemployment-11-year-high-protect-households-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'mps-family-travel-cap-scrapped-put-parliamentary-service-under-oia-2026',
+    publishedAt: '2026-12-08T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: MPs' families can now travel without limit. Fine, but the public deserves to see the bill`,
+    summary: `The Remuneration Authority has scrapped the 20-trip cap on taxpayer-funded travel for MPs' families. There is a fair case for a family-friendly Parliament, but the cost will stay secret because Parliamentary Service sits outside the Official Information Act, and that needs to change.`,
+    body: `There is a good argument for helping MPs keep their families together. Being an MP for a big rural electorate, or for anywhere outside Wellington, can mean weeks away from home. If Parliament only works for people who can afford nannies and second homes, it will end up full of people who can afford nannies and second homes.
+
+So the Remuneration Authority's decision to scrap the cap on taxpayer-funded travel for MPs' families is not outrageous in itself. What is wrong is that New Zealanders will never be told what it costs.
+
+What has changed
+
+RNZ reported this week that the authority, which sets MPs' pay and allowances, has removed the limit of 20 family trips a year that had been in place for about 12 years. Spouses and partners, children and dependent adults, plus a caregiver where one is needed, can now travel with an MP on work-related trips within New Zealand with no annual limit. The new rules took effect last month.
+
+The authority says the change supports Parliament's aim of being a family-friendly workplace, and that consultation showed the cap disadvantaged MPs in large or mostly rural electorates. Its chair, Dallas Welch, told 1News that family travel is not a perk, can only be claimed for parliamentary or ministerial purposes, and that the authority had no expectation families would join every trip.
+
+Green co-leader Marama Davidson backed the change on Breakfast, while acknowledging many people would see it as out of step with the times. Without that support, she warned, we risk a Parliament made up only of people "who already have enough wealth and resources." She is right, and she also said she supports more transparency on itemised trips. That second point is the one that matters most.
+
+The transparency gap
+
+Here is the problem. Parliamentary Service, which administers MPs' travel, is not covered by the Official Information Act. As RNZ put it, that means the total cost of the newly unlimited family travel will never be revealed to the public. The authority itself said in 2014 that open-ended arrangements were inappropriate. Now we have one, and no way to check how it is used.
+
+This is not about suspecting any individual MP of misusing the scheme. Most will use it sensibly. It is about a basic principle: when public money is spent on politicians, the public should be able to see it. The current exemption is a historical quirk. Parliament wrote the Official Information Act for everyone else and left its own administration largely outside it.
+
+Bringing Parliamentary Service under the OIA, with sensible protections for MPs' work with constituents and for family privacy, has been recommended before, and successive governments have let it slide. The new Parliament that must meet by mid-January has the chance to fix that. Labour, the Greens and Te Pāti Māori should commit to it from opposition, and Opportunity, which talks a great deal about evidence and trust in institutions, should put it on the table in its negotiations with National.
+
+At the very least, Parliamentary Service should publish total family travel spending each quarter, broken down by party, as it already does for some other expenses. If the authority is right that this is about fairness, not perks, the numbers will show it.
+
+The other side
+
+Defenders of the current approach say MPs' expenses are already reported in summary form, that publishing details of family trips could expose children and partners to harassment, and that the cost is small compared with the value of a Parliament that people with young families can serve in. They also argue that the Remuneration Authority is independent and that politicians should not be setting their own terms. Those are reasonable points, and privacy can be protected by publishing totals rather than itineraries. But "trust us" is not good enough when the cost of a newly open-ended entitlement is, by design, unknowable.
+
+Sources: RNZ via 1News, "MPs' families get unlimited taxpayer-funded work-related travel", 8 December 2026; 1News, "Travel benefit for MP families helps keep parliament representative", 9 December 2026; 1News, Parliament sitting date report, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/mps-family-travel-cap-scrapped-put-parliamentary-service-under-oia-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'nsw-social-housing-waitlist-record-build-public-homes-faster-2026',
+    publishedAt: '2026-12-08T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 73,000 households are waiting for a social home in NSW. Building 1,757 a year will never catch up`,
+    summary: `The NSW social housing waiting list has hit a record, growing faster than new homes are being built. The state's $6.6 billion plan is a real start, but governments in Sydney and Canberra need to build public homes at a scale not seen in decades, including in the regions.`,
+    body: `In October, 73,121 households were waiting for social housing in New South Wales, a record, the ABC reported last weekend. About three years ago the list was under 55,000. Over that time the state built some new homes, but the queue kept growing.
+
+Last financial year NSW built 1,757 new social homes. At that pace it would take more than 40 years to house everyone already on the list, even if not a single new family joined it. That is not a housing system. It is a waiting room.
+
+The human cost
+
+The ABC told the story of Sarah Macrae, a 47-year-old woman in Dubbo who was made homeless in October when the community housing she rented was vacated for repairs. She now lives in a women's refuge with a curfew, cannot keep her dogs and cannot have her teenage son to stay at weekends. "I don't want to spend the rest of my life proving I can be homeless," she told the ABC.
+
+In Dubbo alone 640 households are on the list. In Wagga Wagga, the ABC reported separately, the list grew from 679 to 722 between April and October, with expected waits of five to ten years, and the state has spent more than $2.3 million putting homeless people up in motels in the region. Homelessness NSW says one in two people seeking help are turned away.
+
+How we got here
+
+The deeper problem is decades old. According to figures cited by the ABC, the public sector built about 10% of new homes in NSW in the mid-1980s. By June this year it was about 1.5%. Nationally, the public share of new dwellings has fallen from around 15% in the 1950s to around 2% today. Governments of both colours stopped building, sold off stock and left the gap to the private rental market. Rents rose, and the people who could least afford it ended up on a list that never moves.
+
+Credit where it is due: the NSW Minns government has committed $6.6 billion to build 8,400 new public homes and repair about 33,500 more, which Housing Minister Rose Jackson calls "the single largest investment in social housing in the state's history". She has also been frank about previous neglect and underinvestment. That honesty is welcome, and Labor deserves credit for reversing the long slide. But the scale is still not enough when the list grows by thousands every year.
+
+What should happen next
+
+First, NSW and the Commonwealth should set a target that actually shrinks the list, not one that only slows its growth. That means public and community housing built at a rate of many thousands a year, sustained for a decade, and a public share of new building closer to the 10% of the 1980s than the 1.5% of today.
+
+Second, the regions need a fair share. The ABC reported that more than 80% of homes funded in the first round of the federal Housing Australia Future Fund were in metropolitan areas, and close to 90% in NSW. Towns like Dubbo and Wagga Wagga have long waits too, and fewer private rentals to fall back on.
+
+Third, people should not lose their homes because of repairs. When a social or community home has to be vacated for maintenance, the tenant should be guaranteed a place to go, not a refuge bed and a weekly reapplication.
+
+The Greens and housing advocates have long argued for a much bigger public building program, funded in part by winding back tax concessions for investors. Federal Labor has started to rebuild with the Future Fund. Both should push further and faster.
+
+The other side
+
+The Coalition and some economists argue that the best way to help renters is to boost overall supply by cutting planning delays and red tape, letting private builders deliver more homes of every kind, rather than relying on government construction. They also point to high building costs and labour shortages, which make big public programs slow and expensive. Those constraints are real. But private supply alone has never housed people on the lowest incomes, and 73,000 waiting households are the proof.
+
+Sources: ABC News, "Social housing waiting list hits record in NSW", 5 December 2026; ABC News, Wagga Wagga homelessness report, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nsw-social-housing-waitlist-record-build-public-homes-faster-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 9 December: Perth Test gets under way, Black Ferns Sevens thrash Australia for 50th title`,
+    summary: `Australia and New Zealand begin their four-Test series at Perth Stadium today, with Travis Head asking home fans not to boo. The Black Ferns Sevens won in Cape Town and the All Blacks have locked in their 2027 home Tests.`,
+    body: `It is the first morning of the trans-Tasman Test summer, and the build-up has been as much about an old scandal as about the cricket. In rugby, New Zealand teams have had a strong few days.
+
+First Test starts in Perth
+
+The first of four Tests between Australia and New Zealand starts today at Perth Stadium and runs until Sunday, cricket.com.au reported. The series then moves to Adelaide from 17 December, the MCG for the Boxing Day Test and the SCG from 4 January. Queensland's Jack Clayton is set to be presented with his baggy green this morning, and Western Australian off-spinner Corey Rocchiccioli, who has taken more than 100 first-class wickets at Perth venues, is in line for a debut on his home ground. Cameron Green has trained fully after an abdominal problem and a concussion last month and could be used as a fifth bowler. Wicketkeeper Josh Inglis is batting with a splint on a finger he broke in September.
+
+Head asks fans not to boo
+
+The 2018 ball-tampering affair has resurfaced in the lead-up, with former players publicly disputing who knew what at the time, AAP reported via 1News. Some of those claims are contested by people named in them, including captain Pat Cummins. Cameron Bancroft, who scored a Sheffield Shield century this season, was passed over as reserve batter, and coach Andrew McDonald and selector George Bailey have denied that the affair counted against him, according to AFP. Travis Head said he was worried booing could spoil what should be a special day for a debutant. "We have been here before where that (booing) has happened, so I guess we're prepared," he said.
+
+Black Caps lean on pace
+
+New Zealand have picked a 16-man squad captained by Tom Latham, with Tom Blundell keeping wicket and seven fast bowlers to choose from, cricket.com.au reported. Will O'Rourke is back from hamstring and calf injuries, which Latham said adds another dimension to the attack. Spinner Mitchell Santner (fractured hand) and seamer Blair Tickner (hamstring) miss the start of the series but could join later.
+
+Black Ferns Sevens claim 50th title
+
+New Zealand's women's sevens team beat defending champions Australia 41-10 in the Cape Town final, 1News reported. It was their second tournament win in a row this season and New Zealand's 50th World Series title. Kelsey Teneti scored two tries and was named player of the final, and Kavanah Lene also scored twice.
+
+All Blacks 2027 home Tests confirmed
+
+New Zealand Rugby has confirmed the All Blacks' home Tests for 2027, according to 1News. South Africa will play at Eden Park on 10 July and in Christchurch on 17 July, Australia come to Eden Park for a Bledisloe Cup Test on 7 August, and Scotland play in Dunedin on 17 September, their first Test in New Zealand since 2000. Wellington misses out on a Test, and RNZ reported that bars in the capital are lamenting the snub.
+
+Sources: cricket.com.au, 28 November, 4 and 5 December 2026; 1News/AAP, 7 December 2026; Al Jazeera/AFP, 5 December 2026; 1News, 7 December 2026 (two reports); RNZ, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 9 December: Gales batter the South Island, Auckland caught in ticketing standoff`,
+    summary: `Severe gales swept the South Island and central New Zealand at the start of the week as a costly weather year continues. Auckland commuters face a fare rise while the transport agency and Auckland Transport argue over the national ticketing system.`,
+    body: `Wild weather, public transport and the pressure that big projects put on local communities lead today's community round-up.
+
+Gales sweep the South and centre
+
+MetService warned of severe north-westerly gales across the South Island on Monday and central New Zealand on Tuesday, with gusts of up to 120km/h in Wellington, Wairarapa and the south and east of the South Island, and up to 140km/h in the Canterbury High Country, 1News reported. Rain warnings covered the West Coast, western Southland and the Tararua Range, and drivers were told to avoid alpine passes, especially in campervans and on motorbikes.
+
+The storms add to a costly year. Insurance Business NZ reported that insured weather losses had reached $264.8 million across four events by early November, according to Insurance Council figures It also noted that El Niño conditions are setting in.
+
+Auckland ticketing standoff
+
+The NZ Transport Agency told Auckland Transport it would stop helping fund the city's HOP card unless Auckland signed up to the national ticketing system, Motu Move, 1News reported. The agency normally pays up to 51% of eligible costs. Running HOP until mid-2029 would cost $84.1 million, with $15.6 million of Auckland's share unfunded, and the agency has offered an extra $40 million. The $1.4 billion national system still had 122 critical or major defects in April. Auckland fares are due to rise by about 5% on average from February.
+
+Brisbane Olympic boom squeezes low-income locals
+
+Housing approvals near venues for the 2032 Brisbane Olympics have jumped, and housing advocates fear people on low incomes will be pushed out, the ABC reported. The number of people seeking help from homelessness services in the area rose 36%, most of them in Moreton Bay and on the Sunshine Coast, and boarding houses have about 200 fewer beds than two years ago. Fiona Caniglia of Q Shelter warned growth could "bump some of those people on low incomes out of the region."
+
+Pest seaweed found on a clean boat in Northland
+
+Northland Regional Council divers found 11 plants of the marine pest Undaria, also known as Asian kelp, on the rudder of a boat at Marsden Cove Marina that had come from Wellington, Inside Government NZ reported. The plants were removed and the risk of spread was rated low. The council is reminding boaties heading out for summer to check rudders, propeller shafts and intakes, and to report any sightings of the invasive seaweed Caulerpa, which has been found in Whangārei Harbour, to the Ministry for Primary Industries. RNZ also reported the find this week.
+
+Sources: 1News, 6 December 2026; Insurance Business NZ, 4 December 2026; 1News, 8 December 2026; ABC News, 8 December 2026; Inside Government NZ, 1 December 2026; RNZ, 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 9 December: Youth homelessness up by almost a third, social media ban turns one`,
+    summary: `New figures show 28,400 children and young people sought homelessness help on their own in Australia last year. The under-16 social media ban marks its first anniversary tomorrow, and a gynaecologist facing misconduct allegations in Victoria was once registered in New Zealand.`,
+    body: `Young people without a safe home, the first year of Australia's social media ban for children and a health story that crosses the Tasman lead today's social issues round-up.
+
+Youth homelessness up almost a third
+
+The Australian Institute of Health and Welfare's latest specialist homelessness services report shows 28,400 children and young people were homeless, up almost a third since 2018-19, The Nightly reported. Only 853 were placed in long-term housing, and more than 21,200 were neither housed nor referred elsewhere. About 46% of young people aged 10 to 24 who came to services alone had a current mental health issue. The Home Time coalition is calling for a national pool of 15,000 tenancies set aside for young people. Its spokesperson Shorna Moore said "more young people are stuck in long-term homelessness than ever."
+
+The National Indigenous Times reported that in Victoria 14,709 Aboriginal people used homelessness services in 2025-26, up 4.8%, and that two in three Aboriginal children using services did so because of family violence.
+
+Social media ban turns one
+
+Australia's ban on under-16s holding accounts on major social media platforms marks its first year tomorrow. More than 5 million accounts belonging to under-16s have been removed or restricted, SBS reported, but the eSafety Commissioner's own evaluation found the share of 10 to 15-year-olds using restricted platforms fell only from 85.9% to 81.5%. eSafety is investigating Facebook, Instagram, Snapchat, TikTok and YouTube, though no fines have yet been issued, and two High Court challenges are under way. Communications Minister Anika Wells described the fight with the platforms as "a David and Goliath battle."
+
+Gynaecologist was registered in New Zealand
+
+Dr Simon Gordon, a Victorian gynaecologist accused of performing unnecessary surgery, was registered in New Zealand from 1988 to 2001, RNZ reported via 1News. The Medical Council said his removal from the register was not a disciplinary decision, and the Health and Disability Commissioner has no complaints about him on record. In Australia the Medical Board has referred him to a Victorian tribunal alleging professional misconduct, and a law firm represents 295 former patients in civil claims. The allegations have not been proven and Dr Gordon denies wrongdoing.
+
+Gastro bug sweeps Waikato school camp
+
+About 90 of roughly 420 people at a Marian Catholic School camp in Waikato fell ill with rotavirus, 1News reported. Health New Zealand says the outbreak is under control and found no link to the camp venue.
+
+Sources: The Nightly, 3 December 2026; National Indigenous Times, 3 December 2026; SBS News, 7 December 2026; RNZ via 1News, 9 December 2026; 1News, 8 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 9 December: MPs call for a national ports plan, lamb exporters wait on Trump`,
+    summary: `A New Zealand select committee says the country's scattered ports are holding back productivity and wants a national strategy. Australian and New Zealand lamb exporters are lobbying Washington before a US safeguard decision due by 11 January.`,
+    body: `Ports, lamb and the cost of getting farm goods to market lead today's trade and logistics round-up.
+
+Call for a national ports strategy
+
+A parliamentary select committee report has found that New Zealand's fragmented network of ports and freight links is holding back productivity, RNZ reported. It recommends a national ports strategy and Commerce Commission monitoring of port pricing. Ports of New Zealand executive director Ian Bonnar discussed the findings on RNZ's Nine to Noon, and RNZ's coverage noted the incoming transport minister will have to make choices about which ports get investment. For exporters and importers, port costs and congestion feed straight into the price of goods on the shelf.
+
+Lamb exporters wait on a US safeguard decision
+
+The US International Trade Commission split 3-3 last month on whether imports of Australian and New Zealand lamb are hurting American producers, and has held a hearing on possible remedies, the ABC reported. Commissioners must report to President Trump by 11 January, and options include quotas or a lamb-specific tariff on top of existing tariffs. Australia's ambassador Greg Moriarty told the hearing that imported lamb fills demand US producers cannot meet. New Zealand's Trade Minister Todd McClay, MFAT and Beef+Lamb NZ oppose the complaint, and former agricultural trade envoy Mike Petersen warned Rural News that "these political decisions may not always be based on the rationale presented."
+
+Strong farm prices, but freight still bites
+
+Rabobank's 2027 outlook expects tight global supply to keep prices strong for beef, sheepmeat and venison, and dairy to start the year with supportive farmgate prices, Rural News reported. But energy, fertiliser, feed, freight and finance costs are set to stay high, with Middle East disruption pushing up fuel and freight. RaboResearch expects the New Zealand dollar to fall to about 53 US cents within a year, which helps exporters but makes imported inputs dearer. "Margins will determine how conditions feel on the ground," said RaboResearch's Emma Higgins.
+
+EU trade deal set to pass Australia's Senate
+
+The Greens will support Australia's free trade agreement with the European Union, giving the government the Senate votes it needs without the Coalition, the ABC reported. Ratification is expected in the new year. The deal is expected to add about $10 billion a year by cutting tariffs on some exports and widening access to European markets. The Nationals oppose it over farm access and its climate clause, while 83% of businesses surveyed by the Australian Chamber of Commerce and Industry wanted it in force.
+
+Higher port dues in Tauranga
+
+Shipping line Maersk's revised port dues at Tauranga took effect on 1 December: NZ$55 for each 20-foot container and NZ$105 for each 40 or 45-foot container, for both exports and imports, according to a Maersk customer advisory. Tauranga is New Zealand's largest export port, and charges like these are usually passed on to importers and exporters.
+
+Sources: RNZ, 7 December 2026; ABC News, 2 December 2026; Rural News, 1 and 4 December 2026; ABC News, 1 December 2026; Maersk customer advisory, 2 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 9 December: Reserve Bank decision day, NZ house values down 2.2% this year`,
+    summary: `The Reserve Bank of New Zealand announces its final cash rate decision of 2026 this afternoon, with economists expecting a rise to 3%. QV says average New Zealand home values have fallen 2.2% this year, and Australia's economy is splitting into winners and strugglers.`,
+    body: `Interest rates, house prices and household budgets dominate today's business and cost of living round-up.
+
+Rate decision this afternoon
+
+The Reserve Bank of New Zealand announces its last official cash rate decision of the year at 2pm today, alongside its December Monetary Policy Statement. The rate is 2.75%, and bank economists widely expect a rise of a quarter of a percentage point to 3%, interest.co.nz reported, with ANZ saying markets put the chance of a rise above 85%. ANZ and ASB see the rate peaking at 3.5% next year. Annual inflation was 3.7% in the September quarter. Westpac also expects a rise but says unemployment at 5.7%, an 11-year high, argues against signalling many more, NZ Adviser reported. The Reserve Bank expects the average mortgage rate borrowers pay to climb from about 4.8% to about 5.4% over the next year.
+
+Kiwibank chief economist Jarrod Kerr was blunt about what he wanted: "So yeah, go on, get it done."
+
+NZ house values down 2.2% this year
+
+The average New Zealand home was worth $889,796 at the end of November, down 2.2% or about $20,500 since January, according to QV figures reported by interest.co.nz. Values fell 4.8% in Wellington and 4.3% in Auckland, while Canterbury rose 1.8%. "It's been a languid sort of year for the housing market," said QV's Simon Petersen. Falling values help first-home buyers but leave some recent buyers owing more than their homes are worth, especially as mortgage rates rise.
+
+Australia's widening divide
+
+Australia's economy grew 0.3% in the September quarter and 1.9% over the year, but discretionary household spending fell 0.1% while business investment rose 6.6%, CommBank's economists noted after the national accounts. The household saving rate is 5.1%. CBA's Belinda Allen said "the divergences in the Australian economy are large and getting larger," with households carrying higher mortgages feeling the squeeze most after five Reserve Bank of Australia rate rises this year took the cash rate to 4.85%, the highest in 18 years.
+
+Consumers still gloomy
+
+The ANZ-Roy Morgan consumer confidence index rose 2.8 points to 69.5 in the week to 1 December, and weekly inflation expectations eased to 5.4%, ANZ said. Confidence remains very low by historical standards: the Westpac-Melbourne Institute index fell to 78.2 in November, its lowest since November 2022, according to Trading Economics. Retailers are watching closely as the Christmas trading season begins.
+
+Sources: interest.co.nz, 6 and 7 December 2026; NZ Adviser (MPA), 3 December 2026; CommBank Newsroom, 3 December 2026; savings.com.au, 4 December 2026; ANZ, 1 December 2026; Trading Economics, 10 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 9 December: Gambia's president wins a disputed third term, dozens killed in Nigeria attacks`,
+    summary: `Adama Barrow has won a third term as Gambia's president despite an earlier pledge to serve only two. In Nigeria, gunmen killed at least 72 people in coordinated attacks in Plateau state, and Hezbollah supporters kept up protests in Beirut.`,
+    body: `An election in West Africa, deadly violence in Nigeria and a political crisis in Lebanon lead today's world round-up.
+
+Barrow wins a third term in Gambia
+
+Gambia's President Adama Barrow has won a third term with about 39% of the vote, ahead of opposition leader Ousainou Darboe of the United Democratic Party on about 34%, AP reported. Turnout was about 69% of roughly 1.15 million registered voters, and observers described the vote as peaceful. The result is contentious because Barrow had once pledged to serve only two terms, and attempts to write a two-term limit into the constitution failed in parliament in 2020 and 2025. Voters told reporters their main worries were food prices, power cuts and youth unemployment. Barrow said he would devote "every resource at my disposal in consolidating our democracy".
+
+At least 72 killed in Nigeria's Plateau state
+
+Gunmen carried out a series of coordinated attacks over three days in the Barkin-Ladi area of Plateau state in north-central Nigeria, AP reported. Amnesty International Nigeria counted at least 72 dead, a local youth group said 80, and more than 1,000 homes were destroyed. No group has claimed responsibility. Plateau's governor Caleb Mutfwang said the attackers came from neighbouring states. The region has suffered years of deadly conflict between farming communities and herders over land.
+
+Hezbollah protests continue in Beirut
+
+Supporters of Hezbollah protested in Beirut for a sixth night against the Lebanese government's ban on the group's military wing, Al Jazeera and Reuters reported, and the government refused to back down. Hezbollah leader Naim Qassem promised a political campaign and more protests. Reuters reported earlier that the government's tougher stance on disarming Hezbollah followed pressure from the United States and Saudi Arabia, and that parliament Speaker Nabih Berri, a long-time Hezbollah ally, had distanced himself from the group. The standoff matters well beyond Lebanon because of the wider war in the Gulf region involving Iran, Hezbollah's main backer.
+
+Sources: AP via the Atlanta Journal-Constitution, 6 December 2026; Reuters world news summary via Devdiscourse, 4 and 6 December 2026; AP via Korea Times, 6 December 2026; Al Jazeera, 6 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 9 December: Caretaker reshuffle takes effect, Seymour says talks are at the start line`,
+    summary: `Five ministers have left office and Christopher Luxon is now acting finance minister while coalition talks continue. ACT's David Seymour says negotiations are only at the start line, and Parliament must sit by mid-January.`,
+    body: `New Zealand still has no new government more than a month after the election. Here is where things stand.
+
+Caretaker reshuffle takes effect
+
+Five ministers, Nicola Willis, Chris Bishop, Paul Goldsmith, Brooke van Velden and Mike Butterick, lost their warrants at the end of Tuesday, and their 22 portfolios have been handed to other ministers from today, 1News and The Spinoff reported. National's overhang meant there were no list places for Willis, Bishop, Goldsmith or Butterick, while van Velden did not stand again. Christopher Luxon is acting Minister of Finance, Louise Upston takes economic growth, Simeon Brown becomes acting Attorney-General, Tama Potaka takes housing and Treaty negotiations, and James Meager takes transport. The Spinoff noted that each portfolio stays with the same party and that acting ministers cannot make significant decisions or change policy. "This ensures every portfolio is covered until a new government is sworn in," Luxon said.
+
+Seymour: talks at the start line
+
+Luxon has dismissed reports that coalition talks are slow as "utter rubbish", 1News and RNZ reported, and says he would love a deal by Christmas, though the timing is tight. ACT leader David Seymour gave a more cautious account, saying talks are at the start line and that some leaders had been more forthcoming than others when he contacted them. Opportunity said it had been ready to meet National every day this week. National, ACT and New Zealand First together hold 65 seats, one short of the 66 needed for a majority, which makes Opportunity's seven seats decisive.
+
+Parliament must sit by 14 January
+
+With the writ returned, Parliament must meet by 14 January, 1News reported. The final seat count is National 40, Labour 36, Greens 17, ACT 13, NZ First 12, Opportunity 7 and Te Pāti Māori 5. Recounts confirmed Labour held Wairarapa, by 71 votes, and Hamilton East. Writing for The Conversation, republished by 1News, Massey University's Richard Shaw explained that New Zealand has no formal deadline or rules for forming a government, and that a caretaker prime minister would be expected to consult other parties before calling a fresh election, which he called unlikely but not impossible.
+
+Wave of cyber attacks on media
+
+A run of cyber attacks has hit New Zealand news organisations, 1News reported. Allied Media, which owns the Otago Daily Times, was hit on 24 November, including bank and subscriber files, and RNZ was hit the next day, affecting bulletins and automated programming. NZME's subscriber systems were also accessed, though it believes payment details are safe, and The Spinoff said about 2% of its accounts were affected. The attacks do not appear to be linked. The National Cyber Security Centre says AI-assisted attacks are growing fast and urges everyone to use multi-factor authentication.
+
+Sources: 1News, 6, 7 and 8 December 2026; The Spinoff, 7 December 2026; Otago Daily Times/RNZ, 6 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-9-december-2026',
+    publishedAt: '2026-12-08T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 9 December: Woolworths shuts online shopping after cyber attack, Jewish community prepares for royal commission report`,
+    summary: `Woolworths has shut online shopping and its Everyday Rewards program in Australia and New Zealand after finding more suspicious activity on its systems. Jewish communities are celebrating Hanukkah publicly under tight security ahead of the antisemitism royal commission's report on 18 December.`,
+    body: `A widening cyber attack on the country's biggest supermarket and a tense, hopeful week for Jewish Australians lead today's Australia round-up.
+
+Woolworths shuts online shopping
+
+Woolworths has shut down online shopping and its Everyday Rewards program in Australia and New Zealand, along with Big W and the Milkrun delivery service, after finding what it called potential unauthorised activity on more of its systems, 1News reported on Tuesday. Stores remain open. The shutdown follows the breach disclosed last week, in which a database holding about 14 million Australian customer records was accessed, including names, dates of birth, addresses, email addresses, phone numbers and Rewards card numbers, SBS and iTnews reported. The company says no credit card, bank or password details were taken and it has received no ransom demand. Woolworths is working with the Australian Signals Directorate and has not yet said whether New Zealand customers' data was affected.
+
+Chief executive Amanda Bardwell has warned customers to watch for scams. "The primary risk is targeted phishing emails, texts or scam calls," she said. Shoppers should not click links in messages claiming to be from Woolworths and should contact the company directly if in doubt.
+
+Hanukkah under heavy security
+
+Jewish communities around Australia began celebrating Hanukkah last Friday with public events under heightened security, SBS reported. ASIO has warned of the risk of copycat attacks around Hanukkah, the 14 December anniversary of the Bondi attack and the release of the royal commission's final report. Community leaders say they will not be driven indoors. "The worst thing that we can do is hide in fear," said Naomi Levin of the Jewish Community Council of Victoria. The man accused of the Bondi attack faces 78 charges and has not entered a plea.
+
+Royal commission report due 18 December
+
+The royal commission into antisemitism will hand down its final report on 18 December, after its date was moved back from 14 December, SBS reported. It heard from 348 witnesses over 62 days of hearings and received more than 20,000 submissions.
+
+Sources: 1News, 8 December 2026; SBS News, 4 December 2026 (two reports) and 3 September 2026; iTnews, 4 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-9-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'abuse-in-care-redress-serious-offender-exclusion-next-government-should-drop-it-2026',
     publishedAt: '2026-12-07T21:30:00.000Z',
     category: 'editorial-view',
