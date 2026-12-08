@@ -11,6 +11,18 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '9 December 2026',
+    image: '/editorial-cartoons/2026-12-09-count-pass-the-parcel.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a vote counting centre decorated for Christmas: three fictional counting officials at a cloth-covered table pass along a gift-wrapped parcel with several layers of wrapping torn open and a tag reading Seat in doubt, a tired woman in glasses has just handed it on, a bald man with a moustache holds it and a grinning young man in a paper crown reaches for it; a fictional supervisor with a clipboard calls lowest one’s out, pass it on; a banner reads Counting centre, distribution of preferences in progress; tinsel, a Christmas tree, a clock, a December calendar with Friday circled, ballot boxes, bundles of ballot papers and torn wrapping on the floor fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Victoria’s count: the slowest game of pass-the-parcel',
+    headline: 'Victoria’s count: the slowest game of pass-the-parcel',
+    summary:
+      'Ten days after the Victorian election, ABC News reported that seven lower house seats were still in doubt while the Victorian Electoral Commission works through a full distribution of preferences. The final two candidates in several seats are still unclear, with lower house results expected by Friday and upper house figures later in December.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336',
+    sourceLabel: 'ABC News — seven Victorian seats still in doubt as preferences are counted',
+    question: 'How long should we wait for election results to be final? Tell us below.',
+  },
+  {
     date: '8 December 2026',
     image: '/editorial-cartoons/2026-12-08-brisbane-koala-tree-change.jpg',
     alt: 'Black-and-white satire cartoon of a koala with a moving box showing a joey the eucalyptus leaves: The pantry comes with the house. Brisbane skyline in the distance.',
