@@ -31,6 +31,442 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'high-court-climate-plan-unlawful-next-government-must-write-a-real-one-2026',
+    publishedAt: '2026-12-09T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: The High Court says the climate plan is unlawful. The next government must write one that actually works`,
+    summary: `A High Court judge has ruled that the outgoing government's emissions reduction plan does not give enough confidence that New Zealand will stay within its legal carbon budget. Whoever governs next has to replace it, and the Greens, Labour and Opportunity should make sure the new plan cuts emissions rather than promising to.`,
+    body: `New Zealand has a climate law with teeth, and this week it bit.
+
+This week the High Court ruled that the government's second emissions reduction plan, the official roadmap for cutting climate pollution between 2026 and 2030, is unlawful. Justice David Boldt found there was a material risk that New Zealand would exceed its emissions budget of 305 million tonnes for that period, the Otago Daily Times reported. The plan, in other words, did not do the one thing the law requires of it: give the public real confidence that the country will meet its own legally binding limit.
+
+The case was brought by Lawyers for Climate Action NZ and the Environmental Law Initiative against Climate Change Minister Simon Watts. According to Lawyers for Climate Action, the court ordered the minister to reconsider and reissue a lawful plan, and said additional measures may be needed. The judge also found that the way the government changed the previous plan, the first one, adopted in 2022, was unlawful. Lawyers for Climate Action said the court described that consultation as "hopelessly flawed", because policies were scrapped before the public was asked about them.
+
+Mr Watts said he would take time to consider the decision and understand it fully, The Brief reported. That is reasonable. But the country cannot afford for "considering it" to become another year of drift.
+
+What the ruling means
+
+It is worth being clear about what the court did and did not decide. It did not tell the government which policies to adopt. It accepted that the law allows ministers to rely on planting forests to offset emissions, rather than prioritising cuts to gross emissions. It did not treat the risk of missing the 2030 methane target as a separate ground of unlawfulness, and it found that consultation on the second plan was adequate.
+
+What it did decide is simple and important. Under the Zero Carbon Act, an emissions reduction plan is not a press release. It is a legal document that has to contain policies credible enough to keep the country inside its carbon budget. A plan that relies on hope, on optimistic projections or on assurances that things will probably be fine does not meet that test. As Lawyers for Climate Action put it, the next plan must be credible and effective, not built on assertions that targets will be met.
+
+That should not be controversial. The Zero Carbon Act passed in 2019 with support from across Parliament, including National. Its whole design is to take the short-term politics out of climate policy by setting budgets in advance and requiring every government to show its working. The High Court has simply held a government to the rules Parliament wrote.
+
+How we got here
+
+The problem started in late 2023. The incoming National-led coalition removed a long list of climate policies, from the Clean Car Discount to the Government Investment in Decarbonising Industry fund, and then went back and rewrote the first emissions plan to match. The court has now found that the way it did that broke the law. The second plan, released in late 2024, leaned heavily on the emissions trading scheme and on forestry, and the court has found that it did not provide enough confidence that the 2026 to 2030 budget will be met.
+
+There is a pattern here. Climate policy under the outgoing government has been about removing things: subsidies, regulations, programmes that were working. What replaced them was a promise that the market would sort it out. The court's finding is a polite way of saying that promise was not good enough.
+
+The costs of getting this wrong are not abstract. If New Zealand overshoots its budgets, it will have to buy offshore credits to meet its international commitments, sending money overseas instead of investing it in jobs and cleaner industry at home. And every year of delay makes the cuts needed later steeper and more expensive. Farmers, councils and households facing more frequent floods, from Otago this week to Tairāwhiti and Auckland in recent years, already know what unchecked warming costs.
+
+The test for coalition talks
+
+This ruling lands in the middle of government formation, and that is an opportunity.
+
+Opportunity has made recommitting to the Paris Agreement and restoring New Zealand's climate credibility a bottom line in its talks with National. Its MP Kayla Kingdon-Bebb said that means "more than the status quo as we see it right now", the ODT reported, and the party has argued that, unless there is an appeal, the next government will have to reconsider the plan. That is the right instinct. Opportunity should use its leverage to insist that the replacement plan contains measurable policies with clear numbers attached, not just a fresh set of projections.
+
+The Greens have criticised Opportunity's bottom line as too weak. Green associate climate spokesperson Francisco Hernandez said it "beggars belief" that the status quo could be treated as sufficient, and Stuff reported that the party has offered to help write a new one. Labour, which put the first emissions plan in place in 2022, has the experience to contribute too. Even from opposition, Labour and the Greens can set out in detail what a lawful, credible plan would contain, and invite Opportunity and any willing National MPs to back it.
+
+A credible plan does not have to be radical. It should include a few things most New Zealanders already support:
+
+First, make it cheaper to choose clean options. Help households switch to heat pumps, solar and electric vehicles, and bring back targeted support for low-income families so the transition is not something only the well-off can afford.
+
+Second, back clean industry. Large industrial users that want to get off coal and gas need co-investment and certainty. That creates jobs in the regions and cuts emissions at the same time.
+
+Third, stop relying on pine trees as the main answer. Forests have a role, but planting exotic forest to offset ongoing pollution only delays the problem, swallows productive farmland and leaves communities exposed to slash in storms. Real cuts in transport, energy and industry must do most of the work.
+
+Fourth, publish the numbers. Every policy in the plan should come with an estimate of how many tonnes it will cut and by when, and progress should be reported every year so the public can see whether it is working.
+
+The government's case
+
+National and its partners argue that the emissions trading scheme is the most efficient way to cut emissions, because it puts a price on carbon and lets businesses and households find the cheapest reductions themselves. They say the subsidies they removed were expensive and poorly targeted, and that forestry is a legitimate, lawful way to meet the budgets, a point the court accepted. The ministry's own central projection showed New Zealand narrowly inside the 2026 to 2030 budget. The government may yet decide to appeal.
+
+Those arguments deserve a hearing, and a well-designed emissions trading scheme can do a lot of the work. But a narrow projected margin is exactly the kind of thin assurance the court found wanting. A plan that only works if every forecast comes true is not a plan; it is a gamble with the country's legal obligations and with the climate our children will inherit.
+
+The ruling gives the next government a clean starting point. It should take it, and write a plan that would survive the scrutiny of a judge, of the Climate Change Commission and of the voters who will live with the results.
+
+Sources: Lawyers for Climate Action NZ, "Win: Court declares Climate Plan Unlawful", 9 December 2026; Otago Daily Times (RNZ), "Greens critical of Opportunity's climate bottom line", 9 December 2026; The Brief, "High Court rules government's emissions plan changes unlawful", 9 December 2026; Stuff, Greens offer to help after High Court ruling, 9 December 2026; The Democracy Project news briefing summarising RNZ's report on the ruling, 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/high-court-climate-plan-unlawful-next-government-must-write-a-real-one-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'acc-surgery-cuts-pushing-injured-kiwis-onto-public-waitlists-2026',
+    publishedAt: '2026-12-09T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: ACC's cost cuts are pushing injured New Zealanders onto public waiting lists. That is not saving money, just moving the bill`,
+    summary: `ACC paid for more than 5,000 fewer private operations last year and declined far more surgery requests, according to private hospitals. When ACC says no, injured people end up in an already overloaded public health system, and the next government should look again at ACC's turnaround plan.`,
+    body: `ACC is one of New Zealand's best ideas. In exchange for giving up the right to sue, everyone who is injured, whatever the cause, gets their treatment and rehabilitation paid for. It is a social contract, and it only works if people can trust that ACC will be there when they need it.
+
+New figures suggest that trust is being tested.
+
+What has changed
+
+ACC-funded operations in private hospitals fell by more than 13% in 2025/26, a drop of 5,372 surgeries, according to the Private Surgical Hospitals Association, RNZ reported in a story republished by the Otago Daily Times. ACC declined nearly 50% more surgery requests in 2025 than in 2024, and the number of approved requests fell by 14.8%. ACC spent $616 million on about 44,000 elective operations last year, down just over 8% on the year before.
+
+The year 2025/26 was the first of ACC's "turnaround plan", which aims to improve rehabilitation and cut costs, The Brief reported. The association expects surgery numbers to stay around the lower level this year.
+
+Here is the part that should worry everyone. ACC does not routinely track whether people whose surgery was declined were treated somewhere else. Over the same period, Health New Zealand increased the number of operations it sends to private hospitals by 54%. The private hospitals' view is plain: patients ACC no longer pays for are ending up on public waiting lists instead.
+
+Moving the bill is not saving money
+
+If that is right, the government has not saved money. It has moved costs from one public body to another, and in the process made injured people wait longer. Public elective surgery lists are already long. A tradesperson with a torn shoulder or a nurse with a damaged knee who would once have been treated quickly through ACC may now wait months. While they wait, many cannot work, which costs them income and costs the country productivity and, often, more weekly compensation.
+
+That is the opposite of what ACC is supposed to do. The scheme exists to get people back on their feet quickly, because fast treatment is better for the person and usually cheaper in the long run.
+
+There is also a fairness problem. People with private health insurance can go around the queue. People without it, who are disproportionately on lower incomes, cannot. A quiet tightening of ACC approvals widens the gap between those who can pay and those who can't.
+
+Where ACC has a point
+
+To be fair, the association's figures also point to waste ACC should fix. It says ACC pays 20% to 25% more for the same surgical implants than Health New Zealand does, and ACC spent $101 million on implants last year. ACC's deputy chief executive Lisa Williams said the agency has started talks with other government agencies and industry groups and that better prices may be possible. That is exactly where savings should come from: better purchasing, not fewer operations.
+
+What should happen
+
+The next government, whoever leads it, should do three things.
+
+First, require ACC to track what happens to people whose surgery is declined. If they end up in the public system anyway, the public deserves to know the real cost of the turnaround plan.
+
+Second, make ACC and Health New Zealand buy together. There is no reason two public agencies should pay different prices for the same implant.
+
+Third, review the turnaround plan's targets. Labour built and defended ACC as a universal, no-fault scheme. The Greens and Opportunity both campaign on evidence-based policy. All three should press for a review of whether the plan is improving recovery, as it claims, or simply rationing care.
+
+The other side
+
+ACC says its elective surgery spending grew substantially over the past decade, rising 63% between 2022 and 2025 to $671 million, and that the issue is not simply that more treatment is being delivered. It says lower spending reflects a stronger focus on funding operations that meet the scheme's legal requirements and actually help recovery, and it points to past approvals where the condition may not have been a personal injury at all. Those are fair points: ACC should not pay for conditions that fall outside the scheme, and levy payers deserve value for money.
+
+But "scheme boundaries" can become a comfortable phrase for saying no more often. Until ACC can show what happens to the people it turns away, New Zealanders are entitled to suspect that the savings are being paid for in pain and lost work.
+
+Sources: Otago Daily Times (RNZ), "ACC cuts pushing patients onto public wait lists, private provider says", 9 December 2026; The Brief, "ACC-funded private surgery down more than 13 percent, hospital group says", 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/acc-surgery-cuts-pushing-injured-kiwis-onto-public-waitlists-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'queensland-families-265-dollars-short-every-week-lift-income-support-2026',
+    publishedAt: '2026-12-09T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Queensland single parents are $265 short every week. Lifting income support can't wait for another budget`,
+    summary: `A new QCOSS report finds that most low-income Queensland households it modelled cannot cover the basics, with a single parent of two falling $265 behind each week. Canberra and Brisbane both have levers to pull, and neither should wait until the next budget to pull them.`,
+    body: `Every year the Queensland Council of Social Service works out what it actually costs a low-income household to live in Queensland, and every year the answer gets harder to read. This year's report, released this week, makes grim reading.
+
+QCOSS modelled five low-income households, all renting and all receiving some form of income support. Three of them are going backwards every week, the ABC reported. A single parent with two children is $265 short. A couple with two children is $148 short. A single adult on JobSeeker is $89 short. A part-time student is just $2 ahead. Only a senior couple on the age pension has anything left over, about $84 a week.
+
+To put that in context, last year QCOSS found a single parent with two children was $227 short each week. The gap for those families has widened.
+
+The real-life version of the numbers
+
+Behind the modelling is a survey of 1,000 Queenslanders. More than 80% of respondents were spending more than 30% of their income on rent, the usual benchmark for rental stress. Groceries were the next biggest cost, with some people spending up to a fifth of their budget on food and still saying they skip meals or cannot afford a healthy diet. And 64% said they had spent more on health services and medicines this year, up from 47% in 2025.
+
+QCOSS chief executive Aimee McVeigh called the findings a "wake-up call", and said no one in Queensland should have to choose between a meal and their medication. Some parents told researchers they go without meals so their children can eat.
+
+This is happening in one of the wealthiest countries on earth, in a state with a booming population and an Olympics on the way.
+
+Two governments, two sets of levers
+
+The biggest single lever sits in Canberra. Income support payments such as JobSeeker and Parenting Payment are set federally, and QCOSS has repeatedly called on the federal government to raise them to a liveable level. Labor has made modest increases, and they helped. But when a single adult on JobSeeker is $89 short every week before anything goes wrong, the rate is still too low to live on. The mid-year budget update is due on Friday, and the ABC's federal politics coverage says it is expected to contain more than 100 savings measures and no further cost-of-living relief. That is the wrong balance. Targeted help for the lowest-income households costs relatively little and goes straight into local shops, rent and groceries.
+
+The second lever sits in Brisbane. Rent is the biggest cost for every household QCOSS modelled. The Queensland Government can build more social and affordable housing, strengthen protections for renters against large rent rises, and fund energy bill relief aimed at those who need it most. The ABC noted that the most recent state budget did not offer broad cost-of-living relief, and the LNP government instead chose smaller targeted measures such as rebates for back-to-school and sport costs. Those help at the margins, but they do not touch the rent bill.
+
+What a serious response looks like
+
+A serious response would have four parts. Lift the base rate of income support so that people looking for work are not going hungry while they do it. Increase Commonwealth Rent Assistance in step with actual rents. Build social housing at scale in Queensland, so that families on low incomes are not left to compete for private rentals they cannot afford. And bring back broad, targeted energy relief for concession card holders through the coming year.
+
+The Greens and community groups have argued for these steps for years. Labor in Canberra has the parliamentary numbers to act, and a budget update on Friday in which to do it.
+
+The other side
+
+The federal government argues that it has already lifted JobSeeker and Rent Assistance, cut income taxes for every taxpayer and provided energy bill relief, and that it must keep spending under control so that it does not add to inflation and keep interest rates high. Those are real constraints, and higher rates hurt struggling households too. The Queensland Government says its targeted rebates direct help where it is most needed without adding to state debt.
+
+But spending restraint is a choice about who carries the load. When the families with the least are the ones being asked to wait, a "responsible" budget is not responsible at all. A few dollars a week, well targeted, is the difference between a child eating dinner or not.
+
+Sources: ABC News, "Low-income Qld households missing meals as weekly budgets face extreme pressure", 10 December 2026; QCOSS, "New report shows Queensland families face a bleak Christmas", December 2025; ABC News, federal politics live blog, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/queensland-families-265-dollars-short-every-week-lift-income-support-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 10 December: Clayton's debut century in Perth, Emirates to sponsor the All Blacks`,
+    summary: `Jack Clayton scored an unbeaten century on Test debut as Australia reached 6-294 on day one against New Zealand in Perth. Emirates will sponsor the All Blacks' jersey from 2028, and Jacob Oram has been named White Ferns coach.`,
+    body: `A debut hundred in the Perth heat, a big new jersey deal for New Zealand rugby and a new coach for the White Ferns lead today's sport round-up.
+
+Clayton makes his mark in Perth
+
+Jack Clayton marked his Test debut with an unbeaten 109 as Australia reached 6-294 at stumps on the first day of the four-Test series against New Zealand at Perth Stadium, AP reported. The 27-year-old batted for 267 balls, battling cramps late in the day in temperatures above 39°C, and became the first Australian since Greg Blewett in 1995 to make a century on debut in a home Test. He survived a close lbw appeal from Kyle Jamieson off his very first ball. Clayton called the day "pretty surreal".
+
+The Black Caps fought back after Australia had moved to 3-208. Rachin Ravindra took 2-13 from 14 overs, removing Cameron Green for 59 and Josh Inglis, while Matt Henry dismissed Travis Head early, AP said. Henry left the field with an apparent back injury, a worry for New Zealand on day two.
+
+Cummins booed on his return
+
+Australian captain Pat Cummins finished unbeaten on 34, but he was greeted with a smattering of boos at the toss and when he came out to bat, mixed with cheers, Sky Sports reported. The reaction follows claims in Usman Khawaja's autobiography that the whole team knew about the 2018 ball-tampering plan in South Africa, which Cummins has strongly rejected. Former coach Justin Langer called the booing "really disappointing". RNZ also reported that the controversy has overshadowed the start of the series.
+
+Emirates to sponsor the All Blacks
+
+New Zealand Rugby has signed Emirates as the main jersey sponsor for the All Blacks from 2028, in an eight-year deal that is the longest initial term it has agreed with a sponsor, the Otago Daily Times reported. The value was not disclosed. Emirates will also become the official airline partner for the Black Ferns and other national teams. Current sponsor Altrad leaves the role at the end of 2027.
+
+Oram takes over the White Ferns
+
+Former Black Caps all-rounder Jacob Oram has been appointed head coach of the White Ferns on a two-year deal, 1News reported. He replaces Ben Sawyer, who left after this year's T20 World Cup, and will start in January after his commitments with the Black Caps' Test tour of Australia. His first major assignment is the inaugural women's Champions Trophy in India, where New Zealand open against Australia on 15 February.
+
+Lawson to race at home in January
+
+Formula One driver Liam Lawson will race in front of a home crowd at the Race of Champions in Wellington on 9 and 10 January, MotorSport New Zealand announced. He joins a line-up that includes four-time world champion Sebastian Vettel, Valtteri Bottas and Kiwi drivers Brendon Hartley and Hayden Paddon.
+
+Netball shootouts despite player opposition
+
+Netball Australia has confirmed rule changes for the 2027 Super Netball season, including a five-shot shootout to settle tied games instead of extra time and stopping the clock after every goal in the final two minutes, NZCity reported. A "centre-pass heist" will be trialled in the reserves competition. The players' association and umpires had issued a joint statement opposing the shootout and the heist.
+
+Sources: AP via ABC News (US), 9 December 2026; Sky Sports, 9 December 2026; RNZ sport, 9 December 2026; Otago Daily Times, 9 December 2026; 1News, 8 December 2026; MotorSport New Zealand, 9 December 2026; NZCity, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 10 December: Queenstown and Wānaka brace for lake flooding, Melbourne's Australia Day row`,
+    summary: `Queenstown Lakes District Council activated its emergency centre as lakes Wakatipu and Wānaka rose towards flood levels. In Melbourne, the state government attacked the lord mayor over Australia Day, and the Murray-Darling Basin Plan review was released.`,
+    body: `Rising lakes in Central Otago, a council row over Australia Day and pressure on regional councils lead today's community round-up.
+
+Lakes rise in Queenstown and Wānaka
+
+Queenstown Lakes District Council activated its emergency operations centre after a week of heavy rain, with Lake Wakatipu and Lake Wānaka forecast to rise above flood levels, 1News reported. The Otago Daily Times said Lake Wakatipu was expected to peak between 311.7 and 311.9 metres, above the level at which water reaches Queenstown's Steamer Wharf deck, with streets including Beach, Rees and Church streets at risk. Water could spill over Ardmore Street in Wānaka, and Glenorchy Lagoon was expected to overtop its floodbank. Sandbags were made available in Queenstown, Kingston and Wānaka, and residents were asked to bring their own shovels. Mayor John Glover warned that some low-lying areas "might see some flooding".
+
+The Milford Road (State Highway 94) was closed overnight between Cascade Creek and The Chasm, and Hollyford Road remains closed after flooding damaged a bridge, 1News said. MetService had orange heavy rain warnings for the Otago lakes and headwaters and strong wind warnings stretching from Canterbury to Wellington, with gusts of up to 140km/h forecast in the Canterbury high country.
+
+Melbourne's Australia Day row
+
+Victoria's Attorney-General James Newbury said Melbourne Lord Mayor Nick Reece is "not fit" for office after Reece used his casting vote to pass a motion supporting a change to the date of Australia Day, the ABC reported. The vote reversed a September council decision to stop advocating for a date change. Premier Jess Wilson said the council was "out of their lane", and Local Government Minister Matthew Guy said councils should focus on services such as rubbish and roads. Reece said events on 26 January will go ahead as usual and that he respects people who disagree. The Victorian Greens backed the lord mayor.
+
+Murray-Darling review lands
+
+The long-awaited review of the Murray-Darling Basin Plan has been released with 43 recommendations covering water rules, native fish, climate resilience and environmental water, the ABC's Central Victoria briefing reported. It also proposes tougher compliance and a bigger role for First Nations people. The basin plan affects irrigation towns, farmers and river communities across four states and the ACT, so its recommendations will be closely watched in the bush.
+
+Regional councils feel the squeeze
+
+In central Victoria, a Loddon Shire Council report warns the shire cannot continue with "business as usual" because costs are rising faster than income, the ABC reported. The council relies heavily on rates and grants and will consider applying to exceed Victoria's rate cap. On the Gold Coast, the city missed out on a share of a $36 million fund for recycling organic waste in south-east Queensland, because only members of the South East Queensland Council of Mayors were eligible and the Gold Coast left that group in 2021, the ABC's Gold Coast briefing said.
+
+Doctors call for e-bike standard before Christmas
+
+The Australian Medical Association wants a national e-bike safety standard in place before the bikes are given as Christmas presents, and has written to the ACCC, the ABC reported. Queensland already requires e-bike riders to be at least 16 and hold a learner licence.
+
+Sources: 1News, 9 December 2026; Otago Daily Times, 9 December 2026; ABC News, 9 December 2026 (Melbourne Australia Day report); ABC Central Victoria local news briefing, 9 December 2026; ABC Gold Coast local news briefing, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 10 December: Record deaths in custody, TikTok fined under the teen social media ban`,
+    summary: `Australia recorded its highest number of deaths in custody, including a record 39 First Nations people. TikTok became the first company fined under the under-16 social media law, and new research finds girls face a higher concussion risk in rugby league.`,
+    body: `Deaths in custody, the first fine under Australia's teen social media law and new evidence on concussion in young female players lead today's social issues round-up.
+
+Deaths in custody hit a record
+
+A record 147 people died in prison or police custody in Australia last financial year, a 30% rise and the highest number since reporting began in 1979-80, according to Australian Institute of Criminology figures reported by the ABC. Thirty-nine were Aboriginal and Torres Strait Islander people, also a record and more than double the historical annual average. Nearly 40% of the Indigenous prisoners who died had not been sentenced. First Nations people make up 37% of the prison population but less than 4% of all Australians.
+
+Indigenous Australians Minister Malarndirri McCarthy said the figures represented "lives lost", and in Parliament this week said health care for First Nations prisoners must improve, the ABC's federal politics coverage reported. The National Aboriginal and Torres Strait Islander Legal Services described the numbers as "devastating but tragically unsurprising".
+
+TikTok fined under the under-16 ban
+
+eSafety has issued TikTok with a $364,000 infringement notice, the maximum, for allegedly failing to hand over documents, the first fine under Australia's social media minimum age law, the ABC reported. The regulator is investigating whether Meta, Snapchat, TikTok and YouTube are taking reasonable steps to keep under-16s off their platforms. Communications Minister Anika Wells said refusing to hand over documents "is not an option". The government has also registered a Children's Online Privacy Code, which takes effect in a year and will stop online services collecting children's data by default. The BBC also reported the fine.
+
+Girls face higher concussion risk in rugby league
+
+Girls under 17 playing rugby league suffered twice the average number of concussions of older players of either sex, according to James Cook University research on 258 sub-elite Queensland matches, the ABC reported. Girls in the under-19 grade also had more concussions than boys of the same age. Researchers noted that most concussion research has focused on males, and that recovery for under-18s typically takes four to six weeks, compared with about two weeks for adults. RNZ also reported the study, which is relevant for the growing number of girls playing league on both sides of the Tasman.
+
+Families removed from a Canberra allergy waitlist
+
+Canberra Health Services wrote to 1,016 patients telling them they were no longer eligible to see a public paediatric immunologist, cutting the waiting list from 1,001 to 38, the ABC reported. One mother, a registered nurse, said her daughter had waited three years before being removed, and it took three reviews to get her back on the list. Health Minister Marisa Paterson said the old list would have taken six and a half years to clear and that the new criteria meet best practice. An independent MLA has raised concern about children removed without seeking a review.
+
+Sources: ABC News, "Australia logs highest number of deaths in custody on record", 7 December 2026; ABC News, federal politics live blog, 9 December 2026; ABC News, "eSafety issues TikTok $364,000 fine", 9 December 2026; BBC News via Just Security, 9 December 2026; ABC News, "Rugby league concussion risk in girls double the rate of adults", 9 December 2026; RNZ health, 9 December 2026; ABC News, Canberra allergy waitlist report, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 10 December: Food and fibre exports forecast to hit $68 billion, Gulf shipping threat level raised`,
+    summary: `New Zealand's food and fibre exports are forecast to reach a record $68.3 billion this year. In the Gulf of Oman, the shipping threat level has been raised after a run of attacks, and Australian beef exporters prepare for China's new quota year.`,
+    body: `Record farm export forecasts, rising risks for Gulf shipping and an Air New Zealand safety warning with global reach lead today's trade and logistics round-up.
+
+Food and fibre exports forecast to hit a record
+
+New Zealand's food and fibre exports are forecast to earn a record $68.3 billion this year, up 28% from $53.3 billion three years ago, Agriculture Minister Todd McClay said, releasing the Ministry for Primary Industries' latest outlook. Dairy is forecast at $29.7 billion, meat and wool at $16.1 billion, and horticulture at just under $10 billion, with kiwifruit alone expected to reach $5.1 billion. The sector made up 81.2% of the country's goods exports in the year to June and employs 354,000 people. RNZ also reported the record. For exporters, the strong forecast comes with a weaker New Zealand dollar, which lifts returns but makes imported fuel, fertiliser and machinery more expensive.
+
+Gulf of Oman threat level raised
+
+The Joint Maritime Information Centre has raised its threat level for shipping in the Gulf of Oman from moderate to substantial after six vessels were attacked there in two weeks, Bloomberg reported in a story republished by gCaptain. The attacks threaten the ship-to-ship transfers that Gulf producers have been using to move oil around the Strait of Hormuz. A Qatari LNG carrier was set on fire, and Qatar's gas shipments this month are running at about two-thirds of pre-war levels, according to the analytics firm Kpler. Separately, Iran's armed forces said three more tankers had hit naval mines and caught fire in the Strait of Hormuz, Xinhua reported. Brent crude was near US$90 a barrel, well below its peak of more than US$125, but any further disruption would feed straight into fuel and freight costs in Australia and New Zealand.
+
+Air NZ incident exposes Airbus switch flaw
+
+An Air New Zealand jet carrying 148 people suffered an unexpected engine shutdown 40 minutes into a flight to Sydney, and investigators warn that potentially defective cockpit switches could still be in service around the world, Stuff reported. RNZ reported that New Zealand's Transport Accident Investigation Commission wants European regulators to require Airbus to replace the faulty switches. TAIC has previously found that a switch in the engine fire panel, fitted to all A320-family aircraft, activated by itself after the part was damaged in handling, and the European regulator has ordered worldwide inspections and replacement of affected parts by November 2027. A320-family jets fly many domestic and trans-Tasman routes in both countries.
+
+China beef quota resets in January
+
+Seven more Australian beef plants, six of them in Victoria and NSW, have been listed for export to China for the first time, Beef Central reported. Australia's 2026 quota of 206,000 tonnes ran out in mid-June, after which exporters faced a 55% tariff for the rest of the year. The new quota year starts on 1 January with the same limit, and an analyst told Beef Central competition for tonnage could be "even more congested" early next year, which may mean a rush of shipments in January.
+
+Sources: Beehive (Hon Todd McClay), "Primary sector New Zealand's export rock star", 10 December 2026; RNZ country, 10 December 2026; Bloomberg via gCaptain, 8 December 2026; Xinhua daily world briefing, 9 December 2026; Stuff, 10 December 2026; RNZ business, 9 December 2026; Transport Accident Investigation Commission, A320 switch report; Beef Central, 3 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 10 December: NZ cash rate rises to 3%, US Federal Reserve hikes too`,
+    summary: `The Reserve Bank of New Zealand lifted the official cash rate to 3% and signalled more rises, and Kiwibank moved its floating mortgage rate up within hours. The US Federal Reserve also raised rates, and ASIC has put debt collectors on notice.`,
+    body: `Higher interest rates on both sides of the Pacific, a pre-Christmas budget update in Canberra and a crackdown on debt collectors lead today's business and cost of living round-up.
+
+NZ cash rate rises to 3%
+
+The Reserve Bank of New Zealand raised the official cash rate by 0.25 percentage points to 3% in its last decision of the year and said "further increases in the OCR are likely to be required", interest.co.nz reported. It was the third rise since the Middle East conflict disrupted energy markets. Annual inflation was 3.7% in the September quarter, and the bank expects it to reach 4.3% in the December quarter before returning to the 1% to 3% target range by mid-2027. The bank described unemployment as elevated and said the job market was likely to stay weak in the near term. The Post reported that the bank now expects the cash rate to peak higher, at 3.5%.
+
+Caretaker Prime Minister Christopher Luxon welcomed what he described as a "resilient" economy, 1News reported.
+
+Mortgage rates start moving
+
+Kiwibank was first to respond, lifting its floating home loan rate by 0.25 points to 6.50%, effective 14 December for new customers and 29 December for existing ones, interest.co.nz reported. Other banks were expected to follow. Retail NZ warned the rise could put off Christmas shoppers, RNZ reported.
+
+US Federal Reserve raises rates
+
+The US Federal Reserve unanimously lifted its key rate by a quarter of a percentage point to a range of 4% to 4.25%, its second rise this year, the ABC reported. Eight of 18 Fed officials expect a further 0.75 points of tightening next year. The Australian dollar slipped to about 65.7 US cents, and the ABC noted that higher US rates add pressure on the dollar, which makes the Reserve Bank of Australia's job harder.
+
+Mid-year budget update on Friday
+
+Treasurer Jim Chalmers will release the mid-year economic and fiscal outlook on Friday, the ABC reported. It is expected to include more than 100 savings measures and no further cost-of-living relief. The opposition's deputy leader Jane Hume said the government needed to deliver "a proper net savings".
+
+ASIC puts debt collectors on notice
+
+A year-long ASIC review of debt collection found conduct including calling a debtor more than 40 times in a month, unaffordable repayment plans, disregard for financial hardship, and contacting people's family or colleagues, the ABC reported. Five of the six lenders reviewed referred almost 500,000 accounts to collectors in a year, and the five debt buyers examined owned 1.2 million accounts. ASIC chair Sarah Court said the regulator is putting the sector on notice. The National Debt Helpline received more than 50,000 calls and chats in the September quarter, up 16% on a year earlier.
+
+NAB hit by cyber attack
+
+NAB's internet and app banking went down on Wednesday afternoon after a distributed denial-of-service attack, which floods online services with traffic, the ABC reported. NAB said it was not a hack to steal data and there was no evidence customer accounts or data were compromised. Two other big four banks fended off similar attacks without disruption.
+
+Sources: interest.co.nz, 9 December 2026 (OCR decision and floating rate changes); The Post, 9 December 2026; 1News, 9 December 2026; RNZ business, 9 December 2026; ABC News markets blog, 10 December 2026; ABC News, federal politics live blog, 9 December 2026; ABC News, "Millions of borrowers exposed to 'disturbing' debt tactics", 10 December 2026; ABC News, NAB outage report, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 10 December: Israel's parliament to vote on Eisenkot government, far-right AfD takes power in a German state`,
+    summary: `Israel's parliament is due to vote on a new government led by Gadi Eisenkot that would end Benjamin Netanyahu's time in office. In Germany, the AfD's Ulrich Siegmund became the first far-right state leader since the Second World War.`,
+    body: `A possible change of government in Israel, a historic moment for Germany's far right and Russia's claims of advances in Ukraine lead today's world round-up.
+
+Israel set to vote on a new government
+
+Israel's parliament is set to vote on a new government led by prime minister-designate Gadi Eisenkot, Reuters reported, with the vote scheduled for 2pm local time pending committee approval. If it passes, it would end the time in office of caretaker Prime Minister Benjamin Netanyahu. Netanyahu urged supporters to rally outside the Knesset on Wednesday evening, calling the proposed government a "national disaster", Xinhua reported. The Times of Israel reported that coalition talks were continuing, with the ultra-Orthodox United Torah Judaism party possibly close to a deal with Eisenkot's Yashar party, while Naftali Bennett's party has ruled out sitting with ultra-Orthodox parties.
+
+Far-right AfD takes power in Saxony-Anhalt
+
+Ulrich Siegmund of the Alternative for Germany was elected premier of the eastern state of Saxony-Anhalt, the first time a far-right party has led a German state government since the Second World War, Al Jazeera reported. He won 44 votes in the 83-seat state parliament in a second round, five more than the AfD holds, meaning some members of other parties backed him in the secret ballot. The state's intelligence agency classifies the local AfD branch as right-wing extremist. Chancellor Friedrich Merz called it a "profound turning point for our country", and hundreds of people protested in Magdeburg. The New York Times also reported the vote.
+
+Russia claims it is near Zaporizhzhia
+
+Russia's top general, Valery Gerasimov, told President Vladimir Putin that Russian troops were within about two kilometres of the outskirts of the Ukrainian city of Zaporizhzhia, home to about 700,000 people, AP reported. AP could not verify the claim. Russia also launched what its defence ministry called a "massive" air attack on the Zaporizhzhia and Kyiv regions. US envoys are trying to broker a large prisoner exchange before Christmas, but a senior Russian diplomat said there was no agreement on when talks would resume.
+
+Houthi attack hits Riyadh tower
+
+Saudi authorities confirmed that an aerial attack by Yemen's Houthis struck the base of the Kingdom Tower in Riyadh, injuring 13 people, the New York Times reported. The Houthis had threatened the tower in retaliation for Saudi strikes in Yemen. The attack is a sign of how the wider conflict involving Iran keeps spreading across the region, with knock-on effects for oil prices and shipping.
+
+Kenyan court strikes down US health deal
+
+Kenya's High Court has declared a US$2.5 billion health funding deal with the United States unconstitutional, BBC News reported. The ruling throws doubt over how the US-funded health programmes covered by the deal will continue.
+
+Sources: Reuters via Just Security Early Edition, 9 December 2026; Xinhua daily world briefing, 9 December 2026; Times of Israel live blog, 9 December 2026; Al Jazeera, 8 December 2026; New York Times via Just Security, 9 December 2026; AP via ABC News (US), 9 December 2026; BBC News via Just Security, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 10 December: Luxon calls MPs' family travel rules tone deaf, US border data deal would break NZ law`,
+    summary: `Christopher Luxon has criticised the scrapping of the cap on MPs' family travel, and officials warn a US border data deal would breach New Zealand's privacy law. Coalition talks appear to be making progress, and a Cabinet paper calls New Zealand's cyber ranking unacceptable.`,
+    body: `A row over MPs' perks, a warning about a US border deal and signs of movement in coalition talks lead today's New Zealand round-up.
+
+Luxon: family travel decision "tone deaf"
+
+Caretaker Prime Minister Christopher Luxon has called the Remuneration Authority's decision to remove the cap on taxpayer-funded travel for MPs' families "tone deaf", the Otago Daily Times reported. The authority scrapped the limit of 20 trips a year last month. Luxon said he had been "pretty comfortable" with the old rules and that it was up to the authority to explain itself. ACT leader David Seymour called the change "excessive", while Te Pāti Māori supported it but promised to publish its MPs' family travel costs. Labour, NZ First and the Greens had not responded to RNZ's questions, and Opportunity said its caucus had not discussed it. Because Parliamentary Service is outside the Official Information Act, the total cost does not have to be made public.
+
+US border data deal would breach NZ law, officials say
+
+A Ministry of Foreign Affairs and Trade briefing, released under the Official Information Act and first reported by RNZ, warns that a proposed US border data-sharing arrangement would conflict with New Zealand law and breach the Privacy Act, NewsWire reported. The US wants all Visa Waiver Program countries to sign up to the Enhanced Border Security Partnership by 31 December. Officials say New Zealand could not technically comply until at least 2028, and that about 250,000 New Zealanders a year could lose visa-free travel to the United States if the deadline is missed. The Privacy Foundation warned of an "unprecedented loss of data sovereignty".
+
+Coalition talks show signs of progress
+
+Christopher Luxon said "good progress" was being made in talks with ACT, NZ First and Opportunity, but would not say when the four leaders would meet together, the ODT reported. According to a summary of reporting by The Post's Henry Cooke, some sources now think a government by Christmas is achievable and the chance of a second election has fallen. Opportunity is working with National and has met ACT staff, but not NZ First. David Seymour said NZ First and Opportunity appeared to be choosing not to talk to each other, and that he would prefer all four parties to talk directly rather than through National.
+
+Split voting rose at the election
+
+An estimated 43.6% of voters split their party and electorate votes at the election, up from 36.7% in 2023, according to Vote Compass research reported by 1News. Of those who gave reasons, about half said they preferred a local candidate, while 20.6% said they wanted to help a party win extra seats. The new Parliament has 130 seats, including a 10-seat overhang. ACT voters were the most likely to split their vote, at 87.4%. 1News noted the survey is self-reported and weighted.
+
+Cyber ranking "unacceptable", Cabinet told
+
+A Cabinet paper released this week said New Zealand's international cyber security ranking was "unacceptable", the NZ Herald reported. New Zealand was placed in the third tier of the UN's 2024 Global Cybersecurity Index, the only developed economy there, alongside Botswana, Cuba and Mongolia. Officials warned that a new action plan would not be enough on its own. The Spinoff reported that cyber security incidents reached a two-year high in the July to September quarter, with financial losses up 118%.
+
+Sources: Otago Daily Times (RNZ), 9 December 2026; NewsWire, 10 December 2026 (RNZ report on MFAT briefing); Otago Daily Times, 8 December 2026; The Democracy Project news briefing, 10 December 2026; 1News, 10 December 2026; NZ Herald via News Minimalist, 9 December 2026; The Spinoff, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-10-december-2026',
+    publishedAt: '2026-12-09T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 10 December: Emergency meeting with supermarkets over cyber attacks, fresh fraud claims hit battery rebate`,
+    summary: `The federal government convened an emergency meeting with supermarkets after cyber attacks on Woolworths and Australia Post. Fresh fraud claims have hit the home battery rebate, and a Sydney man has been charged with foreign interference.`,
+    body: `A wave of cyber attacks, questions over a popular energy rebate and a foreign interference charge lead today's Australia round-up.
+
+Government meets supermarkets after cyber attacks
+
+Home Affairs Minister Tony Burke held an emergency meeting with Woolworths, Coles, Aldi and Metcash, government agencies and the states, and convened the National Security Committee, after a series of cyber attacks, the ABC reported. Woolworths shut its online shopping after a "further cybersecurity incident", days after a database of 14 million customers was breached, and its website and app had been down for three days by Thursday morning. Chief executive Amanda Bardwell apologised and the incident is subject to a criminal investigation, the ABC said. Australia Post disclosed a breach affecting about 5 million customers and more than 300,000 staff. Burke said the most important thing was that "the stores remain open", and urged people to use passphrases and multi-factor authentication.
+
+Attorney-General Michelle Rowland said the government is considering legislation to penalise executives who fail to tell customers about attacks. Opposition Leader Angus Taylor said Labor had been "asleep at the wheel" on cyber security.
+
+Fresh fraud claims hit battery rebate
+
+Documents released under freedom of information show 85 referrals about solar battery and panel systems were sent to the Clean Energy Regulator over two periods this year, the ABC reported. More than 640,000 batteries have been installed with a rebate since July last year. The regulator's inspections found fewer than 1% of more than 4,300 systems were unsafe, though almost 60% were substandard. A spokesperson for Energy Minister Chris Bowen said the government had "zero tolerance" for fraud. The opposition wants a parliamentary inquiry, and independent senator David Pocock said he would support a Senate inquiry focused on improving the scheme. There is speculation the program could be cut in Friday's budget update.
+
+Sydney man charged with foreign interference
+
+A 40-year-old Sydney accountant has been charged with intentional foreign interference and supporting a foreign intelligence agency, the ABC reported. Police allege he compiled dossiers on Hong Kong democracy activists, religious leaders and officials. The allegations have not been tested in court.
+
+Tougher car emissions targets floated
+
+The federal government is reviewing its vehicle efficiency standard for the years after 2030, with options ranging from keeping the 2029 limit to matching the national goal of cutting emissions by at least 62% by 2035, the ABC reported. Electric vehicles and hybrids made up more than half of new car sales in the three months to September. Climate Change Minister Chris Bowen said that when more drivers can choose cars that use less fuel, Australia needs less petrol and diesel. Toyota said targets should be "ambitious but pragmatic" and warned of price pressure on its utes and vans.
+
+Sources: ABC News, federal politics live blog, 9 December 2026; ABC News markets blog, 10 December 2026; ABC News, "Fresh fraud claims hit Albanese government's solar home battery program", 10 December 2026; ABC News, "Government floats aggressive fuel efficiency targets for cars after 2030", 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-10-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'nz-rates-rising-unemployment-11-year-high-protect-households-2026',
     publishedAt: '2026-12-08T21:30:00.000Z',
     category: 'editorial-view',
