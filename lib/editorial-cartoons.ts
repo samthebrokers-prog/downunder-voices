@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '9 December 2026',
+    image: '/editorial-cartoons/2026-12-09-still-on-hold.jpg',
+    alt: 'Black-and-white satire cartoon: a vintage telephone plays hold music beside a cash-rate meter stuck at 4.85%. Caption: Still on hold.',
+    headline: 'Still on hold',
+    summary:
+      'On 8 December, the Reserve Bank of Australia left the cash rate target unchanged at 4.85%. The cartoon gives that hold decision its own hold music.',
+    sourceUrl: 'https://www.rba.gov.au/media-releases/2026/mr-26-33.html',
+    sourceLabel: 'Reserve Bank of Australia — monetary policy decision, 8 December 2026',
+  },
+  {
+    date: '9 December 2026',
     image: '/editorial-cartoons/2026-12-09-count-pass-the-parcel.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a vote counting centre decorated for Christmas: three fictional counting officials at a cloth-covered table pass along a gift-wrapped parcel with several layers of wrapping torn open and a tag reading Seat in doubt, a tired woman in glasses has just handed it on, a bald man with a moustache holds it and a grinning young man in a paper crown reaches for it; a fictional supervisor with a clipboard calls lowest one’s out, pass it on; a banner reads Counting centre, distribution of preferences in progress; tinsel, a Christmas tree, a clock, a December calendar with Friday circled, ballot boxes, bundles of ballot papers and torn wrapping on the floor fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Victoria’s count: the slowest game of pass-the-parcel',
     headline: 'Victoria’s count: the slowest game of pass-the-parcel',
