@@ -11,6 +11,18 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '10 December 2026',
+    image: '/editorial-cartoons/2026-12-10-finger-in-the-air.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a farm: on the verandah of a weatherboard farmhouse, a fictional woman in glasses and an apron holds a tablet and calls out, the weather website says its visits have halved, love; in the yard a fictional farmer in a wide-brimmed hat and checked shirt stands with one hand on his hip and a finger raised to test the weather, replying, no worries, this one’s never needed a redesign, while his kelpie looks up at the finger; a rainwater tank, wall barometer, dry rain gauge, windmill, sheep, shed, galahs on a fence wire and a gum tree fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Website visits halve. The finger in the air holds steady',
+    headline: 'Website visits halve. The finger in the air holds steady',
+    summary:
+      'ABC News reported on 8 December that visits to the Bureau of Meteorology’s redesigned website fell 47.6% in a year, from 685 million to 359 million. The Bureau pointed to quieter weather and AI search summaries, and also acknowledged some users went elsewhere after the redesign.',
+    sourceUrl:
+      'https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012',
+    sourceLabel: 'ABC News — visits to the Bureau of Meteorology’s new website fall by almost half',
+    question: 'Where do you check the weather these days? Tell us below.',
+  },
+  {
     date: '9 December 2026',
     image: '/editorial-cartoons/2026-12-09-still-on-hold.jpg',
     alt: 'Black-and-white satire cartoon: a vintage telephone plays hold music beside a cash-rate meter stuck at 4.85%. Caption: Still on hold.',
