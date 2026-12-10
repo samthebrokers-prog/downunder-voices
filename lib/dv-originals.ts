@@ -31,6 +31,440 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'hipkins-letter-opportunity-bottom-lines-dont-settle-for-abstention-2026',
+    publishedAt: '2026-12-10T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Labour was ready to accept every one of Opportunity's bottom lines. Opportunity should not settle for less from National`,
+    summary: `Chris Hipkins has revealed he had a signed letter ready conceding all five of Opportunity's bottom lines. That tells Qiulae Wong's party what its votes are worth, and it should not trade them for a quiet abstention deal that delivers little of what its voters asked for.`,
+    body: `For three weeks after election night, New Zealand was told that the parties of the centre-left had nothing to offer the newest party in Parliament. This week we learned that was never true.
+
+Speaking at Victoria University's post-election conference at Parliament on Thursday, Labour leader Chris Hipkins said he had prepared a letter to Opportunity leader Qiulae Wong conceding all of her party's bottom lines and core campaign commitments, 1News reported. "I had a signed letter sitting beside me on my desk," he said. The letter was meant to open negotiations. It was never sent, because special votes left Labour, the Greens and Te Pāti Māori one seat short.
+
+That letter matters now, not as a what-might-have-been, but as a price tag. It tells Opportunity, and everyone watching the talks with National, exactly what its seven votes are worth.
+
+What Opportunity asked for
+
+Opportunity's five bottom lines, set out in September and reported by 1News, are not radical. They are: a Commerce Commission with the independence and the tools to tackle excessive market power, including forcing companies to split up; real reform of lobbying and political donations, including a lobbying register, cooling-off periods for departing politicians and a $30,000 cap on donations; a cross-party ten-year plan for health funding, staff and buildings; a phase-out of bottom trawling, starting straight away; and a renewed commitment to the Paris Agreement and an independent Climate Change Commission.
+
+Most New Zealanders would recognise every one of those as sensible. Supermarket and power bills are the cost-of-living issue that wins and loses elections. Lobbying and big donations are what voters suspect, rightly or wrongly, shape decisions made behind closed doors. Health needs planning that outlasts a three-year electoral cycle. And a climate plan that keeps New Zealand inside its legal carbon budgets is a promise to our children, not a luxury.
+
+Labour, with the Greens and Te Pāti Māori, was prepared to say yes to all of it. That is the benchmark.
+
+The deal now on the table
+
+The parties are now in talks with National, as Wong promised voters they would be, since National won the most seats. National, ACT and NZ First have 65 of the 130 seats, one short of a majority, 1News reported.
+
+Wong said on Thursday that her MPs and staff had met National several times this week, and that while contentious issues had come up, the parties were building a working relationship. "New Zealanders expect us all to be making progress and we are," she said, according to 1News and the Otago Daily Times. ACT leader David Seymour has floated a timetable with deals signed by 21 December and Parliament opening on 22 and 23 December, according to The Democracy Project.
+
+The likeliest outcome, according to political commentator Bryce Edwards writing for The Democracy Project, is a bare-bones arrangement: National, ACT and NZ First govern under short agreements, while Opportunity abstains on confidence and supply. On those numbers the government would win confidence votes and budgets 65 to 58. Edwards notes that Wong has said abstaining is possible even if her bottom lines are not met.
+
+That should worry anyone who voted Opportunity to change how this country is run. An abstention deal hands a minority government the keys and leaves Opportunity's priorities to be fought for one bill at a time, from the outside, with no signed commitments.
+
+Why the bottom lines should stay bottom lines
+
+The difficulty is not National alone. Edwards points out that ACT is unlikely to accept limits on political donations, that NZ First's Shane Jones is unlikely to accept a bottom-trawling phase-out, and that a reported demand for Winston Peters to step aside as Foreign Minister is unlikely to succeed. In other words, the very policies that made Opportunity distinctive are the ones its would-be partners most want to drop.
+
+Opportunity has more leverage than it may think. Under a bare-bones deal, every ordinary bill would need extra support. Edwards calculates that if Opportunity voted with Labour, the Greens and Te Pāti Māori, a government bill would fail 65 votes to 65. A party in that position does not need to accept a vague promise of "working together". It can ask for written commitments on the things it campaigned on, with dates attached.
+
+The question for Opportunity is simple. If Labour was ready to concede all five bottom lines in writing, why accept fewer than five from National in exchange for letting it govern? A tougher Commerce Commission and a donations cap cost the taxpayer very little. A real health plan and a credible climate plan are the kind of long-term thinking Opportunity told voters it stood for. These should be the floor of any deal, not opening offers that disappear in the final week before Christmas.
+
+There is also a lesson here for Labour, the Greens and Te Pāti Māori. They did the preparation, Hipkins said, while the coalition parties only started serious work in recent weeks. That readiness should continue. If talks falter, or if a minority government struggles to pass its laws, a centre-left bloc that has already shown it can agree with Opportunity is the natural alternative. Hipkins also argued the result was "not proportionate, and it is not representative" because of the ten-seat overhang. Whatever one thinks of his idea of weighted voting in Parliament, the fact that a bloc can win the most seats through overhangs is a question the next Parliament should look at honestly, across parties.
+
+The government's case
+
+National and its partners have a reasonable argument too. They are the largest bloc, one seat short of a majority, and Opportunity itself promised to talk first with the party that won the most seats. National says it wants a stable government quickly, and an abstention arrangement would deliver that without forcing any party to sign up to policies it campaigned against. ACT argues that donation caps can limit free political expression, and NZ First has long defended the fishing industry and the jobs it supports. Some Opportunity voters may also prefer that the party keeps its independence rather than joining a formal coalition: a Horizon Research poll cited by Edwards found 49% of Opportunity voters favoured an abstention arrangement, though that was from a small sample of 68 people.
+
+Those are fair points. Stability matters, and nobody wants a second election. But stability without substance is just a quieter way of ignoring what voters asked for. Opportunity won its seats by promising to make politics work differently. The test of that promise is not whether a government forms by Christmas, but what is written into the agreement when it does.
+
+Labour showed it was ready to meet Opportunity's terms in full. National should be asked to do the same. If it will not, Opportunity's voters deserve to know which of their bottom lines were traded away, and why.
+
+Sources: 1News, "Hipkins had letter ready – conceding all of Opportunity's bottom lines", 10 December 2026; 1News, "Opportunity outlines its five bottom lines", 29 September 2026; 1News, "'Difficult' issues raised as Opportunity holds meetings with National", 10 December 2026; Otago Daily Times, "Big step forward for coalition talks", 10 December 2026; The Democracy Project (Bryce Edwards), "Democracy Briefing: The signs point to a bare-bones coalition government forming", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/hipkins-letter-opportunity-bottom-lines-dont-settle-for-abstention-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'middle-aged-overdose-deaths-harm-reduction-not-just-for-young-2026',
+    publishedAt: '2026-12-10T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Middle-aged New Zealanders are dying of overdoses at the highest rate. Harm reduction has to reach them too`,
+    summary: `New Drug Foundation analysis shows New Zealanders aged 45 to 54 die of accidental overdoses at twice the rate of people a decade or more younger. The next government should fund a national overdose prevention programme and get naloxone into many more hands.`,
+    body: `When New Zealand talks about drug harm, it usually pictures teenagers at festivals. The numbers released this week point somewhere else entirely: to people in their forties and fifties, often at home, often taking several medicines at once.
+
+What the numbers show
+
+According to an NZ Drug Foundation analysis of coronial and Health NZ data, reported by 1News on 11 December, 375 New Zealanders aged 45 to 64 died of accidental overdoses between 2016 and 2025, about a quarter of all such deaths in that decade. The rate for people aged 45 to 54 was twice that of people roughly ten to twenty years younger, and nearly five times the rate among 15 to 24-year-olds.
+
+Health survey data suggest this age group is no more likely to use illicit drugs than younger adults, the Foundation said. The difference lies in what happens when they do, or when prescription and other drugs mix. Opioids were the main substance in almost half of the deaths among 45 to 64-year-olds, and in more than a quarter of closed coronial cases for 45 to 54-year-olds, five or more medicines were involved, the highest share of any age group. Māori had disproportionately high rates across nearly every age group.
+
+The Foundation's executive director Sarah Helm put it plainly: harm reduction measures are "not just for our kids".
+
+Why this is a policy failure, not a personal one
+
+These are not deaths that come out of nowhere. They are the predictable result of a health system that prescribes more medicines as people age, does too little to check how those medicines interact, and offers almost no overdose advice aimed at middle-aged people. International research cited in the 1News report suggests older people are more likely to use drugs alone, which is strongly linked to fatal overdoses because nobody is there to call for help.
+
+The Foundation's recommendations are practical and affordable: a comprehensive overdose prevention programme with advice tailored to middle-aged people and Māori; much wider access to naloxone, the medicine that reverses opioid overdoses; peer-led services that check in with people after they leave hospital following an overdose, because survivors are more likely to die from a later one; and a closer look at full coronial reports.
+
+None of this is expensive next to the cost of a single preventable death. Naloxone kits cost a fraction of an emergency admission. Follow-up visits after an overdose are cheaper than a funeral, and they keep parents, workers and grandparents alive.
+
+What the next government should do
+
+This is an area where Labour, the Greens and Opportunity should find easy common ground with each other, and should press whoever forms the next government. Treat drug harm first and foremost as a health issue. Fund naloxone so that it is as easy to get as a first-aid kit, in pharmacies, GP clinics, marae and workplaces. Make a medicines review standard for anyone on five or more prescriptions. And give Health NZ a target for cutting accidental overdose deaths, reported publicly every year.
+
+The 1News report also noted that the Drug Foundation has backed a Good Samaritan bill that would remove the fear of prosecution for people who call for help during an overdose. That is a change that costs nothing and could save lives, and Parliament should pass it.
+
+The other side
+
+Critics of harm reduction argue that the focus should be on preventing drug use and enforcing the law, and that programmes like widespread naloxone distribution risk signalling that drug use is acceptable. With Health NZ under pressure to control spending, others will ask whether new programmes are affordable, and point out that prescribing decisions belong to doctors rather than politicians. Those concerns deserve answers. But the evidence in this report is that many of these deaths involve prescribed medicines and ordinary people, not a lawless fringe. Prevention and enforcement alone have not stopped hundreds of accidental overdose deaths over the past decade.
+
+Middle-aged New Zealanders are parents, workers and carers. Keeping them alive is not a soft option. It is basic public health, and the next government should treat it that way.
+
+Sources: 1News, "Gen X dying of drug overdoses at higher rate than other age groups", 11 December 2026; NZ Drug Foundation analysis as reported by 1News, 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/middle-aged-overdose-deaths-harm-reduction-not-just-for-young-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'labor-mp-breaks-ranks-gas-export-tax-time-to-listen-2026',
+    publishedAt: '2026-12-10T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A Labor MP has broken ranks on a gas export tax. Albanese should listen before the next budget`,
+    summary: `Central Coast Labor MP Gordon Reid says gas exporters should pay their fair share, joining the ACTU and Labor's own think tank. With a tough budget update full of savings, the government should look again at where the money is.`,
+    body: `On the same week the federal government prepared to announce more than 100 savings measures, one of its own backbenchers asked a simple question: why are gas exporters not on the list?
+
+What happened
+
+Gordon Reid, the Labor MP for Robertson on the NSW Central Coast and a former doctor, used social media this week to call for a tax on gas exports, saying big gas companies should "pay their fair share", the ABC reported on 10 December. He did not sign up to the 25 per cent rate championed by independent senator David Pocock, saying he was open to options, and he described the government's recently legislated gas reservation scheme as an excellent start. But he argued an export tax should not be shelved.
+
+He is not alone. According to the ABC, six unnamed Labor MPs have told Guardian Australia they are open to an export tax or to changes to the Petroleum Resource Rent Tax, and both the ACTU and Labor's own think tank, the John Curtin Research Centre, have backed the idea. The ABC said Reid is the third Labor MP in recent months to publicly differ from the Prime Minister, after the party's heavy loss in Victoria.
+
+Why the case is strong
+
+Australia is one of the world's biggest gas exporters, yet households and manufacturers here have spent years paying prices set by overseas demand. The gas belongs to the Australian people; companies are granted the right to extract and sell it. When those companies earn large profits on world markets, it is reasonable for the public to receive a fair return.
+
+That matters more this month than ever. Treasurer Jim Chalmers has called his mid-year update a "mini-budget when it comes to new savings", with more than 100 savings measures and little cost-of-living relief, the ABC reported. Treasury has downgraded its forecasts for growth and jobs. When a government is asking ordinary people to accept cuts and reviews of infrastructure projects, it should first ask whether it is collecting enough from those who can most afford to pay.
+
+A well-designed export tax could fund things that make a real difference: energy bill relief, support for manufacturing jobs that depend on affordable gas, and investment in the renewable energy that will eventually replace it. It would not touch gas sold to Australian users, which the reservation scheme is designed to protect.
+
+The government's case
+
+The government has a serious argument. The ABC reported that Anthony Albanese shelved the export tax before the budget because LNG exports were needed as leverage to secure extra petrol, diesel and fertiliser during the Middle East war, and that the government chose the domestic gas reservation scheme instead. Gas companies and the Coalition have long argued that a new tax would discourage investment and damage Australia's reputation as a reliable supplier, and that the existing resource rent tax already captures a share of profits. Those concerns should shape how any tax is designed and phased in.
+
+But "not now" should not mean "never". Fuel security is a reason to manage timing carefully, not a permanent shield for one of the country's most profitable industries. Treasury and the Prime Minister's department had already worked up options before the budget, the ABC said. Those options should come back out of the drawer.
+
+Albanese has prized caucus unity, and for good reason. But unity does not require silence on a policy that much of the labour movement supports. Gordon Reid spoke for a lot of Australians this week. The government would be wise to listen before it asks those same Australians to carry the weight of another round of savings.
+
+Sources: ABC News, "Albanese cannot escape gas tax pressure as Labor MP breaks ranks", 10 December 2026; ABC News, federal politics live blog, 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/labor-mp-breaks-ranks-gas-export-tax-time-to-listen-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'sport-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 11 December: Black Caps fight back in Perth, domestic netball league saved`,
+    summary: `Devon Conway and Henry Nicholls put on 139 to leave New Zealand 148-2 in reply to Australia's 379 after day two in Perth. A seven-figure gift from businessman Andrew Barnes has secured a New Zealand netball premiership for 2027.`,
+    body: `New Zealand's batters dug in on a flat Perth pitch, a philanthropist has rescued top-level netball in Aotearoa, and two big names have settled their rugby league futures.
+
+Clayton reaches 144, then the Black Caps hit back
+
+Australia's debutant Jack Clayton turned his overnight century into 144 on day two of the first Test at Perth Stadium on Thursday, 1News reported, batting about eight hours and facing 339 balls before being caught at gully off Nathan Smith. Captain Pat Cummins, booed by sections of the home crowd on day one, made 51 and was given a standing ovation when he was out, according to the ABC. Australia were all out for 379 around lunch.
+
+New Zealand lost Tom Latham to Mitchell Starc in the first over of their reply, but Devon Conway (68) and Henry Nicholls (74 not out) then added 139 for the second wicket. Stuff described it as a rare century stand for a New Zealand pair on Australian soil. Debutant spinner Corey Rocchiccioli finally claimed his first Test wicket when he trapped Conway lbw late in the day. New Zealand reached stumps on 148-2, 231 runs behind, 1News reported. The ABC's analysis suggested the Black Caps' patience offered Australia a preview of a tough summer, with three more Tests to come in the series.
+
+Henry injury worry and a technology glitch
+
+New Zealand's bowling plans may be stretched after paceman Matt Henry left the field on day one with lower back pain, the ABC reported. Henry is the attack leader and was man of the series on the last tour of Australia. All-rounder Rachin Ravindra said the part-time bowlers would have to do more, adding: "Fingers crossed that Matt Henry will be OK."
+
+The ABC also reported a technology problem late on day two. When a ball struck Conway's helmet and Australia appealed, Conway reviewed, but the Echo edge-detection system was not working at the time, leaving the Australian players puzzled. Henry's fitness will be one of the key questions as the Test moves into day three.
+
+Gift secures New Zealand's netball premiership
+
+New Zealand will have a top-level domestic netball competition in 2027 after businessman Andrew Barnes, founder of Perpetual Guardian, made a seven-figure donation, 1News and Stuff reported on 11 December. Stuff described it as a "significant seven-figure philanthropic gift".
+
+According to 1News, the 13-week season will run from May to July with five teams: the Mystics, Magic, Steel, Pulse and Tactix, which will be owned independently of Netball New Zealand. The Stars will not take part. The competition had been in doubt since a proposed private league backed by Anna Mowbray and Ali Williams fell through at the end of October. The gift gives Netball New Zealand time to find long-term commercial partners, and it matters to players, fans and grassroots clubs who feared there would be no elite pathway next year.
+
+Big NRL contract moves
+
+Parramatta has signed New South Wales and Australian centre Bradman Best from Newcastle on a four-year deal starting in 2028, the ABC reported on Thursday. Eels coach Jason Ryles called him "an exceptional talent". The ABC also reported that Tom and Ben Trbojevic have re-signed with Manly until the end of 2029.
+
+In a separate move, the ABC reported that Melbourne Storm star Cameron Munster will leave the club at the end of 2027 and is headed to South Sydney. Zero Tackle, citing the Sydney Morning Herald, said the deal is for two seasons, 2028 and 2029. Munster has won two premierships with the Storm, and his departure will reshape one of the competition's most successful clubs.
+
+Sources: 1News, "Black Caps steady at 148-2 after early Starc strike on day two", 11 December 2026; Stuff, "Rare century stand on Australian soil boosts Black Caps on day two of first test", 10 December 2026; ABC News, day-two live coverage, quick hits and analysis, 10 December 2026; ABC News, "Danger signs for New Zealand as paceman Henry left sore", 10 December 2026; 1News, "Netball NZ domestic league confirmed for 2027 after seven-figure gift", 11 December 2026; Stuff, "Businessman backs new Netball NZ premiership competition for 2027", 11 December 2026; ABC News, "Bradman Best signs with Parramatta for 2028 NRL season", 10 December 2026; ABC News, sport headlines, 10 December 2026; Zero Tackle, "Cameron Munster locks in future, decides on Storm exit", 8 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'community-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 11 December: Tuatapere runs short of water as southern lakes rise, Bondi prepares to remember`,
+    summary: `Flooding on the Waiau River cut power to Tuatapere's water treatment plant, leaving the Southland town short of drinking water, while Queenstown Lakes kept rising. In Sydney, Bondi is preparing for Monday's commemoration one year after the attack.`,
+    body: `Flood trouble in the deep south of New Zealand, Bondi's plans to mark a painful anniversary and a run of regional Australian community stories lead today's round-up.
+
+Tuatapere short of water as the Waiau rises
+
+The Southland town of Tuatapere has been left short of drinking water after the rising Waiau River flooded its water treatment plant and cut the power, the Otago Daily Times reported. Southland District Council described the situation as critical, asked residents to conserve water and sent water tankers, while the local domain was underwater and sandbags were set out at the rugby club. Environment Southland measured the river at about 3.5 metres above normal and still rising, according to the ODT.
+
+Later on Thursday the council restored water for a short window, urging people to fill containers while they could, Newstalk ZB reported via NZCity, warning the arrangement "will be temporary" because the river was rising again. For a small rural community heading into the holidays, a lack of safe water is a serious disruption.
+
+Southern lakes still climbing
+
+The flood watch around Queenstown and Wānaka continued, building on the emergency response reported earlier this week. Queenstown Lakes District Council said Lake Whakatipu was at about 311.15 metres and rising slowly, with flooding expected in low-lying parts of Queenstown, Kingston and Glenorchy, while Lake Wānaka was beginning to stabilise but could rise again after more rain. Mount Aspiring Road was closed by flooding, and the Routeburn, Greenstone and Caples tracks were closed by DOC, the council said. MetService had an orange heavy rain warning for Otago lakes and rivers until 1pm Friday and a strong wind watch for the district on Friday. Free sand and sandbags have been set out in Queenstown, Kingston and Wānaka.
+
+Bondi prepares to mark one year
+
+Waverley Council has published plans for "A Moment for Bondi", a free gathering at Dolphin Court near Bondi Pavilion on Monday 14 December, one year after the attack at a Hanukkah celebration on the beach. A minute's silence will be held at 6.42pm, and communities across NSW are invited to pause at the same time, according to the council and Multicultural NSW. Visitors will go through security screening with NSW Police present, and organisers ask people not to leave flowers but to give to the Unite for Bondi appeal instead. A dawn commemoration for surf lifesaving members is also planned that morning.
+
+Longwarry flood fixes carry a $17 million price tag
+
+In Gippsland, Baw Baw Shire Council has endorsed a draft plan listing eight possible ways to reduce flooding in Longwarry, from upgrading pipes and drains to new basins, the ABC reported. The proposals would cost more than $17 million combined, and councillor Jess Hamilton said: "Council cannot be expected to fund these solutions alone." Melbourne Water has asked that no new residential growth areas be planned until the town's flood risk is dealt with. Residents will be asked for feedback early next year.
+
+CFA studies harvest fires after a busy start
+
+The Country Fire Authority is starting a two-year research project on fire risk on farms and during harvest, after more than 60 harvest fires across Victoria since early November, the ABC reported. The project is being run with Natural Hazards Research Australia and Alluvium Consulting, and the CFA says the results will shape its future advice to farmers.
+
+Meningie left without a petrol pump
+
+In South Australia, a car crash on Monday knocked out the fuel pump at Meningie, leaving the Coorong town without unleaded petrol, the ABC reported. No one was hurt, but drivers are being sent to Tailem Bend or Coonalpyn, and Coonalpyn's only unleaded pump has itself been broken for almost two weeks. Locals told the ABC they are worried about running short over the school holidays and Christmas.
+
+Sources: Otago Daily Times, "Otago areas brace for possible flooding, snow for Milford Road", 9–10 December 2026; Newstalk ZB via NZCity, Tuatapere water and South Island weather reports, 10 December 2026; Queenstown Lakes District Council, December 2026 weather event update, 10 December 2026; Waverley Council, "A Moment for Bondi" event page, December 2026; Multicultural NSW, "NSW to honour victims of Bondi Beach attack one year on", December 2026; ABC News, Gippsland local news briefing, 10 December 2026; ABC News, South East SA local news briefing, 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'social-issues-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 11 December: Nearly 4,000 older Australians stranded in hospital, hackers target health providers`,
+    summary: `Almost 3,900 older Australians who are ready to leave hospital have nowhere suitable to go, as state health ministers meet in Adelaide. Hackers are threatening to publish patient data from Monash IVF and other health providers, and new research shows middle-aged New Zealanders are most at risk of fatal overdoses.`,
+    body: `Older people stuck in hospital beds, a wave of cyber attacks on health providers and the daily struggle of low-income families lead today's social issues round-up.
+
+Nearly 4,000 older Australians stranded in hospital
+
+About 3,894 older Australians are stuck in public hospitals even though they are medically ready to leave, because there is no aged care place or other suitable home for them, the ABC reported on Friday. That is more than 60% higher than the roughly 2,400 recorded in September 2025. Every such bed is one less for someone arriving at the emergency department.
+
+Queensland Health Minister Tim Nicholls said his state had more than 1,300 such patients and called it "ground zero", while NSW Health Minister Ryan Park described the problem as one of the biggest crises facing state health systems, according to the ABC. A federal spokesperson said Commonwealth hospital funding would total $220 billion over five years and argued the states, which run public hospitals, needed to do more. State and territory health ministers were meeting in Adelaide on Friday, where they were also expected to discuss mental health funding after a Productivity Commission inquiry found the national mental health agreement had not worked.
+
+Hackers threaten to release IVF patients' data
+
+A hacking group calling itself 2027 Dataleaks says it has stolen data on more than 18,000 clients of Monash IVF, Australia's second-largest fertility provider, and has threatened to publish it on Sunday unless a ransom is paid, the ABC reported. The group claims the files include contact details, partners' names and pregnancy results, as well as more than 2,000 donor records. Monash IVF had disclosed a breach earlier in December but had not confirmed its scale.
+
+The same group lists at least 13 Australian victims, including 10 health or aged care providers such as Cabrini Health, Regis Healthcare, Estia Health, Albury Wodonga Health and Mind Australia, according to the ABC. Cyber forensics specialist Evan Vougdis told the ABC the concentration of attacks on Australian healthcare was unprecedented. For patients, fertility and mental health records are among the most sensitive information there is, and anyone who has used these services should watch for official notices and be wary of scam calls.
+
+Low-income Queensland families skipping meals
+
+A new report from the Queensland Council of Social Service has found that many low-income renting households on income support cannot cover basic weekly costs, the ABC reported. Of five households QCOSS modelled, a single parent with two children came up $265 a week short, a couple with two children $148 short and a single adult on JobSeeker $89 short.
+
+In a survey of 1,000 people, more than 80% were spending over 30% of their income on rent, the usual benchmark for rental stress, and many said they were skipping meals. The share of households spending more on health care and medicines rose to 64%, up from 47% in 2025. "No one in Queensland should have to choose between a meal and their medication," QCOSS chief executive Aimee McVeigh said.
+
+SA public housing tenants left in limbo after fires
+
+South Australian public housing tenants have described confusion and long delays after fires damaged their homes, the ABC reported. After a fire in Semaphore Park in November, one tenant said she was told to find her own accommodation, and in Port Adelaide an elderly woman lived for about five weeks next to a burnt-out unit. Housing Minister Nick Champion acknowledged the communication could have been clearer and said affected tenants had been offered emergency accommodation and storage. The ABC also reported that the state Ombudsman had found the SA Housing Trust failed to make sure a home with repeated reports of black mould met reasonable health and safety standards.
+
+Middle-aged New Zealanders most at risk of fatal overdose
+
+New Zealanders aged 45 to 64 die from accidental overdoses at higher rates than other age groups, even though they are no more likely to use illicit drugs, according to NZ Drug Foundation analysis reported by 1News. Between 2016 and 2025, 375 people in that age group died this way, about a quarter of all such deaths. The death rate for 45 to 54-year-olds was roughly double that of adults in their late twenties and early thirties, and nearly five times that of 15 to 24-year-olds. Opioids were the main drug in almost half of these deaths, and many cases involved five or more medicines, while Māori had disproportionately high rates across nearly all age groups.
+
+The Drug Foundation is calling for a national overdose prevention programme, wider access to the overdose-reversal medicine naloxone and targeted advice for middle-aged people. Executive director Sarah Helm said harm reduction is "not just for our kids".
+
+Sources: ABC News, "Doctors warn of struggle to stay afloat as 4000 aged care patients stranded", 11 December 2026; ABC News, "Hackers demand Monash IVF pay ransom by Sunday or patient data will be released", 10 December 2026; ABC News, "Low-income Qld households missing meals as weekly budgets face extreme pressure", 10 December 2026; ABC News, "SA Housing Trust under fire as tenants receive emergency accommodation", 10 December 2026; 1News, "Gen X dying of drug overdoses at higher rate than other age groups", 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 11 December: NZ Post's Europe parcel pause runs past Christmas, shipping lines briefed on Hormuz`,
+    summary: `NZ Post's pause on small-business parcels to 13 EU countries will last into the new year because of new EU customs data rules. In London, US officials met oil traders and shipping firms to encourage Gulf shipments, as freight rates to Australia and New Zealand ease slightly.`,
+    body: `Parcels stuck on the way to Europe, efforts to get ships moving through the Strait of Hormuz and higher port charges in the new year lead today's trade and logistics round-up.
+
+Europe parcel pause stretches past Christmas
+
+NZ Post's pause on parcels sent by small businesses to 13 European Union countries will continue past Christmas, with no restart date before the new year, B2B News reported, following RNZ coverage. The affected countries, listed on NZ Post's website, include Austria, Ireland, Italy, Greece and Poland. The cause is a new EU requirement, from 1 November, for product identifier data on low-value parcels. NZ Post says there is not yet an accepted way to send that data to countries that require the receiver to pay duties on delivery.
+
+Small-business senders have been able to reach the other 14 EU countries since 9 December, but only after setting up an account with a customs platform and cataloguing their products, according to NZ Post. A Dunedin maker of mountain bike suspension parts estimates the EU makes up about 15 per cent of its revenue, B2B News reported. Australia Post has also partly suspended parcel services to Italy since 18 November because of customs clearance problems there, according to its service updates. Anyone sending gifts or orders to Europe should check before posting.
+
+US briefs shipping firms on Hormuz
+
+US defence and energy officials held a two-day meeting in London with oil traders and shipping executives, ending on Thursday, aimed at encouraging oil and gas shipments out of the Gulf, The National reported. US Central Command said about 4,500 vessels had crossed the Strait of Hormuz with US naval protection. Admiral Bradley Cooper said the main transit routes "remain clear of sea mines", according to The National.
+
+The risks remain high. The United Nations maritime agency has recorded 150 confirmed attacks on ships since the conflict began, The National reported, and Safety4Sea reported that a seafarer was reportedly killed in renewed tanker attacks off the UAE in recent days. High insurance costs are pushing many firms to other routes. For Australia and New Zealand, which import most of their fuel, the Gulf remains a key factor in pump prices and freight costs.
+
+Suez return and easing rates to Oceania
+
+Some shipping lines are starting to return to the Suez Canal. Maersk has begun a phased return for three Asia to Europe services, the first from 4 December, and Hapag-Lloyd expects to complete its return in the first quarter of 2027, freight forwarder Seabridge reported in its final market update of the year. Seabridge said the Shanghai index for China to Australia and New Zealand fell 3.3 per cent in the week to 4 December, though rates into Western Australia and New Zealand have fallen less.
+
+Australian ports remain busy before Christmas. Seabridge reported ship waiting times of about 48 hours in Melbourne and 36 hours in Brisbane in early December, and Kuehne+Nagel reported that some carriers have started skipping Sydney because of congestion, with average waits of about a day and a half. Delays like these can hold up Christmas stock and add costs for importers.
+
+Higher charges coming in the new year
+
+Importers and exporters on both sides of the Tasman face higher landside costs from 1 January. Terminal access and other charges will rise at DP World, Patrick and VICT in Australia, according to Seabridge, and Port of Auckland's vehicle booking charges also rise on 1 January, freight forwarder Oceanbridge reported. In New Zealand, Maersk lifted its intermodal fuel fee by 23 per cent from 1 December until 31 January, citing fuel costs linked to the Middle East, DataPortuaria reported. Such charges are usually passed on to businesses and, eventually, shoppers.
+
+Sources: B2B News, "NZ Post Europe parcel pause: 13 EU countries still shut", 11 December 2026; NZ Post, international delivery updates, December 2026; Australia Post, international service updates, 18 November 2026; The National, "US officials brief shipping industry on security in Strait of Hormuz", 10 December 2026; Safety4Sea, 7 December 2026; Seabridge, Global Logistics Market Update, 7 December 2026 (updated 10 December); Kuehne+Nagel, port operational updates, 2 to 8 December 2026; Oceanbridge, View from the Bridge, 2 December 2026; DataPortuaria, 24 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 11 December: NZ company wind-ups hit a record, Westpac tips a 13% house price fall`,
+    summary: `Applications to wind up New Zealand companies hit a monthly record in November, driven by Inland Revenue chasing tax debt. Westpac now expects Australian house prices to fall 13 per cent from peak to trough.`,
+    body: `A record run of company failures in New Zealand, a gloomier outlook for Australian house prices and a big payout for fast-food workers lead today's business and cost of living round-up.
+
+Westpac tips a 13 per cent house price fall
+
+Westpac now expects Australian home prices to fall 13 per cent from peak to trough, with the number of sales down 28 per cent, the ABC reported. Westpac's Matthew Hassan said the market was "still some way from stabilisation" and expected an uneasy first half of 2027, with rate cuts possibly from August. For buyers, falling prices may improve affordability; for recent buyers with big loans, they add to pressure.
+
+The strain is also showing in shops. Myer told its annual meeting that comparable sales fell 2.8 per cent in the first 19 weeks of its financial year, blaming inflation, high borrowing costs and a weak Black Friday, according to the ABC.
+
+KFC workers win $28.8 million
+
+The Federal Court has approved a $28.8 million settlement of a class action over unpaid 10-minute rest breaks for KFC workers in Australia between October 2017 and December 2023, the ABC reported. More than 153,000 current and former staff are covered, many of them young people, and payments are expected next year. Separately, Queensland caravan maker Australian Off Road is being liquidated after no buyer was found, leaving customers and suppliers out of pocket by millions of dollars, the ABC reported.
+
+Record company wind-ups in New Zealand
+
+A record 175 applications to wind up New Zealand companies were advertised in November, beating the previous monthly high of 167 a year earlier, according to figures from insolvency firm McDonald Vague reported by B2B News, following RNZ coverage. Inland Revenue filed 145 of them, about 83 per cent. The year-to-date total of 1,410 has already passed last year's full-year record. McDonald Vague's Keaton Pronk said the tax department was "much less flexible once recovery action begins". For small business owners, it is a sign that tax debts are now being pursued hard through the courts.
+
+Farmers end the year confident
+
+New Zealand farmers are more upbeat than at any time this year, interest.co.nz reported on Rabobank's latest rural confidence survey. Net confidence in the wider farm economy rose to +29 per cent, from +14 per cent, marking ten straight positive quarters, the longest run in the survey's 23-year history. Dairy farmers are now the most optimistic, helped by Fonterra's $10.10 milk price forecast, although rising input costs remain the main worry. In Australia, Rabobank said milk production rose 3.1 per cent in October from a year earlier, the ABC reported. Strong farm incomes help regional towns and businesses that rely on farm spending.
+
+Sources: ABC News markets live blog, 10 December 2026; B2B News, "IRD behind 145 of 175 record wind-up applications", 11 December 2026; interest.co.nz, Rabobank fourth-quarter rural confidence survey, 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'world-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 11 December: Eisenkot replaces Netanyahu in Israel, US to extend China trade truce`,
+    summary: `Gadi Eisenkot has been sworn in as Israel's prime minister after winning a confidence vote in the Knesset, ending Benjamin Netanyahu's long hold on the job. Donald Trump says the US will extend its trade truce with China, a deal that matters to Australian and New Zealand exporters.`,
+    body: `A change of leader in Israel, a reprieve in the US-China trade dispute and fresh manoeuvring over the war in Ukraine lead today's world round-up.
+
+Netanyahu out as Eisenkot wins Knesset vote
+
+Israel has a new prime minister. Al Jazeera reported that former military chief Gadi Eisenkot, 66, won a confidence vote in the 120-seat Knesset on Thursday, 10 December, with 58 votes for, 50 against and 12 abstentions, and was sworn in straight after. The Times of Israel also reported that the parliament had approved his coalition and that Benjamin Netanyahu had been ousted.
+
+Netanyahu, Israel's longest-serving prime minister, moves to the opposition benches. According to Al Jazeera, he accused the new government of being built on lies. Eisenkot, who leads the Yashar party, said his priorities include national unity, condemning attacks on Arab citizens of Israel and setting up an official commission of inquiry into the 7 October 2023 Hamas attacks. Al Jazeera reported that Avigdor Lieberman will be defence minister and Yair Lapid foreign minister. The change ends a long era in Israeli politics, and governments around the world, including in Canberra and Wellington, will be watching how the new government handles the war in Gaza and relations with its neighbours.
+
+US says it will extend its trade truce with China
+
+President Donald Trump said on Thursday that the United States will extend its trade understanding with China, which had been due to expire on 10 January, Al Jazeera reported. The arrangement, first reached in Busan, South Korea, covers tariffs, critical minerals and advanced computer chips. Asked about it, Trump said: "We'll extend it, yeah, we'll do better." He did not say how long the extension would last.
+
+Al Jazeera noted that Trump and Chinese leader Xi Jinping are expected to meet at the G20 summit in Miami on Monday. China and the US are both major trading partners for Australia and New Zealand, so any calm between the two giants lowers the risk of disruption to commodity prices, shipping and supply chains.
+
+Ukraine, US and Europe line up for more peace talks
+
+Officials from Ukraine, the United States, Europe and NATO agreed on shared positions for the next rounds of talks on ending Russia's war, according to Al Jazeera, drawing on Reuters and AFP reports. Ukraine's chief negotiator Rustem Umerov said the weekly online meeting also covered security guarantees and a reconstruction plan for after the war. The report said US Secretary of State Marco Rubio had criticised a remark by President Volodymyr Zelenskyy as ungrateful and warned the war was not close to an end.
+
+In Moscow, President Vladimir Putin used his year-end news conference to say Russia will strengthen its military presence in the Baltic exclave of Kaliningrad, Al Jazeera and Reuters reported. He framed the move as a deterrent and said Russia had no plans to attack Europe, while claiming major territorial gains in Ukraine's east this year. NATO says it is a defensive alliance. Putin also said Russia was ready to sign security guarantees as part of a settlement but gave no timetable.
+
+Iran shuts schools as fuel shortages bite
+
+Iran is closing schools and universities in at least five provinces to save energy as fuel and gas shortages worsen, Al Jazeera reported, citing an AFP tally. Classes in West Azerbaijan province are moving online until 21 December. The shortages have grown since US and Israeli strikes on Iranian infrastructure, including gas facilities, earlier this year.
+
+At a year-end news conference, Rubio said economic pressure on Iran is now Washington's priority and declined to give a date for ending the US naval blockade, according to the same report. An Iranian army spokesman said a deal with Washington looked unlikely. Tension in the region remains a factor in world energy markets, which feed through to fuel prices in Australia and New Zealand.
+
+Sources: Al Jazeera, "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", 10 December 2026; The Times of Israel, live blog, 10 December 2026; RNZ, "Netanyahu calls for protests as Eisenkot nears vote on new govt", 9 December 2026; Al Jazeera, "Trump says US will extend trade truce with China", 10 December 2026; Al Jazeera (with Reuters, AFP), "Ukraine, US and Europe weigh peace talks with Russia", 10 December 2026; Al Jazeera (with Reuters), "Russia to deploy upgraded military 'assets' in Kaliningrad: Putin", 10 December 2026; Al Jazeera (with AFP), "Iran closes some schools to save energy as Rubio defends US pressure", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 11 December: Coalition talks take a big step, Hipkins reveals unsent letter to Opportunity`,
+    summary: `National has held long policy sessions with ACT and NZ First while Opportunity reports progress in its own talks with National. Labour leader Chris Hipkins says he had a signed letter ready that would have accepted all of Opportunity's bottom lines.`,
+    body: `More than a month after the 7 November election, the parties trying to form a government had their busiest week of talks yet. Meanwhile, the losing side has begun explaining what it would have offered, and a government legal agency has confirmed it was hacked.
+
+Coalition talks take a big step
+
+National held separate, lengthy policy meetings with ACT and New Zealand First in Wellington this week, the Otago Daily Times reported on Thursday. Christopher Luxon and ACT leader David Seymour worked through areas of disagreement on Monday and Tuesday, and NZ First MPs and staff met their National counterparts on Wednesday and Thursday, with Winston Peters overseeing. One source told the paper the NZ First sessions ran longer than the ACT ones.
+
+The talks were busy enough that Luxon and Peters both pulled out of speaking slots at a post-election conference run by Victoria University, with their spokespeople saying forming a government came first, according to the ODT. The three parties together hold 65 of Parliament's 130 seats, one short of a majority, so they still need Opportunity's support or abstention. As of Thursday, all four parties had not met together in one room. Writing in his Democracy Briefing, commentator Bryce Edwards noted that Seymour had floated a Christmas timetable, with deals signed by 21 December and Parliament opened just before Christmas, though no party has confirmed that.
+
+Opportunity reports "constructive" meetings with National
+
+Opportunity leader Qiulae Wong said in a statement on Thursday morning that her MPs and staff had met National several times this week, 1News reported. The meetings covered some difficult issues, she said, but the two parties were building a working relationship, and she was keeping her promise to negotiate first with the largest party. "New Zealanders expect us all to be making progress and we are," Wong said. Luxon has said he will not give a running commentary on the talks. Edwards, citing The Post, reported that Opportunity has not yet met NZ First, and 1News noted Seymour had so far spoken only with National and NZ First since negotiations began.
+
+Hipkins says he had a letter ready for Opportunity
+
+Labour leader Chris Hipkins told the post-election conference at Parliament that he had a signed letter ready to send to Wong that would have accepted all of Opportunity's core demands as a starting point for talks, 1News reported. The letter was never sent, because after special votes were counted the left-leaning bloc finished one seat short. "I had a signed letter sitting beside me on my desk," Hipkins said. He also argued that the overhang had produced a result that was not proportional, and suggested weighted voting in Parliament as a possible fix.
+
+At the same event, National's party secretary Jo de Joux said National had kept 63% of its 2023 voters, and that twice as many of the voters it lost went to ACT and NZ First as to Labour, according to 1News. She acknowledged the party may have been slow to respond to split-voting campaigns.
+
+Te Pāti Māori referred to police over advertising
+
+The Electoral Commission has referred Te Pāti Māori to police over election advertising, 1News reported on Wednesday. The commission said the matter concerns advertising that promoted parties without their prior written authorisation, which is required under section 204H of the Electoral Act 1993. Police confirmed they had received the referral and that enquiries were under way. A referral is not a finding of wrongdoing, and 1News said it had asked Te Pāti Māori for comment.
+
+Crown Law confirms it was hacked
+
+Crown Law, the government agency that gives legal advice to ministers and represents the Crown in court, has confirmed that one of its IT systems was accessed without authorisation, 1News reported. A spokesperson for Acting Attorney-General Simeon Brown said the incident happened in November and that he was being kept informed. Crown Law said the breach was contained quickly, that outside specialists had been brought in and that it had notified the relevant authorities. Its investigation is at an early stage, and it said it would notify anyone affected.
+
+Would another election change anything?
+
+With a hung Parliament still possible, The Spinoff asked five political observers what a second election might bring. Former Labour leader Phil Goff said no one could really know, because New Zealand has never held two elections in a row under MMP, and he doubted one would happen. Pollster David Farrar expected tactical voting that could push National's party vote down sharply. Victoria University's Lara Greaves expected lower turnout, which she said usually hurts the left, while former minister Peter Dunne said a second election was unlikely to produce a very different result.
+
+Sources: Otago Daily Times, "Big step forward for coalition talks", 10 December 2026; 1News, "'Difficult' issues raised as Opportunity holds meetings with National", 10 December 2026; The Democracy Project (Bryce Edwards), "Democracy Briefing: The signs point to a bare-bones coalition government forming", 10 December 2026; 1News, "Hipkins had letter ready – conceding all of Opportunity's bottom lines", 10 December 2026; 1News, "Te Pāti Māori referred to police over election advertising", 10 December 2026; 1News, "'Unauthorised access': Crown Law confirms it was hacked", 10 December 2026; The Spinoff, "Could another election make things better or worse?", 10 December 2026; The Democracy Project, "News Briefing: 10 December 2026".
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'australia-today-news-roundup-11-december-2026',
+    publishedAt: '2026-12-10T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 11 December: Record savings in budget update, cyber attack wave widens`,
+    summary: `Treasurer Jim Chalmers is due to release a mid-year budget update promising $13.2 billion in net savings, though only a small slice arrives this year. Meanwhile the wave of cyber attacks has spread to a big bank and Queensland's justice department.`,
+    body: `A mid-year budget update built on savings, a widening run of cyber attacks and a new buyer for the Whyalla steelworks lead today's Australia round-up.
+
+Budget update promises record savings, but slowly
+
+Treasurer Jim Chalmers is due to release the Mid-Year Economic and Fiscal Outlook (MYEFO) on Friday morning, and has flagged net savings of about $13.2 billion over four years, according to reporting by The Age republished by CathNews. The Age said this would be the biggest net saving in any mid-year update on record, but only around $300 million of it lands in the current financial year, with larger amounts of $1.8 billion, $5.5 billion and $5.6 billion in the following three years.
+
+The Nightly reported the package includes more than 100 measures, and that economists at AMP had called for much deeper savings of about $20 billion a year. Chalmers has not confirmed where the cuts fall, though speculation has centred on the NDIS and the home battery rebate. Prime Minister Anthony Albanese said the update would include difficult decisions, while Opposition Leader Angus Taylor argued the government's own spending had added to cost-of-living pressure, The Age reported. The update matters to households because it sets the government's spending path while the Reserve Bank's cash rate sits at 4.85 per cent.
+
+Cyber attack wave spreads
+
+The string of cyber attacks covered earlier this week has widened. NAB's internet and app banking went down on Wednesday in what the bank confirmed was a distributed denial-of-service attack, and the ABC understands two other major banks fought off similar attacks. NAB said customer data and money were not affected. On Thursday the banking regulator APRA and the corporate watchdog ASIC called banks, super funds and insurers to an emergency briefing with the Australian Signals Directorate, the ABC reported.
+
+In Queensland, the government confirmed its Department of Justice had been hit, and early signs suggest a "malicious actor" may have obtained information, the ABC reported. Minister Steve Minnikin blamed a phishing scam and human error. The ABC also reported FBI agents joined federal and Victorian police in searching a home in Morwell on Wednesday; the AFP did not say what the investigation concerned.
+
+Whyalla steelworks gets a preferred buyer
+
+Brisbane-based M Resources has been named preferred bidder for the Whyalla steelworks in South Australia, which has been in administration since it was taken from Sanjeev Gupta's GFG Alliance, the ABC reported. Mr Albanese said about 70 expressions of interest had been received. BlueScope still holds a right of last offer, and exclusive negotiations will follow. Founder Matt Latimore told workers, "I'm not here to make empty promises or be a knight in shining armour," according to the ABC. For Whyalla families the decision is a step towards certainty after nearly two years of limbo.
+
+Labor MP breaks ranks on gas tax
+
+Central Coast Labor MP Gordon Reid has publicly backed a tax on gas exports, saying gas companies should pay their fair share, the ABC reported. He did not endorse the 25 per cent rate championed by independent senator David Pocock. The government has ruled out an export tax and points to its new domestic gas reservation scheme, which Dr Reid called an excellent start. The ABC said the ACTU also supports an export tax, and the ABC said six unnamed Labor MPs had told Guardian Australia they were open to an export tax or changes to the Petroleum Resource Rent Tax.
+
+Sources: The Age via CathNews, "Chalmers' big budget savings begin with modest cut", 11 December 2026; The Nightly, Australian politics live (MYEFO), 11 December 2026; ABC News, "Banks, super funds and insurers called to emergency briefing on cyber attacks", 10 December 2026; ABC News, "Investigation underway into Queensland justice department cyber attack", 11 December 2026; ABC News, "FBI agents wearing cyber taskforce uniforms raid house in Victoria's east", 10 December 2026; ABC News, "Anthony Albanese confirms M Resources as Whyalla steelworks preferred bidder", 10 December 2026; ABC News, "Albanese cannot escape gas tax pressure as Labor MP breaks ranks", 10 December 2026; ABC News, federal politics live blog, 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-11-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
     slug: 'high-court-climate-plan-unlawful-next-government-must-write-a-real-one-2026',
     publishedAt: '2026-12-09T21:30:00.000Z',
     category: 'editorial-view',
