@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '10 December 2026',
+    image: '/editorial-cartoons/2026-12-10-the-duck-can-wait.jpg',
+    alt: 'Black-and-white satire cartoon: a duck packs its suitcase beside a Perth cricket scoreboard showing 109 not out.',
+    headline: 'The duck can wait',
+    summary:
+      'Jack Clayton narrowly avoided a first-ball duck on his Test debut against New Zealand in Perth on 9 December. He finished day one unbeaten on 109. The duck, meanwhile, had to pack its bags.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-09/australia-new-zealand-first-test-day-one-analysis-jack-clayton/107481446',
+    sourceLabel: 'ABC News — Jack Clayton’s debut Test century in Perth, 9 December 2026',
+  },
+  {
+    date: '10 December 2026',
     image: '/editorial-cartoons/2026-12-10-finger-in-the-air.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a farm: on the verandah of a weatherboard farmhouse, a fictional woman in glasses and an apron holds a tablet and calls out, the weather website says its visits have halved, love; in the yard a fictional farmer in a wide-brimmed hat and checked shirt stands with one hand on his hip and a finger raised to test the weather, replying, no worries, this one’s never needed a redesign, while his kelpie looks up at the finger; a rainwater tank, wall barometer, dry rain gauge, windmill, sheep, shed, galahs on a fence wire and a gum tree fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Website visits halve. The finger in the air holds steady',
     headline: 'Website visits halve. The finger in the air holds steady',
