@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '11 December 2026',
+    image: '/editorial-cartoons/2026-12-11-colder-sheep-warmer-cheque.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a frosty New England sheep farm: a cross-looking Merino ewe with frosty breath asks, how come the dog gets a coat? A fictional farmer rugged up in a beanie, checked scarf and oilskin coat, holding a steaming enamel mug, grins and replies, because his fleece isn’t worth $35,000 a bale, mate, while his kelpie sits in a checked dog coat; wool bales stencilled Ultrafine, Walcha and Merino are stacked by a corrugated-iron woolshed, frost hangs from the fence wires, more sheep graze, a gum tree stands on the right and a pale sun sits over the hills; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Ultrafine wool: the colder the sheep, the warmer the cheque',
+    headline: 'Ultrafine wool: the colder the sheep, the warmer the cheque',
+    summary:
+      'ABC News reported on 10 December that a single bale of ultrafine Merino wool from Walcha, in the NSW New England, sold to an Italian garment maker for $35,000, against about $3,000 for an average bale. The grower suggested the district’s cold winters help grow such fine fibre, so the cartoon imagines one sheep asking why only the dog gets rugged up.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-10/new-england-north-west-local-news-briefing/107482400',
+    sourceLabel: 'ABC News — a Walcha ultrafine wool bale sells for $35,000 to an Italian buyer',
+    question: 'What’s the coldest winter you’ve ever spent in Australia or New Zealand? Tell us below.',
+  },
+  {
     date: '10 December 2026',
     image: '/editorial-cartoons/2026-12-10-the-duck-can-wait.jpg',
     alt: 'Black-and-white satire cartoon: a duck packs its suitcase beside a Perth cricket scoreboard showing 109 not out.',
