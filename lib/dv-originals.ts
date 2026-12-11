@@ -31,6 +31,432 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'shane-jones-trawling-carnage-claim-opportunity-should-hold-ocean-bottom-line-2026',
+    publishedAt: '2026-12-11T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Shane Jones warns of carnage over bottom trawling. Opportunity should hold its ocean bottom line anyway`,
+    summary: `As coalition talks reach the detail, NZ First is trying to scare Opportunity off its promise to start phasing out bottom trawling. A staged, fair phase-out is affordable, honours the Māori fisheries settlement, and is exactly what Labour was ready to agree to.`,
+    body: `Every set of coalition talks reaches the moment when the slogans run out and someone has to give ground. New Zealand reached that moment this week, and the first big test is a fight over the sea floor.
+
+ACT leader David Seymour said on Friday that talks between National, ACT, NZ First and the Opportunity Party had moved into the fine detail, with teams working through hundreds of policies, 1News reported. The same report made clear where the hardest bargaining lies: Opportunity's bottom line on ocean health, and NZ First's determination to stop it.
+
+What Opportunity is asking for
+
+Opportunity's position is modest, and it has already been softened once. Its original bottom line was to revive ocean health, including an immediate end to bottom trawling in the most damaged inshore areas. A September party release changed that to beginning a phase-out of the practice straight away, according to 1News. The Spinoff described the policy as ending bottom trawling first in heavily damaged inshore waters such as Tīkapa Moana, the Hauraki Gulf, and then phasing it out progressively.
+
+That is not an overnight ban. It is a start date and a direction. It is the kind of change a responsible government plans over years, with time for boats, crews, processors and quota owners to adjust.
+
+The "carnage" claim
+
+NZ First's Shane Jones, the caretaker fisheries minister, told 1News that ending commercial trawling would cost well over a billion dollars and amount to "fiscal carnage". He argued that phasing out the practice would hit the industry's viability just as hard as ending it outright, and pointed to a United Nations General Assembly resolution on sustainable fisheries that set no deadline to end bottom trawling.
+
+Those are big claims, and voters should treat them carefully. In the 1News report, Jones did not set out how he arrived at his figure, or over what period. More importantly, his argument rests on treating a gradual phase-out as if it were the same thing as switching off a fleet tomorrow. It is not. Every serious economic transition, from the end of coal-fired power stations to changes in farming rules, has shown that the speed and the support package matter enormously. A phase-out that begins in the most damaged inshore areas, and comes with help for workers and businesses, is a very different proposition from the scenario Jones describes.
+
+It is also worth noticing what Jones did not say. He did not argue that our inshore seabeds are healthy, or that the status quo can continue forever. The disagreement is about cost and pace, and those are things a negotiation can deal with.
+
+The Treaty settlement must be respected, not used as a shield
+
+Jones also warned of damage to the 1992 Sealord deal, the Treaty of Waitangi fisheries settlement that guaranteed Māori fishing quota and customary rights, 1News reported. That concern is real and deserves a real answer. The Spinoff reported that Te Ohu Kaimoana, Moana New Zealand and Sealord had jointly called on the parties to uphold Māori fisheries settlement rights and to involve Māori in developing any reforms.
+
+That is the right approach, and it points to a solution rather than a veto. Any phase-out should be designed with iwi and Māori fishing interests at the table from day one, with the value of settlement assets protected and options for moving quota into other fishing methods. Honouring the settlement means working in partnership on change. It does not mean the Crown can never act to protect the marine environment that Māori themselves have a deep interest in.
+
+The centre-left was ready to say yes
+
+This is where the choice facing Opportunity becomes clear. Labour leader Chris Hipkins has confirmed that Labour, with the support in principle of the Greens and Te Pāti Māori, was prepared to accept all of Opportunity's bottom lines, The Spinoff reported, including this one. The only reason that offer was never sent was that special votes left the centre-left bloc one seat short.
+
+So the ocean bottom line is not a fringe demand. A bloc of parties representing a very large share of New Zealand voters was willing to sign up to it. The first poll since the election, by the Taxpayers' Union and Curia and reported by The Spinoff, put Labour on 32 per cent and National on 28.1 per cent, with the Greens on 12.9 per cent and Opportunity on 5.3 per cent. One poll is only one poll, but it should remind every negotiator that New Zealanders are watching what is traded away.
+
+There is even a sign that National can move. The Spinoff reported on 7 December that Christopher Luxon has expressed openness to reviewing a phased ban. If that openness is real, it should be written into the agreement, with dates, and not left as a vague promise to review something after Christmas.
+
+What a good deal looks like
+
+Opportunity leader Qiulae Wong says her party is "really at the start of these policy discussions with National", according to The Spinoff, and that she has not yet sat down with ACT or NZ First. That gives her room to set the terms. A credible ocean-health agreement would include:
+
+A firm start date for ending bottom trawling in the most damaged inshore areas, beginning with Tīkapa Moana.
+
+A published timetable for the wider phase-out, reviewed openly rather than quietly shelved.
+
+A transition fund for affected crews, processors and coastal towns, so the cost is shared fairly and not dumped on workers.
+
+Co-design with Te Ohu Kaimoana, iwi and Māori fishing companies, protecting the value of settlement rights.
+
+None of that is radical. All of it is the sort of long-term thinking Opportunity told voters it stood for. If NZ First will not accept even a staged start in the most damaged waters, Opportunity should be ready to say so publicly, and to let voters judge who was being unreasonable.
+
+The government's case
+
+The other side deserves a fair hearing. NZ First argues that fishing supports regional jobs and export earnings, and that sudden rule changes would damage an industry that Māori have a large stake in through the settlement. Jones points out that international agreements have not set a deadline to end bottom trawling. ACT has not committed to a ban, according to The Spinoff, and Seymour wants a government formed quickly to give business and the currency some certainty. Those are legitimate concerns, and nobody gains from a second election.
+
+But certainty for one industry cannot mean permanent paralysis on the health of our coastal seas. A phased, funded and co-designed transition answers the jobs and Treaty concerns far better than doing nothing. Labour was ready to agree to it. National has hinted it might. Opportunity should not blink now.
+
+Sources: 1News, "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle", 11 December 2026; The Spinoff, "There's something about Opportunity: a new poll, the foreign minister rule-out and a negotiation update", 11 December 2026; The Spinoff, "What Māori policy will be on the table in coalition negotiations?", 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/shane-jones-trawling-carnage-claim-opportunity-should-hold-ocean-bottom-line-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'cyber-attack-wave-new-zealand-needs-a-national-plan-not-a-checklist-2026',
+    publishedAt: '2026-12-11T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: The Reserve Bank, Crown Law, Woolworths and Bunnings have all been hit. New Zealand needs a cyber plan, not a checklist`,
+    summary: `In one fortnight cyber attacks have reached our central bank, a Crown legal agency and the country's biggest retailers. Telling households to change their passwords is not enough: the next government needs binding security standards and real investment in public protection.`,
+    body: `When the Reserve Bank takes its own website offline and suggests New Zealanders think about opening a second bank account, something has gone badly wrong. That is where the country found itself on Friday.
+
+A fortnight of attacks
+
+The Reserve Bank shut its main website as a "proactive" step against a potential cyber exploit, 1News reported, and encouraged people to hold an account with a second provider as a practical precaution in case their main bank is disrupted. The Banking Association's Roger Beaumont pointed out that deposits are protected up to $100,000 under the depositor compensation scheme.
+
+That came on top of a wave of incidents. Bunnings said about 70,000 customers across Australia and New Zealand were affected by a breach, 1News reported. Woolworths has shut online shopping and paused delivery and click-and-collect in New Zealand, and RNZ, via the Otago Daily Times, reported one analyst's estimate that a week-long shutdown could cost the company about $145 million. Crown Law has confirmed it was hacked. 1News listed Allied Media, Flight Centre and RNZ among others recently affected, and public sector chief executives were called to an emergency briefing on cyber threats, RNZ reported.
+
+The National Cyber Security Centre's "How Exposed Am I?" tool has found more than 4.3 million New Zealand account details exposed online, according to 1News. In a country of just over five million people, that is not a niche problem.
+
+Advice is not a strategy
+
+Caretaker Prime Minister Christopher Luxon called the frequency of the attacks concerning and asked the NCSC to give businesses the latest advice and work with industry to lift resilience. The advice to households is sensible: don't reuse passwords, turn on two-step logins, use a password manager, agree a family code word for suspicious calls.
+
+But the burden is falling in the wrong place. Ordinary people did not choose how a supermarket, a hardware chain or a government agency stores their data. They cannot audit those systems. Asking them to carry the risk through personal vigilance, while large organisations face few clear minimum standards, is backwards.
+
+University of Waikato cyber security researcher Dr Vimal Kumar told 1News that New Zealand is a rich target with weak defences, and warned that stolen data will be turned into personalised scams. "The government isn't really doing much in promoting cybersecurity education," he said.
+
+What the next government should do
+
+This is an issue where Labour, the Greens and Opportunity should press any incoming government for action, and where all parties should be able to agree on the basics:
+
+Binding minimum cyber security standards for essential services, including banks, supermarkets, power, water, telecommunications and health, with regular independent testing.
+
+Faster and clearer public notice when personal data is taken. The Privacy Act already requires serious breaches to be reported; people affected deserve plain information quickly, and free credit and identity monitoring when their details leak.
+
+Proper, long-term funding for the NCSC and for public cyber education in schools, community centres and libraries, so older people and small businesses are not left to work it out alone.
+
+Clear accountability for large companies that cut corners, so the cost of a breach is not simply passed on to customers.
+
+The government's case
+
+The caretaker government can fairly say it is acting within its limits. Caretaker conventions restrict major new policy until a government is formed, and Luxon has directed the NCSC to step up. The NCSC is meeting telecommunications, water, health, energy, education and government agencies, and is working with Five Eyes partners and major AI companies, 1News reported. Its head, Jane O'Loughlin, described cybercrime as an industrialised global industry that no single country can shut down. Banks also stress that their own security systems are strong.
+
+All true. But criminals are not waiting for coalition talks to finish. Whoever governs next should make a national cyber security plan one of its first hundred days' priorities, with standards that bind the big players, so the job of protecting New Zealanders does not end with a list of tips.
+
+Sources: 1News, "Reserve Bank takes website offline over potential cyber exploit", 11 December 2026; 1News, "NZ's 'smash and grab' cyber-attacks are about to get personal - expert", 12 December 2026; 1News, "Bunnings Warehouse the latest retailer to be hit by cyber attack", 11 December 2026; Otago Daily Times/RNZ, "Woolworths' online closure 'could cost it $145 million'", 11 December 2026; Stuff/RNZ, "Public sector bosses called to emergency briefing over growing cyber threats", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/cyber-attack-wave-new-zealand-needs-a-national-plan-not-a-checklist-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'ndis-freeze-disabled-australians-should-not-carry-budget-repair-2026',
+    publishedAt: '2026-12-11T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Freezing NDIS plans for a year asks disabled Australians to carry the budget repair. Labor should think again`,
+    summary: `The mid-year budget update freezes NDIS price caps and plan indexation for 12 months from July 2027. Keeping the scheme sustainable matters, but a freeze while costs keep rising is a real cut for the people who rely on it.`,
+    body: `The Albanese government's mid-year budget update was sold as responsible. For hundreds of thousands of Australians with disability, one line in it will feel very different.
+
+What the update does
+
+From 1 July 2027 the government will freeze increases in NDIS price caps and in participant plan indexation for 12 months, the ABC reported, saving an expected $3.5 billion over the forward estimates. SBS, counting the freeze together with new differentiated pricing, reported that NDIS payments would be $3.8 billion lower over four years. Supported Independent Living, the 24-hour support many people depend on to live at home, is exempt, and its price caps will keep rising, Health Minister Mark Butler said.
+
+The government says existing plan values will be maintained, so participants can still buy similar levels of support. Finance Minister Katy Gallagher told SBS the scheme was "growing at an unsustainable rate", and the ABC reported she described the changes as modest.
+
+Why a freeze is a cut
+
+A freeze on indexation sounds technical. In practice it means the dollars in a plan stay the same while the cost of therapy, support workers, transport and equipment keeps going up. People with Disability Australia, through chief executive Megan Spindler-Smith, said it was deeply worried, warning that the cost of delivering disability supports will continue to rise, according to the ABC.
+
+When the plan stays still and prices move, someone has to absorb the difference. Either participants receive fewer hours of support, or providers, many of them small and community-based, absorb losses until they cut services or close. That is the same squeeze that disability advocates have warned about for years, and it lands on people who have the least room to adjust.
+
+This comes in a year when inflation has been high. Australians across the country have felt how quickly a fixed budget shrinks. Freezing the support of people who cannot easily work more hours, change jobs or cut back on essential care is a poor place to look for savings.
+
+A better path
+
+A centre-left government should be able to make the NDIS sustainable without making it smaller for the people inside it. The better tools are already well known: cracking down on overcharging and fraud by providers, building up foundational supports outside the scheme so it is not the only lifeboat, and investing in the disability workforce so quality improves and costs are better controlled. The same budget update found $500 million more for the tax office to chase unpaid GST and other taxes, SBS reported. That kind of revenue effort, and a fairer look at tax breaks that mostly benefit the well-off, is where repair should start.
+
+Labor built the NDIS. It should not let the scheme's first big freeze be remembered as the moment it asked disabled Australians to pay for fiscal discipline.
+
+The government's case
+
+The government's argument is not trivial. Butler said that without action, higher-than-expected participant numbers and plan inflation could cost taxpayers another $3.9 billion over four years, according to the ABC. Scheme costs now exceed $50 billion a year. Exempting Supported Independent Living protects people with the highest needs, and the freeze does not start until mid-2027, giving providers time to plan. Prime Minister Anthony Albanese defended the savings, and the Coalition, through Opposition Leader Angus Taylor, said it also wants a sustainable NDIS and would support sensible initiatives. Greens leader David Shoebridge, by contrast, called the update an austerity budget, the ABC reported.
+
+Sustainability matters, because a scheme that collapses helps nobody. But a sustainable NDIS should be built on better design and fair revenue, not on quietly eroding the support people were promised. There is time before July 2027 to change course, and Labor should use it.
+
+Sources: ABC News, "Federal politics: 'It isn't the 1980s': PM defends $3.5bn NDIS budget savings — as it happened", 11 December 2026; SBS News, "Chalmers unveils NDIS cuts and project delays in budget update. See what's changing", 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/ndis-freeze-disabled-australians-should-not-carry-budget-repair-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'sport-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 12 December: Nicholls century puts Black Caps ahead in Perth, Liam Martin signs with the Raiders`,
+    summary: `Henry Nicholls made 125 and Glenn Phillips and Tom Blundell set a record stand as New Zealand took a narrow first-innings lead over Australia on day three in Perth. In the NRL, Penrith's Liam Martin has signed with Canberra from 2028.`,
+    body: `The Black Caps ground their way in front in the first Test, a rookie Australian spinner told a story about Steve Smith, and there was news across league, AFL, rugby and motorsport.
+
+Black Caps edge ahead after a long day in the field for Australia
+
+New Zealand finished day three of the first Test at Perth Stadium on Friday at 7-383, four runs ahead of Australia's first-innings 379, Reuters reported via the Otago Daily Times. Henry Nicholls, unbeaten overnight, went on to make 125 off 277 balls, his 13th Test century, before he was caught by Pat Cummins off debutant spinner Corey Rocchiccioli.
+
+Glenn Phillips (79) and Tom Blundell then added 141 for the eighth wicket, a New Zealand record partnership against Australia, before Phillips was bowled by Rocchiccioli in the final over. Blundell was 58 not out at stumps with Nathan Smith yet to score. "We're just ahead," Nicholls said afterwards.
+
+Rocchiccioli finished the day with 4-108, but the ABC's analysis was blunt about the home side: Cummins was still without a wicket in the match, catches went down in the cordon, and New Zealand showed energy and intent that Australia lacked. Day four is being played in Perth today, with the match now evenly poised.
+
+How a net session with Steve Smith shaped a Test debut
+
+Rocchiccioli, 29, told AAP, via the ABC, that his path to Test cricket began in December 2019 when he bowled to Smith in the Perth nets before a series against New Zealand. Smith asked him to keep coming back every day that week, and the off-spinner later won a Western Australian state contract. Six years on, he has four wickets on debut against the same opponent.
+
+Liam Martin heads to Canberra
+
+Penrith back-rower Liam Martin has signed a three-year deal with the Canberra Raiders starting in 2028, the ABC reported. Martin, 28, has played 165 games for the Panthers since his debut in 2019, won four premierships and took the Clive Churchill Medal in 2024. He will replace Hudson Young, who is leaving for the new Papua New Guinea team in 2028. The Raiders' recruitment manager Chris Hutchison called him a fierce competitor and a quality player.
+
+AFL brings back the Indigenous All-Stars
+
+The AFL will stage an Indigenous All-Stars game again in 2028, in the same pre-season as a State of Origin match between South Australia and Victoria at Adelaide Oval, the ABC reported. The decision followed a First Nations summit in Adelaide, which will now be held every two years amid concern about falling numbers of First Nations players. The last Indigenous All-Stars game was played in Perth in 2025.
+
+Record All Blacks deal, but questions over the domestic game
+
+An analysis by three researchers for The Conversation, published by 1News, looked at what the All Blacks' new eight-year Emirates sponsorship, reportedly worth $400 million from 2028, means for rugby below the top level. New Zealand Rugby earned a record $304.2 million in 2025 but still posted a $7.5 million deficit, and it projects losses of $66 million over 2027 to 2031. Crowds are growing, with NPC attendance up 54 per cent this year, but Moana Pasifika has folded. The authors ask whether grassroots and provincial rugby will share in the windfall.
+
+Lawson opens up on Racing Bulls contract
+
+New Zealand Formula 1 driver Liam Lawson said on the F1 Beyond the Grid podcast that his contract for 2027 had dragged out and that he felt the Racing Bulls team was at times waiting for him to fail, AAP reported via 1News. Lawson, 24, finished ninth in this year's drivers' standings with 91 points and was confirmed in November alongside Arvid Lindblad.
+
+Sources: Reuters via Otago Daily Times, "Black Caps wear down Australia to take lead in Perth test", 11 December 2026; ABC News, "New Zealand ahead in Perth with energy and intent Pat Cummins's Australian side lacks", 11 December 2026; AAP via ABC News, "'Return tomorrow': Rocchiccioli recalls meeting Test star Smith", 11 December 2026; AAP via ABC News, "Four-time premiership winner Liam Martin signs with Canberra Raiders for 2028 NRL season", 11 December 2026; AAP via ABC News, "AFL Indigenous All-Star game to return ahead of 2028 season", 11 December 2026; The Conversation via 1News, "The ABs score a record sponsorship – but can NZ's domestic game survive?", 11 December 2026; AAP via 1News, "'Waiting for me to fail': Lawson lifts lid on contract frustration with Racing Bulls", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'community-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 12 December: Fires destroy homes in Canterbury and Hawke's Bay, thousands paddle out at Bondi`,
+    summary: `Wind-driven fires have destroyed homes at Swannanoa and Tūtira as Fire and Emergency launches a national response. Thousands gathered at Bondi to honour the victims of last year's attack ahead of Monday's anniversary.`,
+    body: `Fire, heat and high water are testing communities on both sides of the Tasman this weekend, while Bondi prepares for a painful anniversary.
+
+Homes lost to fires in Canterbury and Hawke's Bay
+
+Fire and Emergency New Zealand set up a National Coordination Centre on Thursday night as strong winds drove a spate of destructive fires, RNZ reported via the Otago Daily Times. At Swannanoa in north Canterbury, a scrub fire believed to have been sparked when a vehicle hit a power pole destroyed four homes, 12 sheds and garages and two businesses, and 86 properties were evacuated. The fire was not considered suspicious, the ODT reported. 1News reported that evacuees were later allowed home as crews worked through 117 hotspots.
+
+In Hawke's Bay, crews responded to a dozen fires in a day, most of them in vegetation, and homes were destroyed at Tūtira, the ODT reported. A total fire ban covers Hawke's Bay, with all permits suspended until at least a review on Monday. "It only takes one spark," Fire and Emergency's Warrick Le Quesne warned.
+
+Thousands paddle out at Bondi
+
+Thousands of people gathered at Bondi Beach early on Friday for a paddle out honouring the victims of last December's terror attack at a Jewish festival, the ABC reported. Fifteen people were killed in the attack, and a 16th victim died in hospital last month. First responders and survivors spoke, and paddle outs were also held on the Gold Coast, at Byron Bay and in the Torres Strait. The first anniversary is on Monday, 14 December, and organisers hope the paddle out becomes an annual tradition.
+
+Queensland swelters as school holidays begin
+
+The Bureau of Meteorology issued heatwave warnings from Saturday to Monday across much of Queensland, from Cape York and the tropical coast to the Darling Downs, the Granite Belt and the south-east, the ABC reported. Severe heatwave conditions are expected in Brisbane, Ipswich, Goondiwindi, Birdsville and Weipa, with maximums in the mid-30s to low 40s and the south-west outback possibly reaching the mid-40s. Surf Life Saving Queensland has carried out more than 550 rescues since September, and families heading to the beach are urged to swim between the flags.
+
+Queenstown and Wānaka lakes near their peak
+
+Lakes Wakatipu and Wānaka were expected to peak on Saturday morning, with Otago Regional Council modelling keeping levels below the Steamer Wharf deck in Queenstown, 1News and the ODT reported. Shallow flooding is still possible around Beach and Rees Streets, and low-lying lakefront areas at Queenstown, Kingston and Glenorchy have already flooded. Sandbags remain available until Monday. MetService also warned of strong winds in Southland and snow on the Milford Road on Saturday morning.
+
+Southland amalgamation row heats up
+
+Invercargill mayor Tom Campbell has accused Southland District Council of being "sneaky at best" over its amalgamation proposal, Local Democracy Reporting via the ODT said. The Local Government Commission prefers a single council for the region, which it estimates would bring a net benefit of $66 million over 25 years. Southland district mayor Rob Scott favours a two-council model. Consultation runs into next year, and any change needs majority support from voters.
+
+A doctor at 50
+
+Aleisha Boyes (Te Uri o Hau, Ngāti Whātua, Ngāti Porou), who left school at 14, has graduated in medicine from the University of Auckland at 50, Te Ao Māori News reported. She began medical school at 44 and will start work at Middlemore Hospital. Māori make up about 17 per cent of the population but about 5 per cent of doctors, and around 60 Māori and Pacific graduates in her year are starting as junior doctors.
+
+Sources: Otago Daily Times/RNZ, "Fenz launches national response to spate of destructive fires", 10 December 2026; Otago Daily Times, "Several homes lost to Canterbury fire; blaze not suspicious", 10 December 2026; 1News, "Swannanoa evacuees return home as crews put out 117 hotspots", 10 December 2026; Otago Daily Times/RNZ, "Another day of extreme wind worries firefighters", 10 December 2026; ABC News, "Thousands participate in paddle out to honour victims of Bondi Beach terror attack", 11 December 2026; ABC News, "Heatwave warnings for large parts of Queensland as school holidays begin", 12 December 2026; 1News, "Wind and snow to hit South Island after rain swept upper North", 12 December 2026; Otago Daily Times, "Water supply holding in Southland town; flooding still possible in Queenstown", 11 December 2026; Otago Daily Times (Local Democracy Reporting), "'Sneaky at best': Invercargill mayor takes aim at Southland council", 10 December 2026; Te Ao Māori News, "'I didn't want to get to 90 and look back'", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'social-issues-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 12 December: NDIS plans frozen for a year, Wollongong childcare centre suspended`,
+    summary: `The mid-year budget update freezes NDIS price caps and plan indexation for 12 months from July 2027. A Wollongong childcare centre has been suspended over child safety failures, and Centrelink payments rise from 1 January.`,
+    body: `Disability support, child safety, welfare payments and health care access lead today's social issues news.
+
+NDIS price caps and plans frozen
+
+The federal government will freeze NDIS price cap increases and plan indexation for 12 months from 1 July 2027, saving an expected $3.5 billion over the forward estimates, the ABC reported. SBS, which included new differentiated pricing in its figure, put the fall in NDIS payments at $3.8 billion over four years. Supported Independent Living is exempt, and the government says existing plan values will be kept. Finance Minister Katy Gallagher told SBS the scheme was "growing at an unsustainable rate". People with Disability Australia said it was deeply worried, warning that the cost of supports will keep rising. For participants, the change means plan budgets will not keep pace with prices for a year.
+
+Wollongong childcare centre suspended
+
+Little Scholars Academy Lake Heights in Wollongong has been suspended for three months by the NSW Early Learning Commission after concerns from parents and staff, the ABC reported. The commission found the centre had failed to report serious incidents, showed a lack of awareness of child protection law, did not keep the service safe and clean, and failed to keep an accurate worker register or check Working With Children clearances. Thirteen complaints have been received and an investigation is under way. Commissioner Daryl Currie said the commission would always choose short-term inconvenience over the risk of long-term harm to children.
+
+Centrelink payments rise from 1 January
+
+More than a million Australians, including about 200,000 students and apprentices and nearly 700,000 carers, will get a 3.9 per cent rise in some Centrelink payments from 1 January, SBS reported. Youth Allowance for people 18 and over living at home rises by $18.80 to $505.80 a fortnight, and for those living away from home by $26.40 to $710.60. Carer Allowance goes up $6.30 to $168.90 a fortnight. The Energy Supplement stays frozen. Social Services Minister Tanya Plibersek said the boost would help people cover everyday essentials.
+
+Rural after-hours GP service to close
+
+An after-hours GP phone service in the NSW Southern Highlands will close in early January after 25 years, having lost $600,000 a year in federal funding, the ABC's Illawarra briefing reported. It took about 1,000 calls a year, half of them from aged care homes. The federal health department said the funding program was narrowed after the 1800MEDICARE line began. Local federal MP Carol Berry said she would raise the closure with Health Minister Mark Butler. For aged care residents, it means one fewer local option at night.
+
+Women's hospital admissions for iron deficiency surge
+
+Hospitalisations for iron deficiency among women and girls aged 10 to 54 have risen by about 84 per cent in a decade, to about 61,700 in 2024-25, according to the Australian Institute of Health and Welfare's first national report on sexual and reproductive health, SBS reported. The rate is highest among women aged 40 to 44, almost five times that of men the same age, and heavy menstrual bleeding was the main reason for about 34,800 admissions. The AIHW said menstrual symptoms are sometimes dismissed, which can delay treatment.
+
+Sources: ABC News, "Federal politics: 'It isn't the 1980s': PM defends $3.5bn NDIS budget savings — as it happened", 11 December 2026; SBS News, "Chalmers unveils NDIS cuts and project delays in budget update. See what's changing", 11 December 2026; ABC News, "Little Scholars Academy Lake Heights suspended over child safety risks", 12 December 2026; ABC News, "Illawarra local news briefing: Thursday, December 10, 2026", 10 December 2026; SBS News, "Centrelink payments will increase soon. Here's what's changing", 7 December 2026; SBS News, "A once-overlooked health problem is sending thousands more Australians to hospital", 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 12 December: Woolworths cyber shutdown hits deliveries, Australian export space tight before Christmas`,
+    summary: `Woolworths' online and delivery operations remain shut in Australia and New Zealand after a cyber incident, with distribution centres working by hand. Freight forwarders warn Australian export capacity is tight, with lead times of six to eight weeks on some services.`,
+    body: `A shorter round-up today: the biggest supply chain story of the week is a cyber attack on a retailer rather than a port, while exporters face tight shipping space in the run-up to Christmas and Lunar New Year.
+
+Woolworths shutdown ripples through the supply chain
+
+Woolworths switched off online shopping and its Everyday Rewards system for its supermarkets in Australia and New Zealand, BIG W and Milkrun on 8 December, after what it described as further potential unauthorised activity by cyber criminals, iTWire reported. In New Zealand, 1News reported that delivery and click-and-collect were stopped, although stores remain open. The company has given no date for restoring online services.
+
+The effects reach well beyond shoppers. The Transport Workers' Union told The Next Web that staff at distribution centres in Victoria and New South Wales were processing orders by hand, and that online work had dried up for drivers. The Nightly reported analysts' estimates that Woolworths could lose up to $4.25 million in pre-tax profit a day, while RNZ, via the Otago Daily Times, reported one estimate that a week-long shutdown could cost Woolworths New Zealand about $145 million in lost revenue. For households who rely on delivery, including disabled and immunocompromised shoppers, the shutdown has removed a key service in the busiest shopping weeks of the year.
+
+Australian export capacity tight before the holidays
+
+Australia-origin export capacity is tight on several shipping lanes because of vessel omissions, limited feeder space and service disruptions, freight forwarder C.H. Robinson said in its December ocean freight update. It said booking lead times were about six to eight weeks on affected services. Recent omitted port calls at Brisbane and Sydney had pushed cargo onto later sailings to South-East Asia, and some Brisbane services had gaps of up to two weeks between sailings.
+
+Several December departures to the Indian subcontinent were fully booked, and service to the Philippines was severely restricted by terminal and depot congestion, the update said. Dry container space to the Middle East was limited by regional instability, with security risks around the Strait of Hormuz still disrupting deliveries into the Persian Gulf. With Lunar New Year starting on 6 February, the company said some exporters may bring shipments forward from mid-December, adding to pressure on space.
+
+Exporting regions lead New Zealand's recovery
+
+Westpac's December regional roundup found Southland, Otago and Canterbury were New Zealand's strongest regional economies, helped by dairy returns and a lower New Zealand dollar that lifts export earnings. The bank forecast national growth rising to 2.8 per cent over 2027. But it also said high costs for fuel, insurance, rates and power were weighing on businesses, construction was under pressure from material costs, and uncertainty around the election had delayed hiring and investment. For exporters, a weaker currency helps returns, but it also raises the cost of imported fuel and machinery.
+
+Sources: iTWire, "Woolworths switches off online shopping in Australia and New Zealand as its cyber crisis spreads", 9 December 2026; 1News, "Woolworths website, app remain offline after being shut over cyber threat", 9 December 2026; The Next Web, "Woolworths has no timeline to restore online shopping after new cyberattack", 9 December 2026; The Nightly, "Woolworths cyber attack: Supermarket could lose $4.25m every day after online shutdown", 10 December 2026; Otago Daily Times/RNZ, "Woolworths' online closure 'could cost it $145 million'", 11 December 2026; C.H. Robinson, "Freight Market Update: December 2026 (Ocean)", 3 December 2026; Westpac IQ, "NZ Regional Roundup, December 2026", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 12 December: NZ net migration doubles, Australians caught in "mortgage prison"`,
+    summary: `New Zealand's annual net migration gain more than doubled to 22,501 in the year to October. In Australia, higher rates and tough bank tests are leaving some borrowers unable to refinance.`,
+    body: `Population growth, home loans, house prices and property agents lead today's business and cost of living news.
+
+New Zealand's migration gain more than doubles
+
+New Zealand gained 22,501 people from migration in the year to October, up 121 per cent on the 10,200 a year earlier, interest.co.nz reported from Stats NZ figures. Long-term arrivals rose 6.9 per cent to 135,445, while departures fell 3 per cent to 112,943. New Zealand citizens are still leaving in large numbers: 63,693 left long term and about 26,645 came back, a net loss of 37,048. A net gain of 59,550 citizens of other countries more than made up the difference. Higher migration adds demand for rentals and services, but also brings workers that many employers have struggled to find.
+
+"Mortgage prison" warning in Australia
+
+With the Reserve Bank holding the cash rate at an 18-year high of 4.85 per cent this week, SBS reported that a growing number of Australians risk being trapped in their current home loans. The average home loan rate is above 6.4 per cent, and because the banking regulator APRA requires lenders to test new borrowers at three percentage points above the loan rate, some existing borrowers would need to pass tests above 9.4 per cent to refinance to a cheaper deal elsewhere. A record 5.8 per cent of new lending in the June quarter, worth $11.6 billion, fell outside serviceability rules. "A lot of people have found themselves in mortgage prison over the years," said Canstar's Sally Tindall. The RBA's next meeting is in February.
+
+New Zealand house values slip for an eighth month
+
+New Zealand's national median property value fell 0.4 per cent in November, the eighth monthly fall in a row, according to Cotality figures published by Trade Me Property. Values are 2.7 per cent lower than a year ago and 19 per cent below the January 2022 peak. Falling prices help first-home buyers, but they squeeze owners who bought near the peak, particularly as mortgage rates rise again.
+
+Complaints about real estate agents climb
+
+The Real Estate Authority received 541 complaints about licensed agents in the year to June, up 11 per cent and double the number five years ago, interest.co.nz reported. The number of complaints found to involve unsatisfactory conduct almost doubled to 136, and the most common issue was salespeople failing to disclose defects in a property. The authority said the rise reflected buyer and seller frustration in a difficult market, and it is adding resources to deal with the workload.
+
+Regional businesses in "no hire, no fire" mode
+
+Westpac's December regional roundup said many New Zealand firms were holding staff numbers steady rather than hiring or laying off, as fuel, wages, insurance, rates and power costs weigh on margins. Retail and hospitality found conditions tough, though the bank expects national growth to lift to 2.8 per cent over 2027.
+
+Sources: interest.co.nz, "Net migration gain more than doubled in October year", 10 December 2026; SBS News, "A new kind of 'mortgage prison' is emerging as Australians stung by interest rates", 8 December 2026; SBS News, "Rates held at 18-year high; next six months will be 'tough' — as it happened", 8 December 2026; Trade Me Property (Cotality data), "House prices down 19% from peak after eighth monthly fall", 8 December 2026; interest.co.nz, "Complaints about real estate agents' conduct up 11% in June year", 10 December 2026; Westpac IQ, "NZ Regional Roundup, December 2026", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'world-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 12 December: Japan deploys long-range missiles near Russia, Canada to create a foreign spy service`,
+    summary: `Japan has stationed a long-range glide missile system on Hokkaido, drawing protests from Moscow and concern from Beijing. Canada announced its first foreign intelligence service, and the US Senate moved to avert a shutdown.`,
+    body: `Security moves in the northern Pacific and North America, a Nobel speech defending international justice, and another US funding deadline lead today's world news.
+
+Japan's missiles on Hokkaido anger Moscow
+
+Japan has deployed its Type-25 hyper velocity gliding projectile system at Camp Kamifurano on Hokkaido, its second base with a surface-to-surface counterstrike capability after Camp Fuji, Anadolu reported. The missiles have a range of several hundred kilometres, with plans to extend it to about 2,000 kilometres, and the site is about 200 kilometres from Kunashiri, one of the islands held by Russia and claimed by Japan. Russia's foreign ministry lodged a protest with Japan's embassy in Moscow and warned of countermeasures, Jiji Press reported, and China also voiced concern. Defence Minister Shinjiro Koizumi said the system would strengthen deterrence. For Australia and New Zealand, it is another sign of the arms build-up across the Indo-Pacific.
+
+Canada to set up its first foreign spy service
+
+Prime Minister Mark Carney announced on Thursday that Canada will create a foreign intelligence service to gather information abroad on trade, diplomacy and global politics, Al Jazeera and AP reported. It will sit within the Canadian Security Intelligence Service under existing oversight and could become a separate agency after a review in 18 months. Legislation is due early next year, and November's budget set aside C$6 billion over ten years. Carney said Canada would keep working with the United States through the Five Eyes network, of which Australia and New Zealand are also members. "This gap is being filled," he said.
+
+Nobel laureate condemns attacks on the ICC
+
+Accepting the Nobel Peace Prize in Oslo, South African-born jurist and former UN human rights chief Navi Pillay, 85, condemned US sanctions on the International Criminal Court and Russia's in-absentia convictions of ICC judges and a prosecutor, AP reported. The Trump administration imposed sanctions on the court the day after her prize was announced in October. Pillay said the sanctions were "explicitly intended to crush" the court. Australia and New Zealand are both members of the ICC.
+
+US Senate moves to keep the government open
+
+The US Senate voted 85 to 14 on Friday, US time, to advance a House-passed bill funding the government until 19 March, ABC News in the US reported, clearing a procedural hurdle that needed 60 votes ahead of a midnight deadline. Majority Leader John Thune dropped a broader package that had included defence and farm bills and extra funding for the Iran war. Democrats take control of the Senate on 3 January. Final passage had not been confirmed at the time of writing.
+
+Sources: Anadolu/ANews, "Japan deploys long-range missile system at base in Hokkaido", 11 December 2026; Nippon.com/Jiji Press, "Russia Protests Japan's Missile Deployment in Hokkaido", 9 December 2026; Al Jazeera, "'Gap is being filled': Canada's Carney to launch foreign spy service", 10 December 2026; AP via ABC News (US), "Canada will create foreign spy service to gather intelligence on trade and diplomacy", 10 December 2026; AP via PBS, "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC", 10 December 2026; ABC News (US), "Senate easily advances government funding in key test vote", 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 12 December: Reserve Bank site taken offline in cyber wave, bottom trawling looms over coalition talks`,
+    summary: `The Reserve Bank took its website offline and urged people to consider a second bank account as cyber attacks spread. Coalition talks have reached the detail, with bottom trawling the main sticking point, and the first post-election poll puts Labour ahead.`,
+    body: `Cyber security, coalition bargaining and a first look at public opinion since the election lead today's New Zealand news.
+
+Reserve Bank takes its website down
+
+The Reserve Bank took its main website offline on Friday afternoon as a precaution against a potential cyber exploit, 1News reported, and encouraged New Zealanders to consider having an account with a second bank in case their main provider is disrupted. The Banking Association's chief executive Roger Beaumont noted that deposits are protected up to $100,000 under the depositor compensation scheme. Bunnings has also confirmed a breach affecting about 70,000 customers across Australia and New Zealand, and Woolworths' online shopping remains shut. Caretaker Prime Minister Christopher Luxon called the rising number of attacks concerning and asked the National Cyber Security Centre to help businesses lift their defences, 1News reported. The centre says more than 4.3 million New Zealand account details have been found exposed online.
+
+Coalition talks reach the detail
+
+ACT leader David Seymour said on Friday that negotiating teams had worked through hundreds of policies, 1News reported, and that he wanted a government formed as soon as possible. The biggest obstacle is Opportunity's bottom line on ocean health, which includes starting to phase out bottom trawling. NZ First's Shane Jones, the caretaker fisheries minister, said ending trawling would cost well over a billion dollars and called it "fiscal carnage", citing jobs and the Māori fisheries settlement. Opportunity declined to respond. Leader Qiulae Wong has told The Spinoff her party is only at the start of policy talks with National, has not yet met ACT or NZ First, and has not ruled out a second election if talks fail. Opportunity also still rules out Winston Peters as foreign minister.
+
+First post-election poll puts Labour in front
+
+A Taxpayers' Union-Curia poll released this week had Labour on 32 per cent, up 2.1 points on election night, and National on 28.1 per cent, The Spinoff reported. The Greens were on 12.9 per cent, ACT 10.9, NZ First 9.3, Opportunity 5.3 and Te Pāti Māori 1.4. On those numbers, Labour, the Greens and Te Pāti Māori would hold 59 seats, National, ACT and NZ First 64, and Opportunity six. The poll matters because Wong has kept a fresh election on the table if negotiations break down.
+
+Fenz launches national fire response
+
+Fire and Emergency set up a National Coordination Centre on Thursday as strong winds fanned fires that destroyed homes at Swannanoa in Canterbury and Tūtira in Hawke's Bay, RNZ reported via the Otago Daily Times. Hawke's Bay is under a total fire ban. (More in today's Community round-up.)
+
+Public servant flagged by spy agency no longer employed
+
+Yuan (Jason) Zhao, a senior data analyst whom the Security Intelligence Service had described as an ongoing risk to national security, no longer works for the Public Service Commission, 1News and RNZ reported. He had been suspended on full pay since October 2022. The Chinese Embassy has rejected the allegations. The case has raised questions about how long it takes to resolve security concerns in the public service.
+
+Sources: 1News, "Reserve Bank takes website offline over potential cyber exploit", 11 December 2026; 1News, "Bunnings Warehouse the latest retailer to be hit by cyber attack", 11 December 2026; 1News, "NZ's 'smash and grab' cyber-attacks are about to get personal - expert", 12 December 2026; 1News, "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle", 11 December 2026; The Spinoff, "There's something about Opportunity: a new poll, the foreign minister rule-out and a negotiation update", 11 December 2026; Otago Daily Times/RNZ, "Fenz launches national response to spate of destructive fires", 10 December 2026; 1News/RNZ, "Civil servant accused of being national security risk no longer works at commission", 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'australia-today-news-roundup-12-december-2026',
+    publishedAt: '2026-12-11T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 12 December: First Nations leaders demand action on racism inquiry, One Nation level with Coalition in NSW poll`,
+    summary: `First Nations leaders want the government to move quickly on 34 recommendations from the national racism inquiry. A new poll shows NSW Labor's vote falling with the Coalition and One Nation tied, and a Sydney man has been arrested over alleged spying for China.`,
+    body: `Race and justice, shifting voter support and national security lead today's Australian news.
+
+Leaders call for urgent action on racism inquiry
+
+First Nations leaders are calling for urgent action on the 34 recommendations of the federal inquiry into racism and violence targeting Aboriginal and Torres Strait Islander people, the ABC reported. The recommendations include a truth-telling process, protections against extremist violence and measures against discrimination at work, where nearly three in five Indigenous workers report having experienced racism. The inquiry was set up after an alleged attempted bombing at the Invasion Day rally in Perth in January and an attack on Camp Sovereignty in Melbourne in 2025. The government has announced $5 million for security at First Nations events, $2.8 million for wellbeing support and $2 million for NAIDOC Week and cultural activities. The Coalition issued a dissenting report rejecting the truth-telling proposal. "We are sick and tired of recommendations after recommendation," said Northern Land Council chief executive Matthew Ryan.
+
+NSW poll: Coalition and One Nation level
+
+A Resolve Political Monitor poll has NSW Labor's primary vote at 29 per cent, with the Coalition and One Nation tied on 25 per cent and the Greens on 10, The Nightly reported. Premier Chris Minns still leads as preferred premier on 34 per cent. In the same poll, 47 per cent of voters said they were comfortable with a Coalition deal that included One Nation, while 39 per cent were not. The state election is due in March. Nationally, InDaily reported that Resolve had One Nation and the Coalition on 26 per cent each and Labor on 25, ten points down since the 2025 election.
+
+Sydney man arrested over alleged spying for China
+
+The Australian Federal Police arrested Sydney accountant Yixin Shen, 40, in central Sydney on Tuesday, SBS and Al Jazeera reported. He is accused of compiling dossiers for China's Ministry of State Security on pro-Hong Kong democracy activists, senior religious leaders and Australian office holders. He was expected to face charges of intentional foreign interference, which carries a maximum of 20 years in prison, and supporting a foreign intelligence agency. The case began with a tip-off from ASIO in 2025. The allegations have not been tested in court. "Foreign interference is an insidious crime," AFP Deputy Commissioner Hilda Sirec said.
+
+Budget update details: 22 projects dropped
+
+More detail has emerged from the mid-year budget update. SBS reported that the government will no longer proceed with 22 infrastructure projects, and that $9.3 billion of road, rail and venue spending over four years will be pushed beyond 2030, although the projects were not named. Net savings total $13.2 billion over four years, but only $300 million this year, and gross debt is forecast to reach up to $1.27 trillion by the end of the decade, SBS said. Communities waiting on local road and rail upgrades will be watching for the list.
+
+Sources: ABC News, "First Nations leaders demand 'urgent' action on racism inquiry recommendations", 12 December 2026; The Nightly (NewsWire), "Coalition and One Nation tie as NSW Labor primary vote drops in new poll", 10 December 2026; InDaily, "Labor primary vote crashes as Coalition rises in polls", 7 December 2026; SBS News, "Australian citizen of more than a decade accused of passing info to China's top spy agency", 8 December 2026; Al Jazeera, "Australian police arrest citizen accused of spying for China", 8 December 2026; SBS News, "Chalmers unveils NDIS cuts and project delays in budget update. See what's changing", 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-12-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
     slug: 'hipkins-letter-opportunity-bottom-lines-dont-settle-for-abstention-2026',
     publishedAt: '2026-12-10T21:30:00.000Z',
     category: 'editorial-view',
