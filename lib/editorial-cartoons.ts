@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '12 December 2026',
+    image: '/editorial-cartoons/2026-12-12-forty-kids.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on the seaside main street of a small West Australian town: a smug adult male emu struts along the road leading a long, winding line of about forty striped emu chicks; a fictional local in a bucket hat, floral shirt, shorts and sandals points at the procession and counts, thirty-eight, thirty-nine, forty… and counting; behind them, at a waterhole by the bay, two puzzled emu dads with one chick each ask, hang on — weren’t there more of you? Shopfronts with verandahs (a bakery, a general store, a bait and tackle shop), palm trees, a jetty, a moored boat and an emu road sign fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says He only stopped for a drink. He came home with forty kids',
+    headline: 'He only stopped for a drink. He came home with forty kids',
+    summary:
+      'ABC News reported on 11 December that locals in Denham, on WA’s Shark Bay coast, spotted about 40 emu chicks following a single adult male emu, well above a normal clutch. A wildlife carer suggested he may have collected other fathers’ chicks at a shared watering hole, so the cartoon imagines the other dads doing a head count.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-11/dozens-of-emu-chicks-seen-following-the-one-dad/107488640',
+    sourceLabel: 'ABC News — about 40 emu chicks seen trailing one male emu in Denham, WA',
+    question: 'What’s the most surprising wildlife you’ve spotted in your town’s main street? Tell us below.',
+  },
+  {
     date: '11 December 2026',
     image: '/editorial-cartoons/2026-12-11-colder-sheep-warmer-cheque.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a frosty New England sheep farm: a cross-looking Merino ewe with frosty breath asks, how come the dog gets a coat? A fictional farmer rugged up in a beanie, checked scarf and oilskin coat, holding a steaming enamel mug, grins and replies, because his fleece isn’t worth $35,000 a bale, mate, while his kelpie sits in a checked dog coat; wool bales stencilled Ultrafine, Walcha and Merino are stacked by a corrugated-iron woolshed, frost hangs from the fence wires, more sheep graze, a gum tree stands on the right and a pale sun sits over the hills; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Ultrafine wool: the colder the sheep, the warmer the cheque',
