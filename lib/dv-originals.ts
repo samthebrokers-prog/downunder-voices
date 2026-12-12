@@ -31,6 +31,520 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'half-of-new-zealanders-trimming-insurance-make-cover-affordable-again-2026',
+    publishedAt: '2026-12-12T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Half of New Zealanders are cutting back their insurance to cope. The next government must make cover affordable again`,
+    summary: `A new Consumer NZ survey shows households quietly raising excesses and cutting cover as premiums soar. That is a slow-motion risk to families and the economy, and it needs a plan built on climate adaptation, openness and a strong public health system.`,
+    body: `Most New Zealanders will never read a Council of Financial Regulators report. But almost every household has felt what that report was meant to examine: the insurance bill that arrives each year bigger than the last.
+
+This week Consumer NZ put numbers on what people are doing about it. The answer is not that Kiwis are walking away from insurance. It is something quieter, and in some ways more worrying. They are trimming it.
+
+What the survey found
+
+Consumer NZ surveyed 4,027 people between 6 and 29 October, including a nationally representative sample of 988, interest.co.nz reported on 11 December. More than half, 53 per cent, had taken at least one step to bring their premiums down.
+
+Some of those steps are sensible shopping: bundling policies for a discount, switching provider, or paying in a different way. But many of them simply move risk back onto the household. People are choosing higher excesses, lowering the amount their house or contents are insured for, cutting back cover, or cancelling policies outright.
+
+"People aren't dropping insurance. They are trimming it to stay affordable," Consumer NZ research analyst Dianne Long said, according to interest.co.nz.
+
+The cancellations are concentrated where it hurts. In the past 12 months, 11 per cent of respondents cancelled or did not renew health insurance, and 10 per cent did the same with life insurance. Among those who gave up health cover, 67 per cent said affordability was the reason.
+
+The scale of the price rise
+
+It is not hard to see why. Consumer NZ says house insurance prices have risen 916 per cent since 2000, the largest increase of any item tracked in the consumers price index over that period, and premiums have climbed three times faster than general inflation since 2011. Health insurance rose 17.5 per cent in the latest annual CPI figures, interest.co.nz reported.
+
+Worry is now almost universal. Eighty-eight per cent of respondents said they were concerned about the cost of car insurance, 88 per cent about house insurance and 87 per cent about contents cover.
+
+Why trimming is a problem for everyone
+
+A household that raises its excess from $500 to $2,000 has not saved money in any real sense. It has made a bet that nothing will go wrong this year. When the storm, the burst pipe or the car crash does come, that family has to find the gap itself, often on a credit card or by going without.
+
+Under-insurance is the same bet on a larger scale. A home insured for less than it costs to rebuild leaves the owner, and sometimes the bank and the wider community, to pick up the difference after a disaster. New Zealand learned after the Canterbury earthquakes, and again after recent floods, how long and painful that process can be.
+
+And when people give up health insurance because they cannot afford it, they do not stop getting sick. They join the queue for public treatment. That puts more pressure on a public health system that is already stretched, at exactly the moment it most needs investment.
+
+The review that New Zealanders cannot see
+
+The outgoing government did recognise there was a problem. In February, then-Finance Minister Nicola Willis and then-Commerce Minister Scott Simpson asked the Council of Financial Regulators to review the pricing and affordability of home insurance, interest.co.nz reported.
+
+But Consumer NZ's research lead, Rebecca Styles, is now asking for that review to be made public. She is right. Households paying these premiums deserve to see what the regulators found about how prices are set, where competition is weak and what could be done.
+
+The same government also delayed a decision on raising the Natural Hazards Commission levy in 2025, with Willis calling it a cost-of-living pressure, interest.co.nz noted. That is understandable as a short-term choice, but it does nothing about the underlying reason insurance is getting dearer.
+
+The real driver is climate risk
+
+That underlying reason is the rising cost of natural hazards. Floods, slips and storms are becoming more frequent and more expensive, and insurers are pricing that in, property by property.
+
+Styles told interest.co.nz the next step should be climate adaptation planning "to make sure with increasing natural hazards, that people can remain insured." That is the heart of it. If we do not decide, as a country, how we will protect homes, pay for flood defences and help people move out of the highest-risk places over time, the insurance market will make those decisions for us, one premium notice at a time. Families in the most exposed areas will simply be priced out, with no plan and no help.
+
+This is where the centre-left has been clearer than the outgoing coalition. The Greens have long argued for serious investment in climate adaptation and for treating the costs of a changing climate as a shared national responsibility rather than a private problem for whoever happens to own the house in the flood zone. Labour has backed a long-term, cross-party approach to adapting to climate risk. The Opportunity Party has built its whole brand on long-term thinking about risk. All three parties should push for adaptation legislation to be a priority in this term, whoever ends up in government.
+
+What a fair plan looks like
+
+None of this needs to be radical. A sensible package would include:
+
+Publishing the Council of Financial Regulators' review of home insurance in full, and acting on what it finds about competition and pricing.
+
+Passing adaptation law that sets out who pays for flood protection and how people in the highest-risk areas will be supported, so that insurers have a clear and stable framework.
+
+Investing in the public health system so that families who drop private health cover do not wait years for treatment.
+
+Better disclosure so customers can see how much of their premium reflects the risk to their own property, and can compare offers properly.
+
+The government's case
+
+To be fair to the outgoing coalition, insurance prices are driven largely by global reinsurance costs and by real increases in natural hazard risk, neither of which a New Zealand minister controls. Ministers did commission a review, and Willis argued that a higher Natural Hazards Commission levy would have added to household costs at a difficult time. National and ACT also argue that more competition and less regulation are the best ways to hold prices down over the long term.
+
+Those points have merit. But a review that stays hidden, and a levy decision that was simply put off, are not a plan. Half the country is already quietly cutting its own safety net. The next government, and every party negotiating to join it, should treat that as the warning it is.
+
+Sources: interest.co.nz, "New Zealanders 'trimming' their insurance to keep it affordable", 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/half-of-new-zealanders-trimming-insurance-make-cover-affordable-again-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'sick-older-workers-should-not-wait-six-weeks-for-support-2026',
+    publishedAt: '2026-12-12T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A 59-year-old with a brain tumour waited six weeks for a benefit. Our safety net should not make sick people wait`,
+    summary: `A woman who worked 50-hour weeks in a supermarket deli told 1News she now lives on a sickness benefit, pays most of it in rent and is terrified of retiring with $8,000 in KiwiSaver. Her story shows why income support needs fixing.`,
+    body: `Some of the most important political stories are not about coalition talks at all. On Saturday 1News published one: an interview with a woman about to turn 60, renting an older house with her adult son, and recently diagnosed with a brain tumour.
+
+Her story deserves attention from every party now negotiating to form a government, because it shows what our income support system does to people who did everything they were told to do.
+
+A working life, then a diagnosis
+
+She told 1News she ran a gardening and lawnmowing business for about 13 years, then worked in a Woolworths deli. With overtime on 50 to 55-hour weeks, she took home about $945 a week after tax.
+
+About six weeks before the interview, she was diagnosed with a brain tumour, which she hopes is benign. Her appointment with a neurologist is about six months away, and she does not know when surgery might happen.
+
+So she went onto a sickness benefit. She said it pays $375 a week, rising to $440 once a $63 accommodation supplement is added. Her rent is $335 a week. She also said she had to get through a six-week stand-down before receiving any payment at all.
+
+"I live in terror of retiring. I really do," she told 1News. She has $8,000 in KiwiSaver.
+
+What the stand-down tells us
+
+A stand-down is meant to stop people moving casually between work and welfare. For someone who has just been told they have a tumour, and who cannot work while they wait for specialist care, it does something else. It turns a medical crisis into a financial one, at the exact moment a person has the least capacity to cope.
+
+The numbers she gave show how thin the margins are. Once her rent is paid, she will have about $105 a week left for power, food, transport and everything else. She told 1News she pays for power weekly to keep heating costs under control, rarely buys red meat and has not bought clothes for years.
+
+This is not a story about one unlucky person. It is a story about a system that assumes people have savings to fall back on, when many low-paid workers, especially those who spent years self-employed, do not.
+
+Retirement on $8,000
+
+Her fear about retirement is also a warning. NZ Super will give her a floor once she reaches the eligible age. But a renter who retires with almost no savings faces rent that can swallow a large share of that pension, with little protection if the landlord sells or the rent goes up.
+
+As housing has become harder to buy, more New Zealanders risk reaching retirement as renters. A retirement system designed for mortgage-free homeowners will increasingly fail them.
+
+What should change
+
+The Green Party's income support policy says benefits should be enough to live with dignity, that the system should be simpler and easier to navigate, and that income support should not be used as a "behaviour modification tool." Those principles point in the right direction.
+
+In practical terms, the next government should:
+
+Remove stand-downs for people who cannot work because of a diagnosed serious illness or injury.
+
+Lift core benefit levels and review the accommodation supplement so it reflects real rents.
+
+Build more public and affordable rental homes suited to older people, so retirement does not mean a lifetime at the mercy of the private market.
+
+Fix the gap between ACC, which covers injury, and the far less generous support for people who become sick, so that how you lose your health does not decide how you live.
+
+Labour, the Greens and Opportunity should make these changes part of their argument in this term, whether in government or opposition.
+
+The other side
+
+National and ACT argue that stand-downs and work obligations encourage people back into jobs and keep welfare spending under control, and that the fastest route out of hardship is a growing economy with more work available. Those arguments have weight for people who are able to work.
+
+But this woman is not choosing welfare over work. She is waiting for a neurologist. A decent country does not make her wait six weeks for help, and then ask her to survive on what is left after rent.
+
+Sources: 1News, "'At 60, I'm renting, have $8k in KiwiSaver, and a terror of retiring'", 12 December 2026; Green Party of Aotearoa New Zealand, income support policy (greens.org.nz, accessed 13 December 2026).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sick-older-workers-should-not-wait-six-weeks-for-support-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'victoria-treaty-turns-one-repeal-would-be-a-false-economy-2026',
+    publishedAt: '2026-12-12T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Victoria's Treaty is one year old. Tearing it up would be a false economy`,
+    summary: `As First Peoples celebrated the first anniversary of Australia's first Treaty, Victoria's new Liberal-National government confirmed it still plans to repeal it. The case for repeal rests on a one-sided reading of the costs.`,
+    body: `On Saturday, hundreds of people gathered at Sir Douglas Nicholls reserve in Thornbury to mark one year since Victoria signed Australia's first Treaty with First Peoples. It should have been a celebration of a hard-won achievement. Instead it was shadowed by a promise to tear the Treaty up.
+
+What is at stake
+
+The Treaty was signed in December 2025 after years of negotiation, consultation and a truth-telling inquiry, AAP reported. It created Gellung Warl, a permanent, democratically elected First Peoples' representative body, which began operating on 1 May and is still building its structures and consulting communities.
+
+According to the National Indigenous Times, Gellung Warl brings together the First Peoples' Assembly, a permanent truth-telling body and an accountability commission for Closing the Gap outcomes. In other words, it is the machinery that lets Aboriginal Victorians advise government and hold it to account on results.
+
+Premier Jess Wilson's government plans to abolish it and replace it with a new department, First Nations Victoria. The government told AAP its commitment to repeal "remains unchanged".
+
+The cost argument does not add up
+
+The government's main argument is money. Wilson says repeal will save more than $1 billion over a decade, The Nightly reported. That figure rests on a Parliamentary Budget Office estimate that abolishing Gellung Warl would save about $948 million over ten years.
+
+But that is only one side of the ledger. Analysis by consulting firm Mandala, commissioned by the Treaty Authority, valued the Treaty's benefits at $2.3 billion over the same decade, including fewer hospitalisations and fewer children in out-of-home care, according to The Nightly. Mandala's director said the figure was conservative because it counted only nine kinds of benefit.
+
+Reasonable people can argue about consultants' modelling. What is not reasonable is to count every dollar a program costs and none of the dollars it might save. Health, justice and child protection failures are among the most expensive things a state government pays for. A body that helps prevent them is not a luxury.
+
+Wilson has said the analysis will not factor into her plans. That should worry every Victorian, whatever they think of the Treaty. A government that refuses to weigh evidence because of a campaign promise is not managing the budget; it is managing a slogan.
+
+Paternalism by another name
+
+Replacing an elected First Peoples' body with a department run by public servants also reverses the lesson of the past 50 years. Treaty Authority chair Jidah Clark called it "the kind of state paternalism that led us here in the first place," the National Indigenous Times reported.
+
+He has a point. Decades of programs designed in government offices, rather than with the communities they were meant to help, are a big part of why the gaps in health, education and incarceration remain so wide. The whole point of Closing the Gap's reforms is that decisions made with Aboriginal people work better than decisions made for them.
+
+What should happen now
+
+The Victorian Greens, led by Ellen Sandell, have vowed to fight the repeal and joined Gellung Warl at Saturday's anniversary, AAP reported. Reconciliation Australia has urged the government to recommit. Indigenous Affairs Minister Melina Bath has offered to meet Gellung Warl's leaders.
+
+That meeting should be a genuine negotiation, not a courtesy call. At the very least, the government should publish a full cost-benefit assessment, including the savings side, before introducing any repeal bill, and should give the Treaty's accountability and truth-telling functions a real chance to show results. Treaty supporters plan to rally outside Parliament House on 21 December, the first possible sitting day.
+
+The government's case
+
+Wilson argues that she took a clear repeal promise to the election and that backing away would undermine public trust, according to The Nightly. Her government says a dedicated department, alongside $52 million over four years for the Victorian Aboriginal Community Controlled Health Organisation, is a better way to close the gap, AAP reported. Those are legitimate arguments, and the government has the numbers in the upper house with One Nation's support.
+
+But keeping a promise is not the same as making a good decision. A treaty is meant to be a lasting agreement between peoples, not a policy that lasts one term. Breaking it after a single year would tell First Peoples across Australia that their agreements are only as durable as the next election. Victoria can do better than that.
+
+Sources: AAP, "First Nations people unite after vow to axe Treaty", 12 December 2026; National Indigenous Times, "Coalition's Treaty repeal plan a return to 'state paternalism'", 7 December 2026; The Nightly (AAP), "Treaty to be axed despite billion-dollar benefit claims", 6 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/victoria-treaty-turns-one-repeal-would-be-a-false-economy-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'sport-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 13 December: Black Caps eye a rare win in Perth, Hayden Wilde defends his T100 crown`,
+    summary: `New Zealand took a 101-run first-innings lead and reduced Australia to 4-185 going into the final day of the first Test. Hayden Wilde led a Kiwi one-two to win the T100 world title again.`,
+    body: `The Perth Test heads into a tense final day, two New Zealand triathletes finished first and second in Qatar, and an English court ruling has big implications for rugby's concussion fight.
+
+Black Caps set up a final-day chase for a rare win in Australia
+
+New Zealand were bowled out for 480 on day four of the first Test at Perth Stadium on Saturday, a first-innings lead of 101 runs, 1News reported, using AAP coverage. Henry Nicholls' 125 was followed by a century from Tom Blundell, who made 100. Mitchell Starc, Scott Boland and Pat Cummins took two wickets each.
+
+Australia had reached 4-185 at stumps, a lead of just 84, with Cameron Green on 19 and Josh Inglis on 6. Debutant opener Jack Clayton backed up his first-innings 144 with 65, giving him 209 runs in the match, which 1News reported is a record for an Australian on Test debut. Blundell warned the job was not done: "They bat quite long in their tail," he said. A New Zealand win today would be one of the team's rare Test victories on Australian soil.
+
+Wilde wins back-to-back T100 titles in a Kiwi one-two
+
+Whakatāne's Hayden Wilde won the T100 world championship final in Lusail, Qatar, on Saturday in 2 hours 57 minutes and 4 seconds, retaining his title, 1News reported. Fellow New Zealander Kyle Smith finished second, 1 minute 33 seconds behind, with Germany's Lasse Nygaard-Priester third.
+
+Wilde finished the season on 160 points, ahead of Smith on 109 and Germany's Rico Bogen on 92. It is a remarkable result for a small country in a sport dominated by European nations.
+
+Court strikes out 530 rugby brain injury claims
+
+England's High Court has thrown out 530 claims by former rugby players who allege their careers left them with brain injuries, including early-onset dementia, Parkinson's disease, epilepsy and motor neurone disease, 1News reported. The defendants include World Rugby, England's Rugby Football Union and the Welsh Rugby Union, all of which deny wrongdoing.
+
+The judges struck the claims out because of what they called "repeated failures to comply with orders of the court", not because they ruled on the medical evidence. At least 400 other claims are not affected and could still go to trial. Because World Rugby sets the global rules, the case matters to players and parents in Australia and New Zealand watching how the sport handles head knocks.
+
+Former All Black Akira Ioane suspended in Japan
+
+Former All Black Akira Ioane, who played 21 Tests between 2020 and 2022, has been suspended by his Japanese club, the Osaka-based Hanazono Kintetsu Liners, after footage appeared to show him in a fight in Osaka, 1News reported. The suspension began on 10 December with no end date.
+
+Teammate Ryno Pieterse was also stood down and forwards coach Ross Filipo was suspended for seven days. In a club statement, Ioane said he had been verbally abused and assaulted by a group of people. The club apologised to fans.
+
+Football Ferns to open the Women's World Cup against Brazil
+
+New Zealand will play hosts Brazil in the opening match of the 2027 FIFA Women's World Cup at the Maracanã in Rio de Janeiro, 1News reported, citing AP. The Football Ferns are in Group A with Brazil, North Korea and the winner of a playoff between Austria and El Salvador.
+
+Australia's Matildas were drawn in Group C with Spain, Argentina and Malawi. The tournament runs across June and July 2027 at eight stadiums.
+
+Sources: 1News (AAP), "Black Caps in box seat for rare Test win over Australia in Perth", 13 December 2026; 1News, "Triathlete Hayden Wilde wins back-to-back T100 titles in Kiwi one-two", 13 December 2026; 1News, "Court blow for rugby players as 530 brain injury claims struck out", 12 December 2026; 1News, "Former All Black suspended following altercation in Japan", 12 December 2026; 1News (AP), "Football Ferns to play Brazil in FIFA Women's World Cup opener", 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'community-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 13 December: Wind and snow hit the south as Queenstown lakes peak, settled summer weather on the way`,
+    summary: `Southland and the Milford Road faced wind and snow warnings while Lakes Wakatipu and Wānaka peaked, but forecasters expect the wild spring weather to give way to a fine run before Christmas.`,
+    body: `Spring's last blast swept the South Island, forecasters promised calmer days ahead, and police issued Christmas warnings and appeals in Canterbury and Waikato.
+
+Wind and snow in the south as lakes reach their peak
+
+MetService issued an orange strong wind warning for Southland south of Lumsden on Saturday morning, with strong wind watches for Otago, Wellington, Wairarapa and Tararua, 1News reported. A road snowfall warning covered the Milford Road, State Highway 94, overnight into Saturday.
+
+In the north, a severe thunderstorm watch covered Northland, Auckland, Coromandel, Waikato, Bay of Plenty and Rotorua after torrential rain. Lakes Wakatipu and Wānaka were expected to peak on Saturday morning, and the Queenstown Lakes District Council warned of possible ponding in Queenstown. "Water may also accumulate in low-lying areas of Glenorchy and Kingston," the council said. In Waimakariri, ten fire trucks brought a riverbed fire under control.
+
+Summer outlook: the wild weather should fade
+
+After weeks of storms, 1News weather presenter Daniel Corbett said the active weather should ease by mid-December, giving fine, warm conditions in the lead-up to Christmas. A strong El Niño is established and likely to peak in the coming weeks, 1News reported.
+
+The east of the country, from Gisborne to Canterbury, is expected to be drier and warmer, which could raise drought risk where spring winds have already dried the land. The risk of tropical cyclones could also increase before Christmas, which matters for families planning to travel to the Pacific Islands over the holidays.
+
+Search at Castle Hill for missing Christchurch fisherman
+
+Police have begun searching the Castle Hill area, west of Christchurch, for 66-year-old Junlin Zhou, who was last seen leaving home on 28 November in his orange 2022 Toyota Hilux, 1News reported. Police Search and Rescue, Land Search and Rescue and volunteers are checking rivers and streams.
+
+His family say he often went fishing but never stayed away long. Police want to hear from anyone with sightings or CCTV footage from around Castle Hill on 28 November, quoting file number 261208/9249.
+
+Police warn of parcel thieves before Christmas
+
+With online shopping at its peak, police are urging people to protect deliveries from opportunistic thieves, 1News reported. They suggest sending parcels to a workplace, a trusted friend or family member, or a secure collection point, and asking someone to collect deliveries if you are away.
+
+"Every year we get reports of parcels being stolen after they've been delivered," said Inspector Brett Callander, the national prevention manager. Police also asked people to report suspicious behaviour, such as someone checking letterboxes.
+
+Cambridge police station damaged in break-in
+
+A 17-year-old girl has been arrested after the Cambridge Police Station on Fort Street was allegedly broken into at about 4.30am on Sunday, 1News reported. Police allege several vehicles in the yard were damaged and that extensive damage was caused inside after a door was forced. She was treated by ambulance staff for minor injuries and is due to appear in the Hamilton Youth Court.
+
+1News also reported that the Tāneatua police station in the Bay of Plenty had been targeted on Friday and earlier in the week.
+
+Ōpihi River track plan in the Mackenzie
+
+A new walking track is planned along the Ōpihi River, linking with the Burkes Pass heritage walk in the Mackenzie District, 1News reported through Local Democracy Reporting. Environment Canterbury has granted $6,495 towards the final stage of restoration work by the Burkes Pass Heritage Trust. "The bird life has been tremendous," trust chair Jane Batchelor said.
+
+Sources: 1News, "Wind and snow to hit South Island after rain swept upper North", 12 December 2026; 1News, "Summer outlook: Expect the wild weather to fade away", 13 December 2026; 1News, "Search under way at Castle Hill for missing Christchurch fisherman", 13 December 2026; 1News, "Police warn of 'opportunistic' parcel thieves ahead of Christmas", 12 December 2026; 1News, "Cambridge police station trashed in break-in, 17yo girl arrested", 13 December 2026; 1News (Local Democracy Reporting), "River track planned along Ōpihi River", 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'social-issues-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 13 December: Arrest over ManageMyHealth hack, Monash IVF patients face ransom threat`,
+    summary: `A suspect has been arrested in Morocco over New Zealand's largest health data breach, while hackers threaten to publish data on more than 18,000 Monash IVF patients in Australia.`,
+    body: `Health data security dominated the social issues news on both sides of the Tasman, alongside two personal stories that show how the cost of living is squeezing families.
+
+Arrest in Morocco over ManageMyHealth breach
+
+Moroccan authorities have arrested a person suspected of running KAZU, the ransomware group behind the December 2025 attack on patient portal ManageMyHealth, 1News reported on Saturday. The breach affected about 99,416 current and former patients, around 86,000 of them enrolled in Northland, and 1News describes it as New Zealand's largest health data breach.
+
+KAZU demanded a ransom of about NZ$111,000 and threatened to publish stolen health information. NZ Police said the group has been linked to at least 42 victims worldwide in the past year, and US agencies seized infrastructure and digital evidence. Detective Inspector Stuart Mills said the arrest showed criminals "cannot assume they are beyond the reach of law enforcement". A May inquiry found the breach was preventable, and the Privacy Commissioner found that ManageMyHealth and Health NZ breached the Privacy Act. ManageMyHealth has apologised and says it has improved its security.
+
+Monash IVF patients face a ransom deadline
+
+In Australia, hackers calling themselves "2027 Data Leaks" have threatened to release information on more than 18,000 Monash IVF patients unless a ransom is paid, AAP reported. Financial details of at least 53 patients were accessed in a hack on 1 December. The ransom deadline was set for Sunday morning.
+
+Monash IVF, which AAP describes as Australia's second-largest fertility provider, obtained an interim injunction from the NSW Supreme Court on Friday aimed at making the hackers and any third parties liable if the data is released. Fertility records are among the most sensitive health information a person can have.
+
+"Terror of retiring": a sick older renter's story
+
+A 59-year-old woman renting with her adult son told 1News she went onto a sickness benefit after being diagnosed with a brain tumour about six weeks before the interview. She said the benefit pays $375 a week, rising to $440 with a $63 accommodation supplement, after a six-week stand-down. Her rent is $335 a week.
+
+She previously earned about $945 a week after tax working long hours in a supermarket deli, and has $8,000 in KiwiSaver. "I live in terror of retiring. I really do," she said. Her account, part of a 1News series, highlights the pressure on low-income renters approaching retirement.
+
+The Kiwi family that came home from Australia
+
+Auckland mother of four Kelly Thompson told 1News her family moved to Logan, south of Brisbane, in late 2023 in search of a better life, but returned to Auckland this year. She said her husband earned less than he had in New Zealand and the weekly grocery bill doubled from about $150 to about $300. "We ended up living pay check to pay check over there," she said.
+
+1News cited a survey of 1,005 expats by money transfer company Wise, which found 82 per cent of newly arrived New Zealanders with jobs were earning more than at home, but 48 per cent reported moderate or extreme financial stress. Australia's unemployment rate rose to 4.9 per cent in October, the report noted.
+
+Sources: 1News, "Person arrested in Morocco over ManageMyHealth cyber-attack", 12 December 2026; AAP, "Fears cyberattacks 'here to stay' as hacks deepen", 12 December 2026; 1News, "'At 60, I'm renting, have $8k in KiwiSaver, and a terror of retiring'", 12 December 2026; 1News, "We moved to Australia for a better life - but three years later we were back home", 13 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 13 December: Shipping lines split on Australian rates, wharf charges to rise in January`,
+    summary: `Freight rates into Australia are moving in different directions as port congestion makes pre-Christmas deliveries harder, and importers face higher wharf and terminal charges from 1 January.`,
+    body: `It is the last big shipping push before the holiday shutdown, and importers and exporters on both sides of the Tasman face mixed freight rates, congested terminals and higher charges in the new year.
+
+Rates into Australia diverge as congestion bites
+
+Shipping lines are split on what they charge to bring containers into Australia, with some raising rates and others cutting them for the second half of December, Daily Cargo News reported on 11 December. Overseas agents are offering spot rates on particular vessels, and the report advised importers to shop around.
+
+Congestion is the other side of the story. About 3.56 million TEU of ship capacity, roughly 10 per cent of the world's container fleet, was waiting to berth at ports worldwide, and terminal delays in Australia were affecting container availability and gate-in times, the report said. It described completing deliveries before the holidays as "increasingly challenging". Daily Cargo News had reported a day earlier that median spot rates from China to Australia had almost halved since the end of September.
+
+Global index edges up
+
+Drewry's World Container Index rose 1 per cent in the week to 10 December to US$4,358 per 40-foot container, Daily Cargo News reported. Rates from Shanghai to Rotterdam rose 6 per cent while Shanghai to Los Angeles fell 3 per cent. Drewry expects Asia-Europe rates to keep rising in the coming weeks, which matters for Australian and New Zealand exporters booking space to Europe, as carriers push increases ahead of Chinese New Year.
+
+Wharf and terminal charges to rise from 1 January
+
+Freight forwarder Stockwells told clients on 11 December that wharf charges will increase from 1 January 2027, and that the Australian Border Force is increasing its scrutiny of how importers use Tariff Concession Orders, which allow some goods to enter duty-free. Oceanbridge, a New Zealand forwarder, reported earlier this month that all major Australian terminals had signalled increases to landside and ancillary charges from the same date, and that Port of Auckland's vehicle booking system charges also rise on 1 January.
+
+Higher terminal charges are usually passed down the supply chain, adding to the cost of imported goods on shop shelves.
+
+Biosecurity steps up for the summer rush
+
+Biosecurity New Zealand's December border newsletter reports a quiet start to the brown marmorated stink bug season, with six live detections between 1 September and 20 November. Uzbekistan has been added to the countries covered by pre-arrival stink bug measures for vehicle imports.
+
+The Ministry for Primary Industries also said about 28.5 million low-value packages had entered as freight, and that a survey of air freight items found 99.95 per cent compliance with biosecurity rules. Auckland Airport expects about 19,000 international arrivals a day through December, peaking at about 21,500 on 19 December, so travellers should expect busy border checks and declare any food or plant material.
+
+Debate over New Zealand's hub ports continues
+
+An analysis published by B2B News on 7 December argues that shipping lines are already concentrating New Zealand's container trade through a few hub ports, regardless of what ministers decide. About 80 per cent of freight already uses three ports, and Tauranga handled 1.21 million TEU in the 2026 financial year, 39 per cent of the country's containers. A parliamentary committee has recommended treating ports as a single national freight system, while Ports NZ's Ian Bonnar said the hub model is "already happening in practice".
+
+Sources: Daily Cargo News, "Container rates diverge as port congestion strains holiday deliveries", 11 December 2026; Daily Cargo News, "Rates entering Christmas/New Year mode", 10 December 2026; Daily Cargo News, "World Container Index", 11 December 2026; Stockwells, "News Alert", 11 December 2026; Oceanbridge, "View from the Bridge", 2 December 2026; Biosecurity New Zealand (MPI), "The Border Space", Issue 71, December 2026; B2B News, "Shipping lines are picking New Zealand's hub ports before ministers do", 7 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 13 December: David Jones joins the breach list, Woolworths outage could cost $145 million`,
+    summary: `David Jones has told customers in Australia and New Zealand their personal details were exposed, while analysts estimate the Woolworths online shutdown could cost more than $100 million in lost sales.`,
+    body: `The cyber attack wave hitting Australian and New Zealand businesses claimed another retailer, economists gave a cool verdict on Canberra's mid-year savings, and households looked for ways to keep Christmas affordable.
+
+David Jones customer data exposed
+
+Department store David Jones has told customers it detected unauthorised activity in its customer information system, 1News reported on 12 December. New Zealand Rewards members were emailed overnight, and Australian customers were also notified. Names, email and postal addresses, phone numbers, dates of birth and past purchases were exposed, but card details are not stored in that system. The retailer went into voluntary administration and receivership last month.
+
+University of Waikato cyber security lecturer Dr Vimal Kumar told 1News that data stolen in the recent wave of attacks could be used for personalised scams, including fake voice and video calls. "It's unfortunately going to get worse before it gets better," he said. He urged people not to reuse passwords, to turn on multi-factor authentication and to agree on a family password for unexpected calls.
+
+Woolworths outage could cost $145 million
+
+Analysts estimate the shutdown of Woolworths' Australian website and apps could cost the company $145 million, 1News reported on 11 December. Online shopping makes up about 18 per cent of Woolworths' sales, putting about A$28 million in daily sales at risk, and one analyst estimated a week-long shutdown would cost about A$120 million in revenue.
+
+AAP reported on Saturday that shoppers could again use Everyday Rewards discounts in stores, but the website and apps remained offline and some shelves were bare because distribution systems had been hit. A Woolworths spokesperson said the gaps were "temporary" and distribution centres were ramping up deliveries.
+
+Mid-year savings "a missed opportunity", economists say
+
+Economists say Treasurer Jim Chalmers' mid-year budget update will not add to inflation, but will do little to take pressure off the Reserve Bank or mortgage holders, AAP reported. The government claimed $13.2 billion in net savings, but only about $300 million of that falls in this financial year, and much of it comes from pushing infrastructure spending into the next decade. Government spending sits at 26.9 per cent of GDP.
+
+"This is still a missed opportunity," said CBA chief economist Luke Yeaman. The Reserve Bank of Australia has raised interest rates five times this year, AAP noted.
+
+Feeding the family at Christmas on a budget
+
+With food prices still biting, budgeting adviser Makere Te Miringa, known online as Budget Bestie, shared tips for the Christmas table with 1News. She said a butcher had offered four large chickens for $45, against three small ones for $25 at a supermarket, and that a homemade trifle costs about $27 compared with $40 bought ready-made.
+
+"Christmas is one day, but your financial responsibilities are still there on Boxing Day," she said, urging families to plan their spending and avoid debt they will carry into the new year.
+
+Sources: 1News, "David Jones the latest victim of cyber breach, customer info exposed", 12 December 2026; 1News, "NZ's 'smash and grab' cyber-attacks are about to get personal - expert", 12 December 2026; 1News, "Woolworths online closure could cost it $145 million", 11 December 2026; AAP, "Woolies rewards back but online shopping still offline", 12 December 2026; AAP, "Budget savings too little, too late to help home buyers", 11 December 2026; 1News, "Budget expert's five top tips for Christmas feasting in a cost-of-living crisis", 13 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'world-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 13 December: Deadly blasts at Serbian explosives factory, Trump says Putin agreed to holiday ceasefires`,
+    summary: `At least 11 people died in explosions at a Serbian munitions plant, and the US president said Russia had agreed to short ceasefires over New Year and Orthodox Christmas, even as deadly attacks continued in Ukraine.`,
+    body: `An industrial disaster in Serbia, talk of holiday ceasefires in Ukraine, a hate-motivated shooting in the United States and a narrowly avoided US government shutdown led the world news.
+
+At least 11 dead in Serbian explosives factory blasts
+
+Explosions early on Saturday at the Prva Iskra explosives factory in Baric, about 29 kilometres from Belgrade, killed at least 11 people, 1News reported. More than 1,700 people sought hospital care, including 41 children, and the blasts registered as a magnitude 2.8 tremor. The town was evacuated and Serbia declared three days of mourning.
+
+The cause is not yet known. Defence Minister Bratislav Gasic said no possibility had been ruled out, including sabotage.
+
+Trump says Putin agreed to holiday ceasefires
+
+US President Donald Trump said Russian President Vladimir Putin had agreed to two ceasefires with Ukraine, from 31 December to 2 January for New Year and from 6 to 8 January for Orthodox Christmas, 1News reported, citing AP. Trump called it a "very productive conversation" and said a pause from 24 to 26 December was being considered. Putin aide Yuri Ushakov said a swap of 3,404 prisoners was set for 15 and 16 December.
+
+The announcement came as fighting continued. A car bomb in central Kyiv on Friday killed Brigadier General Serhii Sirchenko and three other officers, and a Russian missile strike on a bus in Zaporizhzhia killed 20 people, AP reported via 1News. Ukraine's SBU security service blamed Russia for the car bomb.
+
+Gunman kills worshipper at Milwaukee mosque
+
+A 19-year-old gunman opened fire outside the Islamic Dawah Center in Milwaukee during Friday prayers, killing one person and wounding another, 1News reported, citing AP. The gunman, who wore body armour bearing a swastika, was shot by someone at the scene and died. Police Chief Jeffrey Norman described the shooting as a targeted attack on the Muslim community.
+
+Police in other US cities, including Philadelphia and Dearborn, stepped up patrols around mosques. The attack will resonate in New Zealand and Australia, where Muslim communities still carry the memory of the Christchurch mosque attacks.
+
+US shutdown averted until March
+
+President Trump signed a stopgap funding bill keeping most US federal agencies open until 19 March, hours before a deadline, 1News reported. "There'll be no shutdown," Trump said. Democrats take control of both the House and Senate in January, so another funding fight is expected early next year.
+
+El Niño may fall just short of a record
+
+The US weather agency NOAA now gives only a one-in-four chance that the current El Niño will set a strength record, down from 60 per cent a month ago, AP reported via 1News. On one measure, ocean temperatures in the key Pacific zone were 3.2C above normal in October and November, but NOAA's preferred measure puts it just short of the 1982-83 record. "It's still a very, very strong El Niño event," said NOAA's Wassila Thiaw. El Niño typically brings drier conditions to eastern Australia and parts of New Zealand.
+
+World's oldest person dies at 117
+
+Britain's Ethel Caterham, the world's oldest person, has died in Surrey aged 117 years and 111 days, 1News reported. She was the last surviving person born in the 1900s. American Naomi Whitehead, 116, is now believed to be the oldest living person.
+
+Sources: 1News, "Blasts at Serbian explosives factory kill at least 11, injure 1700", 13 December 2026; 1News (AP), "Trump says Putin agreed to holiday ceasefires with Ukraine", 12 December 2026; 1News (AP), "Car bomb kills senior Ukrainian commander in attack Russians call overdue", 12 December 2026; 1News (AP), "Two dead following 'targeted' mosque shooting in Milwaukee", 12 December 2026; 1News, "Trump signs bill averting US government shutdown until March", 13 December 2026; 1News (AP), "El Niño remains dangerous as meteorologists debate record strength", 12 December 2026; 1News, "World's oldest person Ethel Caterham dies at 117", 13 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 13 December: Opportunity rules out Peters as foreign minister, Hipkins says the election "broke MMP"`,
+    summary: `Opportunity has drawn a firm line against Winston Peters returning as foreign minister as coalition talks grind on, while Labour's leader accused National of engineering an overhang.`,
+    body: `More than two weeks after the final election results, New Zealand still has no new government. This weekend's news was dominated by the slow coalition talks, a sharp exchange over the voting system and the end of a long-running national security employment case.
+
+Opportunity rules out Peters as foreign minister
+
+Opportunity leader Qiulae Wong has said Winston Peters will not be foreign minister in any government her party supports, The Spinoff reported on 11 December, describing it as possibly the party's sharpest bottom line. A party spokesperson later confirmed the position stands.
+
+Wong said her party was "really at the start of these policy discussions with National" and had not yet met ACT or NZ First, and that the four parties had not met together. She said a second election remained an option. A Taxpayers' Union-Curia poll released on 10 December put Labour on 32 per cent and National on 28.1 per cent, with the Greens on 12.9, ACT 10.9, NZ First 9.3 and Opportunity 5.3 per cent, The Spinoff reported.
+
+Talks reach the detail, but no deal yet
+
+ACT leader David Seymour said the parties' teams had worked through hundreds of policies, 1News reported on 11 December. "I want a government formed as soon as possible," he said. Prime Minister Christopher Luxon has rejected suggestions the talks are slowing, interest.co.nz reported, while Wong told the site: "But it's not just up to us."
+
+Opportunity is negotiating only with National for now, so any four-party arrangement is still some way off.
+
+Hipkins: "the election that broke MMP"
+
+Labour leader Chris Hipkins told a post-election conference at Parliament that National "engineered an overhang", and said the 2026 vote "may well go down in history as the election that broke MMP", The Spinoff reported. Overhang seats pushed Parliament from its usual 120 seats to 130, and the three left-wing parties plus Opportunity won 65 seats, one short of a majority.
+
+Hipkins floated, as a personal view rather than Labour policy, weighting MPs' votes in Parliament by each party's share of the party vote. National's campaign manager Jo de Joux, who spoke after Luxon pulled out, said it was "possible we didn't respond" quickly enough to outside campaigns urging National voters to give their party vote to ACT or NZ First.
+
+Public servant flagged as security risk leaves commission
+
+Yuan (Jason) Zhao, a senior data analyst at the Public Service Commission, no longer works there, 1News reported on 12 December, citing RNZ. In 2022 the NZ Security Intelligence Service told the commission his activities posed an ongoing risk to national security, saying he had disclosed information to a foreign government in an earlier government role. Zhao denies discussing his work with those officials.
+
+He had been suspended on full pay since October 2022. The commission said the employment process had concluded but did not say what the outcome was. In August, the Employment Court declined his bid to halt the disciplinary process.
+
+Sources: The Spinoff, "There's something about Opportunity: a new poll, the foreign minister rule-out and a negotiation update", 11 December 2026; 1News, "Coalition talks into 'nitty-gritty', bottom trawling looms as hurdle", 11 December 2026; interest.co.nz, "Tortoise coalition talks, a new poll and Opportunity's options", 11 December 2026; The Spinoff, "Chris Hipkins on the letter to Qiulae Wong that he never sent", 11 December 2026; 1News, "Civil servant accused of being national security risk no longer works at commission", 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'australia-today-news-roundup-13-december-2026',
+    publishedAt: '2026-12-12T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 13 December: Hackers reach a federal department, Victoria's Treaty turns one under threat of repeal`,
+    summary: `The Attorney-General's Department says family lawyers' details were exposed as the cyber attack wave widened, while First Peoples marked a year of Victoria's Treaty as the new government confirmed it will repeal it.`,
+    body: `The cyber attack wave reached deeper into government, First Nations Victorians celebrated an anniversary under a cloud, and the Prime Minister headed overseas in a week of national remembrance.
+
+Federal department hacked as PM addresses the nation
+
+The Attorney-General's Department has disclosed that attackers accessed the names, addresses and dates of birth of potentially thousands of family lawyers listed on the Family Dispute Resolution Register, InDaily reported with AAP on 11 December. The department said it had found no evidence that identity documents were taken.
+
+Prime Minister Anthony Albanese gave a national address on the attacks, saying a national coordination mechanism now links security agencies and governments and that cabinet's national security committee had met. "These threats are real," he said, urging people not to panic. Opposition Leader Angus Taylor called the situation a "national security crisis" and said Albanese should not travel overseas.
+
+Queensland warns hacks are "here to stay"
+
+Queensland's justice department was hit by several attacks in a few days, including two in which hackers posed as IT workers, AAP reported. A review of 6,000 Office of Liquor and Gaming documents found no driver's licences or passports had been released. Since early December, breaches have hit state and federal departments and more than two dozen major companies, including Woolworths, Bunnings, Australia Post, NAB and Coles.
+
+Queensland minister Steve Minnikin said the problem was "probably here to stay for quite a while" and urged people to change their passwords. Federal minister Chris Bowen said the attacks were not the result of companies failing to invest in security, AAP reported.
+
+Victoria's Treaty turns one as repeal looms
+
+Hundreds of people gathered at Sir Douglas Nicholls reserve in Thornbury on Saturday to mark the first anniversary of Victoria's Treaty, Australia's first with First Peoples, AAP reported. The Treaty created Gellung Warl, an elected First Peoples' representative body that began work on 1 May.
+
+Premier Jess Wilson's new Liberal-National government has confirmed its commitment to repeal "remains unchanged", saying it will save $1 billion over a decade and replacing Gellung Warl with a new department, First Nations Victoria. Gellung Warl's co-chairs say the Treaty's benefits far outweigh its cost. Reconciliation Australia urged a rethink, Greens leader Ellen Sandell vowed to fight the repeal, and supporters plan to rally outside Parliament House on 21 December.
+
+Albanese heads to the G20 in Bondi anniversary week
+
+Albanese was due to leave on Saturday for the G20 summit hosted by US President Donald Trump in Miami, The Nightly reported. He is expected to chair a meeting of the MIKTA group of middle powers and meet India's Prime Minister Narendra Modi, and has said he will press for de-escalation in Iran and for Russia to withdraw from Ukraine. No formal meeting with Trump is planned.
+
+The trip falls in the week of the first anniversary of the Bondi attack, with Jewish community commemorations including a National Day of Remembrance service on Monday, The Nightly reported. Some critics have argued he should have stayed home for the anniversary.
+
+Sources: InDaily (AAP), "Govt department hacked as PM addresses cyber-attack tsunami", 11 December 2026; AAP, "Fears cyberattacks 'here to stay' as hacks deepen", 12 December 2026; AAP, "First Nations people unite after vow to axe Treaty", 12 December 2026; The Nightly, "G20 no excuse for Albanese's Bondi anniversary absence", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-13-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
     slug: 'shane-jones-trawling-carnage-claim-opportunity-should-hold-ocean-bottom-line-2026',
     publishedAt: '2026-12-11T21:30:00.000Z',
     category: 'editorial-view',
