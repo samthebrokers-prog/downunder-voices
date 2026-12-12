@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '13 December 2026',
+    image: '/editorial-cartoons/2026-12-13-the-card-didnt.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon at a Christmas street market on a Saturday evening, under festoon lights and a crescent moon: a fictional shopper in a cap, reading glasses, striped polo shirt, cargo shorts and thongs, arms full of wrapped presents and with a trolley of gifts and a Christmas ham beside him, squints at his phone, which shows a spinning wheel and Sorry! App unavailable. Try again later, and says, hang on… I just want to check my balance first; at a striped-awning stall selling Christmas hampers and puddings, a cheerful fictional stall-holder in a Santa hat and apron holds out a card terminal, its receipt curling all the way down to the footpath, and says, tap away, love — the card’s working fine! A toy shop, a butcher selling hams and prawns, a decorated Christmas tree and a seagull on the awning fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The banking app went down. The card didn’t',
+    headline: 'The banking app went down. The card didn’t',
+    summary:
+      'ABC News reported on 12 December that the CommBank app and NetBank were unavailable for some customers on Saturday evening for a little over an hour, while card payments and ATMs kept working. The bank said it was a technical issue, not a cyber incident, so the cartoon imagines a Christmas shopper who can’t check his balance but can still keep spending.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094',
+    sourceLabel: 'ABC News — CommBank’s app and NetBank go down for about an hour on a Saturday evening',
+    question: 'Do you check your bank balance before the Christmas shopping, or after? Tell us below.',
+  },
+  {
     date: '12 December 2026',
     image: '/editorial-cartoons/2026-12-12-forty-kids.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on the seaside main street of a small West Australian town: a smug adult male emu struts along the road leading a long, winding line of about forty striped emu chicks; a fictional local in a bucket hat, floral shirt, shorts and sandals points at the procession and counts, thirty-eight, thirty-nine, forty… and counting; behind them, at a waterhole by the bay, two puzzled emu dads with one chick each ask, hang on — weren’t there more of you? Shopfronts with verandahs (a bakery, a general store, a bait and tackle shop), palm trees, a jetty, a moored boat and an emu road sign fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says He only stopped for a drink. He came home with forty kids',
