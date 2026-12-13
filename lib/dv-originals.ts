@@ -31,6 +31,478 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'christmas-food-bank-surge-fix-the-safety-net-not-just-the-queue-2026',
+    publishedAt: '2026-12-13T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Food bank demand is up 134 per cent before Christmas. The next government has to fix the safety net, not just manage the queue`,
+    summary: `One Auckland charity has more than 17,000 children on its Christmas waiting list, while mortgage rates rise again and benefit numbers climb. Charity is filling a gap the state has let open, and the parties now negotiating a government should be judged on whether they close it.`,
+    body: `There is a particular kind of New Zealand news story that appears every December. A charity warehouse, volunteers stacking boxes, a founder saying demand has never been higher. We read it, perhaps donate, and move on.
+
+This year we should not move on so quickly, because the numbers have stopped looking like a seasonal spike and started looking like a structural failure.
+
+What one charity is seeing
+
+The Kindness Collective in Auckland told 1News on 12 December that demand for its food services is up 134 per cent on the same time last year. Applications and referrals to its Christmas Joy Store, which gives parents gifts to put under the tree, are up 60 per cent. When 1News visited in late November, more than 17,000 children were on the Joy Store waiting list.
+
+In the first ten days of the season alone, 1,782 families with 6,172 children came through its social supermarket and Joy Store. Over the previous two months it had delivered 2,356 food boxes.
+
+"It's staggering and this is just one organisation," founder and chief executive Sarah Page said.
+
+Auckland Council is seeing the same thing through its Angels Appeal. Its general manager of community wellbeing, Kenneth Aiolupotea, told 1News there are more and more requests for assistance.
+
+The question of who said no
+
+The most uncomfortable figure in the story is this one. Page said more than 70 per cent of families referred to the charity's Everyday Essentials programme this financial year had already sought help from Work and Income and been turned down.
+
+The Ministry of Social Development disputes the wider picture. Its group general manager of client service delivery, Graham Allpress, told 1News that about 94 to 96 per cent of food grant applications are approved, and that MSD provides more than 1.3 million food grants to more than 300,000 people each year. 1News pointed out, fairly, that the two numbers measure different things: one covers every application, the other covers families who ended up at a charity's door.
+
+But that is exactly the point. The families who end up at a charity are the ones the system has not caught. And the tightening is real. The Spinoff reported in March that food grant declines rose from 3.96 per cent of applications in 2023 to 6.33 per cent in 2025, after MSD reinstated manager sign-off, and that emergency housing grant declines jumped from just over 3 per cent to nearly 34 per cent after the gateway was tightened in August 2024. Advocates told The Spinoff that single people who have already received $200 in food grants over six months now struggle to get more.
+
+More people needing help, not fewer
+
+This is happening while more New Zealanders rely on the benefit. MSD's own snapshot shows 417,369 people on a main benefit at the end of September 2026, up 7,041 on a year earlier. Jobseeker Support alone covered 220,611 people. In the September quarter, MSD paid out 329,286 food grants.
+
+The outgoing government's answer for most of its term has been tougher obligations: the traffic light system and sanctions introduced in 2024. Ministers point to an evaluation in which most clients said the system helped. Yet economists quoted by The Spinoff noted it is hard to push people into jobs that do not exist, and Jobseeker numbers have kept rising.
+
+And the pressure is about to grow. The Reserve Bank lifted the official cash rate from 2.75 to 3 per cent on 9 December. interest.co.nz reported that Kiwibank's floating rate rises to 6.50 per cent for new customers from today, with Westpac, ANZ and BNZ following before Christmas. For families already choosing between rent and groceries, there is no slack left.
+
+A charity should not be the plan
+
+Sarah Page said something every politician should hear: the goal for every charity should be not to exist. When a volunteer-run warehouse becomes a routine part of how children get fed in one of the richest countries in the world, the state has quietly handed over a job it should be doing.
+
+The centre-left parties have offered different routes out of this, and they deserve a serious hearing in the weeks ahead.
+
+The Greens' 2026 manifesto promises to raise benefits to liveable rates, abolish benefit sanctions, strengthen Working for Families and extend it to families who are out of work, and move Work and Income to what it calls a high-trust model. That last idea matters. A system designed around suspicion produces exactly the pattern 1News described: people turned away, then turning up at a charity instead.
+
+The Opportunity Party has gone further, campaigning for a tax-free citizen's income of $19,400 a year for every adult, pegged to the Jobseeker rate and replacing several benefits, paid for through a land value tax and changes to income tax, 1News reported in August. Whatever one thinks of the price tag, the principle of a floor nobody falls through is the right one.
+
+Labour has argued for targeting help through the tax system and for a capital gains tax on property investors, and it has pushed to protect people in hardship from benefit debt clawbacks. Its next job is to turn those instincts into a clear plan for adequate incomes, not just better administration.
+
+What to ask of the next government
+
+Whoever governs, four steps would make a real difference before next Christmas.
+
+First, publish regular data on hardship grant declines, by grant type and region, so the public can see how often people are turned away and why.
+
+Second, lift the food grant limits that leave single people with nothing after $200 in six months.
+
+Third, review the sanctions regime against one test: does it get people into work, or does it just push them to charities?
+
+Fourth, set a clear target for reducing reliance on food banks and report against it, the way we already report on child poverty.
+
+The government's case
+
+National and ACT argue that the best route out of hardship is a job, that obligations and sanctions help people back into work, and that the country cannot afford large benefit increases while it is trying to get the books back to surplus. MSD points out that the vast majority of food grant applications are approved, and that grants do not need to be repaid. Ministers also note that interest rates are set independently by the Reserve Bank.
+
+Those are fair points, and nobody pretends adequate incomes are cheap. But the cost of doing nothing is already being paid, by volunteers in a warehouse and by 17,000 children waiting for a Christmas present. Opportunity, now negotiating with National and ACT, has the leverage to put this on the table. It should use it.
+
+Sources: 1News, 12 December 2026; interest.co.nz, 9 December 2026; Ministry of Social Development, Benefit fact sheet snapshot, September 2026; The Spinoff, 5 March 2026; Green Party 2026 manifesto (income); 1News, 15 August 2026; The Spinoff, 23 September 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/christmas-food-bank-surge-fix-the-safety-net-not-just-the-queue-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'christmas-coalition-deadline-opportunity-should-not-sell-bottom-lines-cheap-2026',
+    publishedAt: '2026-12-13T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A deal "under the tree" is no prize if Opportunity's bottom lines are left out of it`,
+    summary: `Christopher Luxon wants a coalition deal before Christmas and David Seymour says there are only days left. Opportunity should treat the deadline as National's problem, not its own, and hold firm on the five bottom lines its voters backed.`,
+    body: `Nothing concentrates the mind of a negotiator like a holiday. Christopher Luxon said on Monday he would love to get a coalition deal done before Christmas. David Seymour set out the clock: for Parliament to sit next Tuesday and Wednesday, draft agreements are needed by the middle of this week and signed deals by the end of the weekend, 1News reported.
+
+If that timetable slips, talks pause over Christmas and resume on 27 December. That is hardly a catastrophe. A caretaker government is running the country, and it has been doing so since the election.
+
+So the deadline is real, but it belongs to National. It should not become Opportunity's.
+
+Four parties, three agendas, one newcomer
+
+National brought 260 manifesto policies to the table, and ACT and NZ First about 160 each, Luxon told reporters. Opportunity brought its own proposals. That is a lot of paper. The risk for the smallest and newest party in the room is obvious: in the rush to wrap it all up, the hard items get parked for a review, a working group or a "future term".
+
+Opportunity has done the sensible thing so far. 1News reported on 13 December that it is talking to National and ACT, but not to NZ First. Qiulae Wong and Seymour spoke over the weekend and plan to meet face to face this week. Opportunity's caucus meets on Tuesday.
+
+What its voters were promised
+
+In September Opportunity set out five bottom lines, 1News reported: give the Commerce Commission more independence and tools to tackle excessive market power and bring costs down; real reform of lobbying and political donations; a cross-party ten-year health plan with commitments on funding, workforce and infrastructure; begin phasing out bottom trawling straight away; and recommit to New Zealand's climate obligations and protect the Climate Change Commission's independence.
+
+These are not extreme demands. A competition watchdog with teeth would help every household facing supermarket and power bills. Donations reform is a basic integrity measure. A long-term health plan is something doctors and nurses have asked of every government. And the climate and ocean commitments are what Opportunity's voters were told they were voting for.
+
+The bottom trawling test
+
+The hardest of the five is bottom trawling. NZ First deputy leader Shane Jones, the caretaker fisheries minister, has warned of damage to jobs and to the 1992 fisheries Treaty settlement, 1News reported. Those concerns deserve respect, particularly the Treaty dimension, and a well-designed phase-out can include support for affected workers and iwi interests. But Opportunity already moved from an immediate end in damaged inshore areas to a phase-out. If it gives ground again under deadline pressure, it will have shown that its bottom lines were starting bids.
+
+Hipkins showed what was possible
+
+It is worth remembering that the other side of the House was willing to go much further. 1News has reported that Labour leader Chris Hipkins had an unsent letter conceding all of Opportunity's bottom lines. Labour, the Greens and Opportunity share a great deal on climate, health and fair competition. That alternative may not add up in Parliament this time, but it sets a benchmark. National should be asked to match it, not merely to gesture towards it.
+
+A good deal beats a fast one
+
+Seymour warned against giving New Zealanders a rubbish gift for the next three Christmases. On that, at least, he is right. A rushed agreement with vague wording on Opportunity's priorities would be exactly that: a government that lasts three years, built on promises that quietly disappear.
+
+The government's case
+
+National argues that the country needs stability and a functioning Parliament before the summer break, and that the parties are working in good faith, as Luxon put it. ACT and NZ First say their voters also deserve to see their priorities reflected, and that Opportunity cannot expect to win every point with a smaller share of the vote. Those are legitimate arguments in an MMP negotiation.
+
+But stability bought by dropping commitments is not stability. Opportunity should keep talking, keep its caucus united, and let the calendar take care of itself. If the deal lands on 27 December instead of the 20th, nobody will remember. If it lands without the bottom lines, nobody will forget.
+
+Sources: 1News, 14 December 2026; 1News, 13 December 2026; 1News, 29 September 2026; 1News, 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/christmas-coalition-deadline-opportunity-should-not-sell-bottom-lines-cheap-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'birthing-on-country-works-fund-it-in-every-public-hospital-2026',
+    publishedAt: '2026-12-13T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Birthing on country cuts preterm births and saves money. Every public hospital should offer it`,
+    summary: `A new ten-year roadmap asks Canberra and the states to make culturally safe, Indigenous-led maternity care available in every public hospital. The evidence is strong, the savings are real, and the funding so far is too small and too scattered.`,
+    body: `There are not many health policies that improve outcomes, save money and give communities more control over their own care at the same time. Birthing on country appears to be one of them.
+
+The ABC reported on 13 December that the Molly Wardaguga Institute for First Nations Birth Rights has released a ten-year roadmap. It asks federal and state governments to back the birthing on country model in every public hospital, so that every First Nations woman, or woman having a First Nations baby, can see an Indigenous midwife and receive culturally safe care.
+
+What the evidence says
+
+The gap the roadmap is trying to close is stark. Figures from the Australian Institute of Health and Welfare show Indigenous women are almost twice as likely as non-Indigenous women to lose a baby or to give birth prematurely, the ABC reported.
+
+The Institute's research at Mater Mothers' Hospital in Brisbane found the model reduced the risk of preterm birth for Indigenous women by about 40 per cent, according to its director, Dr Yvette Roe. The same research reportedly saved the health system about $4,810 for every mother and baby.
+
+That combination should make any treasurer pay attention. Preterm babies often need intensive care, longer hospital stays and more support as they grow. Preventing even some of those births pays for itself.
+
+What it looks like on the ground
+
+The ABC's reporting from Kempsey on the NSW Mid North Coast shows why this matters. The town's Indigenous population is four times the state average, yet its maternity unit supports only low-risk births two days a week because there are not enough obstetricians. Many Dunghutti women travel to Port Macquarie to give birth, away from family and country.
+
+Marilyn Clarke, a Worimi woman who is Australia's first Indigenous obstetrician and maternity co-lead for the local health district, is working to recruit GP obstetricians to open the unit seven days a week. "For me birthing on country is about reclaiming our Indigenous birth rights," she told the ABC.
+
+Community organisations are already leading. Durri Aboriginal Medical Corporation in Kempsey runs a maternal and infant health program that has won state recognition, and Waminda on the NSW south coast is building what the ABC described as the country's first Aboriginal-owned birthing centre.
+
+The funding is too thin
+
+The federal government supports ten birthing on country initiatives and has committed a further $44.4 million over three years, the ABC reported. A Department of Health spokesperson said it works closely with the Institute and supports these approaches where appropriate.
+
+That is welcome, but ten programs across a whole continent is a patchwork, and the ABC noted that efforts to build these services nationally have been fragmented. Families should not have to live in the right postcode to get care that works.
+
+What should happen next
+
+The Albanese government has made Closing the Gap a stated priority, and health ministers meet regularly through the national cabinet process. They should adopt the roadmap's goal as a shared target, agree a timetable for every public maternity service, and fund Aboriginal community-controlled organisations to lead the work rather than treating them as contractors. Workforce matters most: more Indigenous midwives and more rural obstetric doctors, with training places to match. The Greens have long pushed for greater investment in First Nations-led health services, and that pressure should continue in the Senate.
+
+The other side
+
+Some will argue that health budgets are under strain, that this month's mid-year budget update found savings rather than new money, and that every specialised model of care must compete with general hospital demand. Others will say workforce shortages, not models of care, are the real constraint in places like Kempsey. Both points are fair, and they are why the roadmap takes ten years rather than one.
+
+But the evidence from Brisbane suggests birthing on country is not an extra cost on top of the system. It is a way of spending the same money better, with healthier babies at the end of it. That is a reform worth backing in every state and territory.
+
+Sources: ABC News, 13 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/birthing-on-country-works-fund-it-in-every-public-hospital-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'sport-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 14 December: Perth Test ends in a draw, Phoenix put six past the Wanderers`,
+    summary: `Australia batted out the final day to draw the first Test with New Zealand, and both sides have called up spinners for Adelaide. Wellington Phoenix went top of the A-League with a 6-1 win in Sydney.`,
+    body: `A tense final day in Perth, a big night for Wellington football and a world title loss on the Gold Coast lead a busy weekend of sport for Australians and New Zealanders.
+
+Perth Test drawn as Carey and Cummins hold on
+
+The first Test between Australia and New Zealand ended in a draw on Sunday, leaving the series level, cricket.com.au and the ABC reported. New Zealand made 480 in its first innings in reply to Australia's 379. Australia finished the final day on 6-307, a lead of 206, after Alex Carey (60 not out from 202 balls) and captain Pat Cummins (16 not out from 151) batted together for more than 47 overs to shut the door.
+
+Will O'Rourke took 5-44 for the Black Caps, his third five-wicket haul in Tests, while debutant Jack Clayton was named player of the match for scores of 144 and 65. "In a hard, tough-fought five days, I think a draw is a fair result," Cummins said, according to cricket.com.au. The second Test starts at Adelaide Oval on Thursday.
+
+Spinners called in for Adelaide
+
+Australia's debutant off-spinner Corey Rocchiccioli has been ruled out of the rest of the series after breaking his right index finger while fielding on day four, the ABC reported. He took 4-125 on debut. Selectors have called up Mitchell Swepson and Matthew Kuhnemann, while Nathan Lyon was again left out.
+
+New Zealand has added left-arm spinner Ajaz Patel, who joins the squad on Monday, the ICC reported. Fast bowler Matt Henry is in doubt with a back problem.
+
+Phoenix thrash 10-man Wanderers
+
+Wellington Phoenix beat Western Sydney Wanderers 6-1 at CommBank Stadium on Sunday to move to the top of the A-League Men table with 16 points from seven games, football360 and ESPN reported. Kazuki Nagasawa opened the scoring early, Bill Tuiloma, Max Anderson and Corban Piper also scored, and substitute Riley Bidois added two. The Wanderers played much of the match with ten men after defender Nathan Barrie was sent off before half-time following a video review.
+
+Tszyu beaten in Gold Coast title fight
+
+Tim Tszyu's bid for a world title ended in defeat on Sunday when 43-year-old Erislandy Lara knocked him out at Robina to keep his WBA middleweight belt, the ABC reported. ESPN noted it was Lara's fifth defence of the title. The loss is a major setback for one of Australia's best-known boxers in front of a home crowd.
+
+Big Bash opens in India
+
+The new Big Bash League season began in Chennai on Saturday night, the first BBL match played outside Australia, the ABC reported. The Perth Scorchers recovered from 4-25 to beat the Melbourne Renegades by four wickets with 15 balls to spare, chasing 164. Ashton Turner made an unbeaten 63 from 35 balls, while New Zealand's Doug Bracewell top-scored for the Renegades with 63. The ABC said holding the opener in India was seen as part of a wider push to strengthen ties between the two countries.
+
+Sources: cricket.com.au, 13 December 2026; ABC News, 13 December 2026; ICC, 13 December 2026; football360, 13 December 2026; ESPN, 13 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'community-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 14 December: Three die in Hamilton house fire, Cyclone Yani bears down on the northern Cook Islands`,
+    summary: `A house fire in south Hamilton has killed three people, and a vegetation fire near Wainuiomata forced residents from their homes. In the Pacific, the northern Cook Islands are on cyclone alert a month after Cyclone Xavier.`,
+    body: `Fires on both sides of the North Island and a strengthening cyclone in the Pacific are the main community stories as the holidays approach.
+
+Three people die in Hamilton house fire
+
+Three people were found dead after a house fire on Ohaupo Road in Glenview, south Hamilton, on Sunday, 1News and Stuff reported. Fire and Emergency was called at 11.26am and sent four crews from Hamilton, Chartwell and Te Rapa. Members of the public tried to help the people inside before firefighters arrived, and St John treated two people for minor conditions.
+
+Police are investigating the cause, and the names of those who died have not been released. Hamilton Mayor Tim Macindoe called it "a tragedy, particularly so close to Christmas", 1News reported.
+
+Wainuiomata fire forces evacuations
+
+A large vegetation fire broke out south of Wainuiomata in Lower Hutt just after 4pm on Sunday, Newstalk ZB reported. Residents on Coast Road left their homes as firefighters, supported by two helicopters, worked to contain it, and Fire and Emergency said further evacuations would happen if needed. RNZ later reported that evacuated residents had been able to return home.
+
+The fire is an early reminder of summer fire risk. Fire and Emergency's advice is to check local fire restrictions before lighting any outdoor fire and to keep a plan for leaving quickly.
+
+Cyclone Yani puts northern Cook Islands on alert
+
+Tropical Cyclone Yani, the third named cyclone of the South Pacific season, formed near Tokelau and was a strengthening Category 2 system on Sunday, with forecasters saying it could reach Category 3, PMN News reported. The Cook Islands Meteorological Service issued a cyclone alert for Pukapuka and Nassau, and Tokelau's three atolls were under strong wind warnings. Rarotonga and the central Cook Islands were told to stay alert.
+
+The warning comes only a month after more than 300 people on Pukapuka sheltered from Category 5 Cyclone Xavier, and Nassau was placed under a state of emergency. Residents have been told to secure property and review evacuation plans. Families in New Zealand and Australia with relatives in the northern Cooks should follow official Cook Islands advisories, as the storm's track and strength can change quickly.
+
+Pasifika Festival confirmed for March
+
+On a brighter note, Auckland's Pasifika Festival will return to Western Springs Park on 13 and 14 March 2027, with free entry and eleven cultural villages, Stuff reported. The festival is one of the largest celebrations of Pacific culture in the world and draws families from across the region.
+
+Sources: 1News, 13 December 2026; Stuff, 13 and 14 December 2026; Newstalk ZB via NZCity, 13 and 14 December 2026; RNZ, 14 December 2026; PMN News, 13 December 2026; Kaniva Tonga News, 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'social-issues-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 14 December: Young woman with disability moves into hospital after NDIS dispute, food demand soars before Christmas`,
+    summary: `A 23-year-old Ballarat woman is moving into hospital indefinitely after a year-long dispute over her NDIS support, while an Auckland charity reports food demand up 134 per cent.`,
+    body: `Disability support, Christmas hardship and the health of Indigenous mothers and rural communities lead today's social issues news.
+
+NDIS dispute sends young woman into hospital
+
+Keely Ford, a 23-year-old from Ballarat, was due to move into hospital indefinitely on Monday after a long dispute over her National Disability Insurance Scheme funding, the ABC reported. She has Alternating Hemiplegia of Childhood, a rare and incurable neurological condition that causes sudden episodes of paralysis.
+
+Her plan pays for two support workers for six hours a day and one for the rest. Her family, carers and health professionals have asked for more than a year for two workers for 14 hours a day, and her provider says unpaid invoices total almost $80,000. The National Disability Insurance Agency told the ABC the scheme funds complex disability substantially but cannot legally pay for services that have not been approved. "Hospital is not a place Keely needs to be," her mother Narelle Ford said.
+
+Christmas food demand surges in Auckland
+
+The Kindness Collective in Auckland says demand for its food services is up 134 per cent on last year and more than 17,000 children were on its Christmas Joy Store waiting list in late November, 1News reported. In the first ten days of the season, 1,782 families with 6,172 children used its social supermarket and Joy Store.
+
+Founder Sarah Page said more than 70 per cent of families referred to one of its programmes had been declined by Work and Income. The Ministry of Social Development said about 94 to 96 per cent of all food grant applications are approved, and that it provides more than 1.3 million food grants a year. Auckland Council's Angels Appeal is also reporting more requests for help.
+
+Roadmap for Indigenous-led maternity care
+
+A new ten-year roadmap from the Molly Wardaguga Institute for First Nations Birth Rights calls for birthing on country care in every Australian public hospital, the ABC reported. Research at Mater Mothers' Hospital in Brisbane found the model cut the risk of preterm birth for Indigenous women by about 40 per cent and saved about $4,810 per mother and baby.
+
+Indigenous women are almost twice as likely as other women to lose a baby or give birth early, according to Australian Institute of Health and Welfare figures cited by the ABC. The federal government supports ten such programs and has committed a further $44.4 million over three years.
+
+Country-trained doctors offer hope for the bush
+
+A medical pathway that lets students in central Queensland and Wide Bay complete their degrees without moving to Brisbane is producing doctors who stay in the regions, the ABC reported. Sixty per cent of this year's University of Queensland Rural Clinical School graduates will do their internships in regional hospitals.
+
+The need is large. A federal workforce study released in June found cities had about 510 full-time doctors per 100,000 people in 2023, compared with about 135 in small rural towns, and forecast a shortage of almost 7,000 specialists by 2033, the ABC reported.
+
+Sources: ABC News, 13 and 14 December 2026; 1News, 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 14 December: NZ primary exports headed for a record $68.3 billion, beef rushes to China before quotas reset`,
+    summary: `MPI forecasts record food and fibre export earnings for New Zealand, while Australian beef exporters race to ship to China before quotas reset on 1 January. Qantas Freight is running its biggest Christmas peak.`,
+    body: `Record export forecasts, a pre-quota rush to China and a busy Christmas air freight season lead this week's trade and logistics news for Australia and New Zealand.
+
+NZ food and fibre exports forecast at a record
+
+New Zealand's food and fibre exports are forecast to reach a record $68.3 billion in the year to June 2027, up from $53.3 billion three years ago, according to the Ministry for Primary Industries' December Situation and Outlook for Primary Industries, released on 10 December and reported by Inside Government NZ. MPI expects earnings to rise again to $69.8 billion by June 2028.
+
+Dairy is forecast to bring in $29.7 billion, meat and wool $16.1 billion and horticulture just under $10 billion, with kiwifruit alone at $5.1 billion. Food and fibre made up 81.2 per cent of New Zealand's goods exports in 2025-26. "Our farmers and growers are rock stars," Agriculture Minister Todd McClay said. Rabobank has warned that rising costs are still squeezing farm profits, Rural News reported.
+
+Beef exports to China double before quota reset
+
+Australian beef exports to mainland China more than doubled in November to 22,752 tonnes, the biggest monthly total since May, Meat & Livestock Australia reported on 9 December. Exporters are moving product before country quotas reset on 1 January; China's safeguard was triggered in June and South Korea's in July.
+
+Total beef exports rose 6 per cent on October to 118,173 tonnes, but were 10 per cent lower than a year earlier. Grainfed exports jumped 32 per cent, with China accounting for most of the rise, while shipments to Indonesia are down 43 per cent so far this year.
+
+Qantas Freight's biggest Christmas peak
+
+Qantas Freight is running 190 extra flights, 16 per cent more than usual, between early November and Christmas Eve, and expects to carry more than 55,000 tonnes, Aviation Business News reported. More than 1,300 freighter flights are planned, and a new 24-hour terminal at Western Sydney International Airport is supporting overnight parcel delivery with Australia Post. Perishables include more than 600 tonnes of seafood and 320 tonnes of fruit and vegetables.
+
+Woolworths cyber attack reaches the beef supply chain
+
+The cyber attack on Woolworths has spilled into the meat supply chain, Beef Central reported on 11 December. Automated payments to suppliers stopped and are being processed by hand, and secondary processing, where carcases are broken down and packed for stores, was disrupted. Some cattle kills were rescheduled, although Woolworths said it would honour confirmed livestock bookings.
+
+Customs reform push and coastal freight grants
+
+The Freight & Trade Alliance and the Australian Peak Shippers Association have urged Canberra to modernise customs systems, warning that growing regulatory demands are putting pressure on supply chains, the Daily Cargo News reported. Separately, the second round of the federal TRACK program opened on 8 December with $26.2 million, and for the first time includes sea freight, Splash247 reported. Ports, coastal shipping operators and rail operators can apply for grants of up to $10 million to move freight off roads.
+
+Sources: Inside Government NZ, 10 December 2026; Rural News Group, 10 December 2026; Meat & Livestock Australia, 9 December 2026; Aviation Business News, 10 December 2026; Beef Central, 11 December 2026; Daily Cargo News, 11 December 2026; Splash247, 8 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 14 December: NZ mortgage rates climb after OCR rise, oil slides 6 per cent`,
+    summary: `New Zealand's big banks are passing on the Reserve Bank's rate rise, with Kiwibank's higher floating rate starting today for new customers. Oil prices have fallen sharply on peace hopes, which could ease fuel costs.`,
+    body: `Higher mortgage rates in New Zealand, a gloomier outlook for Australian shoppers and a sharp fall in oil prices lead today's business and cost of living news.
+
+NZ banks pass on the OCR rise
+
+New Zealand's main banks are lifting floating mortgage rates after the Reserve Bank raised the official cash rate from 2.75 to 3 per cent on 9 December, interest.co.nz reported. Kiwibank moved first, raising its floating rate from 6.25 to 6.50 per cent for new customers from today and for existing customers from 29 December.
+
+Westpac's floating rate rises to 6.64 per cent from 17 December, while ANZ goes to 6.54 per cent and BNZ to 6.59 per cent from 23 December. SBS Bank follows in January. For a household with a large floating loan, each quarter-point rise adds noticeably to monthly repayments, though some savers will earn a little more on deposits.
+
+Australian shoppers face a tougher 2027
+
+The federal mid-year budget update has cut the forecast for household spending growth to 1.25 per cent this year and lifted the expected unemployment rate to 5.25 per cent in 2027-28, AAP and SBS reported. Treasurer Jim Chalmers found $13.2 billion in net savings over four years.
+
+Deloitte expects retail sales growth to slow from 2.5 per cent this year to 1.3 per cent in 2027. "Conditions have gone from bad to worse for Australian consumers in 2026," Deloitte's David Rumbens told AAP. Inflation is forecast at 3.5 per cent in 2026-27 before easing.
+
+Oil slides 6 per cent on peace hopes
+
+Brent crude fell about 6 per cent to US$84.77 a barrel on Friday, its lowest level since August, as traders bet on easing tensions involving Iran, Reuters reported. It was the second weekly fall in a row, helped by rising US stockpiles and expectations of weaker demand next year.
+
+Lower crude prices usually flow through to the petrol pump after a few weeks, which would be welcome news for families planning summer road trips. But analysts cautioned that normal shipping through the Strait of Hormuz is not guaranteed, so the relief may not last.
+
+Record company wind-ups in New Zealand
+
+A record 175 applications to wind up companies were advertised in New Zealand in November, and Inland Revenue was behind 145 of them, B2B News reported, citing RNZ. There have been 1,410 applications so far this year, already more than the full-year record of 1,289 set in 2025. Inland Revenue's collectable tax debt is about $9.8 billion. Insolvency advisers say small firms behind on tax should talk to the department early, before recovery action begins.
+
+David Jones sets store closure dates
+
+David Jones has confirmed the dates for its store closures, the ABC reported. Seven stores, including Perth's Hay Street Mall, Highpoint, Marion and Warringah, close on 28 December. Six more, including Parramatta, Hornsby and Newmarket in Auckland, close on 3 January, and Robina closes on 9 January. Shoppers with gift cards or lay-bys at those stores may want to use them before the doors shut.
+
+Sources: interest.co.nz, 9 December 2026; AAP, 11 December 2026; SBS News, 11 December 2026; Reuters via Business Standard, 13 December 2026; B2B News, 11 December 2026; ABC News, 11 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'world-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 14 December: Iran and the US clash over Hormuz mine claims, Zelenskyy warns against welcoming Russia back`,
+    summary: `Iran says five tankers hit mines in the Strait of Hormuz, a claim the US military denies. As the G20 gathers in Florida, Ukraine's president warned allies not to bring Russia back in from the cold.`,
+    body: `Tension in the Gulf, a warning from Ukraine as world leaders gather in Florida, continued deaths in Gaza and a historic homecoming in Spain lead today's world news.
+
+Iran and the US dispute Hormuz mine claims
+
+Iran's Revolutionary Guards say five tankers struck naval mines in the Strait of Hormuz within 24 hours, claiming the ships were on unauthorised routes under US escort, Gulf News reported. US Central Command said no ships had hit mines in recognised shipping lanes and that US forces had cleared the main routes earlier this year. A joint maritime information centre said the claims were unconfirmed but counted four tankers struck in the strait since 1 December.
+
+Al Jazeera reported that Iran has shut schools and offices because of an energy shortage. The strait carries a large share of the world's oil, so any flare-up there can quickly feed into fuel prices in Australia and New Zealand.
+
+Zelenskyy warns allies as G20 gathers
+
+Ukrainian President Volodymyr Zelenskyy has warned partners against welcoming Russia back onto the world stage while it keeps attacking Ukraine's power grid in winter, AP reported. He said overnight Russian strikes had damaged critical infrastructure in six regions, and that Ukraine needs more US-made Patriot interceptors, which Washington says are in short supply.
+
+US President Donald Trump said he had told Zelenskyy he has to make a deal. Russia's President Vladimir Putin is due to join the G20 summit in Florida remotely, with Foreign Minister Sergey Lavrov attending in person, AP reported.
+
+Gaza deaths continue under Israel's new government
+
+At least 18 Palestinians were killed in Gaza within 48 hours of Gadi Eisenkot's new government winning its confidence vote in Israel's parliament, Al Jazeera reported. Eisenkot's minority government has replaced Benjamin Netanyahu's, with Avigdor Lieberman as defence minister, the ABC reported.
+
+The UN humanitarian office says the area of Gaza behind Israel's so-called Yellow Line has grown from 53 to 65 per cent since the October 2025 truce, according to Al Jazeera. At least 15 people, including an 11-day-old baby, had died from cold and rain by 10 December, and fuel imports have been halted since 2 December.
+
+Puigdemont returns to Catalonia after nine years
+
+Former Catalan leader Carles Puigdemont returned to Spain on Saturday after nine years in exile in Belgium, Euronews and Al Jazeera reported. He was able to return after courts applied Spain's 2024 amnesty law to his remaining charges and his arrest warrant was lifted. "It has taken me nine years to come back," he said, according to Euronews.
+
+Puigdemont plans to unveil a new push for independence on Thursday, although a July survey found 51 per cent of Catalans opposed independence and 45 per cent supported it, Al Jazeera reported.
+
+Sources: Gulf News, 14 December 2026; Al Jazeera, 12 and 13 December 2026; AP, 13 December 2026; ABC News, 11 December 2026; Euronews, 12 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 14 December: Luxon wants a deal "under the tree", Erebus memorial opens in Christchurch`,
+    summary: `The caretaker Prime Minister wants a coalition agreement before Christmas, and David Seymour says time is nearly up. In Christchurch, the national Erebus memorial has been unveiled 47 years after the disaster.`,
+    body: `Coalition talks enter what could be their final week before Christmas, and New Zealand has finally opened a national memorial to the 257 people who died on Mt Erebus.
+
+Luxon wants a deal before Christmas
+
+Caretaker Prime Minister Christopher Luxon said on Monday he would love to get a coalition deal done before Christmas, 1News reported. ACT leader David Seymour set out a tight timetable: if Parliament is to sit next Tuesday and Wednesday, draft agreements are needed by the middle of this week and signed deals by the end of the weekend.
+
+The four parties in talks are National, ACT, NZ First and Opportunity. Luxon said National's 260 manifesto policies had been worked through alongside about 160 each from ACT and NZ First and Opportunity's proposals, and that he expects a separate agreement with each party. If the deadline is missed, talks will pause for Christmas and resume on 27 December. Seymour warned against "a rubbish gift for the next three Christmases".
+
+Opportunity talks to ACT, but not NZ First
+
+Opportunity has confirmed it is talking with National and ACT, but not with NZ First, 1News reported. Leader Qiulae Wong spoke with Seymour over the weekend and the two plan to meet face to face this week, while Wong also spoke with Luxon to review last week's progress. Opportunity's MPs meet as a caucus on Tuesday.
+
+NZ First's opposition to a ban on bottom trawling, one of Opportunity's bottom lines, may be a sticking point, 1News reported. A caption on the 1News report also noted that recounts are pending in two electorates.
+
+Nelson mayor faces fresh allegations
+
+Nelson mayor Nick Smith faces new allegations of aggressive behaviour, according to a 1News investigation based on leaked documents and interviews. Councillors lodged a code of conduct complaint in July that is now being independently investigated, and a council investigation in September found Smith had been "unreasonable and intimidating" towards a junior staff member, though below the threshold for bullying.
+
+Smith, a former National minister, rejects the claims. "I reject the allegations as either untrue or grossly exaggerated," he told 1News, describing them as a coordinated campaign against him.
+
+National Erebus memorial unveiled
+
+The National Erebus Memorial was unveiled on Sunday at Cracroft Reserve on Christchurch's Port Hills, 47 years after Air New Zealand flight TE901 crashed into Mt Erebus in Antarctica on 28 November 1979, killing all 257 people on board, 1News reported. About 400 family members and members of the recovery team were expected at the ceremony.
+
+The memorial, designed by Studio Pacific Architecture, carries the names of all 257 victims, according to the Ministry for Culture and Heritage. The government committed to a national memorial in 2017, but an earlier plan for a site in Parnell, Auckland, was dropped after local opposition, and construction in Christchurch began in June.
+
+Sources: 1News, 12, 13 and 14 December 2026; Newstalk ZB via NZCity, 14 December 2026; Ministry for Culture and Heritage.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'australia-today-news-roundup-14-december-2026',
+    publishedAt: '2026-12-13T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 14 December: Nation remembers Bondi one year on, PM presses AI bosses over hacking wave`,
+    summary: `Australians are marking one year since the Bondi attack that killed 16 people. In Miami, Anthony Albanese has met the heads of three AI companies ahead of the G20.`,
+    body: `A day of remembrance at Bondi, the Prime Minister's meetings with technology leaders in the United States and a new measure of public trust lead today's Australian news.
+
+Bondi remembers, one year on
+
+Today marks one year since the attack on the Chanukah by the Sea event at Bondi on 14 December 2025, which killed 16 people, the ABC reported. Governor-General Sam Mostyn and local MP Allegra Spender joined surf lifesavers at a dawn tribute, and flags were lowered to half-mast. A statewide minute's silence is set for 6.42pm, and police expect about 7,000 people at tonight's "A Moment for Bondi" event, with no specific threat identified.
+
+In a video message, Prime Minister Anthony Albanese pointed to new hate speech laws and bans on hate symbols. "Today is difficult, but the greatest burden of pain is borne by Jewish Australians," he said. Acting Prime Minister Richard Marles would not commit to adopting every recommendation of the Royal Commission on Antisemitism and Social Cohesion before its final report is released on 18 December, the ABC reported. SBS reported that the NSW gun buyback has collected 1,949 firearms since 2 November.
+
+Albanese meets AI chiefs before the G20
+
+Ahead of the G20 summit at President Trump's Doral club in Florida, Albanese met Anthropic chief executive Dario Amodei and then Google's Sundar Pichai and OpenAI's Sam Altman, SBS and the ABC reported. He wants AI companies to help Australia detect and prevent cyber attacks after a wave of hacks on major retailers and government departments.
+
+"Humans remaining in control is so important," Albanese said, according to SBS. OpenAI told him it had found no evidence its models were involved in the recent Australian attacks.
+
+Trust in government at new lows
+
+Confidence in the federal government has fallen to 26.3 per cent, lower than during the Black Summer bushfires, according to the latest ANUpoll of 3,574 people, the ABC reported. Financial stress reached 35.9 per cent, the highest in the survey's history, and satisfaction with the country's direction slipped to 44 per cent. The poll's lead author, Nicholas Biddle, described trust as "reaching new and troubling lows". The ABC's analysis said the government was considering a political reset over summer.
+
+Australia's youngest MP
+
+Greens candidate Maryam Nasim, 19, has won the Victorian seat of Broadmeadows, which Labor had held since the 1960s, making her Australia's youngest MP, SBS reported. She beats the record of Wyatt Roy, who was 20 when elected in 2010. The Coalition won November's state election, and the new parliament is due to sit within about eight days.
+
+Columnist quits over Hobart stadium
+
+Hobart barrister Greg Barns has ended his 24-year weekly column in The Mercury after the paper rejected a piece opposing the Macquarie Point stadium, the ABC reported. The ABC said the latest cost estimate for the stadium is $1.54 billion, up from an original $715 million. A construction contract is expected to be signed on Friday.
+
+Sources: ABC News, 14 December 2026; SBS News, 13 and 14 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-14-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
     slug: 'half-of-new-zealanders-trimming-insurance-make-cover-affordable-again-2026',
     publishedAt: '2026-12-12T21:30:00.000Z',
     category: 'editorial-view',
