@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '14 December 2026',
+    image: '/editorial-cartoons/2026-12-14-found-a-texta.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a suburban Australian backyard on a summer Sunday: a fictional dad in a striped polo, apron, shorts and thongs, sunglasses pushed up on his head, stands at a gas barbecue of sausages with a spatula and points his tongs at his teenage son, asking, son… is that texta on your top lip? The fictional teenager, in a backwards cap, T-shirt, board shorts and sneakers, sits on an esky with his phone and a big handlebar moustache drawn on in black texta, and replies, just in case the app ever asks, Dad; a close-up of the phone shows a feed saying welcome back. Behind them two younger children play backyard cricket with a wheelie bin for a wicket, beside a weatherboard house, a rainwater tank, a Hills hoist with washing, a paling fence, agapanthus and a gum tree, while a kelpie watches the sausages; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says One year on: some kids found the backyard. Some found a texta',
+    headline: 'One year on: some kids found the backyard. Some found a texta',
+    summary:
+      'ABC News reported on 13 December that, a year into Australia’s under-16 social media ban, eSafety research shows fewer children have accounts, though about four in ten still did, and almost half of those were never asked to verify their age. Parents in families whose children lost access reported more physical activity and less anxiety, so the cartoon shows both sides of the same backyard.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956',
+    sourceLabel: 'ABC News — the under-16 social media ban one year on: some impact, but many kids still online',
+    question: 'One year on, have you noticed any change in how the kids in your life spend their time? Tell us below.',
+  },
+  {
     date: '13 December 2026',
     image: '/editorial-cartoons/2026-12-13-the-card-didnt.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon at a Christmas street market on a Saturday evening, under festoon lights and a crescent moon: a fictional shopper in a cap, reading glasses, striped polo shirt, cargo shorts and thongs, arms full of wrapped presents and with a trolley of gifts and a Christmas ham beside him, squints at his phone, which shows a spinning wheel and Sorry! App unavailable. Try again later, and says, hang on… I just want to check my balance first; at a striped-awning stall selling Christmas hampers and puddings, a cheerful fictional stall-holder in a Santa hat and apron holds out a card terminal, its receipt curling all the way down to the footpath, and says, tap away, love — the card’s working fine! A toy shop, a butcher selling hams and prawns, a decorated Christmas tree and a seagull on the awning fill the scene; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The banking app went down. The card didn’t',
