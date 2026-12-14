@@ -31,6 +31,444 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'neonatal-nurse-ratios-sick-babies-cannot-wait-for-a-2027-review-2026',
+    publishedAt: '2026-12-14T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Nurses are taking equipment from one sick baby to give to a sicker one. Safe staffing in neonatal units cannot wait for a 2027 review`,
+    summary: `A nurses' union survey describes overcrowded neonatal units, nurses caring for three or four fragile babies at once and only 39 flexible cots in the whole country. Whoever forms the next government should commit to safe, enforceable staffing ratios now, not after another review.`,
+    body: `Few places in a hospital carry more weight than a neonatal unit. The patients weigh less than a bag of sugar. Their parents have often just had the most frightening day of their lives. And the margin for error is close to zero.
+
+So the findings of a new survey of neonatal nurses should stop every politician now negotiating the next government in their tracks. The New Zealand Nurses Organisation surveyed 247 nurses working across 23 neonatal units. According to RNZ's report, published by the Otago Daily Times on 14 December, 69.3 per cent said their units were understaffed always or often. More than four in ten, 41.5 per cent, said they cared for three babies on an average shift. A quarter, 25.5 per cent, said they regularly cared for four or more babies needing intensive or high-dependency care.
+
+1News reported the same day that close to 80 per cent of the nurses said understaffing compromised infection prevention and control. That is not an abstract risk. For a baby born weeks early, an infection can be the difference between going home and not going home.
+
+What the numbers mean on the ward
+
+The international standards cited in the 1News report are clear: one nurse for each baby in intensive care, one nurse for every two high-dependency babies, and one for every four babies in special care. New Zealand units are routinely running well beyond that. The recommended occupancy for a neonatal intensive care unit is 85 per cent, so there is room to absorb a sudden run of premature births. About half of New Zealand's units consistently run above that level, 1News reported, and some have run at up to twice their recommended capacity.
+
+The NZNO report includes one line from a Hawke's Bay nurse that says more than any statistic. She described "taking equipment off one sick baby to give to a sicker baby". Official Information Act figures obtained for the report show there were just 39 flexible "flexi cots" in the whole country in 2026.
+
+Behind those figures are families. 1News spoke to Sarah and Simon Radtke, whose son Oliver was born at 26 weeks. There was no room for him in Christchurch, so he was transferred to Dunedin, and the family spent seven weeks there. "We just couldn't believe it that we had to move," Sarah Radtke said. Every parent who has sat beside an incubator knows what it means to be hundreds of kilometres from home, from work and from other children at a time like that.
+
+Health NZ's answer is not enough
+
+To its credit, Health NZ has not tried to deny the problem. Its national chief nurse, Nadine Gray, told 1News: "We absolutely recognise the pressure our neonatal nurses are under every day." Health NZ says the number of cots in Christchurch will rise from 44 to 54. It says the share of neonatal shifts falling below staffing targets dropped from 26.8 per cent in July to 17.3 per cent in November. A review with the unions, including the question of minimum ratios, is under way, with a review and business case due by June 2027 and a national neonatal services plan to be developed over the next six months.
+
+Those are real steps, and the improvement since July should be acknowledged. But one shift in six still falling short of target is not a safe system. It means that on many days, somewhere in the country, a nurse is being asked to watch more fragile babies than the standards say one person can safely watch. And a business case due in June 2027 means at least another winter, and another busy summer, under the current arrangements.
+
+We have been here before. 1News reported in September that Health NZ was considering nurse-to-patient ratios as it announced 380 new frontline roles. Considering is not the same as committing. Nurses have heard promises of reviews for years.
+
+What the next government should do
+
+The NZNO wants mandatory minimum nurse-to-patient ratios in neonatal units. Claire Penny-Machado, from the union's neonatal college committee, has made that the central demand. It is the right one, and the centre-left parties should make it theirs in plain words.
+
+Labour, the Greens and Te Pāti Māori have long argued that the health system's problems are, at heart, workforce problems: not enough nurses, paid too little, stretched too thin. The neonatal survey is a sharp example of exactly that. Opportunity, which is now negotiating with National and ACT, has said it wants evidence-based policy. The evidence here is not complicated. Safe staffing in intensive care for newborns is cheaper than the long-term costs of infections, complications and nurses leaving the profession.
+
+There are four practical commitments any incoming government could make before Christmas.
+
+First, legislate minimum ratios for neonatal intensive and high-dependency care, based on the international standards Health NZ already knows, with a clear date for them to take effect.
+
+Second, fund the cots and the nurses together. A cot without a nurse is not capacity. Health NZ's extra cots in Christchurch are welcome, but the national figure of 39 flexi cots shows how little slack exists anywhere else.
+
+Third, publish neonatal staffing and occupancy figures every month, unit by unit, so parents and the public can see whether things are improving.
+
+Fourth, make it easier for families to stay close to their babies. When a baby must be moved, the system should pay for travel and accommodation without forms and delays.
+
+The other side
+
+National and its likely partners would point out, fairly, that Health NZ is already adding cots, that shortfalls in staffing have fallen this year, and that a review with the unions is the proper way to design ratios that work in small and large hospitals alike. They also argue that every new health commitment must be paid for while the government tries to return the budget to surplus, and that rigid ratios can force hospitals to close beds if staff cannot be found.
+
+Those concerns deserve an answer, and the answer is to phase ratios in with a funded recruitment plan, not to delay them indefinitely. Other countries manage it. A review that reports in mid-2027 and then waits for a budget bid could easily mean safe ratios arriving in 2028 or later.
+
+The babies in today's neonatal units will be walking by then. The nurses who cared for them, three and four at a time, may have left the profession. A country that can find money for faster roads and tax relief can find it for the smallest and sickest patients in its hospitals. The parties at the negotiating table should say so, and put it in writing.
+
+Sources: RNZ via Otago Daily Times, "Neonatal nurses being forced to ration equipment and beds while more than two thirds say wards are understaffed", 14 December 2026; 1News, "Overcrowded neonatal wards putting babies and staff at risk – report", 14 December 2026; 1News, "Health NZ: 380 new frontline roles, nurse-to-patient ratios considered", 25 September 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/neonatal-nurse-ratios-sick-babies-cannot-wait-for-a-2027-review-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'shared-care-parents-sole-parent-support-law-has-not-kept-up-2026',
+    publishedAt: '2026-12-14T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Parenting is now often 50/50. Our benefit law still pretends one parent does it all`,
+    summary: `Two fathers with equal custody are taking the Ministry of Social Development to the Human Rights Review Tribunal because only one parent can get Sole Parent Support. Children spend half their lives in each home, and the law should recognise that.`,
+    body: `Ask most separated parents in New Zealand how they share care and a growing number will say: week on, week off. Children have a bedroom at Mum's and a bedroom at Dad's. Both homes need beds, food, power and school shoes.
+
+Our benefit system has not caught up. Under the Social Security Act, when parents share care of their children, only one of them can be treated as the sole parent for Sole Parent Support. The other is treated, in effect, as a single person without children, even if the children live with them half the time.
+
+That rule is now before the Human Rights Review Tribunal in Wellington. RNZ reported, in a story published by the Otago Daily Times on 11 December, that two fathers with 50/50 custody are challenging it.
+
+What the case is about
+
+One of the fathers, from Christchurch, shared care of his children from 2019 to 2023. Because his former partner received the main payment, he got the single rate of the Supported Living Payment and lower rates than she did of the Accommodation Supplement, Disability Allowance and Winter Energy Payment, RNZ reported. He went into debt, relied on food parcels and shared a bedroom with one of his children.
+
+Greg Robins, of the Office of Human Rights Proceedings, argues that the Act discriminates on the grounds of marital and family status. He is seeking a declaration that the law is inconsistent with the Human Rights Act, as well as damages. "The social security act forces the ministry to pick winners and losers," he told the tribunal.
+
+Perhaps the most striking detail is that the ministry itself has questioned the rule. A 2020 MSD issues paper reportedly accepted that the status quo was not in children's best interests, RNZ reported, but described the alternatives as fiscally negative or hard to administer.
+
+The human cost
+
+This is not the first time the problem has surfaced. In May, Newstalk ZB told the story of a father, called Matthew, raising disabled children on about $340 a week. He had been refused Sole Parent Support, worth nearly $500 a week after tax, and the Child Disability Allowance of $62 a week per child. Trevarr McCarthy, an advocate quoted in that report, put it simply: "Society's moved on, parenting is now 50/50. Legislation hasn't kept up."
+
+The government's case
+
+On 14 December RNZ reported the Crown's argument to the tribunal: the alternatives would be expensive and unfair, and it would be unfair for a parent providing 40 per cent of care to receive the same help as one providing 60 per cent. In May, Social Development Minister Louise Upston said in a written statement that shared custody "can be complex" and that she had no current plans to change the policy. MSD has pointed to the specific sections of the Act that it says leave it no choice.
+
+Those are real arguments. Any change will cost money, and splitting payments fairly between two households is harder to administer than paying one.
+
+Why it should change anyway
+
+But the cost of the current rule does not disappear. It is simply carried by children who spend half their week in a home with too little money in it. A system that pays one household as if it has the children and the other as if it does not is not neutral. It picks a winner.
+
+Fairer options exist. Payments could be split in proportion to care, as many child support arrangements already are. A shared-care top-up could follow the child into the second home. Supplementary help such as the Accommodation Supplement and Winter Energy Payment could recognise that both homes must be big enough and warm enough for children.
+
+Labour, the Greens and Te Pāti Māori have all argued in recent years that the welfare system should put children's wellbeing first. Opportunity has long campaigned for simpler, fairer income support. Whoever forms the next government should not wait for a tribunal ruling to tell them what MSD's own officials recognised six years ago. Children do not live half a life in each home. The law should stop treating them as if they do.
+
+Sources: RNZ via Otago Daily Times, "Single dads take fight for equal benefits to tribunal", 11 December 2026; RNZ, "Alternatives in single parent benefit dispute expensive and unfair, Crown says", 14 December 2026; Newstalk ZB, "Dad who lives in tent with disabled kids says controversial benefit policy needs to change", 21 May 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/shared-care-parents-sole-parent-support-law-has-not-kept-up-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'cheaper-homes-should-not-mean-ramps-and-warmth-on-the-chopping-block-2026',
+    publishedAt: '2026-12-14T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Cheaper homes should not mean cutting ramps and insulation. Labor should build more, not build worse`,
+    summary: `A federal options paper floats weaker energy and accessibility standards to bring down the cost of new homes. Housing affordability is urgent, but homes built today will stand for decades, and the people who pay for cut corners will be renters, older Australians and people with disability.`,
+    body: `Australia needs more homes, and it needs them to cost less. On that, almost everyone agrees. The question raised by an options paper revealed by the ABC on 15 December is what we are willing to give up to get there.
+
+According to the ABC, the federal government is canvassing changes to the National Construction Code that would lower energy standards, make laundry connections optional and remove accessibility requirements such as step-free entries and wider hallways. One option would cut the minimum energy rating from 7 stars to 5 or 6 stars for homes smaller than 80 square metres. No decisions have been made and consultation runs until mid-January.
+
+Housing Minister Clare O'Neil has said builders should have "more flexibility". The pressure is real: the Productivity Commission estimates the building code adds between $135,000 and $320,000 to the cost of a new house, and between $40,000 and $175,000 to an apartment, the ABC reported.
+
+The case for the change
+
+The government's own analysis, reported by the ABC, finds the accessibility rules return about 39 cents of benefit for every dollar they cost, and the energy rules about 80 cents. On those numbers, the argument goes, the rules are costing more than they deliver and are slowing the homes Australia needs. The opposition goes further: housing spokesperson Andrew Bragg has promised to cut the code to 80 pages, and Opposition Leader Angus Taylor has described such homes as "woke palaces".
+
+Why it is the wrong place to save
+
+Those benefit figures deserve scrutiny before anyone acts on them. A home built in 2027 will still be lived in in 2077. Australia's population is ageing, and many of the people living in today's new apartments will one day use a walker or a wheelchair, or care for someone who does. Retrofitting a step or a narrow bathroom later costs far more than building it right the first time, and it is usually the tenant or the older owner who pays.
+
+The same is true of energy standards. A smaller home with a lower energy rating is likely to be cheaper to build and dearer to heat and cool. That cost lands on the household every quarter, for decades. The new State of the Climate report, released the same day, warns that humid heat is becoming one of the biggest risks to Australians' health. This is not the moment to build homes that are harder to keep cool.
+
+Megan Spindler-Smith, of People With Disability Australia, made the point plainly to the ABC: "The current standards shouldn't go backwards." She is right. Disabled Australians fought for years to win minimum accessibility standards in new housing. Trading them away for a saving that may never reach buyers would be a poor bargain.
+
+What would actually help
+
+The biggest drivers of housing costs in Australia are land, finance, interest rates and a shortage of builders, not ramps and laundries. If Labor wants cheaper homes, it has better tools: building far more public and community housing directly, speeding up approvals, training more tradespeople, and backing prefabricated and modular construction that can meet high standards at lower cost.
+
+The Greens have long pushed for a large public home-building program, and the evidence from places that build at scale is that quality and affordability can go together. A Labor government should be fixing the housing crisis without leaving people behind. Quietly lowering the floor for accessibility and energy efficiency would leave behind exactly the people a Labor government should be standing up for.
+
+The consultation is open until mid-January. Disability groups, renters' groups and everyone who has ever tried to get a pram or a wheelchair through a narrow doorway should make their views known. Cheaper homes are the goal. Worse homes are not.
+
+Sources: ABC News, "Government considers lowering energy and accessibility requirements to make new construction more affordable", 15 December 2026; ABC News, "Humid heat flagged as a major risk in Australia's climate report card", 15 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/cheaper-homes-should-not-mean-ramps-and-warmth-on-the-chopping-block-2026',
+    author: 'Downunder Voices Opinion'
+  },
+  {
+    slug: 'sport-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 15 December: Beauden Barrett confirms Bristol move, Ferrari's Vasseur quits`,
+    summary: `All Blacks veteran Beauden Barrett will join English club Bristol after the 2027 World Cup, and Ferrari's Formula 1 boss has stepped down with immediate effect. Attention also turns to Adelaide, where the second Test against New Zealand starts on Thursday.`,
+    body: `One of New Zealand rugby's biggest names has confirmed his next move, Formula 1's most famous team is looking for a new leader, and the trans-Tasman Test series heads to Adelaide.
+
+Beauden Barrett signs with Bristol
+
+All Blacks first-five and fullback Beauden Barrett, 35, will join English Premiership club Bristol Bears after the 2027 Rugby World Cup, 1News reported on Tuesday. Barrett confirmed the deal himself on social media and in a video released by the club, saying his focus stays on the All Blacks until the World Cup is over: "Until then, nothing changes."
+
+1News reported last month that Bristol coach Pat Lam had led the push to sign Barrett, who has played 150 Tests, ahead of interest from a French club. The deal is reported to be worth about £1 million a season, though the length of the contract has not been confirmed. His departure after the World Cup would end one of the longest and most decorated careers in New Zealand rugby.
+
+Ferrari team principal steps down
+
+Fred Vasseur has left his role as Ferrari's Formula 1 team principal with immediate effect after four years, the Associated Press reported via 1News. Ferrari cited "personal reasons". Chief executive Benedetto Vigna will oversee the team until a replacement is appointed before the 2027 season, which opens in Bahrain on 14 March.
+
+Ferrari finished second in this year's constructors' championship, but the AP reported that tensions between its drivers, Lewis Hamilton and Charles Leclerc, boiled over during the season. Hamilton finished fifth and Leclerc sixth in the drivers' standings.
+
+Nawaqanitawase shines on Japanese debut
+
+Former Wallabies and NRL winger Mark Nawaqanitawase was named player of the match in his first game of 15-a-side rugby since leaving the Sydney Roosters, AAP reported via 1News on Monday. He scored a try as the Saitama Wild Knights beat the Urayasu D-Rocks 76-7.
+
+His return to union has sparked talk that he could choose to play for Fiji rather than Australia. Wallabies coach Les Kiss said in November that Nawaqanitawase would not walk straight back into the side. "This jersey is not just given," Kiss said.
+
+Second Test heads to Adelaide
+
+After the drawn first Test in Perth, Australia and New Zealand meet again at Adelaide Oval from Thursday 17 to Monday 21 December, according to cricket.com.au's series schedule. Play is due to start at 11.30am local time each day. The series then moves to the MCG for the Boxing Day Test from 26 to 30 December and finishes at the SCG from 4 to 8 January.
+
+Australia named a 14-player squad for the series under captain Pat Cummins, while New Zealand's 16-player squad is led by Tom Latham, cricket.com.au reported. Selectors were expected to confirm any changes for Adelaide closer to the match, with both teams weighing up extra spin options after Perth.
+
+Sources: 1News, 15 December 2026; 1News (Associated Press), 15 December 2026; 1News (AAP), 14 December 2026; 1News, 25 November 2026; cricket.com.au, 8 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'community-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 15 December: Crews fight Eyrewell Forest fire as Christchurch heats up, Queensland swelters`,
+    summary: `Firefighters are battling a large forest fire near Christchurch as temperatures climb, while a severe heatwave continues across Queensland. A grass fire in the NSW Snowy Mountains is being blamed on a discarded vape.`,
+    body: `Summer has arrived hard on both sides of the Tasman, bringing fire and heat to communities in Canterbury, Queensland and the NSW high country.
+
+Eyrewell Forest fire near Christchurch
+
+Firefighters are battling a large forest fire in Eyrewell Forest, near the Waimakariri River about 45 kilometres from central Christchurch, 1News reported. The fire started at about 2.20pm on Monday and by Tuesday morning was about 2 kilometres long and 500 metres wide, covering more than 140 hectares, according to incident commander Kevin McCombe.
+
+Six helicopters and nine fire engines worked on the blaze on Monday, and 13 crews, three helicopters and two fixed-wing aircraft were deployed on Tuesday morning. MetService issued a heat alert for Christchurch with a forecast high of 31C, and crews warned that heat, wind and low humidity would make for a hard day. McCombe said there were "no properties under threat at this stage", and no injuries had been reported.
+
+One dead in Napier house fire
+
+One person has died in a house fire on Wynyard Crescent in the Napier suburb of Tamatea, 1News reported. Emergency services were called at about 2.15pm on Monday, and Fire and Emergency sent four fire engines from Napier, Hastings and Taradale. St John assessed two other people at the scene, both in a minor condition. Police and Fire and Emergency are investigating the cause.
+
+Queensland heatwave peaks midweek
+
+A severe heatwave warning covers large parts of Queensland, including the south-east coast, Cape York Peninsula, the Channel Country, Darling Downs and Granite Belt, the ABC reported. Birdsville reached 47.4C on Sunday, 8 degrees above its December average, while Brisbane felt like 37C on Saturday.
+
+The Bureau of Meteorology's Jonathan How said the conditions were being driven by "hot air from the interior and very humid air coming down from the Coral Sea". Temperatures are expected to peak on Wednesday, with a cooler change reaching the Gold Coast on Wednesday evening.
+
+Vape blamed for Snowy Mountains grass fire
+
+A 21-hectare grass fire on Kosciuszko Road near Berridale, in the NSW Snowy Mountains, is suspected to have been started by discarded vapes, the ABC reported. The fire broke out on Sunday in temperatures close to 40C, and 14 Rural Fire Service volunteers needed help from aircraft to contain it.
+
+Fire and Rescue NSW said it had attended 53 garbage truck fires and 109 waste facility fires this year, most blamed on batteries. Superintendent Lachlan Gilchrist warned that "vapes are effectively a little lithium ion battery in your pocket", and urged people to dispose of them at proper collection points.
+
+Speed bump costs questioned in Waikato
+
+Waipā District Council is set to spend $300,000 smoothing 12 speed bumps in Cambridge and Kihikihi after complaints from residents, Local Democracy Reporting said via 1News. Hamilton councillor Graeme Mead has questioned the cost of raised platforms in his own city's road projects. "If we don't question it, the ratepayers are going to make us question it," he said.
+
+Sources: 1News, 14 and 15 December 2026; ABC News, 14 and 15 December 2026; Local Democracy Reporting via 1News, 14 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'social-issues-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 15 December: NZ neonatal units overcrowded, Tasmanian patients wait days in emergency`,
+    summary: `A nurses' union survey finds New Zealand neonatal units understaffed and overcrowded, while patients in Tasmania are regularly waiting more than a day in emergency departments for a bed. Survivors of abuse by the Christian Brothers are still waiting for compensation.`,
+    body: `Pressure on hospital beds dominates today's social issues news on both sides of the Tasman, along with a long wait for justice for survivors of institutional abuse.
+
+Neonatal units stretched in New Zealand
+
+More than two thirds of neonatal nurses say their units are understaffed always or often, according to a New Zealand Nurses Organisation survey of 247 nurses across 23 units, reported by RNZ and 1News on Monday. Close to 80 per cent said understaffing compromised infection control. About half of the country's neonatal units consistently run above the recommended 85 per cent occupancy, and some have reached twice their capacity, 1News reported. Official Information Act data showed just 39 flexible "flexi cots" nationwide.
+
+The union wants mandatory nurse-to-patient ratios. Health NZ's national chief nurse, Nadine Gray, said the organisation recognised the pressure on nurses. Health NZ says cots in Christchurch will increase from 44 to 54, shifts falling below staffing targets have dropped from 26.8 per cent in July to 17.3 per cent in November, and a staffing review including minimum ratios is due by June 2027.
+
+Tasmanian patients waiting more than a day in ED
+
+About one in three patients admitted at Launceston General Hospital since July waited more than 24 hours in the emergency department, according to an internal report obtained by the Greens and reported by the ABC. In September, fewer than 8 per cent of patients across Tasmania's four major hospitals were admitted within four hours, against a 60 per cent target. More than a third of patients at the Mersey hospital in Latrobe waited longer than 24 hours.
+
+Health Minister Bridget Archer said the number of long-stay patients had grown from 78 to about 125, and that nearly 10 per cent of beds were offline at any one time. AMA Tasmania president Meg Creely said "ED isn't set up for inpatient care", warning that patients are being treated in corridors and cubicles never designed for long stays.
+
+Christian Brothers survivors left in limbo
+
+Survivors of child sexual abuse by members of the Christian Brothers in NSW are still waiting for compensation after the order won a court moratorium on all claims in July, the ABC reported. The ABC found the order transferred $542 million in assets to Edmund Rice Education Australia between 2013 and 2023, including four Sydney schools each transferred for $1.
+
+There are 337 active claims and 540 applications through the National Redress Scheme, with an estimated total cost of $774 million. The order has proposed setting aside $15.6 million for the living costs of 176 brothers, the ABC said. A court hearing on the order's proposed scheme for creditors was expected this week after two delays. "We are money to them, nothing more," survivor Peter Morris told the ABC.
+
+Sources: RNZ via Otago Daily Times, 14 December 2026; 1News, 14 December 2026; ABC News, 15 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 15 December: Vance says "the era of globalism is over", Australia Post data offered for sale`,
+    summary: `The US vice-president has used a G20 business meeting to declare an end to the era of globalism, a message that matters for trade-dependent Australia and New Zealand. Data stolen from Australia Post has been advertised on the dark web.`,
+    body: `A blunt message on trade from Washington, fresh fallout from cyber attacks on Australia's parcel and grocery networks, and a busy week of New Zealand trade data lead today's trade and logistics news.
+
+Vance tells business leaders globalism is over
+
+US Vice-President JD Vance told a G20 business roundtable at President Donald Trump's golf club near Miami that "the era of globalism is over", Reuters reported on 13 December. Treasury Secretary Scott Bessent and Energy Secretary Chris Wright were also due to address business leaders ahead of the leaders' summit.
+
+For Australia and New Zealand, both of which depend heavily on open markets for their exports, the message is a reminder that the United States is likely to keep using tariffs and bilateral deals rather than broad multilateral rules. New Zealand exporters already face a 12.5 per cent US tariff imposed this year, according to the Ministry of Foreign Affairs and Trade.
+
+Australia Post data advertised on the dark web
+
+A database said to contain more than 5 million Australia Post customer records has been advertised for sale on the dark web for US$15,000, the ABC reported on Monday. The seller, using the name "KrimCo", is also offering more than 10 million Woolworths records. The ABC verified a sample of the data, but no sale has been confirmed. Australia Post has previously disclosed that salary and superannuation fund details of more than 300,000 staff were also taken.
+
+"We are investigating these claims with the support of the authorities," Australia Post said.
+
+Woolworths online orders still offline
+
+Woolworths' online ordering in Australia remained offline on Tuesday morning, the ABC's markets coverage reported, a week after a cyber attack forced it to shut down its e-commerce systems on 8 December. Woolworths said the attack had cost about $218 million in lost sales over six days, including about $170 million from its Australian supermarkets and $48 million in New Zealand, AAP reported via 1News. There is still no timeline for restoring online services, which carry a large share of home deliveries in the busy pre-Christmas period.
+
+New Zealand trade figures due this week
+
+Exporters will be watching a run of New Zealand data this week, according to interest.co.nz's economic calendar. The Global Dairy Trade auction on Wednesday follows a 3.6 per cent fall at the previous auction. Balance of payments figures are due on Wednesday, and monthly merchandise trade figures follow on Friday, after the previous month's trade deficit of $2.77 billion.
+
+Sources: Reuters via The Star, 13 December 2026; Ministry of Foreign Affairs and Trade; ABC News, 14 and 15 December 2026; 1News (AAP), 14 December 2026; interest.co.nz economic calendar, 11–18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 15 December: Australian dollar falls below 65 US cents, investors lose $25 million in resort collapse`,
+    summary: `The Australian dollar has slipped to its weakest level in more than a year as markets bet the Reserve Bank has finished raising rates. In Victoria, more than 150 investors have lost about $25 million in a failed resort development.`,
+    body: `A weaker Australian dollar, a collapsed resort scheme and a big week for New Zealand economic data lead today's business and cost of living news.
+
+Australian dollar drops below US65c
+
+The Australian dollar fell almost 1 per cent to 64.58 US cents, its weakest level in more than a year, the ABC's markets coverage reported on Tuesday. The ABC said the fall reflected the Reserve Bank keeping its cash rate on hold, with markets now doubting further increases and some expecting the next move to be a cut by the middle of next year, while the US Federal Reserve has been raising rates and drawing money to the United States.
+
+A weaker dollar helps exporters and tourism operators, but it makes imported goods, including fuel, electronics and many groceries, more expensive over time. ASX 200 futures pointed to a slightly lower start to trade on Tuesday, and gold fell 1.7 per cent to US$3,666 an ounce.
+
+Investors lose $25 million in resort collapse
+
+More than 150 Australians have lost about $25 million invested in the Lake Narracan Resort project near Moe in Victoria's Latrobe Valley, the ABC reported. One investor lost $5 million. Another, Ahsan Syed, told the ABC the scheme had seemed "the only way I can build a house in Australia without taking loans".
+
+The developer, Ijaz Ahmad, left Australia in April 2025 and is now in Pakistan. ASIC is investigating him and Star Investment Group Australia, and told the Federal Court that $4.6 million went offshore, including $2.8 million to a Pakistani bank account in Ahmad's name. Ahmad disputes ASIC's figures but has confirmed he paid himself a $2.8 million fee, the ABC said. The court froze his assets in September, and receivers found the company's accounts empty.
+
+Pensioners confused by downsizing rules
+
+Age pensioners say the effect of downsizing on their payments is unclear and confusing, the ABC reported. One Queensland pensioner, 78-year-old Heather Hoare, lost $200 a fortnight after selling her home, until she bought into a retirement village. The family home is exempt from the pension assets test, but leftover sale money counts.
+
+The Department of Social Services says temporary exemptions of two years, and sometimes three, apply to sale proceeds, and more than 35,000 people have used them since 2022. National Seniors Australia chief executive Chris Grice said the system is hard to navigate, particularly online: "We haven't got an easy system."
+
+Big week for New Zealand data
+
+New Zealand's September-quarter GDP figures are due on Thursday, according to interest.co.nz's economic calendar. Westpac senior economist Michael Gordon has forecast growth of 0.5 per cent for the quarter and 1.8 per cent over the year. The BusinessNZ manufacturing index rose to 57.8 last week from 55.6, a sign that factories are busier. Food price figures and the ANZ business outlook are due on Friday.
+
+Sources: ABC News, 15 December 2026; interest.co.nz economic calendar, 11–18 December 2026; Westpac NZ, GDP preview, 9 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'world-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 15 December: Deadly earthquake in north-west China, G20 leaders meet at Trump's Miami club`,
+    summary: `At least 61 people have died after a strong earthquake in China's Gansu province. G20 leaders have gathered at Donald Trump's Doral resort without Vladimir Putin in attendance, and Israel's new government is moving to set up an inquiry into the 7 October attack.`,
+    body: `A deadly earthquake in China, a G20 summit hosted on a Trump golf course, a long-awaited inquiry in Israel and a dispute over a detained Australian campaigner lead today's world news.
+
+Earthquake kills dozens in Gansu
+
+A shallow earthquake struck Huining County in China's north-western Gansu province at 5.13am local time on Monday, killing at least 61 people, Al Jazeera reported. Chinese state media put the magnitude at 5.8, while the US Geological Survey measured it at 5.4. Fifty-nine people died in Gansu and two in neighbouring Ningxia, and hundreds were injured.
+
+More than 6,300 homes were damaged or destroyed, according to the state news agency Xinhua, and rescuers were searching for at least 41 people believed trapped in temperatures around minus 3C. More than 1,000 rescue and medical workers were sent to the area. Al Jazeera noted that the region's thick loess soil and older rural housing make it especially vulnerable to earthquakes.
+
+G20 meets at Trump's Doral resort
+
+G20 leaders are meeting at President Donald Trump's Doral golf resort near Miami for two days of talks expected to cover the Iran conflict, the war in Ukraine, artificial intelligence and energy, the Associated Press reported. Russian President Vladimir Putin is not attending in person, with Foreign Minister Sergey Lavrov leading Russia's delegation.
+
+Ukraine was not invited, with US Secretary of State Marco Rubio saying it did not meet the economic-size criteria for observer status, the AP said. South Africa, a founding member of the G20, was also left out, while Poland, which is not a member, was invited. Prime Minister Anthony Albanese is among the leaders attending.
+
+Israel moves on 7 October inquiry
+
+Israel's new government, led by Prime Minister Gadi Eisenkot, has committed to setting up a state commission of inquiry into the Hamas attack of 7 October 2023 within 14 days of taking office, Reuters reported. The commission would examine the decisions of political, security and civilian authorities before the attack and during the Gaza war, and would have powers to compel testimony and documents. Its members would be chosen by the president of the Supreme Court.
+
+Former prime minister Benjamin Netanyahu, who resisted an independent inquiry while in office, could be called to give evidence, as could Eisenkot, who was military chief of staff from 2015 to 2019, Reuters reported. Netanyahu has rejected blame for the failures. Thousands rallied in Tel Aviv on Saturday both for and against the new government, AFP reported.
+
+Vietnam rejects Australian campaigner's abduction claim
+
+Vietnam has "categorically" rejected allegations that it abducted Melbourne pro-democracy campaigner Hiep Tran from Cambodia, the ABC reported. Vietnam's UN mission in Geneva said Tran and two colleagues entered Vietnam illegally. Tran went missing on 18 September and now faces terrorism charges in Ho Chi Minh City. Witnesses have said masked men forced him into a van in Cambodia, though the ABC could not verify this.
+
+Australia has made more than 50 representations on his case, and Albanese has raised it with Vietnam's prime minister, the ABC said. His wife, Chloe Dang, said Vietnam's account was "just full of lies".
+
+Sources: Al Jazeera, 14 December 2026; Associated Press via KTAR, 12 December 2026; Reuters via Cyprus Mail, 11 December 2026; Ynetnews, 12 December 2026; AFP via The Korea Times, 13 December 2026; ABC News, 15 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 15 December: Minister rejects "cyber crisis" label, Pike River police update due`,
+    summary: `Emergency Management Minister Mark Mitchell says New Zealand is not in a cyber crisis but cannot guarantee defences will hold. Police will give a major update on the Pike River investigation on Wednesday.`,
+    body: `The government's handling of a wave of cyber attacks, a long-awaited update on Pike River and a $7 million database that cannot be used lead today's New Zealand news.
+
+Mitchell rejects talk of a cyber crisis
+
+Minister Mark Mitchell has rejected experts' warnings that New Zealand is in, or close to, a cyber crisis, RNZ reported on Monday. Mitchell, who holds the emergency management portfolio and is an associate national security minister, said he expects artificial intelligence to drive more attacks and could not guarantee that defences would not be breached. He said the government lacks visibility over every company's systems, but is treating the situation like a major natural disaster. "We don't want people to panic," he said.
+
+Caretaker Prime Minister Christopher Luxon said on Friday that the Department of the Prime Minister and Cabinet had met public service leaders, the Public Service Commission and the GCSB, with another meeting due this week, RNZ reported. RNZ reported last week that the National Cyber Security Centre is dealing with about one AI-assisted attack a day.
+
+Pike River update due on Wednesday
+
+Police will hold a media conference in Greymouth on Wednesday to give an update on their long-running investigation into the Pike River Mine disaster, Stuff reported. The explosion in November 2010 killed 29 men.
+
+The investigation was reopened in 2018 and has cost more than $35 million, RNZ reported last month. Police said in November 2024 they were considering possible charges with the Crown Solicitor, and in February this year that the investigation was in its final stages. Families have waited 16 years for a decision. "We are never going to go away until something is done," Bernie Monk, whose son died in the mine, told RNZ.
+
+NZQA cannot use its new $7 million database
+
+The New Zealand Qualifications Authority has paused the use of a new $7 million qualifications database that took more than five years to build, RNZ reported. NZQA switched the Qualifications and Credentials Repository on at the end of September, then found problems connecting it to other systems, including its website and a portal for tertiary institutions.
+
+The developer, Ponteva, says it met all its obligations. "QCR was built to NZQA's defined scope and went live in September 2026," the company said. NZQA warned two years ago that its IT systems were becoming hard to maintain.
+
+Single fathers' benefit case before tribunal
+
+Two fathers who share care of their children equally are challenging a rule in the Social Security Act that allows only one parent to receive Sole Parent Support, RNZ reported. Their case, brought by the Office of Human Rights Proceedings, argues the rule discriminates on the basis of family status. The Crown told the Human Rights Review Tribunal on Monday that the alternatives would be expensive and unfair.
+
+RNZ job cuts shelved
+
+RNZ has agreed not to go ahead with proposed changes, including job cuts, in four of its teams, Stuff reported, after unions withdrew a case they had taken to the Employment Relations Authority.
+
+Sources: RNZ via Otago Daily Times, 14 December 2026, 18 November 2026 and 11 December 2026; RNZ, 11 and 14 December 2026; Stuff, 14 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
+    slug: 'australia-today-news-roundup-15-december-2026',
+    publishedAt: '2026-12-14T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 15 December: Building rules could be loosened to cut home costs, climate report flags humid heat`,
+    summary: `The federal government is considering lower energy and accessibility standards for new homes, and the national State of the Climate report warns that humid heat is a growing danger. Victoria's electoral commission has refused One Nation's request for a recount in Melton.`,
+    body: `Housing costs, a warming climate and the aftermath of the Victorian election lead today's Australian news.
+
+Building standards under review to cut costs
+
+The federal government is considering lowering energy and accessibility requirements in the National Construction Code to make new homes cheaper to build, the ABC reported on Tuesday. An options paper seen by the ABC canvasses making laundry connections optional, removing requirements such as ramps and wider hallways, and cutting the energy rating for homes under 80 square metres from 7 stars to 5 or 6. No decisions have been made, and consultation runs until mid-January.
+
+The Productivity Commission estimates the code adds between $135,000 and $320,000 to the cost of a new house, the ABC said. Housing Minister Clare O'Neil supports giving builders more flexibility, while disability advocates oppose any step back. "The current standards shouldn't go backwards," said Megan Spindler-Smith of People With Disability Australia. The opposition has promised to cut the code to 80 pages.
+
+Climate report card warns of humid heat
+
+Australia has warmed by about 1.59C since 1910, according to the latest State of the Climate report from the Bureau of Meteorology and CSIRO, reported by the ABC. Ocean temperatures have risen about 1.08C since 1900, with records set in 2024 and 2025. The report singles out humid heat, which makes it harder for the body to cool down, as a major risk, with days of extreme humid heat increasing sharply since the 1980s, mostly in northern Australia.
+
+"Humid heat is particularly significant for human health," the bureau's Blair Trewin told the ABC. The report also noted that November was the first calendar month on record more than 2C above pre-industrial levels.
+
+No recount in Melton
+
+The Victorian Electoral Commission has refused One Nation's request for a recount in the seat of Melton, the ABC reported. Candidate Matthew Katselis had pointed to a 154-vote gap between the second and third-placed candidates. Electoral Commissioner Sven Bluemmel said there were no close or critically small margins: "The results were clear, and so therefore I've declined that."
+
+Liberal Jarrod Bingham won Melton, and the Coalition holds 74 of the 88 seats in the Legislative Assembly. The Greens won nine seats. All seats are expected to be formally declared by Thursday at the latest.
+
+First Nations groups plan Treaty rally
+
+First Nations groups in Victoria are organising against the new Liberal-National government's plan to repeal the state's Treaty, signed in December 2025, SBS reported. Premier Jess Wilson says repeal will save $1 billion over a decade. A rally is planned at Parliament House on 21 December, and the Greens, now the official opposition, have vowed to defend the Treaty.
+
+K'gari dual name under consultation
+
+The Queensland government has opened public consultation on adding "Fraser Island" back to the name of K'gari, the ABC reported. The island was renamed K'gari in 2023. Tourism Minister Andrew Powell cited people still searching for "Fraser Island" online, but the Butchulla Aboriginal Corporation says it was not consulted. Submissions close on 21 January 2027.
+
+Sources: ABC News, 14 and 15 December 2026; SBS/NITV (AAP), 14 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), selected by Downunder Voices.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-15-december-2026',
+    author: 'Downunder Voices Desk'
+  },
+  {
     slug: 'christmas-food-bank-surge-fix-the-safety-net-not-just-the-queue-2026',
     publishedAt: '2026-12-13T21:30:00.000Z',
     category: 'editorial-view',
