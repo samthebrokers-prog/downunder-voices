@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '15 December 2026',
+    image: '/editorial-cartoons/2026-12-15-dressed-at-sixteen.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a hot afternoon at a farmhouse near Bega on the NSW South Coast: a fictional man, sweating and red-faced, still wears the beanie, scarf, puffer jacket and ugg boots he put on that morning over a singlet and shorts, fanning himself with a folded newspaper and holding a mug of tea, and says, I got dressed at sixteen degrees; a fictional woman in a wide sun hat and floral sundress holds out a glass of iced water and asks, why are you still in the beanie, love? Between them a Hills hoist holds a day of washing labelled by the hour — a woolly jumper at 7 am, a flannel shirt at 10 am, a T-shirt at noon, a singlet at 2 pm and swimmers at 3 pm. A weatherboard house with a shaded verandah, a dial thermometer reading 39 degrees, an electric fan, a jumper left on a cane chair and a kelpie lying flat in the shade fill the left, while dairy cows rest under a gum tree in the paddock beneath a blazing sun; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Bega: 16 degrees at breakfast. 39 by afternoon tea',
+    headline: 'Bega: 16 degrees at breakfast, 39 by afternoon tea',
+    summary:
+      'ABC News reported on 14 December that the NSW heatwave rolled on, with Bega on the South Coast climbing from 16C to 39C within a few hours on Sunday and parts of western NSW reaching the low to mid 40s. The cartoon imagines a South Coast household where the morning outfit simply could not keep up with the afternoon.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238',
+    sourceLabel: 'ABC News — NSW heatwave continues, with Bega jumping from 16C to 39C in a few hours',
+    question: 'How do you dress for a day that starts cool and ends scorching? Tell us below.',
+  },
+  {
     date: '14 December 2026',
     image: '/editorial-cartoons/2026-12-14-found-a-texta.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a suburban Australian backyard on a summer Sunday: a fictional dad in a striped polo, apron, shorts and thongs, sunglasses pushed up on his head, stands at a gas barbecue of sausages with a spatula and points his tongs at his teenage son, asking, son… is that texta on your top lip? The fictional teenager, in a backwards cap, T-shirt, board shorts and sneakers, sits on an esky with his phone and a big handlebar moustache drawn on in black texta, and replies, just in case the app ever asks, Dad; a close-up of the phone shows a feed saying welcome back. Behind them two younger children play backyard cricket with a wheelie bin for a wicket, beside a weatherboard house, a rainwater tank, a Hills hoist with washing, a paling fence, agapanthus and a gum tree, while a kelpie watches the sausages; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says One year on: some kids found the backyard. Some found a texta',
