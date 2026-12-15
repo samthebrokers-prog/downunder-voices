@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '16 December 2026',
+    image: '/editorial-cartoons/2026-12-16-rego-label-windscreen.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon outside a corrugated-iron country garage in rural New Zealand: an old, dented ute faces the viewer, its windscreen almost completely papered over with dozens of old rego labels from 87 to 26, leaving only a small cracked peephole; a fictional mechanic in a cap and striped overalls reaches out with a scraper and says, no more rego labels! I’ll scrape these off; a fictional bearded farmer in a wide-brimmed hat, checked shirt, shorts and gumboots holds up his palm and replies, easy! They’re all that’s holding the glass in. A black-and-white farm dog peers over the cab, with snowy mountains, pines, sheep, a wire fence, a cabbage tree and a flax bush behind; the number plate reads STUKON, the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Rego labels go in March. The windscreen may follow',
+    headline: 'Rego labels go in March. The windscreen may follow',
+    summary:
+      '1News reported on 15 December that New Zealand drivers will no longer have to display a printed rego label on the windscreen from 1 March 2027, although the vehicle’s rego must still be current and a label can be requested at renewal. The cartoon imagines a well-loved farm ute where decades of old labels have become part of the structure.',
+    sourceUrl: 'https://1news.co.nz/2026/12/15/drivers-can-soon-ditch-the-rego-label-from-their-windscreens',
+    sourceLabel: '1News — printed rego labels will no longer be required on New Zealand windscreens from March 2027',
+    question: 'What’s the oldest thing still stuck to your windscreen? Tell us below.',
+  },
+  {
     date: '15 December 2026',
     image: '/editorial-cartoons/2026-12-15-dressed-at-sixteen.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a hot afternoon at a farmhouse near Bega on the NSW South Coast: a fictional man, sweating and red-faced, still wears the beanie, scarf, puffer jacket and ugg boots he put on that morning over a singlet and shorts, fanning himself with a folded newspaper and holding a mug of tea, and says, I got dressed at sixteen degrees; a fictional woman in a wide sun hat and floral sundress holds out a glass of iced water and asks, why are you still in the beanie, love? Between them a Hills hoist holds a day of washing labelled by the hour — a woolly jumper at 7 am, a flannel shirt at 10 am, a T-shirt at noon, a singlet at 2 pm and swimmers at 3 pm. A weatherboard house with a shaded verandah, a dial thermometer reading 39 degrees, an electric fan, a jumper left on a cane chair and a kelpie lying flat in the shade fill the left, while dairy cows rest under a gum tree in the paddock beneath a blazing sun; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Bega: 16 degrees at breakfast. 39 by afternoon tea',
