@@ -31,6 +31,524 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'whatever-police-say-about-pike-river-nz-needs-corporate-homicide-law-2026',
+    publishedAt: '2026-12-15T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Whatever police say about Pike River today, New Zealand still needs a corporate homicide law`,
+    summary: `Sixteen years after 29 men died at Pike River, families are due to hear from police at 1pm. Whatever the answer, the law itself still has a hole in it, and Labour's plan for a corporate homicide offence is the way to close it.`,
+    body: `At 1pm today, on the West Coast, police are due to tell the Pike River families where their investigation has landed. The families have waited 16 years. Twenty-nine men went to work on 19 November 2010 and did not come home. Their average age was 36.
+
+This column is not about what police will say. It was written before the announcement, and if anyone is charged, questions of guilt belong to a court and to nobody else. It is about something that will be true this afternoon either way. New Zealand still has no specific offence that fits a workplace death caused by the failures of an organisation, and the law that protects people at work is about to get weaker.
+
+What we already know
+
+The facts on the public record are stark. The Royal Commission that reported in 2012 found that production had been put ahead of safety. As RNZ recounted in a report carried by the Otago Daily Times on 15 December, the commission recorded 21 reports of methane at explosive levels in the 48 days before the explosion, and another 27 reports of lower but still dangerous levels.
+
+What followed was a second failure, this time of accountability. Charges against the company's former chief executive were dropped in 2013 after more than $3 million was paid to families and survivors. In 2017 the Supreme Court ruled that arrangement unlawful. The mine was sealed in 2016, re-entered in 2019, and police reopened their investigation in 2018. They had hoped to decide on prosecutions by the end of 2023.
+
+Anna Osborne, whose husband Milton died in the mine, put it this way to RNZ: "29 men were killed in their workplace and no one has been held to account."
+
+A gap the size of a boardroom
+
+Why is it so hard? Partly because of how our law thinks about blame. Manslaughter under the Crimes Act is built around individuals. It asks which person did, or failed to do, the thing that killed someone. In a large organisation the honest answer is often that many people each made a decision that looked small from where they sat. Nobody feels responsible, and the law struggles to say who is.
+
+The alternative is the Health and Safety at Work Act 2015, passed in the wake of Pike River. Its most serious offence is reckless conduct. According to the news site Newswire, that carries a maximum fine of $3 million for a company, and up to five years in prison or a $600,000 fine for an individual.
+
+Those are not trivial penalties. But they describe a breach of safety rules, not a death.
+
+What Labour has proposed
+
+In September Labour promised to change that. RNZ reported that its policy would create an offence of corporate homicide, with a maximum sentence of life imprisonment for individuals and fines of up to $10 million for companies. The test would have clear steps: there was a legal duty of care, somebody was exposed to a risk of death or serious injury, and that person then died.
+
+"We have some of the highest workplace deaths in the developed world," said Labour's workplace relations spokesperson, Jan Tinetti.
+
+Sonya Rockhouse, who lost her son Ben at Pike River, called the policy "fantastic". She has campaigned for it for years.
+
+It is not a radical idea. Britain has had a corporate manslaughter offence since 2008. RNZ reported that it has produced 30 convictions in that time. That number should reassure nervous employers. Thirty in 18 years is not a witch hunt. It is a law kept for the worst cases, and its greatest value may be in the meetings where somebody now thinks twice.
+
+Labour should be honest about its own record too. Newswire notes that a corporate manslaughter offence was under consideration in 2019, when Labour was in government, and nothing was passed. Labour MP Camilla Belich put a member's bill into the ballot in 2024, and the party's new policy builds on it. Families are entitled to say it should have come sooner. That is an argument for getting on with it, not for dropping it.
+
+Meanwhile, the rules are being loosened
+
+Here is the part that should worry anyone who works with their hands. While the families were waiting for an answer, the National-led government was rewriting the safety law that Pike River gave us.
+
+Its Health and Safety at Work Amendment Bill passed in July and takes effect on 1 April 2027, Newswire reported. It narrows the duties of employers to focus on critical risks, the ones that can kill or seriously harm people. According to the union E tū, businesses with fewer than 20 workers will no longer have to manage risks that are not classed as critical, and companies will be able to meet their duties by following codes of practice written by their own industries.
+
+That sounds tidy on paper. In real workplaces, serious harm often grows out of things that did not look critical the week before. Small firms are also where people are least likely to have a union delegate, a safety manager or the confidence to speak up.
+
+New Zealand records roughly 60 to 80 work-related deaths a year, according to figures cited by Newswire. Over 16 years, at that rate, around a thousand families have had the same knock at the door.
+
+What the next government should do
+
+We do not yet have a new government. National is still negotiating with ACT, New Zealand First and Opportunity. That makes this the right moment to ask for three things.
+
+First, stop the clock on the April changes. The weaker rules are not yet in force. A new Parliament can delay or repeal them before they do any harm, and Labour has already promised to repeal them.
+
+Second, pass a corporate homicide law. It needs a majority, not a particular prime minister. Opportunity could back a bill of this kind from inside or outside a coalition, and nobody could call it extreme when Britain has lived with one for 18 years.
+
+Third, pay for enforcement. A new offence means little if investigators are too few to gather evidence while it is fresh. Pike River shows what happens to a case, and to the people waiting on it, when answers take 16 years.
+
+The other side
+
+The government's case deserves a fair hearing. Workplace Relations and Safety Minister Brooke van Velden, of ACT, says the changes are commonsense, that they give businesses more certainty, cut compliance costs and will improve safety by concentrating effort on what matters most. Many small employers do find the present rules confusing, and fear of getting paperwork wrong is not the same as keeping people safe. There is also a reasonable worry that tougher criminal law can make people defensive, so that mistakes are hidden. Van Velden's colleague Paul Goldsmith said in 2024, as justice minister, that a corporate manslaughter law was not on the government's agenda.
+
+Clearer guidance for small firms is a good idea. It does not require lower duties. And a homicide offence aimed at the gravest failures leaves an honest employer with nothing to fear. As Tinetti herself said, the vast majority of businesses do what is best for their workers.
+
+After one o'clock
+
+The families may get news today that they have hoped for, or news that breaks their hearts again. Either way, they have already given this country a great deal. Their persistence got the mine re-entered and the investigation reopened.
+
+What they cannot do is write the law. That is Parliament's job. The next time people die at work because an organisation failed them, their families should not need 16 years, a Supreme Court ruling and a national campaign just to find out whether anybody will answer for it.
+
+Sources: RNZ via Otago Daily Times, "Pike River families 'feeling bloody anxious' ahead of police update", 15 December 2026; RNZ via 1News, "Labour's corporate homicide policy welcomed by Pike River families", 18 September 2026; Newswire, "Labour promises a corporate homicide law", 19 September 2026; E tū via Scoop, "Labour commits to better health and safety law at E tū campaign launch", September 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/whatever-police-say-about-pike-river-nz-needs-corporate-homicide-law-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'blacked-out-lng-papers-public-paying-the-bill-deserves-to-read-it-2026',
+    publishedAt: '2026-12-15T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Three-quarters of the gas terminal papers are blacked out. If we are paying the bill, we should be able to read it`,
+    summary: `Cabinet papers on the Taranaki gas import terminal have been released with the costs, the alternatives and the risks hidden. No government should sign a deal this size behind black ink.`,
+    body: `Imagine a builder asking you to sign for a house. You ask the price. He says it is confidential. You ask what other designs he looked at. Also confidential. You ask what could go wrong, and he hands you a page of solid black ink.
+
+That is roughly how the public is being treated over the plan to import liquefied natural gas, or LNG, through Port Taranaki.
+
+What was released, and what was not
+
+The Ministry of Business, Innovation and Employment has released the Cabinet papers that ministers considered in late September. RNZ, in a report published by 1News today, counted almost 160 pages. About three-quarters of the material of any substance is redacted. Nearly half the pages are blacked out completely.
+
+What is missing is exactly what a reader would look for. RNZ found the full financial case withheld, along with the revised shortlist of options, the delivery risks, the updated modelling and even the section on next steps.
+
+What survived the black pen is mostly the sales pitch. The papers say imported LNG "remains the strongest available transitional solution". They also admit that "significant uncertainties remain that this business case is unable to answer". We are told there are uncertainties. We are not told what they are.
+
+"So much of it is redacted that it's hard to follow," said Laura MacKay, acting executive director of Lawyers for Climate Action. Green MP Francisco Hernandez said the ministry appeared to be "cherry-picking" what it released.
+
+This is not small change
+
+Earlier assessments put the cost at up to $2.7 billion, RNZ reported, based on a lease of $180 million a year for 15 years. The current figure is one of the things we are not allowed to see. Whether the money comes through taxes or power bills, it comes from the same households.
+
+There is a pattern here as well. Earlier modelling that found a "low need" for LNG came out only after complaints by Lawyers for Climate Action and RNZ. When the most awkward evidence is the hardest to get, people will draw their own conclusions.
+
+And the case for hurrying is getting weaker. A study by Concept Consulting, commissioned by the big power companies, says the risk of shortages in dry years is "receding, not increasing". Another, by Sapere for the Electricity Authority, found a real gap if 2026 or 2027 is dry, but one that shrinks to about a third of the size the terminal was meant to cover from 2028. Newswire reports that 2028 is the earliest LNG could arrive. We could be buying an umbrella that gets delivered after the rain.
+
+What should happen now
+
+Ministers agreed before the election not to sign a contract until after it. No new government has been formed, so there is still time to do this properly.
+
+Labour and the Greens opposed the terminal, and Opportunity leader Qiulae Wong called for the plans to be reversed during the campaign. Opportunity is now at the negotiating table with National. It does not even have to win the argument about gas to win this one. It can simply insist that no contract is signed until the financial case, the alternatives and the risks are published.
+
+Some details do need protecting while a deal is being negotiated. A bidder's exact price is one. But the total cost to the public, the list of alternatives and the forecast of how much gas we will need are not trade secrets. They are the reasons for the decision.
+
+The next government should go further and tighten the Official Information Act, so that for any very large public commitment the business case is published before the contract is signed, with each redaction explained in plain words.
+
+The other side
+
+The ministry says it has tried to balance openness against the risk of harming live negotiations, and that is a legitimate duty. Supporters of the terminal make a serious point about supply, too. Gas production is falling. Newswire reported that a Gas Industry Company study put the cost of doing nothing at about $2 billion a year in lost output and around 10,000 jobs. Taranaki has already felt that pain, and its workers deserve a plan.
+
+But if the case is that strong, it should survive daylight. A government confident in its numbers would want us to see them. Until it shows them, the answer from anyone at the negotiating table should be a polite and firm no.
+
+Sources: RNZ via 1News, "Crucial information about proposed LNG terminal kept hidden from public", 16 December 2026; Newswire, "LNG terminal Cabinet papers released mostly blacked out", 16 December 2026; The Spinoff, "The government's controversial plan to build an LNG terminal in Taranaki, explained", 21 October 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/blacked-out-lng-papers-public-paying-the-bill-deserves-to-read-it-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'bondi-gun-reform-stalled-labor-premiers-should-finish-the-job-2026',
+    publishedAt: '2026-12-15T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A year after Bondi, gun reform has stalled in most states. Labor should use next week's national cabinet to finish the job`,
+    summary: `Leaders promised strong and decisive action on guns within a day of the Bondi attack. A year on, only NSW and the ACT have joined the national buyback. National cabinet meets next week, and guns should be on the agenda.`,
+    body: `Less than 24 hours after the Bondi Beach attack on 14 December last year, Anthony Albanese and the premiers met and made a promise. They agreed, in their own words, that "strong, decisive and focused action was needed on gun law reform".
+
+This week Australia marked one year since that terrible evening. It is a fair time to ask what became of the promise.
+
+The scorecard
+
+The ABC's Tom Lowrey has set it out, and it makes uncomfortable reading. Only New South Wales and the ACT have joined the national gun buyback. Only those two have brought in new limits on how many guns one person can own. Western Australia already had limits and had run its own buyback before the attack. Everywhere else, caps were turned down.
+
+There has been progress, and it should be counted. Federal laws passed in January restrict some firearm imports and let agencies share more intelligence when someone applies for a licence. Every state has signed up to that sharing. But the national firearms register, the simple idea that police anywhere should be able to see who owns what, will not be working until mid-2028.
+
+After Port Arthur in 1996, a conservative prime minister and state leaders of both colours got it done, and Australians handed in more than half a million guns. This time the politics beat the policy.
+
+Labor cannot blame everyone else
+
+It would be easy to write this as a story about conservative obstruction, and there was plenty. The Coalition and One Nation opposed the federal laws. The Nationals rejected gun reform from the start. The Queensland and Northern Territory governments refused to join the buyback.
+
+But Labor governments said no as well. South Australia's Peter Malinauskas told a shooters' association in February that his government had no plans to change firearms laws. In Victoria, the ABC reported, a review ordered by then premier Jacinta Allan recommended a limit of four guns. She rejected it in May, and Labor lost office in November anyway.
+
+Those who want safer gun laws have to say this clearly to their own side. A reform you drop because you are nervous is still a reform you dropped.
+
+Why limits matter
+
+There are now more than four million legally owned guns in Australia, about 25 per cent more than at the time of Port Arthur, according to the ABC. That is an average of 4.4 for each licence holder. Another 323,000 or so are thought to be on the illegal market, and most of those started out as legal guns.
+
+That last point is the one that matters. Most gun owners are careful and law-abiding. But every extra gun in a suburban cupboard is another that can be stolen, sold on or picked up at the worst possible moment.
+
+The NSW model is hardly extreme. It allows four guns for most licence holders and ten for farmers and sport shooters. A farmer with feral pigs to control can still do the job. "The evidence is in favour of limits on the number of guns," said Roland Browne of Gun Control Australia.
+
+What Labor should do
+
+Albanese has called a national cabinet meeting for next week on artificial intelligence and cyber attacks. Those are urgent. Guns should be added to the list, with three practical offers.
+
+Pay more of the bill. The buyback is split evenly between Canberra and the states. The Northern Territory refused over cost, Tasmania is still haggling, and the ACT joined after it got a better deal. If money is the obstacle, the Commonwealth can remove it.
+
+Bring the register forward. Mid-2028 is too slow for a database.
+
+And ask South Australia to go first. Malinauskas won a landslide in March. If a Labor premier with that much support cannot back a limit of four guns, or ten for farmers, who can?
+
+The other side
+
+Opponents argue that tighter laws punish people who have done nothing wrong. Tasmania's government said caps "only penalise law-abiding firearms owners", and former Liberal leader Sussan Ley argued that the real issue exposed by Bondi was antisemitism, not guns. She was right that antisemitism must be confronted, and no gun law will do that alone. Rural Australians are also right to want rules written by people who understand life on the land.
+
+But a country can fight hatred and limit weapons at the same time. One year ago every leader in the country seemed to agree on that. The families of Bondi were not promised a discussion. They were promised action, and most of the country is still waiting for it.
+
+Sources: ABC News, "Inside the failed push to reform national gun laws after Bondi", 16 December 2026; ABC News, federal politics live blog, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/bondi-gun-reform-stalled-labor-premiers-should-finish-the-job-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 16 December: Spinners called in for Adelaide Test, McGrath takes five as Australia beat Sri Lanka`,
+    summary: `Australia and New Zealand have both added spin bowlers before the second Test starts in Adelaide on Thursday. Tahlia McGrath's first international five-wicket haul set up an Australian win in Sri Lanka.`,
+    body: `Spin and heat are the talking points before the second trans-Tasman Test, while Australia's women have started their one-day series in Sri Lanka with a win.
+
+Spin options added for Adelaide
+
+Australia and New Zealand have both changed their squads for the second Test, which runs from Thursday 17 to Monday 21 December at Adelaide Oval. Australia have called up spinners Mitchell Swepson and Matthew Kuhnemann after Corey Rocchiccioli broke his right index finger while fielding in Perth, Cricket Times reported. Rocchiccioli had taken four wickets in the first innings of his debut.
+
+"We are disappointed for Corey and hopefully he is back soon," said selection chair George Bailey. Josh Hazlewood and Michael Neser could also come into the side.
+
+New Zealand have added left-arm spinner Ajaz Patel. Mitchell Santner, who is recovering from a hand injury, and Blair Tickner, who has a hamstring problem, are being monitored. The first Test of the four-match series was drawn.
+
+A hot day and a tough record for the Black Caps
+
+The Black Caps were finishing a short preparation on Wednesday with the temperature in Adelaide forecast to reach 39C, NZCity reported. They planned another look at the pitch before settling on a side.
+
+New Zealand have never won a Test at Adelaide Oval. They came close in 2015, when Australia got home by three wickets chasing 187. BJ Watling, who played in that match, is now the team's batting coach.
+
+McGrath's five wickets sink Sri Lanka
+
+Tahlia McGrath took 5 for 14 as Australia beat Sri Lanka by five wickets in the first of three one-day internationals in Dambulla, AAP reported. It was her first five-wicket haul for Australia, and she added 30 with the bat.
+
+Sri Lanka were bowled out for 193 in a match cut to 45 overs a side by a wet outfield. Vishmi Gunaratne made 87 from 99 balls and Kaushini Nuthyangana 50. Phoebe Litchfield then hit 59 from 41 balls and Ellyse Perry was unbeaten on 42, as Australia reached 5 for 195 in the 31st over. Captain Sophie Molineux hit the winning boundary. Australia have never lost a women's one-day international to Sri Lanka.
+
+Fowler's goal confirmed
+
+Matildas forward Mary Fowler has officially ended her goal drought for Manchester City. The ABC reported that she had to wait 48 hours for the Women's Super League to confirm that the goal, scored against Crystal Palace, was hers.
+
+Steven Adams shines for Houston
+
+New Zealand basketballer Steven Adams had his best game of the NBA season on Tuesday, NZ time, with 13 rebounds in 18 minutes for the Houston Rockets, 1News reported. He also stole the ball from Jalen Brunson, the Most Valuable Player of the NBA Finals, and ran the length of the court for a dunk that spread quickly online.
+
+It was not enough for the win. Houston lost 117-113 to the New York Knicks, and coach Ime Udoka was sent off in the second quarter for arguing with officials. Adams has played in 11 of his team's 26 games as he comes back from ankle surgery, and his minutes are expected to stay limited ahead of the playoffs.
+
+Sources: Cricket Times, 15 December 2026; NZCity (Newstalk ZB), 16 December 2026; AAP via Yahoo News Australia, 15 December 2026; ABC News, 16 December 2026; 1News, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 16 December: Canterbury forest fire contained, Cyclone Yani damages homes in the Cook Islands`,
+    summary: `Firefighters have contained a 150-hectare blaze in Eyrewell Forest as fire restrictions begin across much of Canterbury. In the northern Cook Islands, homes have been damaged on Pukapuka and Nassau, but no injuries have been reported.`,
+    body: `A day of better news for Canterbury firefighters, damage in the northern Cook Islands and a heated council meeting in New Plymouth lead today's community news.
+
+Eyrewell Forest fire contained
+
+The fire in Eyrewell Forest, north-west of Christchurch, has been contained after burning about 150 hectares, 1News reported on Wednesday. Bulldozers and diggers were being used to uncover deep hot spots, with aircraft on standby.
+
+Fire and Emergency assistant national commander Ken Cooper said crews had "done an amazing job over the last 24 hours". Firefighters were also called on Tuesday to large vegetation fires at Fernside and Swannanoa, a shed fire at a pig farm in Medbury and a grass fire that closed State Highway 83 in the Waitaki District.
+
+From 8am on Wednesday, fire restrictions apply in the Kaikōura, Hurunui, Waimakariri and Selwyn districts and in Christchurch. Cooper said that in dry El Niño conditions people "cannot afford to be complacent". Anyone planning a fire outdoors should check the rules for their area first.
+
+Cyclone Yani damages homes in the Cook Islands
+
+Cyclone Yani has weakened to category 2 but has left widespread damage to homes and buildings on Pukapuka and Nassau, in the northern Cook Islands, 1News Pacific correspondent Barbara Dreaver reported. It was a category 3 storm when it hit, according to posts by residents. Gusts of up to 155km/h were recorded.
+
+No injuries have been reported. A state of emergency remains in place on both islands, and the slow-moving storm means destructive winds have lingered. The news matters to many families in New Zealand and Australia who have relatives on the islands.
+
+Heavy rain watch for the central North Island
+
+Parts of the North Island face the opposite problem to Canterbury. MetService issued a heavy rain watch from 1pm to 11pm on Wednesday for Waikato, Waitomo, Taumarunui, northern Taranaki, Taupō and Bay of Plenty, 1News reported.
+
+The forecaster said "localised downpours and thunderstorms" were possible and that there was a moderate chance of the watch becoming a warning.
+
+New Plymouth councillor sent out over marae grants
+
+ACT councillor Damon Fox was ordered out of a New Plymouth District Council meeting for 15 minutes on Tuesday, 1News reported. He had proposed doubling a planned cut to marae development and insurance grants from $37,000 to $74,000, arguing that local iwi organisations hold $379 million in assets.
+
+Councillor Gina Blackburn said those organisations are separate from local marae. When Mayor Max Brough told Fox to withdraw his repeated claim, he answered, "No, I won't."
+
+The council is trying to close a gap of $20 million a year. It voted to consult the public on the $37,000 cut and on trimming a partnership fund for mana whenua to $350,000 a year. Final decisions are due in 2027.
+
+Severe heat in northern South Australia
+
+Northern parts of South Australia remain in a severe heatwave, the ABC reported on Wednesday, with health warnings about warm nights that give people little chance to cool down.
+
+Sources: 1News, 16 December 2026; ABC News, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 16 December: Six in hospital after IV "wellness" drips, NT child protection changes under fire`,
+    summary: `Australia's medicines regulator has issued a safety alert after six people were hospitalised following intravenous "wellness" infusions. In the Northern Territory, the National Indigenous Children's Commissioner says her advice on child protection changes was refused.`,
+    body: `Health regulators are warning about a fashionable treatment, the Northern Territory is accused of shutting out experts, and new figures show how many New Zealanders drown alone.
+
+Safety alert over IV infusions
+
+At least six people in New South Wales and Victoria have been hospitalised after receiving intravenous "wellness" infusions, the ABC reported. The Therapeutic Goods Administration has issued a public safety alert and is investigating with state and territory health departments. It says more cases may be found.
+
+Early reports suggest the infusions contained glutathione, an antioxidant, in vials prepared by pharmacies. Products made up this way, known as compounded medicines, are not checked by the regulator in the way ordinary medicines are.
+
+"We haven't assessed the unapproved products used in these infusions for safety, quality or effectiveness," said the regulator's chief medical adviser, Robyn Langham. She said there was little evidence for many of the advertised benefits. The drips are promoted for energy, immunity and anti-ageing and can cost hundreds of dollars a session.
+
+The ABC noted that the United States regulator reported in August that at least 30 people had become ill after compounded glutathione injections. The Australian regulator's advice is that anyone who develops symptoms after an infusion should seek urgent medical care.
+
+NT accused of shutting out child protection experts
+
+The National Indigenous Children's Commissioner, Sue-Anne Hunter, says the Northern Territory government refused to consider her submission on planned changes to child protection laws, the ABC reported. She called it "a failure of transparency". Hunter says she was one of several experts and organisations left out of what the government called a targeted consultation.
+
+The changes follow an independent review ordered after the death of a five-year-old child in Alice Springs in May. It found extensive failings in the children and families department and called for a "system-wide reset". The government has since flagged changes that include limiting the powers of the courts and reforming care plans and family visits.
+
+Ben Grimes, head of the North Australian Aboriginal Justice Agency, accused the government of "cherrypicking" submissions. Child Protection Minister Robyn Cahill had earlier said the consultation paper was first sent out in error with only three business days to respond, and extended the deadline to three weeks. Submissions close on Friday. The government did not respond to the ABC's questions.
+
+More than 400 New Zealanders drowned alone in a decade
+
+Water Safety New Zealand is urging people to take a friend when they go in or on the water, 1News reported. Its figures show 405 people who died in preventable drownings between 2016 and 2025 were alone. Men aged 55 to 64 were the largest group, with 72 deaths, up 20 on the decade before.
+
+People who were alone made up 54 per cent of drownings last year, and the figure so far this year is 60 per cent. Swimming was the most common activity, and a growing number of deaths involved fishing from land and diving.
+
+"You are so much safer with someone with you," said chief executive Glen Scanlon. Waikato fisherman Will Fransen told 1News he trod water for more than 24 hours after a marlin pulled him off his boat near the Coromandel in January 2024. He was not wearing a lifejacket. He now wears one, takes a mate and tells people where he is going.
+
+Sources: ABC News, 15 and 16 December 2026; 1News, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 16 December: Australia-EU trade deal to be signed by March, dairy prices fall 3 per cent`,
+    summary: `Anthony Albanese says the long-awaited trade deal with the European Union will be signed in Brussels in the first quarter of 2027. Global dairy prices have dropped again at the last auction of the year, with butter at its lowest since 2020.`,
+    body: `A date range for Australia's deal with Europe, a soft finish to the year for dairy and a new US agreement with Vietnam lead today's trade news.
+
+Australia and the EU agree on timing
+
+Australia's free trade agreement with the European Union will be signed before the end of March, Prime Minister Anthony Albanese said after meeting European Commission President Ursula von der Leyen at the G20 summit in Miami. AAP reported that the signing will take place in Brussels, though no exact day has been set.
+
+The deal is valued at $10 billion and would give Australian exporters tariff-free access to a market of more than 450 million people. European goods should also become cheaper in Australia. "It will put downward pressure on inflation in Australia," Albanese said.
+
+Parliaments on both sides still have to ratify the agreement. The Coalition opposes it because of the effect on farmers, but the Greens have agreed to support it, which gives the government the Senate numbers it needs. Talks began in 2018 and stalled more than once, over beef access and over food names such as prosecco and feta.
+
+Dairy prices slip at the final auction of 2026
+
+Prices fell 3 per cent at the year's last Global Dairy Trade auction, Farmers Weekly reported on Wednesday, after a 3.6 per cent drop earlier in December. Butter fell 2.6 per cent to US$3,835 a tonne, its lowest since 2020. Whole milk powder, the product that matters most to New Zealand farmers' incomes, fell 3.3 per cent to US$3,715, and skim milk powder lost 4.3 per cent.
+
+NZX dairy analyst Rosalind Crickett said supply of milk fat products was outstripping demand. Milk production has held up well across the Southern Hemisphere despite earlier worries about El Niño.
+
+The year as a whole was still a good one. The auction's price index ended 15 per cent higher than in mid-December 2025, and Farmers Weekly said the market continued to support forecasts of a $10 farm gate milk price. The next auction is on 5 January.
+
+US and Vietnam sign a deal
+
+The United States and Vietnam signed a trade agreement on the sidelines of the G20, the Associated Press reported via 1News. President Donald Trump said Vietnam would remove tariffs on almost all American goods. Vietnam will also buy more than US$2.6 billion of US farm products, and a Vietnamese airline will buy more than 20 Boeing 777s for US$13.2 billion.
+
+Neither side said what tariff Vietnam's own exports will face. For Australian and New Zealand farmers, the purchases are worth watching, because American products will be competing with theirs in a fast-growing market.
+
+What shippers should know before Christmas
+
+Freight rates from China to Australia and New Zealand eased 3.3 per cent in the week to 4 December, according to a market update from freight forwarder Seabridge. It reported that ships were waiting 24 to 48 hours at Australian ports, with Melbourne the slowest, and that some services will skip Brisbane, Sydney or Fremantle over the Christmas period.
+
+In New Zealand, the rail line between Palmerston North and Wellington closes from 25 December to 4 January, and Auckland rail restrictions run from 27 December to 9 January. Terminal charges change on 1 January at major Australian ports and at Auckland's Fergusson terminal. Importers with urgent stock should confirm their bookings now.
+
+Sources: AAP via Yahoo News Australia, 15 December 2026; ABC News, 16 December 2026; Farmers Weekly, 16 December 2026; Associated Press via 1News, 15 December 2026; Seabridge, Global Logistics Market Update, 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 16 December: Australian homes lose $500 billion in value, shoppers a little less gloomy`,
+    summary: `Australian home values have fallen 5.8 per cent in a year, wiping about $500 billion from the market. Consumer confidence has lifted from four-year lows, and New Zealand farm technology company Halter is now valued at $9.7 billion.`,
+    body: `Falling house prices, a small lift in confidence and a big New Zealand technology success lead today's business news.
+
+Housing market sheds $500 billion
+
+The total value of Australian homes fell from $12.2 trillion to $11.7 trillion in the year to November, the ABC reported, using figures from property data firm Cotality. Average values dropped 5.8 per cent, after growing 7.5 per cent the year before. Sydney had the biggest annual fall at 11.7 per cent. Over the latest three months, Brisbane fell 7.5 per cent and Perth 7.2 per cent, while Darwin rose 7.8 per cent.
+
+Five interest rate rises this year have added almost $600 a month to repayments on an average new home loan. "Households are paying more to service their mortgages at the same time as the value of their biggest asset is falling," said Cotality's Gerard Burg.
+
+Homes are taking a median of 42 days to sell, the longest since 2020, and sellers are accepting bigger discounts. AMP chief economist Shane Oliver now expects prices to fall 18 per cent from top to bottom and says the slump adds to the risk of recession. PRD's Diaswati Mardiasmo took a calmer view, noting how strongly prices had grown beforehand: "We haven't lost the whole glass of milk."
+
+For first-home buyers, lower prices may help, but only if they can manage the higher repayments.
+
+Consumer confidence lifts from its lows
+
+Australian consumers are feeling slightly better. The Westpac-Melbourne Institute index rose 6.7 per cent to 83.5 in December, Reuters reported, after three monthly falls. A reading below 100 means pessimists outnumber optimists.
+
+The Reserve Bank's decision to hold its cash rate at 4.85 per cent and lower petrol prices both helped. The share of people expecting rates to rise in the next year fell from 71 per cent to 57.7 per cent. Westpac's Matthew Hassan said confidence was still in "deeply pessimistic territory", and people were more worried about losing their jobs. Unemployment reached a five-year high of 4.9 per cent in October.
+
+Share market heads for a fourth fall
+
+Australian shares were set to open lower on Wednesday for a fourth losing session in a row, the ABC's markets coverage reported, after Wall Street lost more ground overnight. Several large brokers have been cutting their forecasts for US shares next year. The moves matter to anyone with superannuation or KiwiSaver, although short-term falls are a normal part of long-term saving.
+
+Halter more than doubles its value
+
+Halter, the Auckland company that makes solar-powered collars for cattle, has raised $470 million in a deal that values it at $9.7 billion, 1News reported. That is more than double its value at the start of the year. Venture firm Blackbird led the investment.
+
+Farmers use the collars to move cows with sound and vibration, in place of physical fences, and to monitor animal health. The company has sold more than 2.5 million, including over 1 million in New Zealand. Founder Craig Piggott said the money "means we can be more ambitious". Halter plans to hire in New Zealand, Australia and the United States, and to expand into South America and Canada.
+
+Sources: ABC News, 16 December 2026; Reuters via Investing.com, 15 December 2026; 1News, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 16 December: Western leaders press Putin at Trump's G20, US officer charged with murder in Minneapolis`,
+    summary: `Britain's prime minister led calls at the G20 for Vladimir Putin to end the war in Ukraine. In Minneapolis, a federal officer has been charged with second-degree murder over the shooting of nurse Alex Pretti in January.`,
+    body: `Divisions over Ukraine at the G20, a murder charge against a US federal officer and a warmer tone between Britain and China lead today's world news.
+
+Putin told he can end the war
+
+Western leaders used the G20 summit at Donald Trump's golf club near Miami to press Russian President Vladimir Putin over Ukraine, Reuters reported. Putin was not there in person but spoke by video link, and denied that the war is an illegal invasion. Trump had invited him to the summit while leaving out Ukraine's president.
+
+"There is one person who could end the killing now," British Prime Minister Andy Burnham said, naming Putin. The leaders of Germany, France, Italy and Canada made similar calls.
+
+Reuters said Trump's warm welcome for Chinese President Xi Jinping drew attention away from Ukraine. The two were due to end the summit with a private dinner. Leaders also planned to discuss the risks of fast-moving artificial intelligence. Britain takes over the G20 presidency in 2027.
+
+US officer charged over nurse's death
+
+Prosecutors in Minnesota have charged a US Customs and Border Protection officer, Jesus Ochoa, 44, with second-degree murder over the death of Alex Pretti, the Associated Press reported. Pretti, 37, was an intensive care nurse at a hospital for military veterans. He was shot in Minneapolis on 24 January during a federal immigration crackdown.
+
+The charging document alleges that Pretti was shot 10 times within five seconds and that eight of the shots came from Ochoa. It says Pretti was on his knees, holding a phone and his glasses, when Ochoa first fired. Officials in the Trump administration said at the time that he had intended to harm officers. The AP said Pretti had a permit for his gun and that no video shows him holding it.
+
+The charge has not been tested in court. The homeland security department had not yet commented.
+
+Britain invites China's premier to Balmoral
+
+King Charles will invite Chinese Premier Li Qiang to Balmoral Castle in Scotland when Li visits Britain in January, Burnham said after his first face-to-face meeting with Xi, the AP reported. It would be the first trip to Britain by a senior Chinese leader in recent years. Xi's own last visit was in 2015.
+
+Relations have been strained by allegations of Chinese spying, Beijing's support for Russia and the loss of freedoms in Hong Kong. Burnham told Xi he wanted a "long-term and consistent" approach. Australia and New Zealand face the same balancing act with their largest trading partner.
+
+Two jets collide on the ground in New York
+
+Three people suffered minor injuries when two passenger planes touched tails at New York's JFK Airport shortly after midnight local time, the AP reported. An El Al jet bound for Tel Aviv was being pushed back from its gate when it hit the tail of an Endeavor Air plane waiting to leave for Buffalo.
+
+The two planes were carrying 310 passengers. The US aviation regulator will investigate, and the airport said it was operating normally.
+
+Sources: Reuters via The Daily Star, 16 December 2026; Associated Press via 1News, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 16 December: Pike River families to hear from police, MIT loses right to run business courses`,
+    summary: `Police are due to update the Pike River families and media at 1pm on their long investigation. Manukau Institute of Technology is losing approval for three business qualifications after some students were passed when they should not have been.`,
+    body: `A day the Pike River families have waited years for, trouble at a large Auckland polytechnic and more questions about secrecy in Wellington lead today's New Zealand news.
+
+Police update on Pike River due at 1pm
+
+Police are due to speak to the Pike River families and media at 1pm on Wednesday about their investigation into the 2010 mine disaster, RNZ reported via the Otago Daily Times. The explosion on 19 November 2010 killed 29 men. Two survived.
+
+Police reopened the case in 2018 and had hoped to decide on prosecutions by the end of 2023. By mid-2023 they believed they had located the remains of 12 of the men. Sonya Rockhouse, whose son died, said she hoped for "truth, justice and accountability". The outcome was not known when this round-up was published.
+
+MIT loses approval for business courses
+
+Manukau Institute of Technology will lose the right to offer three business qualifications at the end of next month, RNZ reported via 1News. The Qualifications Authority, NZQA, is withdrawing approval for the New Zealand Diploma in Business, the Bachelor of Accounting and the Bachelor of Applied Management.
+
+NZQA checked 33 pieces of student work and agreed with only 28 per cent of the grades. Problems with the diploma were first found in 2019. "MIT has had ample time to address any issues," an NZQA document said.
+
+More than 120 people graduated from the three courses in the past three years. The merged MIT-Unitec organisation said it accepted the decision, and that most affected students had completed extra learning and assessment. Business teaching will continue at the Manukau campus next year under Unitec's approval.
+
+Gas terminal papers mostly blacked out
+
+About three-quarters of the important content in newly released Cabinet papers on the proposed Taranaki gas import terminal has been hidden, RNZ reported via 1News. The financial case and the list of alternatives are among the missing sections.
+
+Earlier estimates put the cost at up to $2.7 billion over 15 years. The papers call imported gas "the strongest available transitional solution" to shortages in dry years. Iain Cossar, of the Ministry of Business, Innovation and Employment, said officials had tried to balance transparency with protecting information that could affect future decisions. No contract will be signed until a new government decides.
+
+Hopes fade for a government before Christmas
+
+A deal to form a government before Christmas is looking less certain, according to The Post, whose report was summarised in the Democracy Project's news briefing. ACT leader David Seymour put the chance of an agreement by about now at 55 per cent. National is negotiating separately with each of its possible partners, and Christopher Luxon said he would be back at work on 27 December if there was no deal.
+
+Luxon was warned in May about AI-driven attacks
+
+The same briefing said Newsroom had obtained a May document in which the National Cyber Security Centre warned Luxon that newer artificial intelligence models would make cyber attacks faster and easier. Four other ministers were also briefed. New Zealand organisations have been hit by a run of attacks in recent weeks.
+
+Sources: RNZ via Otago Daily Times, 15 December 2026; RNZ via 1News, 16 December 2026; Democracy Project News Briefing (summarising The Post and Newsroom), 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-16-december-2026',
+    publishedAt: '2026-12-15T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 16 December: National cabinet to meet on cyber attacks, gun reforms stall a year after Bondi`,
+    summary: `Anthony Albanese will bring state and territory leaders together next week over artificial intelligence and cyber attacks. A year after the Bondi attack, most states have not joined the national gun buyback.`,
+    body: `Cyber security, gun laws and a change of direction on energy in Victoria lead today's Australian news.
+
+National cabinet called over cyber attacks
+
+Prime Minister Anthony Albanese will hold a national cabinet meeting next week to discuss artificial intelligence and cyber attacks, the ABC reported on Wednesday. He made the announcement in Miami, where he has been attending the G20 summit.
+
+It follows a run of attacks on Australian organisations. Woolworths' online business is still down more than a week after it was hit, and experts told the ABC that the time needed to recover will depend on how severe the attack was. For households, the practical advice has not changed: use a different password for each account, turn on two-step login and be wary of messages that claim to come from a company that has been hacked.
+
+Gun reforms stall a year after Bondi
+
+Only New South Wales and the ACT have joined the national gun buyback that leaders agreed to pursue after the Bondi Beach attack on 14 December last year, according to an ABC review. Both have also limited how many guns a person can own. In NSW the limit is four for most licence holders and ten for farmers and sport shooters. Western Australia already had limits and had run its own buyback.
+
+Queensland and the Northern Territory refused to join. South Australia said it had no plans to change its laws, and Victoria's former Labor government rejected limits in May. Tasmania opposes limits but is still discussing buyback funding with Canberra, saying caps "only penalise law-abiding firearms owners".
+
+Some measures did go ahead. Federal laws passed in January restrict certain imports and improve the sharing of intelligence about licence applicants. A national firearms register is not expected to be running until mid-2028. Australia has more than 4 million legally owned guns, about 25 per cent more than at the time of the Port Arthur massacre in 1996.
+
+Victoria turns back to gas
+
+Victoria's new Coalition government is changing course on energy, the ABC reported. It will scrap the VNI West transmission line to New South Wales, review a second major line and lift Labor's bans on new gas connections to homes and businesses. Energy Minister David Davis is also launching a review of energy policy, due to finish within months.
+
+"It's important that there be a signal sent to the market that we are open for business," Davis said. The government says its net zero targets have not changed.
+
+Opinion is divided. Energy academic Bruce Mountain said the line, planned to run 240 kilometres, "never added up". The Greens and Environment Victoria oppose the changes, and Environment Victoria's Jono La Nauze pointed to forecasts of gas and electricity shortfalls from 2029. The Yallourn coal power station is due to close in 2028, so decisions made in the next few months could affect both bills and reliability for Victorian households.
+
+Support promised for the EU trade deal
+
+Albanese also said the timing had been settled for signing the trade agreement between Australia and the European Union early next year. The Greens have agreed to help pass it, the ABC reported, so it will not need Coalition votes. There is more on the deal in today's trade and logistics round-up.
+
+Sources: ABC News, 16 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-16-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'neonatal-nurse-ratios-sick-babies-cannot-wait-for-a-2027-review-2026',
     publishedAt: '2026-12-14T21:30:00.000Z',
     category: 'editorial-view',
