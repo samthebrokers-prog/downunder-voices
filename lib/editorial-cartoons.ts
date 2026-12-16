@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '17 December 2026',
+    image: '/editorial-cartoons/2026-12-17-nobody-told-the-dog.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a New Zealand living room at Christmas: a big shaggy dog in a paper crown and striped bow tie sits like royalty in a buttoned armchair, surrounded by wrapped presents tagged Rex and a giant bone, beneath a framed paw print. On the left a fictional man in glasses, a striped T-shirt, shorts and a paper crown holds up a single striped sock and says, look, love — one sock each; on the right a fictional woman in a spotted dress and paper crown holds the matching sock and replies, well, we did say no big presents. A flowering pohutukawa and the sea show through the window and a decorated Christmas tree stands at right; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The Christmas budget was tight. Nobody told the dog',
+    headline: 'The Christmas budget was tight. Nobody told the dog',
+    summary:
+      '1News reported on 17 December that New Zealand pet retailers are seeing sales grow this Christmas, with Animates up about 8 per cent on last year, even as shoppers think harder about what they spend. The cartoon imagines a household where the savings plan covered everyone except the one in the armchair.',
+    sourceUrl: 'https://www.1news.co.nz/2026/12/17/kiwis-splash-out-on-pets-despite-tighter-christmas-budgets/',
+    sourceLabel: '1News — pet spending holds up in New Zealand despite tighter Christmas budgets',
+    question: 'Does your pet get a Christmas present, and is it better than yours? Tell us below.',
+  },
+  {
     date: '16 December 2026',
     image: '/editorial-cartoons/2026-12-16-express-lane.jpg',
     alt: 'Black-and-white satire cartoon of an echidna with a briefcase and a possum crossing a leafy bridge above a queue of motorway traffic.',
