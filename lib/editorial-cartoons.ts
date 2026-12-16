@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '16 December 2026',
+    image: '/editorial-cartoons/2026-12-16-express-lane.jpg',
+    alt: 'Black-and-white satire cartoon of an echidna with a briefcase and a possum crossing a leafy bridge above a queue of motorway traffic.',
+    headline: 'The express lane has quills',
+    summary:
+      'ABC News reported on 15 December that cameras on Cawleys Bridge, a repurposed service bridge over the Princes Motorway south of Sydney, had recorded native wildlife including an echidna and a possum. The cartoon imagines their commute going rather better than the one below.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-15/cawleys-bridge-wildlife-crossing-threatened-pygmy-possum/107496014',
+    sourceLabel: 'ABC News — wildlife cameras on Cawleys Bridge, 15 December 2026',
+  },
+  {
+    date: '16 December 2026',
     image: '/editorial-cartoons/2026-12-16-rego-label-windscreen.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon outside a corrugated-iron country garage in rural New Zealand: an old, dented ute faces the viewer, its windscreen almost completely papered over with dozens of old rego labels from 87 to 26, leaving only a small cracked peephole; a fictional mechanic in a cap and striped overalls reaches out with a scraper and says, no more rego labels! I’ll scrape these off; a fictional bearded farmer in a wide-brimmed hat, checked shirt, shorts and gumboots holds up his palm and replies, easy! They’re all that’s holding the glass in. A black-and-white farm dog peers over the cab, with snowy mountains, pines, sheep, a wire fence, a cabbage tree and a flax bush behind; the number plate reads STUKON, the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Rego labels go in March. The windscreen may follow',
     headline: 'Rego labels go in March. The windscreen may follow',
