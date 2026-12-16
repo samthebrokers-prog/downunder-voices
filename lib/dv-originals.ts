@@ -31,6 +31,564 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'climate-target-83-million-tonnes-short-do-not-cut-the-ministry-2026',
+    publishedAt: '2026-12-16T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: We are 83 million tonnes short on climate. This is the wrong week to shrink the ministry that has to fix it`,
+    summary: `Official projections say New Zealand will badly miss its first Paris target, and ministers have no plan to close the gap. A day after the report came out, the ministry in charge confirmed it will lose a quarter of its roles.`,
+    body: `Two documents tell you where New Zealand's climate policy has got to this week.
+
+The first is a report our own officials have sent to the United Nations. It says New Zealand is on course to miss its first Paris Agreement target by 83.4 million tonnes. The second is a restructuring decision from the ministry that wrote it. The Ministry for Cities, Environment, Regions and Transport, known as MCERT, is to lose 417 roles, about a quarter of its planned workforce.
+
+Put them side by side and the message is hard to miss. The hole is enormous, and we are taking away some of the shovels.
+
+How big is 83 million tonnes?
+
+It is more than everything New Zealand emits in a year. The target, set under the Paris Agreement, was to keep net emissions to 571 million tonnes over the ten years from 2021 to 2030. According to the news site Newswire, which has summarised the report, the gap barely changes even if every policy in the government's current emissions plan goes ahead. It shrinks to 83.1 million tonnes.
+
+The officials are blunt about it. The shortfall, they write, is "greater than what can be achieved in an economically feasible way through domestic action alone." That leaves two honest choices. Cut emissions much harder at home, and pay for the rest through overseas credits. Or tell the world we are not going to keep our word.
+
+The government has picked neither. Simon Watts, the caretaker climate minister, repeated that New Zealand will not buy offshore credits. Christopher Luxon said in June that the country would not be shutting farms or sending billions overseas. So the target stays on the books, the credits are ruled out, and the plan does almost nothing about the difference. It is an unpaid bill in a drawer.
+
+The Greens have said the same in sharper words. In a statement on 9 December, when the domestic projections came out, co-leader Chlöe Swarbrick said that staying in the Paris Agreement with no plan to close the gap amounts to walking away from it "in all but name". The party says methane is projected to fall by about 5 per cent by 2030, roughly half of what the law requires.
+
+A plan the court threw out
+
+This report lands a week after the High Court ruled the government's emissions reduction plan unlawful and ordered that it be reconsidered. Whoever is in charge next year must write a new one. Officials have also been asked to start on the budget for 2031 to 2036, because the projections show that one being missed too.
+
+That is a heavy load of careful, technical work. It needs people who understand power systems, freight, farming, forests and building rules, and who can tell ministers what will work and what will not.
+
+So what is happening to those people?
+
+A quarter fewer roles
+
+MCERT was created in July by merging the ministries for the environment, transport, and housing and urban development with the local government arm of Internal Affairs. In October it proposed going from about 1,670 roles to 1,275. This week, according to the Public Service Association, the confirmed figure came in lower still, at 1,251. The union says more than 1,000 staff submissions were made, many of them asking which work would stop, and that they did not get an answer.
+
+"Less means less, and New Zealanders will feel it," said the union's national secretary, Duane Leo.
+
+We should be fair about the numbers. Most of these jobs are empty. The PSA's own figures show that 371 of the roles are vacant, and Newstalk ZB's report put the net loss at 46 filled jobs.
+
+But a vacant role is not the same as a job that did not need doing. Positions were left open while the merger went on, and now the holes are being made permanent. The PSA says the ministry's own decision document concedes it will not be able to keep up the same volume of work. It also says at least ten specialist roles in the planning reform team will go, with the work handed to contractors. Contractors can be useful, but they rarely come cheaper in the long run.
+
+A caretaker should take care
+
+There is also the question of timing. New Zealand does not have a new government yet. National is still negotiating separately with ACT, New Zealand First and Opportunity. The PSA points out that the Cabinet Manual advises putting off significant decisions in a caretaker period, and it wants this one paused until ministers are sworn in.
+
+That is reasonable. Letters offering voluntary redundancy went out on Wednesday, and staff have until 21 December to reply. People are being asked to decide their future four days before Christmas, under a government that may have a different shape by January. The next government may want something different from this ministry, starting with a lawful climate plan.
+
+What Opportunity can do about it
+
+This is where the coalition talks matter. Opportunity has made climate credibility one of its bottom lines. Waikato University law professor Nathan Cooper told Newswire that the report and the court ruling show the outgoing government was not taking its commitments seriously enough, and that it was hard to see how Opportunity could join it as things stand.
+
+A bottom line is only worth something if it can be measured. Here are three tests that would do it.
+
+Pause the MCERT restructure until a new minister has said what work the climate plan needs.
+
+Publish a plan to close the 83-million-tonne gap, with tonnes and dates beside each policy, within the new government's first 100 days.
+
+And stop ruling out options before the sums are done. Treasury estimated in June that credits for the 2030 pledge could cost $4.4 billion to $5 billion, while warning that the figure was highly uncertain. Every tonne we cut at home is a tonne we never have to buy. That money is far better spent on buses, heat pumps and clean industry here.
+
+Labour and the Greens should say now that they will vote for all three, whoever proposes them. Climate policy that survives a change of government needs more than one party holding it up.
+
+The government's case
+
+Ministers would say the picture is not all bleak, and they have a point. Watts says renewable power reached 88.5 per cent of electricity in 2025 and has passed 90 per cent in recent months. He also points to new tools to cut methane on farms, though much of that technology is still being developed. No automatic penalty applies for missing a Paris target. Supporters of the restructure argue that merging four agencies should remove duplication, and that filling hundreds of vacant posts is not a good use of public money when households are stretched.
+
+A leaner ministry might be a fine idea in a country that was meeting its targets. We are not that country.
+
+The bill gets bigger
+
+Climate scientist James Renwick was asked whether the 2030 target could still be reached. "Cynically, I'd have to say no," he said.
+
+He may be right, but the size of the miss is still up to us. Every year of delay makes the final bill larger, whether we pay it in credits, in lost trade or in flooded towns. The next government cannot undo the past three years. It can at least keep the people who know how to do the sums.
+
+Sources: Newswire, "New Zealand set to miss its first Paris climate target by 83 million tonnes", 17 December 2026; Public Service Association via LiveNews, "MCERT cuts quarter of jobs, won't say what work will stop", 16 December 2026; NZCity (Newstalk ZB), 16 December 2026; 1News, "New ministry MCERT proposes cutting 400 roles in restructure", 14 October 2026; Green Party statement via The Daily Blog, 9 December 2026; 1News, 16 December 2026 (coalition talks).
+
+Photo: Bowen House, the Beehive and Parliament House, Wellington, by Midnighttonight via Wikimedia Commons (CC BY-SA 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bowen_House_Beehive_Parliament.JPG?width=1280',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'four-in-ten-putting-off-health-care-cost-labour-opportunity-gp-plans-2026',
+    publishedAt: '2026-12-16T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Four in ten New Zealanders are putting off health care to save money. Labour and Opportunity each hold half the answer`,
+    summary: `Half of Wellingtonians in a new survey have delayed or cancelled health or dental visits this year. Labour wants free doctor visits and Opportunity wants more money for clinics. The country needs both.`,
+    body: `There is a kind of saving that costs you more in the end. You skip the dentist. You leave the cough another week. You decide the lump is probably nothing.
+
+A lot of New Zealanders made that kind of saving this year. In a survey for the comparison company Simply Broadband, reported by Newstalk ZB, 42 per cent of people said they had delayed or cancelled a non-urgent health or dental appointment because of living costs. In Wellington it was half.
+
+One survey by a private company is not the final word, and the report did not say how many people were asked. But it fits with what doctors, dentists and families have been saying for years. When money is tight, health is one of the few bills you can choose not to pay. For a while.
+
+Where the bill turns up
+
+It turns up at the hospital. Health New Zealand said this week that about two-thirds of people waiting for a first specialist appointment or planned treatment are now waiting less than four months. That is progress. It also means about one in three is waiting longer. Waits in emergency departments and for cancer treatment have hardly moved.
+
+You cannot fix that only at the hospital door. The cheapest place to treat a problem is the local clinic, early, by someone who knows you.
+
+Labour's half
+
+Labour's answer is the Medicard, which would give everyone three free GP visits a year. It would be paid for by a 28 per cent capital gains tax on profits from investment and commercial property, with the family home and farms left out. "With Labour, New Zealanders will use their Medicard, not their credit card," health spokesperson Ayesha Verrall said when it was launched.
+
+The principle is right. Going to the doctor should depend on whether you are sick, not on which day you get paid. It is also fair to pay for it from property profits rather than another charge on wages.
+
+Opportunity's half
+
+But free visits only help if there is somebody to visit. This is where supporters of the policy, this column included, have to listen to the people who run the clinics.
+
+Only 14 per cent of 132 practice owners surveyed by the group GenPro backed Labour's policy, B2B News reported in November. They liked the idea of better access. They feared being swamped. Official figures for 2024 showed the country 485 GPs short, and the head of one large clinic chain has said one in five practices had stopped enrolling new patients.
+
+Now look at what the same owners did support. Opportunity's plan to lift the share of Health New Zealand's budget that goes to primary care was backed by 93 per cent of them.
+
+These are not rival ideas. They are two halves of one. Opportunity's plan builds the clinic. Labour's opens the door.
+
+What should happen now
+
+Labour is in opposition and cannot bring in the Medicard next year. Opportunity is in the room with National, right now, negotiating a government. So here is a practical order of work.
+
+First, Opportunity should make a bigger share for primary care a written commitment, with a figure and a date. ACT also campaigned on more money for general practice, so this should be one of the easier items on the table.
+
+Second, start the free visits where cost bites hardest. People with a Community Services Card, people managing long-term illness, and over-65s who have put off care could come first, while more doctors and nurses are trained and hired. Labour should offer its votes for that in a new Parliament, even if the government does not adopt the whole plan.
+
+Third, use everyone. Nurse practitioners, pharmacists and clinics run by Māori and Pacific providers can handle a great deal of everyday care. Labour's support for phone and video appointments also polled well with practice owners, with 77 per cent backing a review of how they are funded.
+
+The other side
+
+National's argument deserves to be put fairly. Nicola Willis called Labour's tax a "tax grab" that would hurt savings and investment. She also said that free visits for people on high incomes would clog clinics and make waits longer. Clinics' doubts about staffing give that second point some weight.
+
+But it is an argument for bringing the policy in by stages. It is not an argument for leaving things as they are. The present system also rations care. It does it by price, and the people it turns away are those with the least.
+
+Before the next bill arrives
+
+If four in ten people were skipping their car's warrant of fitness, we would call it a safety crisis. Skipping a check-up is quieter. Nobody sees it until the ambulance comes.
+
+Labour and Opportunity disagree about plenty. On this, they are holding two halves of the same prescription.
+
+Sources: NZCity (Newstalk ZB), "Half of Wellingtonians are putting off healthcare", 16 December 2026; NZCity (Newstalk ZB), Health New Zealand wait times, 16 December 2026; B2B News, "Free GP visits are a promise clinics say they cannot staff", 4 November 2026; Te Ao Māori News, "Labour announces targeted tax to fund free GP visits", 28 October 2025.
+
+Photo: Wellington city, February 2019, by Bengt Nyman via Wikimedia Commons (CC BY 2.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_NZ7_3367.jpg?width=1280',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'diphtheria-spreading-again-fix-housing-not-just-vaccines-australia-2026',
+    publishedAt: '2026-12-16T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Diphtheria is spreading again in Australia. Vaccines will slow it, but decent housing is what stops it`,
+    summary: `Cases have more than doubled in a week in Queensland's Gulf communities. A disease most Australians think of as history keeps finding crowded, run-down homes, and Labor should treat housing repairs as health spending.`,
+    body: `Most Australians have never seen a case of diphtheria. It belongs to their great-grandparents' time, along with polio wards and iron lungs. Since the 1950s, routine vaccination has kept it almost entirely out of the country.
+
+This week it is spreading on Mornington Island and in Doomadgee.
+
+The ABC reported on Thursday that 16 cases have been confirmed in the two communities in Queensland's Gulf country, and that the number has more than doubled in a week. Dr Steven Donohue, who runs public health for the region, said: "We think it's now a widespread problem." He expects it could last up to a year.
+
+There is some better news in that report. None of the Gulf cases so far is the toxic kind, the form that can kill. About 600 vaccine doses have been given. Local health workers are doing their jobs well in hard conditions.
+
+But this is the same strain that has already been through the Northern Territory and Western Australia. By late August the country had recorded 538 cases in 2026, the most since records began in 1991. The previous peak, in 2022, was 31. At least one person has died.
+
+It is not simply about refusing jabs
+
+It is tempting to blame people for not getting vaccinated. The evidence does not support that as the main story. An Australian Centre for Disease Control report found that many of those infected this year had received at least three valid doses. Protection fades over time, which is why boosters matter, and the illness has mostly been mild in people who were vaccinated.
+
+So what is feeding it? Ask the people closest to it. Most of this year's cases spread through skin sores, mainly among Aboriginal and Torres Strait Islander people in regional and remote areas. Experts told the ABC that overcrowded, poorly maintained housing is helping it along. Dr Megan Campbell, of the national body for Aboriginal community-controlled health services, NACCHO, called for enough beds, bedding, water and soap.
+
+A germ that spreads through skin contact will do very well in a house where ten people share three bedrooms and the washing machine has been broken since winter. You can vaccinate everyone in that house and you should. But scabies, infected sores and the next outbreak will still be there.
+
+What Canberra has done
+
+The Albanese government has acted, and it deserves acknowledgement. The response began with a $7.2 million package in May and has since grown to $13 million. It pays for extra vaccination teams, medicine, and $3 million for NACCHO to work with communities. The chief medical officer declared it an incident of national significance.
+
+It was still slow. The ABC reported that leaked Northern Territory health data showed cases climbing about a month before the public was told. Nearly seven months after the national declaration, the disease is still reaching new communities.
+
+And $13 million is an emergency budget. It treats the outbreak and leaves the conditions that caused it alone. For comparison, the South Australian government is lending $103 million for a golf course upgrade in Adelaide. Nobody has to be against golf to find that uncomfortable.
+
+What Labor should do next
+
+Count house repairs as health spending. A working shower, a working toilet, a tap that runs and a washing machine prevent disease as surely as a clinic does. The Commonwealth should fund a repair blitz in every community with a case, led by local Aboriginal organisations and hiring local tradespeople.
+
+Give community-controlled health services steady funding. They should not have to wait for an outbreak to get money for outreach.
+
+Make boosters easy for adults. New South Wales already offers free vaccines to Aboriginal and Torres Strait Islander adults who have not had a dose in ten years. Every state should do the same.
+
+The other side
+
+Governments will say that housing takes years and an outbreak has to be stopped now. They are right that vaccination and antibiotics come first, and cases did fall sharply from their peak in late May and early June. Health Minister Mark Butler said in May that it was too early to know what was driving the spread. Remote building is also expensive, and money has been wasted on it before.
+
+All fair points. But "housing takes years" is a reason to start now, not a reason to put it off again.
+
+A disease that tells on us
+
+Diphtheria is a kind of messenger. It does not turn up at random. It goes where homes are crowded, where the plumbing has failed and where help arrives late.
+
+Vaccines will probably end this outbreak. Whether there is another one depends on what we build and what we fix. Labor says it wants to close the gap in Indigenous health. Here is a part of it that can be measured in taps, beds and bedrooms.
+
+Sources: ABC News, "Gulf of Carpentaria communities on alert as diphtheria outbreak spreads", 17 December 2026; ABC News, "More than 500 diphtheria cases recorded, but experts warn real numbers likely higher", 25 August 2026; ABC News, "Australia's largest diphtheria outbreak prompts $7.2m federal vaccine blitz", 21 May 2026; ABC News, North Adelaide Golf Course report, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/diphtheria-spreading-again-fix-housing-not-just-vaccines-australia-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 17 December: Cummins and O'Rourke out of Adelaide Test, Auckland FC sack coach before derby`,
+    summary: `Both sides have lost a leading fast bowler before the second Test starts in Adelaide today. Auckland FC have parted ways with head coach Pedro Moreira two days out from their derby with Wellington Phoenix.`,
+    body: `Injuries have reshaped the second trans-Tasman Test before a ball is bowled, and the defending A-League champions are looking for a new coach.
+
+Cummins misses Adelaide
+
+Australia captain Pat Cummins will not play in the second Test against New Zealand, which starts at Adelaide Oval today. Newswire reported that a scan found a low-grade strain in his right shoulder. He is expected to be back for the Boxing Day Test in Melbourne.
+
+Steve Smith will captain the side. Josh Hazlewood, who missed the first Test in Perth, is likely to come in, according to an AFP report cited by Newswire. Michael Neser is the other fast-bowling option, the ABC said. Australia have also added spinners Mitchell Swepson and Matthew Kuhnemann, because Corey Rocchiccioli is out for the series with a broken finger.
+
+O'Rourke's series is over
+
+New Zealand have been hit harder. Will O'Rourke, their best bowler in Perth with 5 for 44 in the first innings, is out of the rest of the series with a hamstring injury. Matt Henry is also in doubt after hurting his back in the same match, and Mitchell Santner is out with a hand injury.
+
+Captain Tom Latham said getting O'Rourke back in time was "just a bridge too far". Kyle Jamieson and Nathan Smith are expected to lead the attack, with Jacob Duffy, Michael Rae and Matthew Fisher also available. Left-arm spinner Ajaz Patel, who has played 22 Tests but never one against Australia, has joined the squad. New Zealand planned to name their team after looking at the pitch this morning.
+
+The series is level after a draw in Perth on a flat pitch, where only 26 wickets fell in five days. New Zealand have not won a Test against Australia since 2011.
+
+How to follow the Test
+
+Play starts at 11am in Adelaide. The ABC lists that as 11.30am in Sydney and Melbourne, 10.30am in Brisbane and 8.30am in Perth. It is 1.30pm in New Zealand. In Australia the match is on Channel 7, 7plus, Foxtel and Kayo, with radio commentary on ABC Sport. The Test runs until Monday 21 December, and the fourth and final Test is in Sydney from 4 January.
+
+Auckland FC sack Moreira
+
+Auckland FC have dismissed head coach Pedro Moreira, 1News reported this morning. The timing is striking. The club plays Wellington Phoenix in the New Zealand derby in the capital on Saturday.
+
+Moreira, 51, only arrived in July, replacing Steve Corica, who had left for Japan's Yokohama. Auckland won the A-League championship last season but have won two of their last seven games and sit seventh. The Phoenix are top of the table and have not beaten Auckland in seven meetings, so they may never have a better chance.
+
+Chief executive Nick Becker said Moreira "departs with our thanks and gratitude". Assistant coach Luke Casserly takes over for now, helped by Andrew Christiansen, and the club says a permanent appointment will be announced in the near future.
+
+Aumua commits until 2030
+
+All Blacks hooker Asafo Aumua has signed a new deal with New Zealand Rugby, the Hurricanes and Wellington to the end of 2030, Newswire reported. His previous contract ran to the end of 2027. "Wellington is home," he said.
+
+Aumua, 29, played 13 of the All Blacks' 17 matches this year and helped the Hurricanes win the Super Rugby Pacific title. Keeping him matters because New Zealand is losing other experienced players overseas, including Beauden Barrett, who will join Bristol after the 2027 World Cup.
+
+Sources: Newswire, 16 and 17 December 2026; ABC News, 16 December 2026; 1News, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-17-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 17 December: Diphtheria spreads in Queensland's Gulf, Southland weighs repairs to empty pensioner units`,
+    summary: `Sixteen diphtheria cases have been confirmed on Mornington Island and in Doomadgee. In Southland, councillors decide today whether to spend more than $383,000 fixing three community homes that have stood empty for 18 months or more.`,
+    body: `A health warning in northern Queensland, empty homes in Southland, an argument over a golf course and a first look at the Christmas weather lead today's community news.
+
+Diphtheria cases double in a week
+
+Sixteen cases of diphtheria have been confirmed in Queensland's Gulf country, seven on Mornington Island and nine in Doomadgee, the ABC reported on Thursday. The number has more than doubled in a week.
+
+Dr Steven Donohue, director of the Mount Isa and Townsville Public Health Unit, said there are "probably several more" cases that have not been confirmed. Three of the people infected had travelled to Mount Isa. None of the cases so far is the toxic form of the disease, but he expects the outbreak could last up to a year.
+
+Diphtheria affects the nose, throat and skin. It spreads through droplets or contact with infected sores. About 600 vaccine doses have been given in Mornington Island, Doomadgee and Normanton. Protection fades with time, so anyone living in or travelling to the area should ask a clinic or GP whether they need a booster.
+
+Southland decides on empty homes
+
+Southland District Council is due to decide today whether to repair three community housing units in Edendale that have been empty for at least 18 months, Local Democracy Reporting said via 1News. The work would cost $383,558. Twenty-two people are on the waiting list in the local community board area.
+
+Two of the units, in a community housing village on Pioneer Place, have had problems with toxic black mould and nicotine stains. Asbestos has already been removed. The third, on Seaward Road, is a former dairy laboratory with a swollen floor. Staff call it a "compromised dwelling" and recommend against fixing it.
+
+The council has earned no rent from the units while they have been empty, but has kept paying rates and insurance. If the third unit is not repaired, the council will have 68 community homes. Repairs to the others would be finished by the end of June 2027.
+
+Adelaide golf course plan draws fire
+
+The South Australian government will lend the authority that runs Adelaide Oval $103 million to develop the North Adelaide Golf Course, the ABC reported. The money will pay for a two-storey clubhouse, a driving range and a restaurant. The whole project was announced at $45 million in February 2025 and could now reach $148 million.
+
+Lord Mayor Jane Lomax-Smith said a course that was open to everyone was being turned into "a profit-driven enterprise". Greens MP Robert Simms said public money would help a new business compete with city restaurants. Locals also worry about prices, pointing to an $11.30 pint at the Oval. A round at the public course now costs $30 to $35.
+
+Authority chair Jamie Briggs said it would be "appropriately priced". Premier Peter Malinauskas defended the loan, which runs for 42 years at 7.05 per cent interest. The course is due to host the Australian Open from 2028. The upgrade means 585 trees will go, and the government has promised to plant 2,000.
+
+Early signs for Christmas Day in New Zealand
+
+MetService says the pattern for 25 December looks like "a quite classic" El Niño, meteorologist Ngaire Wotherspoon told 1News. She expects high pressure over the Tasman Sea and west to south-westerly winds.
+
+That would leave northern and eastern areas mostly sheltered from rain, while the west and south could see more weather. It is early, and fronts could still move up the country. A clearer picture is expected in the next few days, so check again before you settle on a barbecue or a campsite. Dry conditions in the east also mean fire rules may apply.
+
+Sources: ABC News, 17 December 2026; Local Democracy Reporting via 1News, 16 December 2026; 1News, 17 December 2026.
+
+Photo: Stoke Main Road in Stoke, Nelson, by Ulrich Lange via Wikimedia Commons (CC BY 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Stoke%2C_Stoke_Main_Road.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 17 December: Child abuse redress scheme extended, one in 10 parents fear online abuse`,
+    summary: `Australia's National Redress Scheme will stay open until every claim lodged before 1 July 2027 is decided. A new survey finds 12 per cent of parents know or suspect their child has been sexually abused online.`,
+    body: `This round-up mentions child sexual abuse. Help is available in Australia from 1800RESPECT (1800 737 732) and in New Zealand from Safe to Talk (0800 044 334).
+
+Support for survivors, children's safety online and hospital waiting times lead today's social issues news.
+
+More time for redress claims
+
+Australia's National Redress Scheme for survivors of institutional child sexual abuse will be extended so that every application received before 1 July 2027 can be processed, the ABC reported on Thursday. The scheme was due to close on 1 July 2028. The ABC's analysis found that would probably have left thousands of claims undecided.
+
+The federal government will spend $234.2 million on the extension. Another $145.9 million will keep support services going until at least 2030, including the legal service Knowmore, and $57.5 million will go to Find and Connect services. "We are listening and we are acting," Attorney-General Michelle Rowland said.
+
+The last day to apply is still 30 June 2027. A parliamentary inquiry had recommended allowing until the end of that year. An independent review by former Commonwealth Ombudsman Michael Manthorpe found that waits are growing and causing distress. He called for a wide public campaign so that people in prison, in remote communities and in older age know about the deadline.
+
+Parents worried about online abuse
+
+About 12 per cent of Australian parents and carers know or suspect that their child has been sexually abused online, according to an Australian Childhood Foundation survey of more than 1,000 people, reported by the ABC. That includes grooming, sexual extortion and being shown sexual content. Some victims were as young as five. Another 8 per cent of parents said they had no idea.
+
+Foundation chief executive Janise Mitchell said the figures were "the tip of the iceberg". The survey was done before Australia's social media ban for under-16s began. Evidence on the ban is mixed. One study found more than 90 per cent of teenagers reported no change in their habits after eight months, while another recorded a small fall in bullying.
+
+A proposed digital duty of care law would make online services, including games, responsible for providing a safe environment. It is due to take effect in November 2027. Professor Amanda Third of Western Sydney University said parents do not need to be experts in everything digital to help their children.
+
+Mental health waits improve slightly in New Zealand
+
+Nearly 85 per cent of people who sought government-funded mental health support in New Zealand were seen within a week in the June quarter, Newstalk ZB reported via NZCity, citing Health New Zealand. That is 1.5 percentage points better than a year earlier.
+
+Almost 70 per cent of mental health patients in emergency departments were admitted, discharged or transferred within six hours. Caretaker Mental Health Minister Matt Doocey said 514 people began training last year, above the target of 500. The figures also show that about three in 10 still spent longer than six hours in emergency.
+
+Hospital waits fall, but only a little
+
+Health New Zealand says waits for specialists and planned treatment are also coming down slowly. About two-thirds of patients are now waiting less than four months for a first specialist appointment or elective treatment, Newstalk ZB reported.
+
+Waits in emergency departments and for cancer treatment are largely unchanged. Clinical executive national director Dr Richard Sullivan said more people were being seen in emergency departments. For patients, the practical advice is to tell your GP if your condition gets worse while you wait, because that can change how urgent your case is.
+
+Sources: ABC News, 17 December 2026; NZCity (Newstalk ZB), 16 and 17 December 2026.
+
+Photo: Bathurst Base Hospital, New South Wales, via Wikimedia Commons (CC BY 2.0, Ian Sutton).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bathurst_Base_Hospital.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 17 December: India and the EU sign a huge trade deal, some NZ ships return to Suez`,
+    summary: `India and the European Union have signed a free trade agreement after almost two decades of talks. Some shipping lines serving New Zealand are using the Suez Canal again, cutting 10 to 14 days off the trip.`,
+    body: `A deal between two of the world's biggest markets, faster shipping routes and a nervous wait for lamb exporters lead today's trade news.
+
+India and the EU sign
+
+India and the European Union signed a free trade agreement in Brussels on Wednesday, the Associated Press reported via 1News. Between them they account for almost a quarter of the world economy. "This is the largest trade agreement either side has ever concluded," said European Council President António Costa.
+
+Almost all goods will be covered, from textiles to medicines, and India's high taxes on European wine and cars will come down. The EU expects to save its exporters about NZ$8 billion a year in tariffs and to see sales to India grow 54 per cent by 2037. The European Parliament still has to approve the deal, probably in the first half of 2027.
+
+It matters here for two reasons. New Zealand has its own agreement with India, and Australia is due to sign with the EU early next year. Exporters in both countries will be competing with European and Indian rivals who now have better access to each other's markets.
+
+Some New Zealand services return to Suez
+
+Maersk, CMA and ONE have gone back to using the Suez Canal on some New Zealand services, freight forwarder Oceanbridge said in its 16 December update. That makes the voyage 10 to 14 days faster than the long way around Africa. The company suggests importers take advice on marine insurance first.
+
+There are still plenty of delays. Ships are waiting three to four days for a berth at Ningbo in China, and cargo changing vessels in Singapore can be held up for two to four weeks with some carriers. Bad weather has also led to delays and skipped calls at New Zealand ports. Shipping lines are adding emergency fuel charges because of higher oil prices.
+
+Holiday dates and new charges
+
+Charges for trucks using Port of Auckland's booking system go up on 1 January 2027, Oceanbridge said, and so do landside charges at Australian terminals. In Auckland, 25 and 28 December and 1 and 4 January will not count towards the free time for collecting containers. Lyttelton's empty container depots and freight stations will close on 25 to 28 December and 1 to 4 January.
+
+In Melbourne, maintenance on the West Gate Bridge could add up to 90 minutes to truck trips. Australia's agriculture department will also run reduced services over the break. Seasonal checks for brown marmorated stink bugs continue until 30 April. Anyone with stock on the water should confirm paperwork and delivery times this week.
+
+Lamb exporters wait on Washington
+
+Australian sheep farmers will have to wait until early next year to learn whether the United States will put a special tariff on lamb, the ABC reported. Australian goods already face a 12.5 per cent tariff, which is being challenged in a US trade court. Beef is exempt, according to Sheep Central.
+
+The US International Trade Commission has been looking at whether imports are harming American lamb producers. Sheep Central reported in July that its report was due to reach the president by 11 January, and that analysts had mentioned tariffs of up to 30 per cent. The US bought 85,200 tonnes of Australian lamb in the year to June, more than any other country, so the decision will be felt in many rural towns.
+
+Apple exporter lifts its forecast
+
+Scales Corporation, which owns apple grower Mr Apple, has raised its profit forecast for the second time this year, Newswire reported. It now expects underlying profit of $60 million to $65 million for 2026.
+
+Mr Apple shipped slightly less fruit, about 3.53 million cartons, but sold more of it at premium prices. Asia and the Middle East bought about 91 per cent of the crop. Earnings in the company's logistics business fell 6 per cent in the first half because of higher fuel costs and world tensions.
+
+Sources: Associated Press via 1News, 17 December 2026; Oceanbridge Shipping, View from the Bridge, 16 December 2026; ABC News, 16 December 2026; Sheep Central, 24 July 2026; Newswire, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-17-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 17 December: NZ cafes and bars see spending slide, economic growth figures due`,
+    summary: `Card spending on hospitality in New Zealand was 10.4 per cent lower in November than a year earlier. Economists expect figures due today to show the economy grew by about 0.5 per cent in the September quarter.`,
+    body: `Quiet tills in cafes, a wider gap in New Zealand's dealings with the world and the price of Christmas dinner lead today's business news.
+
+Hospitality spending falls again
+
+New Zealanders put $1.38 billion on their cards at hospitality businesses such as cafes, bars and restaurants in November, 10.4 per cent less than in November last year, Newswire reported from Stats NZ figures. After adjusting for the season, it was the fourth monthly fall in a row and the lowest level since July 2022.
+
+Clothing sales were down 8.5 per cent on a year earlier. Fuel spending was 5.8 per cent higher, and total card spending slipped from $10.2 billion to $9.9 billion.
+
+There is a caution. Westpac senior economist Satish Ranchhod said the weakness "sounds alarming" but may not show how strong spending really is, because some card payments may not be captured. The bank's own data points to a pickup.
+
+Economic growth figures due today
+
+Stats NZ was due to release economic growth figures for the September quarter at 10.45am on Thursday. They were not available when this round-up was prepared. Westpac and ANZ both expected growth of 0.5 per cent, 1News reported, while the Reserve Bank had forecast 0.6 per cent.
+
+Growth was 0.2 per cent in the June quarter, after oil prices jumped. ANZ chief economist Sharon Zollner told Newstalk ZB that "the housing market is yet to turn a corner". Tourism is a bright spot, with a record 288,300 overseas visitors for an October.
+
+Gap with the rest of the world widens
+
+New Zealand's current account deficit grew to $17.1 billion in the year to September, or 3.7 per cent of the economy, Newswire reported. It was 3.1 per cent a year earlier. The current account measures what the country earns from the world against what it pays out.
+
+The biggest change was in services, where the cost of sea freight helped turn a surplus into a deficit. Shanna Dilworth of Stats NZ called services "the main contributor" to the wider gap. For shoppers, dearer shipping tends to show up later in the price of imported goods.
+
+Christmas dinner: $293, and cheaper than it looks
+
+1News went back to a 1987 television story that priced a Christmas dinner at $120 to $130, and bought the same 20 items this week. The bill was $293.19. After inflation, though, the 1987 meal would cost between $324 and $351 today.
+
+In 1987 it took about 21 hours on the minimum wage to pay for the spread. It now takes about 12. Turkey and ham have become cheaper in real terms. Cherries are the big splurge, at $12.49 for 250 grams at one supermarket, more than twice the price of ham by weight.
+
+Australian employers criticise apprentice cuts
+
+Business groups in Australia have criticised cuts to wage subsidies for employers who take on apprentices, the ABC reported. Andrew McKellar, chief executive of the Australian Chamber of Commerce and Industry, said "the balance is wrong" and that the government was favouring free TAFE places over help for employers.
+
+For a small builder or electrician, the subsidy can decide whether a first-year apprentice is affordable. The federal mid-year budget update on 11 December announced net savings of $13.2 billion over four years, according to SBS.
+
+Sources: Newswire, 16 and 17 December 2026; 1News, 17 December 2026; NZCity (Newstalk ZB), 17 December 2026; ABC News, 16 December 2026; SBS News, 11 December 2026.
+
+Photo: Queen Street, Auckland, early morning, via Wikimedia Commons (CC BY-SA 4.0, Sleeps-Darkly).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Street%2C_Auckland%2C_2023-05-27.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 17 December: Russia and Ukraine swap prisoners, Israeli shelling kills UN peacekeepers in Syria`,
+    summary: `Russia and Ukraine have completed their biggest prisoner exchange of the war, with just over 2,000 people freed in two days. Israel has ordered an investigation after its artillery hit a UN post in southern Syria.`,
+    body: `Families in Russia and Ukraine are welcoming people home, while the United Nations is mourning peacekeepers killed in Syria.
+
+Biggest prisoner swap of the war
+
+Russia and Ukraine each handed over 502 prisoners on Wednesday, the Associated Press reported via 1News. Together with an exchange the day before, just over 2,000 people were freed. That makes it the largest swap in a war that is almost five years old.
+
+It took place at the Belarus border with US envoys Steve Witkoff and Jared Kushner present. Witkoff said he hoped such exchanges would "build trust". One freed Ukrainian, Ihor Tkachenko, 43, said he had not held a phone in 45 months. Donald Trump has said the two sides agreed to exchange 3,404 prisoners in all, and short ceasefires are planned for Christmas and New Year.
+
+The fighting has not stopped. Russian drones and missiles killed 14 people in Ukraine between late Tuesday and Wednesday, and the two sides remain far apart on the main issues.
+
+Macron challenges Trump on Ukraine
+
+French President Emmanuel Macron has rejected Trump's suggestion that Ukraine is the side that does not want peace. He called it "incorrect and inappropriate", the AP reported.
+
+Macron was hosting Ukrainian President Volodymyr Zelensky in Paris for talks on a European missile-defence project, which they hope will be working by the end of 2027. Macron's office says 13 countries have joined. Zelensky, who was not invited to the G20 summit in Miami, said Ukraine is critically short of interceptors for its American-made Patriot systems. Stocks have been run down by the war with Iran.
+
+UN peacekeepers killed in Syria
+
+Israeli artillery hit a United Nations facility in southern Syria on Wednesday, killing at least two peacekeepers from Nepal and injuring 12 other people, the AP reported, citing UN Secretary-General António Guterres. A later ABC headline put the number of dead at four.
+
+Israel said the strike was a mistake. Its new prime minister, Gadi Eisenkot, expressed "deep regret" and ordered an investigation. Nepal called it a grave violation of international law and asked for those responsible to be held to account. Syria's foreign ministry said it was an escalation.
+
+Israel took over a buffer zone patrolled by the UN in southern Syria in December 2024, after the fall of Bashar al-Assad. Officials first said that would be temporary, but have recently said they plan to stay indefinitely. Australia and New Zealand have both sent people to UN missions in the Middle East over many years, so the safety of peacekeepers is followed closely here.
+
+Anthrax deaths in Kenya
+
+Five people have died and 23 are in hospital on Kenya's coast after eating meat from a hippo infected with anthrax, the AP reported via 1News. Another 156 people have symptoms, and more than 1,000 are being monitored.
+
+Villagers found the sick animal in the Sabaki River, killed it and shared the meat. Health workers have opened two treatment centres and are going door to door with preventive antibiotics. Anthrax mostly affects grazing animals but can pass to people, and can be fatal without treatment. Officials are considering a mass vaccination of livestock and have asked people not to slaughter animals at home over the holidays.
+
+Sources: Associated Press via 1News, 17 December 2026; ABC News, 17 December 2026.
+
+Photo: United Nations headquarters, New York, by USAID via Wikimedia Commons (public domain).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_Headquarters_%285012419941%29.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 17 December: Manslaughter charges over Pike River, 'mega-ministry' to lose 417 roles`,
+    summary: `A man arrested overseas faces 29 charges of manslaughter over the Pike River Mine disaster, 16 years after the explosion. The new ministry covering housing, transport and the environment has confirmed it will cut about a quarter of its roles.`,
+    body: `A day many families thought might never come, big changes at a new ministry and an apology from Auckland's mayor lead today's New Zealand news.
+
+Manslaughter charges over Pike River
+
+Police have charged a man with 29 counts of manslaughter over the Pike River Mine explosion of 19 November 2010, 1News reported. He was arrested overseas on Tuesday and is in custody while New Zealand seeks his extradition. His name is suppressed.
+
+Newswire reported that police said he is not Peter Whittall, the mine's former chief executive, and that nobody else has been arrested. Police Commissioner Richard Chambers said the reopened investigation had found new evidence about what caused the explosion. He warned that extradition could take some time. The charges have not been tested in court.
+
+Colin Smith, who chairs the Pike River Families Group Committee, spoke of a "great sense of relief". Laurie Drew, whose son Zen was 21 when he died, told 1News it had been a long road. Police say the investigation has cost $49.5 million since 2010.
+
+Ministry confirms 417 roles will go
+
+The Ministry for Cities, Environment, Regions and Transport has confirmed it will remove 417 roles, about a quarter of its workforce, according to the Public Service Association. The ministry was formed in July by merging several agencies. It has to save $50 million a year by 2028/29.
+
+Most of the roles are empty. Newstalk ZB reported that 371 are vacant, which leaves a net loss of 46 filled jobs. The union says staff have not been told what work will stop, and wants the changes paused until there is a new government. The new structure is due to start in July 2027. When the plan was announced in October, chief executive Jeremy Lightfoot said most of the reduction was in vacant roles.
+
+New Zealand on track to miss its Paris target
+
+Official projections show New Zealand will miss its first Paris Agreement climate target by 83.4 million tonnes, Newswire reported. That is more than a year's worth of emissions. The figures come from a government report released on Tuesday.
+
+Caretaker Climate Change Minister Simon Watts said the government would "continue to prioritise domestic action" and would not buy overseas carbon credits. Treasury estimated in June that credits for the 2030 target could cost between $4.4 billion and $5 billion, but said that was highly uncertain. There is no automatic penalty for missing the target.
+
+Auckland mayor apologises to journalist
+
+Auckland Mayor Wayne Brown has apologised to journalist Anna Fifield over an exchange at a function on Tuesday night, 1News reported. Fifield alleges that he insulted her and threatened to kill her after she introduced herself as the reporter who had called him a "useful idiot" over his trip to China.
+
+In an email, Brown apologised for "the language I used" and the offence caused, and said he did not like being approached at a private event but that was no excuse. Former mayor Phil Goff told RNZ he was appalled. He called the apology qualified and said the mayor sounded out of control. Goff did not hear the exchange, but says Fifield showed him her notes straight afterwards.
+
+Still no deal on a government
+
+Opportunity leader Qiulae Wong has now spoken to National and ACT but not to New Zealand First, 1News reported on Wednesday. She said a meeting would come "in due course". ACT leader David Seymour said he had rung her because the parties needed to start talking if there was to be a deal by Christmas.
+
+National is negotiating separately with all three. Parliament must sit by 14 January so that MPs can be sworn in.
+
+Sources: 1News, 16 and 17 December 2026; Newswire, 16 and 17 December 2026; Public Service Association via LiveNews, 16 December 2026; NZCity (Newstalk ZB), 16 December 2026; 1News, 14 October 2026.
+
+Photo: central Wellington at night from Mount Victoria, by Donovan Govan via Wikimedia Commons (CC BY-SA 3.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_City_Night.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-17-december-2026',
+    publishedAt: '2026-12-16T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 17 December: Woolworths online shopping down until the new year, pressure grows over privacy laws`,
+    summary: `Woolworths says its online shopping will not return until the new year after a cyber attack that has cost it $180 million in sales so far. The Coalition and the Greens say Labor has been too slow to protect people's data.`,
+    body: `The Woolworths cyber attack is now expected to run into 2027, and it is adding to the pressure for stronger privacy laws.
+
+Woolworths faces months of recovery
+
+Woolworths will not restart online shopping until the new year, the ABC reported on Thursday. Boss Amanda Bardwell told about 8,000 staff in an internal briefing: "This is going to be a marathon for us." She said full recovery would take many months.
+
+The company has told investors it has lost $180 million in sales so far. Some casual workers may get fewer hours. Shortages of fresh food and meat are worst in Adelaide, south-east Queensland, Melbourne and Sydney, and some farmers have not been able to send their stock. Customers can still order through DoorDash.
+
+On Sunday the company obtained a temporary order from the NSW Supreme Court banning anyone from viewing or sharing the stolen data. The case returns to court on Friday. A researcher says he saw some of the data exposed online in early December and that it goes further than Woolworths has disclosed. The company says those claims are unverified.
+
+What customers should know
+
+Woolworths has said the stolen details include names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers. Those can be used to make a scam message look real. Be careful with any call, text or email that uses your details to win your trust, and contact the company yourself using a number you know. The support service IDCARE has helped hundreds of Woolworths customers.
+
+Labor under fire on privacy
+
+The Coalition and the Greens both say the government has moved too slowly to protect personal data, the ABC reported. Shadow cyber security minister Aaron Violi said Labor had "dragged their feet", but warned against unnecessary costs for business. The Greens want the government to go further by ending the exemption for small businesses and banning facial recognition in shops.
+
+The office of Attorney-General Michelle Rowland said new laws will be introduced early in 2027, and noted that the Liberals voted against the first round of changes. Draft laws published in August include a "fair and reasonable" test for collecting data and a right to have some information erased.
+
+Police investigate damage at One Nation leader's home
+
+NSW Police are investigating after a glass door was smashed at the home of One Nation's state leader, Mike Newman, early on Wednesday. He told the ABC he was woken by the sound at about 4am. Police have not said what the motive was. Newman thanked officers for their response.
+
+New head for the submarine agency
+
+Michael Ellis, a former partner at consulting firm McKinsey, will lead the Australian Submarine Agency from August, the ABC reported. Vice Admiral Jonathan Mead will stay for another eight months. The agency runs Australia's part of the AUKUS plan to acquire nuclear-powered submarines, one of the largest projects the country has taken on.
+
+On the same day a Lowy Institute paper by Jennifer Parker argued that Australia cannot defend itself alone, because it lacks enough command capacity, fuel and missiles. She described the country as "dependent by default".
+
+Migration summit planned for March
+
+Peak bodies will hold a National Migration Summit in Canberra in March. An Essential poll for the settlement service SSI found that only one in five people still supported cutting migration after considering the consequences, according to the ABC. SSI chief executive Violet Roumeliotis said leaders must be "upfront" about what cuts would mean.
+
+Sources: ABC News, 16 and 17 December 2026.
+
+Photo: Parliament House and Old Parliament House, Canberra, by Dietmar Rabich via Wikimedia Commons (CC BY-SA 4.0).`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Canberra_%28AU%29%2C_Parliament_House_and_Old_Parliament_House_--_2019_--_1767.jpg?width=1280',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'whatever-police-say-about-pike-river-nz-needs-corporate-homicide-law-2026',
     publishedAt: '2026-12-15T21:30:00.000Z',
     category: 'editorial-view',
