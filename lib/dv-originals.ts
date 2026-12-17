@@ -40,7 +40,7 @@ export const DV_ORIGINALS: DvOriginal[] = [
 
 On the last day it could, Crown Law asked the Court of Appeal to throw out the High Court's finding that the 2025 pay equity changes discriminated against women. The unions that brought the case had waited four weeks to learn whether their win would stand. Now they will wait a good deal longer.
 
-"Women won in court, and now the government wants to drag them back for round two," said Fleur Fitzsimons, national secretary of the Public Service Association, in comments reported by RNZ.
+Women "won in court", Fleur Fitzsimons, national secretary of the Public Service Association, told RNZ, and now the government "wants to drag them back for round two".
 
 The way out is surprisingly simple, and one party at the negotiating table has the power to take it.
 
@@ -226,7 +226,7 @@ Inspect accommodation before anyone moves in, and again without warning. No appr
 
 Put the cost in the right place. If a labour-hire firm's workers end up somewhere unfit to live in, the firm should refund the rent and cover the move, whoever found the house.
 
-And make the supermarkets share the job. Woolworths and Coles both sell Costa's berries. Both told the ABC they expect decent standards. They set the price and they can read the audit. They should publish what they find.
+And make the supermarkets share the job. Woolworths and Coles both sell Costa's berries. Both told the ABC they expect decent standards. They should publish what they find.
 
 Tougher rules would also help honest growers. A farm that houses people decently should not be undercut by one that does not.
 
@@ -240,7 +240,7 @@ A fair swap
 
 Australia asks people from Samoa, Tonga, Fiji, Vanuatu and other Pacific neighbours to leave their families for months so that our fruit gets picked. In return we promise fair pay and a decent place to live. New Zealand, which runs its own scheme for seasonal workers, makes much the same promise and should be watching closely.
 
-It is not a complicated deal. We have kept the berries. We should keep our word as well.
+We have kept the berries. We should keep our word as well.
 
 This is an opinion column.
 
