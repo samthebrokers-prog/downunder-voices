@@ -12,6 +12,16 @@ export type EditorialCartoon = {
 export const editorialCartoons: EditorialCartoon[] = [
   {
     date: '17 December 2026',
+    image: '/editorial-cartoons/2026-12-17-first-event-waiting.jpg',
+    alt: 'Black-and-white satire cartoon of a BMX racer balancing on a bicycle in a Brisbane 2032 programme review waiting room.',
+    headline: 'The first event is waiting',
+    summary:
+      'On 16 December, AusCycling welcomed the initial recommendations for Brisbane 2032, which included four cycling disciplines. BMX racing moved to a further round of assessment, so the cartoon imagines a rider getting some practice at standing still.',
+    sourceUrl: 'https://auscycling.org.au/news/auscycling-statement-on-iocs-first-recommendations-for-brisbane-2032-program',
+    sourceLabel: 'AusCycling — initial Brisbane 2032 programme recommendations, 16 December 2026',
+  },
+  {
+    date: '17 December 2026',
     image: '/editorial-cartoons/2026-12-17-nobody-told-the-dog.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a New Zealand living room at Christmas: a big shaggy dog in a paper crown and striped bow tie sits like royalty in a buttoned armchair, surrounded by wrapped presents tagged Rex and a giant bone, beneath a framed paw print. On the left a fictional man in glasses, a striped T-shirt, shorts and a paper crown holds up a single striped sock and says, look, love — one sock each; on the right a fictional woman in a spotted dress and paper crown holds the matching sock and replies, well, we did say no big presents. A flowering pohutukawa and the sea show through the window and a decorated Christmas tree stands at right; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The Christmas budget was tight. Nobody told the dog',
     headline: 'The Christmas budget was tight. Nobody told the dog',
