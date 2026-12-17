@@ -31,6 +31,588 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'pay-equity-appeal-caretaker-opportunity-should-have-it-dropped-2026',
+    publishedAt: '2026-12-17T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Women won their pay equity case. Now they are being taken back to court, a week before Christmas`,
+    summary: `The Crown has appealed a High Court finding that the 2025 pay equity changes discriminated against women. Opportunity campaigned on undoing those changes. It can insist the appeal is dropped.`,
+    body: `The deadline to appeal was Thursday. The Crown used it.
+
+On the last day it could, Crown Law asked the Court of Appeal to throw out the High Court's finding that the 2025 pay equity changes discriminated against women. The unions that brought the case had waited four weeks to learn whether their win would stand. Now they will wait a good deal longer.
+
+"Women won in court, and now the government wants to drag them back for round two," said Fleur Fitzsimons, national secretary of the Public Service Association, in comments reported by RNZ.
+
+The way out is surprisingly simple, and one party at the negotiating table has the power to take it.
+
+What the judge decided
+
+In May 2025 Parliament changed the Equal Pay Act under urgency. There was no select committee, so the public had no chance to comment. The new law cancelled 33 claims that were already under way. It made it harder to start a new one, by lifting the test for a "female-dominated" workforce from 60 per cent to 70 per cent for at least ten years in a row. And it narrowed the jobs that women could compare their own pay with.
+
+On 19 November, Justice Paul Radich found that this was inconsistent with the right to be free from sex discrimination in the Bill of Rights Act. He found that saving money was the main reason for the changes. He also said, as the news site Newswire reported, that official papers held "nothing tangible" to show the old system had not been working.
+
+The unions did not win on everything. The judge did not find it unlawful to pass the law in a hurry, or to cancel the claims. Nor did his ruling strike the law down. In New Zealand a judge cannot do that. What the ruling does is start a clock. The Attorney-General has to tell Parliament about it, and ministers then have six months to respond.
+
+That is the part this appeal stops. According to the PSA, the response process is now on hold.
+
+Who is waiting
+
+The PSA says more than 150,000 women were covered by the claims that were cancelled. Think of who they are. They include the care worker who helps your mother shower in the morning, the teacher aide sitting beside a child who cannot sit still, and the person who answers the phone at the hospital and somehow finds you an appointment.
+
+None of those jobs is easy. Most of them are done by women, and the pay has long reflected that. Pay equity is a way of asking a plain question. If this work were mostly done by men, with the same skill, effort and responsibility, would it be paid more? The old law let people ask that and get an answer. The new one mostly stops them asking.
+
+Lisa Marriner is a health care assistant in aged care and a delegate for the Nurses Organisation. She called the appeal "another slap in the face for working women".
+
+The Crown's case
+
+The other side deserves a fair hearing, and there is a real legal argument here.
+
+Solicitor-General Anna Adams KC says the High Court got it wrong. In her view the judge did not properly explain how a law designed to prevent discrimination could itself breach the right to be free from it, and he compared the wrong things. She also disputes his view that directing the system at genuine inequity, and putting limits on public spending, was not important enough to justify the change.
+
+She says the appeal fits the rules for a caretaker period, because it keeps the options open. If it had not been filed by Thursday, the chance would have gone. The next ministers can carry on with it or withdraw it. When the law was passed, the minister responsible, Brooke van Velden, said the government was committed to pay equity but did not think the old settings were right.
+
+The point about the deadline is reasonable. Somebody had to decide by Thursday.
+
+But a decision that was sold as neutral has real effects from day one. Lawyers will be paid from public money to argue that a judge was wrong to find discrimination. And the women at the centre of it have been told, again, to be patient.
+
+If the appeal only exists to keep the door open for the next ministers, then the next ministers should close it.
+
+Why Opportunity holds the pen
+
+National is still in separate talks with ACT, New Zealand First and Opportunity. Christopher Luxon told Newstalk ZB he would like a deal by Christmas but is comfortable if it takes longer.
+
+Opportunity opposed the 2025 changes and campaigned on going back to the 2020 settings. Pay equity was not one of its five published bottom lines. It told RNZ it had heard the PSA's call to have the appeal dropped, but would not discuss the negotiations.
+
+It is fair for a party to keep its talks private. But this one is different from most of the things on the table. The incoming government can withdraw the appeal, as the Solicitor-General herself says. That does not need a new law, a budget line or a working group. If Opportunity cannot get that, from partners who need its numbers, voters will wonder what else it has quietly let go.
+
+So here is a request that fits on one page of a coalition agreement.
+
+Withdraw the appeal in the first week.
+
+Let the official response to the judgment go ahead, with a date for it.
+
+Send the 2025 law to a select committee, so that the women it affects can finally be heard.
+
+And give the people behind the 33 cancelled claims a way to pick up where they left off, so they do not have to start again from nothing.
+
+Labour and the Greens have the rest of the plan
+
+Labour leader Chris Hipkins promised before the election to reverse the changes within 100 days, with care and support workers first in line for a settlement. The Greens went further and put money beside it. In October they set aside just under $4.5 billion over four years for about 65,000 care and support workers, The Brief reported.
+
+Both parties still have work to do. Labour has not said what restoring the whole scheme would cost. The Greens have costed only the first settlement. They should answer those questions early in the new Parliament. Stuff has reported that the 2025 changes were meant to save $12.8 billion. Nobody should pretend that putting this right is free.
+
+But that figure cuts both ways. It is also a measure of how much women were expected to go without so that the books would look better. A saving on that scale did not come from cutting waste. It came out of pay packets.
+
+Labour and the Greens should now put a bill to restore the old settings before the House as soon as it sits, and invite Opportunity to vote for the policy it campaigned on. Parliament must meet by 14 January. If the votes are there, pay equity does not need to wait for a coalition agreement at all.
+
+A short letter
+
+There is a version of this story in which the case grinds on through one court after another while women wait, and some of them retire. There is another in which someone picks up a pen in January.
+
+New Zealand was the first self-governing country to give women the vote, and has been proud of it ever since. We do not need a higher court to tell us whether care work is worth paying for properly. We need ministers who are willing to take yes for an answer.
+
+This is an opinion column.
+
+Sources: RNZ via Otago Daily Times, "Crown Law to challenge pay equity ruling", 17 December 2026; Newswire, "Crown appeals pay equity ruling, leaving next New Zealand government to decide", December 2026 (including Stuff's $12.8 billion figure); Public Service Association and New Zealand Nurses Organisation statements, 17 December 2026, via LiveNews; NZCity (Newstalk ZB), 18 December 2026; The Brief, "Greens put a $4.5b price on first pay equity fix", 1 October 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/pay-equity-appeal-caretaker-opportunity-should-have-it-dropped-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'kainga-ora-318-children-evicted-nobody-knows-where-they-went-2026',
+    publishedAt: '2026-12-17T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 318 children were put out of state homes. We should at least know where they went`,
+    summary: `A human rights report says hundreds of children lost their homes when Kāinga Ora tenancies were ended. Kāinga Ora disputes the report, but agrees it does not have to know where families go next.`,
+    body: `Some facts are hard to argue with, even when the people on both sides are arguing hard.
+
+Between March 2024 and July 2026, Kāinga Ora ended 852 tenancies. According to a report published on Thursday by the Human Rights Foundation, 318 children were in homes where the tenancy was ended over debt, behaviour or other reasons. The figures came from Kāinga Ora itself, under the Official Information Act.
+
+So where are those children now? The report says the agency does not keep track. Kāinga Ora's answer, reported by RNZ, is that once tenants move out it has no obligation to know.
+
+That may be correct in law. It is not good enough for a country that says every child matters.
+
+How this came about
+
+In March 2024 the National-led government told Kāinga Ora to take a harder line on disruptive tenants and unpaid rent. The foundation says evictions were close to zero from 2017 to 2022. Figures reported by 1News show 265 tenancies were ended in the two years before the change, and about nine in ten of those were homes that people had already left.
+
+Look at why the 318 children had to move. The largest group, 170, were in homes where the problem was rent debt. Another 87 were in homes where there had been disruptive behaviour, and 61 were there for other reasons.
+
+Rent debt means the family had fallen behind. Sometimes that is bad choices. Often it is a lost shift, a broken car or a funeral. A child has no say in any of it.
+
+What Kāinga Ora says
+
+The agency strongly rejects the report. It calls it "flawed and poorly researched" and says the foundation did not speak to it before publishing. It denies breaching the UN Convention on the Rights of the Child.
+
+It also makes a point that readers should know. A further 283 children were counted in homes that had already been abandoned or left empty. Kāinga Ora has to end those tenancies formally so that another family can move in. That is true, and it is why this column uses 318 and not the larger number.
+
+The government's case
+
+Tama Potaka, the caretaker minister speaking for housing, does not support a blanket stop to ending tenancies. He says the government also has a duty to neighbours and to families waiting for a home. He told 1News that since the change there had been 3,000 fewer cases of rent arrears, fewer disruptive incidents, and more tenants who felt safe.
+
+Those gains matter. Anyone who has lived beside a violent or threatening neighbour knows how miserable it can be. Labour itself admitted in 2024 that it could have done more about disruptive tenants when it was in office. Going back to a system that looked away would not be fair to anyone on the street.
+
+But most of these 318 children were not living in the homes that frightened the neighbours. They were living in homes that owed money.
+
+There is a better way to be firm
+
+A landlord can be strict and still be responsible. The state has more reason than any private owner to be both, because it ends up paying either way. A family that loses a state home does not stop needing a roof. The next stop may be a motel, a relative's garage, a car or a hospital ward.
+
+Labour, the Greens and Opportunity should get behind four changes when Parliament returns.
+
+No eviction over debt where there are children until a repayment plan has been tried and a budgeting service has been offered.
+
+A plan for where the children will sleep, checked by someone outside the tenancy team, before any tenancy with children is ended.
+
+A duty to follow up after one month and after six, and to record what happened.
+
+And a public report every three months with the numbers, the reasons and the outcomes. The Children's Commissioner, Jane Searle, has asked where evicted children are going, and has called on decision-makers to weigh up the effect on their safety. She should not have to guess.
+
+None of this stops Kāinga Ora from moving a tenant whose behaviour puts others in danger. It does mean that moving them is the start of a plan, not the end of one.
+
+Keeping count
+
+The foundation's chair, Aaron Packard, put the principle simply: "Everyone has the right to a decent home."
+
+You do not have to agree with every line of his report to see the gap it has found. We count empty houses. We count rent arrears to the dollar. When a courier parcel goes missing in this country, somebody can usually tell you where it was last seen.
+
+Three hundred and eighteen children deserve the same attention.
+
+This is an opinion column.
+
+Sources: RNZ via Otago Daily Times, "Government accused of evicting hundreds of kids from state homes", 17 December 2026; 1News, "Hundreds of children affected by Kainga Ora tenancy terminations", 17 December 2026; RNZ, "Labour concedes it could have done more to deal with disruptive state housing tenants", 2024.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/kainga-ora-318-children-evicted-nobody-knows-where-they-went-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'palm-scheme-garage-fruit-pickers-let-people-change-employers-2026',
+    publishedAt: '2026-12-17T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Fruit pickers paid $110 a week to sleep in a garage. Labor should let them walk away from a bad boss`,
+    summary: `An ABC investigation found 26 people from the Pacific labour scheme living in one Grafton house while working in berry farming. Better inspections would help. The freedom to change employers would help more.`,
+    body: `Think about the berries in the fridge. Somebody picked them, quite possibly a long way from home.
+
+On Friday the ABC told the story of one of those people. It calls him John, which is not his real name. He came to Australia under the Pacific Australia Labour Mobility scheme, known as PALM, and was sent to a farm job on the NSW Mid North Coast. He was asked for $110 in cash for a week in a garage in Grafton.
+
+It had no windows, fan or air conditioning, he said: "no carpet, no tiles, just a cement floor." The ABC reported that 26 people were living at the property.
+
+That is $2,860 a week for the house, if everyone paid the same as John. It is a lot of money for a place with smashed windows and extension leads running between the rooms, which is what the union says it found.
+
+What happened next
+
+The system did respond in the end. The Australian Workers' Union reported the house to the federal workplace department, and the workers were moved. The department paused new recruitment by the labour-hire firm involved, Owen Pacific Workforce, then lifted the pause once the immediate problems were fixed. Its investigation is still open.
+
+The company disputes a good deal of this. It says the workers found the accommodation themselves, which the workers and the union deny. Its group general manager, Andrew Brettell, told the ABC the house was "average" and rejected the union's claim of slave-like conditions. It says it has since appointed a manager to look after accommodation and welfare. Costa, the berry company, says it takes the allegations seriously and has begun its own inquiry. Nothing has been proved in court, and the company is entitled to have its side heard.
+
+But the union says it raised concerns about housing with this firm in 2018, in 2022 and in 2024. If the same worry has to be raised again and again, the checking is not working.
+
+The real trap
+
+Most of us, faced with a boss who puts us up in a garage, would leave. A PALM worker cannot simply do that. Their right to be in the country is tied to an approved employer. They can ask to move, but the NSW Anti-slavery Commissioner, James Cockayne, says this involves long, slow and cumbersome processes, with a risk of payback while they wait. John told the ABC he was afraid a bad report could stop him coming back to Australia.
+
+That fear does more to keep people quiet than any locked door. It means problems come to light only when a union official turns up, or a reporter does.
+
+What Labor should do
+
+The Albanese government has put real effort into this scheme. Workplace Relations Minister Amanda Rishworth says it has invested $440 million in expanding and improving PALM. That is worth saying, because the scheme does a lot of good. The wages sent home to the Pacific pay for school fees, roofs and small businesses.
+
+A good scheme is worth fixing properly. Here are four steps.
+
+Let workers change to another approved employer quickly, with a decision in days, and let them do it without asking the current one for permission.
+
+Inspect accommodation before anyone moves in, and again without warning. No approval, no workers.
+
+Put the cost in the right place. If a labour-hire firm's workers end up somewhere unfit to live in, the firm should refund the rent and cover the move, whoever found the house.
+
+And make the supermarkets share the job. Woolworths and Coles both sell Costa's berries. Both told the ABC they expect decent standards. They set the price and they can read the audit. They should publish what they find.
+
+Tougher rules would also help honest growers. A farm that houses people decently should not be undercut by one that does not.
+
+The other side
+
+Growers will say that more inspections mean more cost at a time when margins are thin, and that some country towns have almost no spare accommodation. Both are true. They may also worry about losing staff in the middle of a harvest.
+
+That last worry answers itself. People rarely walk away from a fair boss and a clean bed. An employer who can only keep workers because they are not allowed to go has a problem that no visa rule should be solving.
+
+A fair swap
+
+Australia asks people from Samoa, Tonga, Fiji, Vanuatu and other Pacific neighbours to leave their families for months so that our fruit gets picked. In return we promise fair pay and a decent place to live. New Zealand, which runs its own scheme for seasonal workers, makes much the same promise and should be watching closely.
+
+It is not a complicated deal. We have kept the berries. We should keep our word as well.
+
+This is an opinion column.
+
+Sources: ABC News, "Labour-hire firm investigated over PALM scheme accommodation", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/palm-scheme-garage-fruit-pickers-let-people-change-employers-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 18 December: Black Caps' record opening stand in Adelaide, Mariners women feel "left for dead"`,
+    summary: `New Zealand reached 240 for 4 on the first day of the second Test, with Mitchell Starc limping off late for Australia. The captain of the Central Coast Mariners women's team says the side was cut adrift when the club was sold.`,
+    body: `A long day for Australia's bowlers, a split at an A-League club and some big refereeing jobs lead today's sport.
+
+Latham and Conway set a record
+
+New Zealand finished day one of the second Test at 240 for 4 at Adelaide Oval, the ABC reported. Tom Latham won the toss, chose to bat and made 82. Devon Conway made 61. They put on 134 for the first wicket, the best opening partnership New Zealand has ever had in a Test against Australia.
+
+It could have been even better. Latham was out to Mitchell Starc from the first ball after tea, Henry Nicholls followed for 12, and Rachin Ravindra fell for 49 when he was caught in the deep off leg-spinner Mitchell Swepson. Daryl Mitchell will start again today on 24, with Tom Blundell on 2.
+
+Worry over Starc
+
+Starc took 2 for 46 from 18 overs but limped off after pulling up in his last one. Australia are already without captain Pat Cummins and Josh Hazlewood, so they can hardly afford to lose him. The ABC reported this morning that the team is backing him to carry on today despite the scare.
+
+The pitch has been good for batting. Former fast bowler Jason Gillespie said wickets could start to fall in clusters as it wears. The series is level after the draw in Perth, so the first hour today matters.
+
+Mariners women say they were left behind
+
+Taren King, captain of the Central Coast Mariners women's team, told the ABC her side was "left for dead" after the club changed hands. Total Soccer Growth Holdings took over in June but did not buy the women's team. Another company, Holman Barnes Group, stepped in to save it.
+
+King said the last straw came on 18 November, when players arrived to find their gym had been emptied. The equipment, worth $584,000, had been donated after England's Lionesses stayed there for the 2023 World Cup. It was moved to the boys' academy.
+
+A spokesperson for the men's side said the gear was part of the sale, that the new owner's experience is in men's football, and that the two programs still work together. The women's side said it was taken without its knowledge or consent. New equipment is not expected until January. The players' union has praised the new owner of the women's team and said ownership rules may need another look.
+
+Kiwi referees land Six Nations matches
+
+New Zealand's Ben O'Keeffe will referee the opening match of next year's Six Nations, between Ireland and England in Dublin, Newstalk ZB reported via NZCity. It falls on Waitangi Day in New Zealand. James Doleman has Italy against Ireland in Rome a week later.
+
+French referee Pierre Brousset, who was in charge when Wales upset the All Blacks in Cardiff, will take the Anzac Day Test between the Wallabies and the All Blacks in Brisbane.
+
+Coming up
+
+Play in Adelaide starts at 11am local time, which is 11.30am in Sydney and Melbourne, 8.30am in Perth and 1.30pm in New Zealand. On Saturday, Wellington Phoenix host Auckland FC in the New Zealand derby. The Phoenix are top of the table, and Auckland have just parted ways with their coach.
+
+Sources: ABC News, 17 and 18 December 2026; NZCity (Newstalk ZB), 18 December 2026; 1News, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 18 December: Holiday drivers urged to slow down, historic Tasmanian trees believed poisoned`,
+    summary: `New Zealand's road toll is well ahead of last year as families set off for Christmas. In the Tasmanian town of Westbury, three plane trees dating back to the Second World War are unlikely to survive after holes were found drilled in them.`,
+    body: `A plea to holiday drivers, an upsetting discovery in a Tasmanian town and some good places to take the children lead today's community news.
+
+Please take care on the roads
+
+More people are dying on New Zealand's roads this year than last. By 15 December there had been 32 more deaths than at the same point in 2025, 1News reported. Inspector Peter McKennie, the acting director of road policing, said the numbers were "simply not good enough".
+
+About half of the deaths happened on open roads. Over the holidays, officers will be looking for people who are speeding, distracted, affected by drink or drugs, or not wearing a seatbelt. Ten people died over the last Christmas and New Year period, down from 15 the year before and 22 the year before that.
+
+If you are driving far, plan your breaks before you leave, put the phone out of reach and swap drivers when you can. Arriving an hour late is fine.
+
+Westbury's trees may have been poisoned
+
+Three much-loved plane trees in Westbury, in northern Tasmania, are thought to have been poisoned on purpose, the ABC reported. Meander Valley Council called in an arborist after residents noticed the trees looked unwell. The arborist found holes drilled into the trunks and branches and said the trees would probably not survive.
+
+They stand on Meander Valley Road and date back as far as the Second World War. They were meant to be protected in a street upgrade this financial year. Mayor Stephanie Cameron called it a "blatant act of vandalism". A second arborist will look at them next week in the hope that some parts can be saved.
+
+The matter has been referred to Tasmania Police. Anyone who saw something suspicious nearby is asked to come forward. Ratepayers will have to cover the cost, whether the trees are saved or removed.
+
+Ōtara lights up
+
+It began with one mother asking why families in Ōtara had to travel into the city to see Christmas lights. The South Auckland suburb now has what RNZ describes as New Zealand's biggest residential display.
+
+In Taranaki, New Plymouth's Festival of Lights opens in Pukekura Park on Saturday night and runs for 37 nights, RNZ reported. Both are easy evenings out for families watching what they spend.
+
+A new wild place near Wellington
+
+About 1,300 hectares of bush and wetland in the Gollans Valley will open to the public this summer as part of East Harbour Regional Park, RNZ reported. It is close enough to the capital for a day trip. Check track conditions and fire restrictions with the regional council before you go.
+
+Kaitāia keeps looking for a way to save mill jobs
+
+Northland leaders are still working with the government to find a future for wood processing in Kaitāia, the regional council chair told RNZ's Morning Report. The Triboard mill is due to close in March. About 160 jobs are at stake, 1News reported when the closure was confirmed this month.
+
+It is the last timber mill in the town, so the loss would be felt by shops, contractors and schools as well as by the workers themselves.
+
+Sources: 1News, 1 and 18 December 2026; ABC News, 18 December 2026; RNZ, Morning Report, 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 18 December: NT child protection cases jump 65 per cent, report counts children evicted in New Zealand`,
+    summary: `Lawyers in the Northern Territory warn that rushed decisions are being made about children as applications climb. In New Zealand, a human rights group says 318 children were evicted from state homes in just over two years.`,
+    body: `Children are at the centre of most of today's social issues news, in Darwin, Perth and across New Zealand.
+
+NT child protection cases climb
+
+Applications to place Northern Territory children under protection orders have risen 65 per cent since July compared with the same months last year, the ABC reported. Local courts received 241 between 1 July and 30 November, up from 146. Modelling for the courts points to 557 over the full financial year.
+
+Ben Grimes, who runs the North Australian Aboriginal Justice Agency, called the system "a one-way fast track into permanent out-of-home care". He said stretched courts and inexperienced staff were leading to poor decisions. Some important rulings have been put off for up to three months.
+
+The department's acting chief executive, Karen Broadfoot, said a rise in applications does not show that more children are in care, because they are made for many reasons. The department says it will not compromise a child's safety and is working to recruit more relatives and foster carers. Fewer than 18 per cent of Aboriginal children in care were placed with family or kin last year, the lowest share in the country.
+
+The NT government is also planning changes that would make long-term care orders and adoption easier. Public submissions were due to close today.
+
+Report counts children evicted from state homes
+
+In New Zealand, the Human Rights Foundation says 318 children were evicted from Kāinga Ora homes between March 2024 and July 2026, RNZ reported. Of those, 170 were in homes where rent was owed and 87 were in homes where there had been disruptive behaviour. The foundation wants evictions of families with children stopped, and says nobody is tracking where they go.
+
+Kāinga Ora said the report was "flawed and poorly researched". It said nearly half of the tenancies involving children were ended because the family had already left, and that it must formally close those so the home can go to someone else. Associate Housing Minister Tama Potaka does not support a blanket halt. 1News reported him saying that tougher rules had led to fewer rent arrears and fewer disruptive incidents.
+
+Western Australia evicts far more often than NSW
+
+Public housing tenants in Western Australia were evicted at 2.3 times the rate of those in New South Wales between 2018-19 and 2023-24, the ABC reported, citing research led by Dr Kate Davis of Murdoch University. Children were 5.2 times as likely to be evicted.
+
+More than half of the WA evictions were of Aboriginal and Torres Strait Islander households. The total has been falling, from 688 in 2018-19 to 240 in 2023-24. The WA housing department said comparing states needs caution, that eviction is a last resort, and that in most cases tenants sort the problem out and stay. The state said in May it would end evictions without a reason.
+
+If you are behind on the rent, contact your landlord or a free tenancy service early. It is much easier to agree on a repayment plan before a notice arrives.
+
+Did not get the ATAR you wanted?
+
+Year 12 students in several states have been receiving their results. The ABC's advice to those who missed out is that how much the ATAR matters depends on the course. There are often other ways in, such as a bridging course, TAFE, or starting a different degree and switching later.
+
+If someone in your house is taking it hard, a calm evening and a call to the university's admissions team next week will do more good than a big decision today.
+
+Sources: ABC News, 18 December 2026; RNZ via Otago Daily Times, 17 December 2026; 1News, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 18 December: Tanker sunk near the Red Sea, shipping lines redraw their 2027 routes`,
+    summary: `Four sailors are missing after a tanker was hit and sunk off Djibouti, just as container lines plan to go back to the Suez Canal. A report on a barge grounding near Westport calls for closer checks on foreign ships working New Zealand's coast.`,
+    body: `The Red Sea is the big question in shipping today. Lines want to use it again, and ships are still being attacked nearby.
+
+Tanker sunk off Djibouti
+
+A tanker called the Lilac was hit by a projectile and sank on Wednesday about 33 nautical miles off Djibouti, close to the southern entrance to the Red Sea, Splash247 reported. A passing sailing yacht rescued 19 of the 23 crew. Four were still missing. Nobody has claimed the attack, although security analysts suspect Yemen's Houthis.
+
+It was one of several. Two very large oil tankers were attacked near Fujairah in the United Arab Emirates on the same day, and another was hit in the Persian Gulf, where three crew were reported missing. Iraq said drones had targeted two tankers near Basra.
+
+Australia and New Zealand import most of their fuel, so trouble on these routes can reach the petrol pump. Higher insurance and fuel costs also tend to end up in freight bills.
+
+Shipping lines plan around Suez
+
+Two of the biggest container groups have set out changes for 2027, according to Splash247. Maersk and Hapag-Lloyd will cut port calls across their shared network by about 10 per cent after Lunar New Year. They want shorter loops and more time to recover from delays, after a second half of 2026 marked by congestion and bad weather.
+
+The Premier Alliance of ONE, HMM and Yang Ming has drawn up its April and May schedules on the basis of going back through the Red Sea. Analysts at Xeneta estimate that a full return to Suez would free up 6 to 8 per cent of the world's container ship capacity, because voyages would be shorter. More capacity usually means cheaper freight.
+
+All of it depends on security. Importers should ask their forwarder now which route their January and February cargo will take, and whether their insurance covers it.
+
+Westport barge report points to a gap
+
+New Zealand's Transport Accident Investigation Commission has reported on the Manahau, a barge of nearly 100 metres that ran aground near Westport in a storm on 31 August 2024. B2B News said investigators found it had trouble with steering and power in swells above 1.5 metres, while the company's own safety manual treated bad weather as waves of more than five metres.
+
+"Too much depended on the master working it out on the day," said chief investigator Louise Cook. Nobody was hurt and no fuel was spilled. The operator, WMS Shipping, disputes the findings and says its crew understood the vessel.
+
+The commission wants foreign-flagged ships that carry cargo around the coast to be overseen in much the same way as local ones. That matters in regions such as the West Coast, where coastal shipping keeps heavy loads off the roads.
+
+More southern bluefin tuna for New Zealand
+
+New Zealand has been given another 177 tonnes of southern bluefin tuna by the international body that manages the fishery, the government said on Thursday. Fisheries New Zealand is asking for views on how to share it.
+
+One option would give 154 tonnes to commercial boats and 20 tonnes to recreational fishers. The other would give 134 and 40. Both add three tonnes for customary fishing. The commercial share would be available from 1 April, and submissions close on 26 January.
+
+Americans rush to beat new tariffs
+
+Major United States ports handled a record 2.41 million standard containers of imports in October, up 16.3 per cent on a year earlier, Splash247 reported this month. Retailers are bringing goods in early because Washington has proposed tariffs on 14 economies, including China, the European Union and Japan. That demand has helped to keep Pacific freight rates high. Analysts at Linerlytica think the market could turn in February.
+
+Sources: Splash247, 10 and 17 December 2026; B2B News, 18 December 2026; New Zealand Government statement via LiveNews, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 18 December: NZ growth only half the forecast, Australia loses 41,800 full-time roles`,
+    summary: `New Zealand's output grew 0.3 per cent in the September quarter, half what the Reserve Bank expected. Australia's jobless rate edged down to 4.8 per cent, but every extra position was part-time.`,
+    body: `Two sets of official figures arrived on Thursday. Both had some good news on top and weaker detail underneath.
+
+New Zealand grows, but only just
+
+The New Zealand economy grew 0.3 per cent in the September quarter, Stats NZ figures show. Banks had expected 0.4 to 0.5 per cent and the Reserve Bank 0.6 per cent, Newswire reported. The June quarter, first reported as 0.2 per cent growth, has been revised to no growth at all.
+
+Once you allow for a larger population, output per person rose just 0.1 per cent. Shops, accommodation and business services did well, with household spending up 1.1 per cent. Construction fell 1.2 per cent, and farming, forestry, manufacturing, mining and transport all went backwards. Exports were down 1.7 per cent.
+
+Christopher Luxon, who is acting finance minister, said the result was "testament to the resilience of Kiwi households and businesses". The Council of Trade Unions said output per person is still lower than in September 2022 and called for a new plan for growth.
+
+What it means for mortgages
+
+The official cash rate is 3 per cent and inflation is about 4 per cent. ANZ still expects two more rises in 2027, but now thinks they will come later than February, Newswire reported. If your fixed term ends in the new year, it is worth asking your bank to run the numbers for more than one term before you choose.
+
+Australia's jobless rate dips
+
+Unemployment in Australia fell to 4.8 per cent in November from 4.9 per cent in October, the ABC reported. Employment rose by 17,900, but that hides a big shift. There were 59,700 more part-time positions and 41,800 fewer full-time ones.
+
+For families, that can mean someone is in work but not getting the hours they need. The Reserve Bank had forecast an average of 4.7 per cent for the last three months of the year. The first two have averaged 4.85 per cent. More than 100 ABC readers also wrote in about looking for work, and many described a worn-down feeling after months of applications.
+
+A new grocery rival plans bulk stores
+
+Paddock to Pantry, a New Zealand-owned independent grocer, says it is in advanced talks on sites in Manukau and Mount Wellington for bulk-buying superstores. It hopes to open the first early in 2027. The company says a $25 million expansion could bring more than 20 supermarkets and up to 1,000 jobs over five years.
+
+These are the company's own plans and nothing is certain yet. It has asked the government for access to low-interest loans and lower card fees. A 500 square metre shop was due to open in Kinloch, near Taupō, today.
+
+Half of NZ firms use AI, but most are beginners
+
+An official survey of 9,900 businesses with six or more staff found that 52 per cent now use artificial intelligence, according to a Newswire column on the results. Only about one in six has built it into what it sells or how it works. Most use it as a chat assistant.
+
+The biggest barrier is skills, named by 44 per cent. Of the firms using it, 88 per cent said it had made no difference to the number of people they employ. Smaller businesses can apply for up to $15,000 in shared funding through the Regional Business Partner Network, in a trial that has been extended to mid-2027.
+
+Markets
+
+Wall Street rallied overnight, with chipmaker Nvidia up 12 per cent, the ABC reported. The Australian dollar moved back towards 65 US cents, which is a small help to anyone paying for imports or a holiday overseas.
+
+Sources: 1News, 17 December 2026; Newswire, 17 and 18 December 2026; New Zealand Government, NZCTU and Paddock to Pantry statements via LiveNews, 17 and 18 December 2026; ABC News, 17 and 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 18 December: Congress overrides Trump on Epstein files, Britain plans to replace the House of Lords`,
+    summary: `The US House and Senate have overturned Donald Trump's veto of a bill on the Epstein files by huge margins. British Prime Minister Andy Burnham wants an elected senate in place of the unelected House of Lords.`,
+    body: `A rare defeat for Donald Trump in Congress, a plan to remake Britain's parliament and a change of mind in Tokyo lead today's world news.
+
+Congress overrides Trump
+
+The US Congress has overturned President Trump's veto of a second bill on the Jeffrey Epstein files, and it is now law, America's ABC News reported. The House voted 415 to 5, less than 12 hours after the veto. The Senate followed, 98 to 1. An override needs two-thirds of each chamber, so it only happens when a president's own party turns against him.
+
+The new law does not set a date for releasing more documents. It lets victims and state attorneys general sue the Justice Department to get them. The department has said it withheld about three million of roughly six million pages after the first law was passed in 2025.
+
+Trump said the bill failed to protect witnesses and the privacy of victims, and would "not result in any additional public transparency". Attorney General Todd Blanche said his department was ready to fight parts of it in court. So more papers may come out, but probably not soon.
+
+Britain plans an elected senate
+
+Prime Minister Andy Burnham has announced a plan to abolish the House of Lords and replace it with a smaller "Senate of the Nations and Regions", Al Jazeera reported. It would be indirectly elected and would begin after the next election, which is due by 2029. Members of the Lords are now appointed, and most stay for life.
+
+It is part of a 202-page, 10-year plan that also covers social housing, care for older people and closer ties with the European Union. Buckingham Palace made a rare comment, saying it was discussing the practical side with the government. Both houses would have to agree to the change, including the one being abolished.
+
+Australia's federal parliament has had an elected senate since 1901. New Zealand got rid of its own appointed upper house in 1951 and has managed with one chamber since.
+
+Japan keeps its nuclear ban
+
+Japan's government has dropped a plan that would have let American ships carrying nuclear weapons visit its ports in an emergency, Australia's ABC reported. Survivors of the atomic bombings of Hiroshima and Nagasaki had protested, and many in Prime Minister Sanae Takaichi's own party were uneasy.
+
+Japan will still spend more on defence, about 66.3 trillion yen over five years. That is less than the 80 trillion the defence ministry wanted. Talks about nuclear-powered submarines, which do not have to carry nuclear weapons, are expected to go on. China and Russia agreed this month to oppose what they call Japan's rearmament.
+
+The decision will be noticed in New Zealand, which has barred nuclear-armed and nuclear-powered ships since the 1980s, and in Australia, which is buying nuclear-powered submarines of its own.
+
+More countries back a halt to executions
+
+At the United Nations on Wednesday, 131 countries voted for a pause on the use of the death penalty, according to Amnesty International. Thirty-six voted against and 18 abstained. Two years ago the count was 130 to 32.
+
+Six countries moved to supporting the resolution, including Nigeria and the Bahamas. Lebanon abolished the death penalty in August, and Vietnam is cutting the number of crimes that carry it from 10 to four. The vote is not binding, but campaigners say it shows which way opinion is moving.
+
+Sources: ABC News (US), 17 December 2026; Al Jazeera, 17 December 2026; ABC News (Australia), 18 December 2026; Amnesty International via LiveNews, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 18 December: Tauranga council pleads guilty over fatal landslide, Crown appeals pay equity ruling`,
+    summary: `Tauranga City Council has admitted three safety charges over the Mount Maunganui landslide that killed six people in January. The Crown is challenging a finding that the 2025 pay equity changes discriminated against women.`,
+    body: `A council admitted on Thursday that it had failed six people who died at its holiday park. That, and a late move in the pay equity case, lead today's New Zealand news.
+
+Council pleads guilty over Mount Maunganui
+
+Tauranga City Council has pleaded guilty to all three WorkSafe charges over the landslide at the Beachside Holiday Park on 22 January, Newswire reported. More than 10,000 cubic metres of earth came down on part of the council-run park after heavy rain.
+
+The people who died were Sharon Maccanico and Max Furse-Kee, both 15, Susan Knowles and Jacqualine Wheeler, both 71, Lisa Maclennan, 50, and Måns Loke Bernhardsson, 20.
+
+Interim chief executive Gareth Green said the organisation "failed the victims, it failed our staff and it failed our community". He said the council could not have stopped the slip but could have kept people out of its way. The charges centre on the lack of a plan setting out what to do when warning signs such as heavy rain appeared. An independent review in August found the deaths were preventable.
+
+The council faces fines of up to $4.5 million, plus any reparation. It is due back in court on 12 February. Some residents are worried that ratepayers will carry the cost. Government, coronial and police inquiries are still going, and other councils with camps below steep hills will be reading the outcome closely.
+
+Crown appeals pay equity finding
+
+Crown Law has appealed against the High Court ruling that the 2025 pay equity changes breached women's right to be free from discrimination, RNZ reported. Thursday was the last day to do so.
+
+Solicitor-General Anna Adams said the judge had made errors, and that the next government would be free to continue the appeal or withdraw it. The Public Service Association said it was appalled and called on Opportunity to have the appeal stopped as part of coalition talks. Opportunity told RNZ it would not discuss the negotiations. The 2025 law stays in force in the meantime.
+
+Government talks may run past Christmas
+
+New Zealand is heading into Christmas week without a new government. Caretaker Prime Minister Christopher Luxon told Newstalk ZB he still cannot say whether there will be a deal by then. He expects a two-day break for Christmas and Boxing Day if there is not.
+
+National is talking separately to ACT, New Zealand First and Opportunity. RNZ said the negotiations have already taken longer than they did after the 2023 election. Parliament has to sit by 14 January.
+
+Nearly 1,000 sections approved near Porirua
+
+A 205-hectare subdivision at Pukerua Bay has been given fast-track approval, the government said. The Mt Welcome project is for 949 residential sections and a small shopping centre, to be built over 15 years. The expert panel estimated it would support about 1,450 jobs.
+
+Conditions cover stormwater, the effect on nature and road upgrades. A second approval on the same day covers 210 apartments at Wynyard Quarter in central Auckland. They are the 42nd and 41st projects approved under the fast-track law, which supporters say speeds up homes and critics say gives the public too little say.
+
+Sources: Newswire, 18 December 2026; RNZ via Otago Daily Times, 17 December 2026; RNZ, Morning Report, 18 December 2026; NZCity (Newstalk ZB), 18 December 2026; New Zealand Government and Public Service Association statements via LiveNews, 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-18-december-2026',
+    publishedAt: '2026-12-17T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 18 December: Antisemitism royal commission due to report, Coles cyber attack worse than first thought`,
+    summary: `The royal commission set up after the Bondi attack is due to hand down its final report today. The ABC says a hack on Coles last month was more disruptive than the company told the public, and probably used artificial intelligence.`,
+    body: `A report that much of the country has been waiting for is due today, a year after the attack at Bondi.
+
+Royal commission due to report
+
+The Royal Commission on Antisemitism and Social Cohesion is due to deliver its final report and recommendations today, the ABC and SBS reported. It had not been released when this round-up was prepared. It was set up in January after the shooting at a Hanukkah event at Bondi Beach on 14 December 2025. Fifteen people were killed, and a sixteenth victim died in hospital last month.
+
+Former High Court judge Virginia Bell heard from more than 340 witnesses over 62 days and received more than 20,000 submissions. The report is expected to cover what drives antisemitism, training for police and border officers, and ways to bring communities closer together. Harmful content online and the situation at universities also came up in the hearings.
+
+Findings about the attack itself will not be made public for now, to protect the court case against the surviving gunman. An interim report in April made 14 recommendations, and the federal government accepted all of those that applied to it. Deputy Prime Minister Richard Marles told SBS the government would act on whatever is recommended about hate speech.
+
+Today may be a hard day for many families. Lifeline is on 13 11 14, day or night.
+
+Coles hack was bigger than reported
+
+A cyber attack on Coles in November caused more trouble than the company disclosed, two sources told the ABC. It may be the first known hack in Australia carried out with help from AI. It began late on 13 November, apparently through a website used for worker safety training.
+
+Three stores were cut off from the company's network, refunds stopped for a time, hundreds of Liquorland orders were affected, and some deliveries had to be planned by hand. Coles would not comment on the details. It said its experts consider the incident "to be contained" and that it has found no evidence that customer, staff or supplier data was taken.
+
+Woolworths is still recovering from an attack of its own. For shoppers the advice has not changed. Do not reuse passwords, and be wary of messages that claim to come from a supermarket.
+
+Pacific workers moved out of Grafton house
+
+A labour-hire firm is being investigated after 26 people on the Pacific labour scheme were found living at one property in Grafton, NSW, the ABC reported. One worker said he was charged $110 a week to sleep in a garage with a cement floor and no windows.
+
+The federal workplace department moved the workers and briefly paused recruitment by the firm, Owen Pacific Workforce. The company says the workers arranged the house themselves, which they deny. It has since appointed a manager for accommodation and welfare.
+
+Contract signed for Hobart stadium
+
+The signing of the contract for the stadium at Hobart's Macquarie Point is a milestone for the project, according to an ABC analysis. The ground is meant to be the home of Tasmania's new AFL club. The same analysis says the club has divided Tasmanians, and that the signing will not be the last word on the build.
+
+Purple tomatoes go on sale
+
+A dark purple cherry tomato has become the first genetically modified whole food to be grown and sold in Australia, the ABC reported. It is now in grocery shops. If you would rather avoid it, the colour makes it easy to spot, and you can always check the label or ask the shop.
+
+Sources: ABC News, 18 December 2026; SBS News, 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-18-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'climate-target-83-million-tonnes-short-do-not-cut-the-ministry-2026',
     publishedAt: '2026-12-16T21:30:00.000Z',
     category: 'editorial-view',
