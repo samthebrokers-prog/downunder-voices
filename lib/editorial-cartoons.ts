@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '18 December 2026',
+    image: '/editorial-cartoons/2026-12-18-cabinet-assembly-required.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a New Zealand garage just before Christmas: four fictional people try to put together one lopsided flat-pack cabinet, each holding a different instruction sheet numbered 1 to 4. On the left a bearded man in a Santa hat and workshop apron, screwdriver in hand, says, mine says it’ll be ready by Christmas; on the right a grey-haired woman in glasses and a floral shirt replies, lovely, does it say which one? A woman in a spotted bandana holds her sheet up from behind the cabinet and a curly-haired young man sits inside it. The cabinet wears a Christmas bow, its door is on upside down, a drawer hangs out and its legs do not match, while a shaggy dog waits with the Allen key in its mouth beside a box reading 1 x Cabinet, some assembly required. Tools, paint tins and a box of baubles line the walls, with hills, a weatherboard house and a flowering pohutukawa outside; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says New cabinet for Christmas: assembly still required',
+    headline: 'New cabinet for Christmas: assembly still required',
+    summary:
+      '1News reported on 16 December that the leaders of the four parties negotiating New Zealand’s next government had not yet all met in the same room, and that a deal by Christmas was hoped for but not promised. The cartoon imagines the job as a flat-pack in the garage, with four helpers and four different sets of instructions.',
+    sourceUrl: 'https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/',
+    sourceLabel: '1News — New Zealand’s government talks continue, with the four parties yet to meet together',
+    question: 'What’s the worst flat-pack you’ve ever had to put together? Tell us below.',
+  },
+  {
     date: '17 December 2026',
     image: '/editorial-cartoons/2026-12-17-first-event-waiting.jpg',
     alt: 'Black-and-white satire cartoon of a BMX racer balancing on a bicycle in a Brisbane 2032 programme review waiting room.',
