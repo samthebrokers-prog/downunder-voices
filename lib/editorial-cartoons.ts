@@ -11,6 +11,15 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    "date": "18 December 2026",
+    "image": "/editorial-cartoons/2026-12-18-make-yourselves-at-home.jpg",
+    "alt": "Black-and-white satire: two cricket batters roll out a welcome mat marked 134 runs down the Adelaide Oval pitch as Australian fielders look on.",
+    "headline": "Make yourselves at home, they said",
+    "summary": "On 17 December at Adelaide Oval, New Zealand’s Tom Latham and Devon Conway put on 134 runs, their country’s highest opening stand against Australia in Tests. The cartoon imagines the visitors taking the welcome a little too literally.",
+    "sourceUrl": "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-record-opening-stand-tests-australia-in-adelaide",
+    "sourceLabel": "ICC — New Zealand record opening stand tests Australia in Adelaide, 17 December 2026"
+  },
+  {
     date: '18 December 2026',
     image: '/editorial-cartoons/2026-12-18-cabinet-assembly-required.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a New Zealand garage just before Christmas: four fictional people try to put together one lopsided flat-pack cabinet, each holding a different instruction sheet numbered 1 to 4. On the left a bearded man in a Santa hat and workshop apron, screwdriver in hand, says, mine says it’ll be ready by Christmas; on the right a grey-haired woman in glasses and a floral shirt replies, lovely, does it say which one? A woman in a spotted bandana holds her sheet up from behind the cabinet and a curly-haired young man sits inside it. The cabinet wears a Christmas bow, its door is on upside down, a drawer hangs out and its legs do not match, while a shaggy dog waits with the Allen key in its mouth beside a box reading 1 x Cabinet, some assembly required. Tools, paint tins and a box of baubles line the walls, with hills, a weatherboard house and a flowering pohutukawa outside; the masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says New cabinet for Christmas: assembly still required',
