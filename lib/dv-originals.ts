@@ -31,6 +31,556 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'foodstuffs-merger-court-ruling-next-government-must-not-let-grocery-reform-die-2026',
+    publishedAt: '2026-12-18T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A court has reopened the Foodstuffs merger. The next government must not let grocery reform quietly die`,
+    summary: `The High Court has sent the plan to merge New Zealand's two Foodstuffs co-operatives back to the Commerce Commission. Shoppers need more competition, not a bigger giant, and every party in coalition talks has promised something on groceries.`,
+    body: `Most New Zealanders will not read a long competition judgment. They will just notice, again, what a trolley of food costs at the checkout.
+
+That is why a ruling that came out of the High Court this week matters far more than its dry language suggests.
+
+The court has sent the plan to merge Foodstuffs North Island and Foodstuffs South Island back to the Commerce Commission. It did not approve the merger. But it found the Commission made errors when it blocked the deal in 2024, and it has told the regulator to look at one key question again.
+
+So a merger that most people thought was dead is back on the table. And it lands just as coalition talks decide which grocery promises survive.
+
+What the court decided
+
+The two Foodstuffs co-operatives own the Pak'nSave, New World and Four Square brands. According to the news site Newswire, which reported the judgment in detail, the northern co-op has about 332 stores and the southern one about 198. They applied in December 2023 to become one business, saying it would cut duplication and help them compete with Woolworths and Costco.
+
+The Commission said no in September 2024. It worried that the number of big grocery buyers dealing with suppliers would fall from three to two. It also worried about less innovation from suppliers, higher barriers for new competitors, and a greater chance of quiet price coordination with Woolworths.
+
+Justice Isac, sitting with economist Dr Lilla Csorgo, found two mistakes in how the Commission looked at the markets where supermarkets buy from suppliers. In short, the court said that going from three big buyers to two was not enough by itself. The real question was whether the merged business could profitably squeeze its suppliers.
+
+The court also sided with Foodstuffs on two other points. It found no likely quiet coordination with Woolworths, and no likely harm from shutting rivals out. One question goes back to the Commission: would the merger raise costs for suppliers and make it harder for new rivals to get in? The judgment noted that wrongly declining a merger "is not a cost-neutral result".
+
+Stuff summed it up plainly: the court found the regulators had applied the wrong test.
+
+Why shoppers should worry
+
+None of this means the judge thinks the merger is good for shoppers. Judges rule on legal tests, not on how hard it is to feed a family.
+
+But the context is in the judgment itself. It cites the Commission's own 2022 market study, which found Foodstuffs and Woolworths together controlled about 80 to 90 per cent of grocery retailing. Grocery retail is worth more than $25 billion a year. And, as the judgment points out, groceries now cost the average household more than rent or energy.
+
+In a market that concentrated, the direction of travel matters. The concern running through the grocery debate for years has been the same: shoppers need more competition. A merger, however it is dressed up, makes one of the two giants bigger and more unified. It does not add a third player.
+
+Growers, bakers and small food makers already have very few places to sell to at scale. The court has asked the Commission to test whether fewer big buyers would hurt them. It should do so in public, with suppliers given a real chance to be heard.
+
+The parties have already made promises
+
+What makes this moment interesting is that every party now in or near government has said something about groceries. Consumer NZ set out the promises before the election.
+
+Labour promised to make Foodstuffs and Woolworths separate their wholesale arms from their shops, so smaller grocers could buy stock on fair terms. It also promised to ban excessive prices on essentials and to give the Commerce Commission new powers to take dominant companies to court.
+
+The Greens went further. They want Foodstuffs and Woolworths to sell 120 stores and two distribution centres into a publicly owned chain they call KiwiMart. They also want a ban on excessive pricing, starting with the big supermarkets, and tougher penalties.
+
+Opportunity wants to make the Commission more independent and give it the legal power and money to seek break-ups of the duopoly through the High Court.
+
+New Zealand First, now negotiating with National, promised to split Foodstuffs into two competing co-operatives: one for New World and Four Square, and one for Pak'nSave. That is the opposite of a merger.
+
+The other side
+
+National's position is more cautious, and it deserves a fair statement. Consumer NZ reported that National would split Foodstuffs' brands only if the Commerce Commission recommended it after a six-month review. It wants a bigger role for the Commission rather than wider powers, and an express lane for consents so that a third big supermarket chain can open stores more quickly.
+
+ACT opposes forced break-ups and stronger Commission powers. It argues the answer is to make it much easier for new supermarkets to get started, including faster consents and fewer rules for overseas-labelled food.
+
+There is something in the ACT and National case. New entrants do face real barriers, and faster consents would help. But a decade of waiting for a third chain to appear by itself has not changed much at the checkout. Easier consents are a good idea. They are not enough on their own.
+
+What the next government should do
+
+Here is the uncomfortable truth for National. Of the three parties it is talking to, two campaigned on stronger action against the duopoly than it did. Opportunity wants a tougher regulator. New Zealand First wants Foodstuffs split in two. Only ACT is further away.
+
+So any coalition agreement that drops grocery reform will be dropping something most of its own partners promised voters. And if the merger is waved through later, while the agreements say nothing, people will rightly ask what all those campaign pledges were for.
+
+A sensible package would fit on a page.
+
+First, write into the coalition agreements that the government opposes a merger of the two Foodstuffs co-operatives, and that it will not change the law to make one easier.
+
+Second, give the Commerce Commission the money and independence to finish its reconsideration quickly and openly, with suppliers and smaller grocers heard.
+
+Third, adopt the common ground. Labour, the Greens, Opportunity and New Zealand First all back a stronger regulator and tougher penalties. Labour and the Greens both support fair wholesale access for smaller grocers. A bill to do those things could pass this Parliament with votes to spare.
+
+Fourth, keep the faster consent path for new supermarkets that National and ACT want. Competition from new chains and fair wholesale prices for independent grocers work together, not against each other.
+
+Labour and the Greens, now heading for the opposition benches, should not wait to be asked. They should put a members' bill on excessive pricing and wholesale access forward early in the new term, and invite Opportunity and New Zealand First to vote for what they themselves campaigned on.
+
+The real test
+
+Supermarket reform has a habit of being announced loudly and then fading away. The Commission's market study was published in 2022. Shoppers are still waiting for the benefit.
+
+The court ruling has given the next government a choice. It can treat this as a technical matter for lawyers and economists, and let the merger question drift back into the system. Or it can say clearly, in its first weeks, that New Zealand needs more competition in groceries, not less.
+
+Families who walk out of the supermarket with fewer bags each month already know which answer they want.
+
+This is an opinion column.
+
+Sources: Newswire, "High Court sends Foodstuffs North and South Island merger back to the Commerce Commission", 19 December 2026 (judgment delivered 15 December, released 18 December); Stuff, "High Court orders Commerce Commission to reconsider Foodstuffs merger", 18 December 2026; Consumer NZ, "Election 2026: How the main parties plan to improve the grocery sector", 1 October 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/foodstuffs-merger-court-ruling-next-government-must-not-let-grocery-reform-die-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'retail-hiring-falls-fair-pay-agreements-would-give-workers-a-floor-2026',
+    publishedAt: '2026-12-18T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Retail is cutting staff and shoppers are gloomy. Fair pay agreements would give workers a floor`,
+    summary: `A new business survey shows retailers are cutting jobs while households expect prices to keep rising. Labour and the Greens want fair pay agreements back. The next government should listen.`,
+    body: `If you work in a shop this Christmas, the latest numbers will not surprise you.
+
+ANZ's December business survey, released on Friday, found that retail is the weakest part of the economy. Retailers' hiring plans fell to minus 10, meaning more firms expect to cut staff than add them. Staff numbers in retail were already down sharply on a year ago, at minus 18 on the survey's measure.
+
+ANZ chief economist Sharon Zollner put it simply: "Retail is the sector struggling most with low turnover."
+
+At the same time, households are getting more worried about prices, not less. According to Newswire's report of the survey, households now expect inflation of 4.3 per cent in two years' time, up from 3.9 per cent. Consumer confidence fell five points. Firms, meanwhile, expect to give smaller pay rises than they did a month ago.
+
+Put those together and you get the squeeze that retail workers feel every week. Prices up. Hours and jobs under pressure. Pay rises shrinking.
+
+Growth that does not reach the till
+
+Stats NZ reported this week that the economy grew 0.3 per cent in the September quarter, according to 1News. That was weaker than hoped, and the June quarter was revised down to zero. Per person, the economy grew by just 0.1 per cent.
+
+That is not a recovery most families can feel. And the people with the least power to protect themselves are those in low-paid, mostly part-time jobs, where one fewer shift a week can decide whether the power bill gets paid.
+
+A dispute that shows the problem
+
+Look at the IKEA store in Auckland. In October, about 300 staff in the Workers First Union voted by 95 per cent to strike, ODT reported, republishing RNZ. Their main demand was weekend penalty rates. The union says IKEA pays those rates to its workers in Australia but not here. Bargaining had been going since February.
+
+This is not a story about one company. It is a story about a system. In Australia, a national award system sets minimum terms across whole industries, including weekend rates in retail. In New Zealand, each group of workers has to fight for those terms one workplace at a time, usually from a weak position.
+
+Fair pay agreements were designed to close that gap. They allowed workers and employers across a whole industry to bargain for minimum standards, so that a good employer was not undercut by a bad one. The National-led government repealed them in 2023.
+
+Who stands where
+
+Labour wants them back. In its October workplace plan, its spokesperson Jan Tinetti promised to restore fair pay agreements, raise the minimum wage in line with inflation and protect collective bargaining, Newswire reported.
+
+The Council of Trade Unions' election scorecard shows the Greens and Te Pāti Māori also back restoring fair pay agreements. National and ACT oppose them, and the scorecard says ACT is campaigning to freeze the minimum wage.
+
+Opportunity, a party we often agree with, does not support fair pay agreements according to the same scorecard, though it does back restoring workers' rights to bring personal grievances. It should take a second look. A party that wants a fairer, more modern economy should be uneasy about a system where retail workers here are paid less for weekends than the same company's workers across the Tasman.
+
+The other side
+
+The case against is worth stating fairly. National and ACT argue that pay is best set by each employer and its staff, and that industry-wide rules can be rigid and hard on small firms. With retail turnover weak, some shop owners will say they simply cannot afford higher weekend costs right now.
+
+That concern is real. Small retailers are hurting too. But fair pay agreements were bargained, not imposed by a minister, and they would have applied the same floor to the big chains as to the corner store. That protects small businesses from being undercut on labour costs by larger rivals.
+
+What should happen
+
+The coalition talks are about to set the direction for the next three years. If National, ACT, New Zealand First and Opportunity cannot agree to bring back fair pay agreements, they should at least avoid making things harder. That means no minimum wage freeze, and a minimum wage that keeps pace with prices.
+
+Labour and the Greens should keep the case alive in opposition, with a bill ready to go. Retail workers have carried a lot of the slowdown this year. They should not also be told to wait another three years for a fair go.
+
+This is an opinion column.
+
+Sources: Newswire, "New Zealand business confidence eases in December as hiring plans drop and retailers struggle" (ANZ Business Outlook), 19 December 2026; 1News, "NZ economy grows 0.3% in September quarter", 17 December 2026; Otago Daily Times (RNZ), "Ikea staff in Auckland to strike over lack of weekend rates", 22 October 2026; Newswire, "Labour pledges minimum wage tied to inflation and Fair Pay return", 27 October 2026; NZ Council of Trade Unions, "Policy scorecards for working people", 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/retail-hiring-falls-fair-pay-agreements-would-give-workers-a-floor-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'me-cfs-burden-of-disease-labor-needs-a-national-plan-2026',
+    publishedAt: '2026-12-18T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: ME/CFS costs Australians more healthy years than MS and Parkinson's combined. It deserves a national plan`,
+    summary: `New national figures show ME/CFS is one of Australia's 20 biggest causes of non-fatal ill health. The Albanese government has funded guidelines. It should now give patients the national plan it has given other conditions.`,
+    body: `For years, people with ME/CFS have been told their illness was not real, not serious, or all in their heads. This week the numbers caught up with them.
+
+The Australian Institute of Health and Welfare's Burden of Disease Study 2026 counted myalgic encephalomyelitis, or chronic fatigue syndrome, for the first time in 23 years. According to the ABC, the result is stark. ME/CFS is now among the top 20 causes of non-fatal disease burden for both men and women. For women aged 15 to 19, and 50 to 54, it ranks 10th.
+
+What the numbers say
+
+The study estimates that ME/CFS cost Australians 57,248 years of healthy life in 2026. That is more than multiple sclerosis (13,660 years) and Parkinson's disease (19,439 years) put together, and nearly twice endometriosis (29,495 years).
+
+At least 220,000 Australians are thought to live with ME/CFS, the ABC reported, and about a quarter of them are housebound or bedbound. Women are up to 2.6 times as likely as men to have it. The study's disability weights put severe ME/CFS on a par with metastatic cancer.
+
+A 2020 study put the cost to the economy at $14.5 billion a year, mostly in lost income for patients and the people who care for them, according to the patient group Emerge Australia.
+
+These are not abstract figures. They are teenagers who cannot finish school, parents who cannot work, and carers who give up their own jobs. Patient groups say the real numbers are probably higher, because the prevalence data comes from before COVID-19, which has left some people with similar illness.
+
+What the government has done
+
+The Albanese government has not ignored ME/CFS. Health Minister Mark Butler announced $1.1 million for the National Health and Medical Research Council to develop new clinical guidelines for ME/CFS, long COVID and related conditions. The ABC reports that draft guidelines are expected in late 2027, and that the government has given Emerge Australia $1 million over five years.
+
+That is a start, and Labor deserves credit for taking the illness seriously when previous governments did not.
+
+The government's case
+
+The government's position, as the ABC reported it, is that it is moving away from plans for single diseases and towards broader approaches. That is a fair policy argument. Health systems cannot run a separate national plan for every condition, and many of the gaps people with ME/CFS face, such as GP access, disability support and research funding, are shared with other chronic illnesses.
+
+Why that is not enough
+
+But the new figures change the picture. Endometriosis and Parkinson's have national action plans. On the government's own data, ME/CFS now carries a heavier non-fatal burden than either. Asking the people with the larger burden to accept less focused help is hard to defend.
+
+Emerge Australia's requests are modest. It wants investment that matches the size of the burden, a sustained national commitment like the plans for endometriosis and Parkinson's, better training so doctors recognise the illness earlier, and a coordinated approach across research, health care and patient support.
+
+None of that requires abandoning the government's broader approach. A national ME/CFS plan can sit inside it, sharing services with long COVID and other conditions where that makes sense, while making sure this group is no longer an afterthought.
+
+What Labor should do
+
+Mark Butler should take the burden of disease figures to the next Budget and do three things.
+
+Commit to a national ME/CFS action plan, developed with patients, on the same footing as endometriosis.
+
+Fund research in proportion to the burden, including on cases triggered by COVID-19.
+
+Bring the clinical guidelines forward, and pay for training so that GPs, who are usually the first door patients knock on, know what they are looking at.
+
+The numbers are now official. People with ME/CFS spent decades being disbelieved. A Labor government that prides itself on Medicare and fairness should make sure they are not now simply counted and then forgotten.
+
+This is an opinion column.
+
+Sources: ABC News, "'Unbearable' impact of myalgic encephalomyelitis/chronic fatigue syndrome laid bare in new study", 19 December 2026; Emerge Australia, "Count ME: ME/CFS ranks among Australia's top 20 causes of non-fatal disease burden", December 2026; Australian Government Department of Health, "Backing belief with better support for people with chronic fatigue" (Minister Mark Butler).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/me-cfs-burden-of-disease-labor-needs-a-national-plan-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 19 December: Duffy's maiden fifty lifts Black Caps in Adelaide, rain ruins Australia's ODI in Dambulla`,
+    summary: `New Zealand posted 384 on day two of the second Test before Travis Head led Australia's reply. In Sri Lanka, rain and a medical emergency halted the second women's ODI.`,
+    body: `The Black Caps' tail gave them a strong total in Adelaide, while rain washed out Australia's women in Sri Lanka. Here is the day's sport from both sides of the Tasman.
+
+Duffy's fifty lifts New Zealand to 384
+
+New Zealand's lower order did the damage on day two of the second Test at Adelaide Oval on Friday. Resuming at 240 for four, the Black Caps were all out for 384, Newswire reported.
+
+Jacob Duffy, batting at number nine, made his first Test fifty, scoring 63 from 102 balls before he was out lbw to spinner Mitchell Swepson just before tea. He and Nathan Smith, who made 47, put on 83 for the eighth wicket. Cricket Australia said that was New Zealand's highest eighth-wicket stand in Australia since 2001. Mitchell Starc and Swepson took three wickets each.
+
+The innings built on day one, when Tom Latham (82) and Devon Conway (61) put on 134 for the first wicket, the highest opening stand by a New Zealand pair in Tests against Australia.
+
+Head hits back
+
+Australia reached 108 for two at stumps, still 276 runs behind. Travis Head was unbeaten on 65, having reached his half-century from 68 balls. Smith removed both Matt Renshaw and Jack Clayton, the second with a diving catch from Latham. New Zealand will rue one miss: Latham dropped Steve Smith on 8 at second slip, and Smith was 23 not out at the close.
+
+The series is level after the drawn first Test in Perth. Day three starts this afternoon New Zealand time, and the Boxing Day Test in Melbourne follows on 26 December.
+
+Rain and a scare in Dambulla
+
+The second one-day international between Sri Lanka and Australia's women ended with no result on Friday, the ABC reported. Australia had made 1 for 170 from 27.2 overs, with Phoebe Litchfield on 87 and Georgia Voll 73 not out. After a rain delay, Sri Lanka were set a revised target of 218 from 24 overs and were 3 for 40 when play was abandoned.
+
+During the rain break a member of the ground staff collapsed on the field. Medical staff from both teams helped him onto a stretcher, and he was taken to hospital. The ABC did not have an update on his condition. Australia lead the series 1–0, with the final match at the same ground on Sunday.
+
+Questions over football's leadership
+
+Pressure continues on Australian football's governing bodies over Simon Pearce, a Melbourne City representative on the Australian Professional Leagues (APL) board. In an analysis piece, the ABC said Pearce was named 860 times in a United Kingdom regulator's report that found Manchester City disguised owner-linked money as sponsorship. Melbourne City is part of the same City Football Group. The ABC noted that an appeal is under way, that Pearce has not been sanctioned in Australia, and that the UK regulator has no power here.
+
+The APL said it takes the findings "seriously" and will wait for the appeal before commenting further. The Football Supporters Association of Australia has asked for Pearce to step back from the board until investigations finish. The players' union chief, Beau Busch, said the APL board should not include club representatives at all.
+
+League moves and a new Blues coach
+
+In rugby league, winger Xavier Coates has re-signed with the Melbourne Storm until the end of 2029 after missing the 2026 season with an Achilles injury, and Cooper Bai has joined the Storm early from the Titans, the Pacific news service PACNEWS reported.
+
+In rugby, former All Black Carlos Spencer has been named head coach of the Blues' Super Rugby Aupiki women's team. He told PACNEWS he wants the fittest squad in the competition when the season starts in June.
+
+Surfing
+
+In Hawaii, Merewether surfer Morgan Cibilic was knocked out of the Pipeline Masters by fellow Australian Oscar Berry in 2.5-metre waves, the ABC's Newcastle bulletin reported.
+
+Sources: Newswire, "Jacob Duffy's maiden Test fifty lifts Black Caps to 384 in Adelaide", 19 December 2026; ABC News, "Australia and Sri Lanka second ODI rained out as team staff assist collapsed groundskeeper", 19 December 2026; ABC News, "Australia's football giants' deafening silence on Simon Pearce and City Football Group", 19 December 2026; PACNEWS Sports, 18 December 2026; ABC News, "Newcastle and Hunter local news briefing", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 19 December: Severe heatwave and extreme fire danger ahead, Victorian bin strike set for Monday`,
+    summary: `Southern Australia faces temperatures up to 16C above normal next week, and garbage collectors in 27 Victorian council areas plan to strike. Orana Wildlife Park warns it could close by June.`,
+    body: `A pre-Christmas heatwave, a rubbish strike and a fight over Adelaide's trees lead today's community news, along with a warning about the future of a much-loved Canterbury attraction.
+
+Heatwave and fire danger for the south
+
+A severe heatwave is building across southern Australia ahead of Christmas, the ABC's meteorologist Tom Saunders reported. Temperatures could reach up to 16 degrees above average. Adelaide is forecast to reach 39C on Monday and Tuesday, Melbourne 40C on Tuesday and western Sydney 40C on Wednesday. Perth is forecast to hit 38C on Thursday and Friday.
+
+The heatwave is rated severe for southern Western Australia, central and northern Tasmania, Victoria and south-east New South Wales. Extreme fire danger is likely across most of South Australia on Tuesday, and in Victoria's Mallee and Wimmera. A cold front is expected to end the heat from late Tuesday, but its winds could make fire conditions worse first. People should check on older neighbours and follow local fire authority advice.
+
+Bin collections hit in 27 Victorian council areas
+
+Hundreds of Cleanaway garbage collectors in Victoria plan to walk off the job on Monday morning, the ABC reported. The Transport Workers' Union says talks on a new agreement have broken down over pay and safety. Workers voted strongly for protected action, with 95 per cent support in Melbourne and 97 per cent in regional areas.
+
+Rubbish, recycling and food and garden waste collections could be disrupted in 27 council areas, including Casey, Frankston, Wyndham, Brimbank, Stonnington, Greater Shepparton, Mildura and Latrobe. Cleanaway says it is still negotiating in good faith and will prioritise missed bins the following day.
+
+Adelaide park lands campaigners vow to return
+
+More than 1,000 people rallied on the steps of South Australia's Parliament on Friday against tree removal in the Adelaide park lands, the ABC reported. Hundreds of trees have been cut for upgrades to the North Adelaide Golf Course and a $96 million MotoGP track development.
+
+The government says it will plant ten trees for every one removed. Adelaide Park Lands Association president Mat Monti said the campaign was "not going away" and would focus on next year's council elections and later state and federal polls.
+
+Orana Wildlife Park's warning
+
+Orana Wildlife Park, near Christchurch, says it will start winding down in April and close by the end of June unless Christchurch City, Selwyn and Waimakariri councils agree to fund half its running costs for ten years, Newswire reported. The park is asking for $4.51 million between the three councils in the first year.
+
+The park, which turned 50 this year, received $1.2 million from Christchurch City Council in September. One councillor has suggested a regional targeted rate of about $26 a household a year. Waimakariri will receive a report in January, and Selwyn has not yet decided.
+
+Two hurt in Tauranga marina explosion
+
+Two people were seriously hurt when a vacuum cleaner exploded on a boat at Tauranga Marina, at Sulphur Point, on Friday afternoon, 1News reported. One was flown to Waikato Hospital in a critical condition and the other was taken to Tauranga Hospital in a serious condition. Three ambulances, two helicopters and two fire crews attended.
+
+Hunter rail study and a rates backdown
+
+In New South Wales, the state government will fund a $10 million study into Hunter rail services, including whether passenger trains could return to Cessnock, the ABC's Newcastle bulletin reported. The same bulletin said Yass Valley Council had dropped a proposed 70 per cent rate rise after a backlash from residents.
+
+Sources: ABC News, "Pre-Christmas heatwave to send Australian temperatures up to 16C above normal", 19 December 2026; ABC News, "Rubbish strike to hit bin collections across Victoria ahead of Christmas", 19 December 2026; ABC News, "Parklands 'stop the chop' campaigners set sights on upcoming elections", 18 December 2026; Newswire, "Orana Wildlife Park says it will close by June unless three Canterbury councils fund half its costs", 19 December 2026; 1News, "Injuries reported after incident at Tauranga Marina", 18 December 2026; ABC News, "Newcastle and Hunter local news briefing", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 19 December: ME/CFS counted among top causes of ill health, review ordered into NZ exam failures`,
+    summary: `ME/CFS has been counted in Australia's national burden of disease study for the first time in 23 years. In New Zealand, an independent review will examine the digital exam problems that hit about 45,000 students.`,
+    body: `Health and education lead today's social issues news, from new national figures on a long-overlooked illness to questions about care for babies and pregnant women in regional Australia.
+
+ME/CFS among Australia's top 20 causes of ill health
+
+Myalgic encephalomyelitis, also known as chronic fatigue syndrome, ranks among the 20 biggest causes of non-fatal disease burden in Australia, according to the Australian Institute of Health and Welfare's Burden of Disease Study 2026. The ABC reported it was the first time the illness had been counted in 23 years.
+
+The study estimates at least 220,000 Australians live with ME/CFS, about a quarter of them housebound or bedbound. The illness accounted for 57,248 years of healthy life lost, more than multiple sclerosis and Parkinson's disease combined. Women are up to 2.6 times more likely to have it.
+
+Patient group Emerge Australia wants a national action plan like those for endometriosis and Parkinson's. The federal government has funded new clinical guidelines, with a draft expected in late 2027, but told the ABC it is moving away from plans for single diseases.
+
+Baby sent home with a skull fracture
+
+A regional Victorian hospital has apologised after a five-month-old boy was sent home with an undiagnosed skull fracture and brain bleed, the ABC reported. Baby Carter fell from a seat on a coffee table in June. He was discharged from Goulburn Valley Health's emergency department in Shepparton without a CT scan, even though specialists had advised one.
+
+About 35 hours later his parents took him to Wangaratta Hospital, where doctors found the injuries. He was flown to the Royal Children's Hospital in Melbourne for emergency surgery. Goulburn Valley Health said the decision not to scan was based on guidelines for a mild head injury, and acknowledged the doctor "may have misinterpreted" what the parents said about his vomiting. It has committed to improving monitoring, communication and how cases are escalated.
+
+Independent review into NZQA exam failures
+
+An independent review has been launched into the technical problems that disrupted digital exams for New Zealand students in November, 1News reported. Failures on 12 November affected the Level 2 English and scholarship chemistry exams, with some students switching to paper. The New Zealand Qualifications Authority said the problem was in the overnight transfer of answers from its exam platform to its marking platform.
+
+About 45,000 students were affected. The review will be led by Debbie Francis, with technical help from Independent Quality Assurance New Zealand. It is due to report around mid-April and will recommend changes before next year's exams.
+
+Travelling hundreds of kilometres to have a baby
+
+Many pregnant women in remote Aboriginal communities must travel hundreds of kilometres for routine check-ups, often leaving their other children behind, the ABC's 7.30 programme reported. With no local birthing services, they must also leave home weeks before giving birth. The programme followed a doctor who is taking ultrasound services to communities around the Gulf of Carpentaria in Queensland.
+
+Sources: ABC News, "'Unbearable' impact of myalgic encephalomyelitis/chronic fatigue syndrome laid bare in new study", 19 December 2026; Emerge Australia, Count ME media release, December 2026; ABC News, "Baby sent home from hospital in regional Victoria with brain bleed", 19 December 2026; 1News, "Independent review launched into NZQA's digital exam disruptions", 18 December 2026; ABC News (7.30), "The extreme challenges of giving birth in Australia's most remote locations", 17 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 19 December: Tanker attacks surge near Hormuz, record meth haul found in cosmetics container`,
+    summary: `At least eight tankers were hit in the Middle East in a single day, pushing up risks and fuel costs for shipping. New Zealand Customs and police found 781kg of methamphetamine in a container from Thailand.`,
+    body: `Attacks on shipping in the Middle East, a record drug seizure at the New Zealand border and two big trade decisions facing Australia lead today's trade and logistics news.
+
+Tanker attacks reach a new high
+
+At least eight oil tankers were struck across the Middle East within 24 hours, the shipping news site Splash247 reported on Friday, calling it the darkest period for merchant shipping since the war with Iran began in February. Iran's Revolutionary Guard announced a new phase in its campaign to control traffic through the Strait of Hormuz, and Iranian state media showed the strait being mined.
+
+Splash247 said three crew were reported missing from one supertanker after an engine-room fire. Iran also blacklisted the whole fleet of the shipowner Sinokor.
+
+For Australia and New Zealand, the effect shows up in fuel and freight costs. Brent crude closed at about US$89 a barrel on Friday, the ABC reported. The freight forwarder Oceanbridge said in its latest bulletin that shipping lines are applying emergency fuel surcharges because of rising oil prices.
+
+Record meth seizure at the border
+
+New Zealand police and Customs have seized about 781kg of methamphetamine hidden in cosmetic gift boxes shipped from Thailand, the country's largest meth seizure, Newswire reported. It beats the previous record of 747kg set in 2023. Customs intercepted the container when it arrived.
+
+Four men have been arrested in Auckland under Operation Stella and face charges including importing methamphetamine and participating in an organised criminal group. None has entered a plea. Police estimate the drugs were worth about $134 million.
+
+EU moves to sign trade deal with Australia
+
+The European Commission has asked EU governments to approve signing the EU-Australia free trade agreement and a separate wine agreement, the Commission announced on 17 December. The deal would remove tariffs on well over 99 per cent of EU exports to Australia, saving European companies about €1 billion a year in duties.
+
+The agreements still need the approval of EU member states and the consent of the European Parliament, while Australia runs its own approval process. The Commission expects the biggest gains for EU exporters in cars, chemicals and dairy, which means more competition for Australian producers in some areas and better access to Europe for others.
+
+US decision looms for Australian lamb
+
+Australian lamb exporters face an anxious wait over possible new United States tariffs, Sheep Central reported. US producers are seeking tariffs of at least 20 per cent within a quota and 40 per cent above it, on top of the existing duty. The US International Trade Commission split 3–3 in November on whether imports had seriously hurt American producers, and sent both views to President Trump.
+
+A decision is expected after 11 January and must be made by 12 March. The United States took 72,650 tonnes of Australian lamb in the year to the end of November, about a quarter of Australia's lamb exports.
+
+Holiday arrangements at New Zealand ports
+
+Oceanbridge's bulletin also set out holiday arrangements at New Zealand ports. Lyttelton's empty-container depots will close from 25 to 28 December and 1 to 4 January, and Ports of Auckland's vehicle booking charge rises on 1 January. Weather has caused delays and skipped sailings on some Asia–New Zealand services. Some shipping lines have returned to the Suez Canal for certain New Zealand services, cutting 10 to 14 days off voyages, though the bulletin advised importers to check their marine insurance.
+
+Sources: Splash247, "Eight tankers hit as Iran escalates Hormuz campaign", 18 December 2026; ABC News business live blog, 18 December 2026; Oceanbridge, "View from the Bridge", 16 December 2026; Newswire, "Police find 781kg of meth hidden in cosmetics", 19 December 2026; European Commission, "Commission presents Council with landmark EU-Australia trade agreement", 17 December 2026; Sheep Central, "US tariff decision next week could have profound impact on Aussie lamb's fortunes in 2027", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 19 December: Court reopens Foodstuffs merger case, NZ firms scale back hiring`,
+    summary: `The High Court has told New Zealand's competition regulator to reconsider the Foodstuffs merger. A December survey shows business confidence slipping and retailers cutting staff.`,
+    body: `Supermarkets, jobs and Christmas shopping lead today's business and cost of living news from both sides of the Tasman.
+
+Foodstuffs merger back before the regulator
+
+The High Court has sent the proposed merger of Foodstuffs North Island and Foodstuffs South Island back to the Commerce Commission, Stuff and Newswire reported. The court did not approve the merger. It found the Commission had made errors in how it assessed the markets where supermarkets buy from suppliers when it blocked the deal in 2024.
+
+One question goes back to the Commission: whether the merger would raise suppliers' costs and make it harder for new competitors to enter. The judgment noted that Foodstuffs and Woolworths together control about 80 to 90 per cent of grocery retailing, a market worth more than $25 billion a year. Commission chair John Small said the regulator would take time to review the ruling. Foodstuffs said it would work constructively through the next stage.
+
+Business confidence eases, retail hiring falls
+
+New Zealand business confidence slipped in December, according to ANZ's Business Outlook survey, released on Friday and reported by Newswire. Confidence fell from 57.0 to 54.3, and hiring intentions dropped to a net 12.1 per cent from 18.4. Retailers were the weakest, with hiring plans at minus 10.
+
+Households now expect inflation of 4.3 per cent in two years, up from 3.9 per cent, while firms expect smaller pay rises. ANZ chief economist Sharon Zollner said retail was struggling most with low turnover. The figures follow Stats NZ data showing the economy grew just 0.3 per cent in the September quarter.
+
+Coles tells shoppers to buy early
+
+Coles has urged Australian customers to shop early for Christmas and buy only what they need, the ABC reported, as rival Woolworths continues to struggle with supply problems after a series of cyber attacks. Coles said it had increased deliveries of milk, bread and fresh produce to stores by 30 per cent. Woolworths shares have fallen more than 15 per cent this month.
+
+The ABC also reported that Coles itself suffered a cyber attack in November, which the company believes used artificial intelligence and caused more disruption than it first disclosed.
+
+Penalties for price fixing and misleading conduct
+
+Several Australian companies were ordered to pay penalties this week, the ABC's business coverage reported. Produce supplier Perfection Fresh was ordered to pay $12 million for price fixing on vegetables supplied to ALDI. An online training provider, Express Online Training, which trades as RSA Express, was also ordered to pay $12 million for misleading conduct. The competition regulator, the ACCC, said nearly 166,000 people paid about $9.7 million in fees without receiving the certificates they expected. Telstra Super was ordered to pay $5.41 million for missing complaint deadlines.
+
+Low and no-alcohol wine on the rise
+
+Nearly half of Australian wine drinkers are likely to include no- or low-alcohol wine in their festive celebrations, according to a poll commissioned by Treasury Wine Estates and reported by the ABC. Interest was highest among younger drinkers, with 69 per cent of Gen Z and 62 per cent of millennials saying they would buy it. A wine researcher at Adelaide University told the ABC the whole category is growing, though one Coonawarra winemaker said it is still small.
+
+Australian dollar steadies
+
+The Australian dollar closed up 0.3 per cent at 64.65 US cents on Friday, after dipping below 64 cents the day before, the ABC reported. The Commonwealth Bank says it has fallen about 9 per cent against the US dollar since October, which makes imported goods and overseas holidays more expensive. The ASX 200 rose 0.7 per cent to 8,788 points, led by technology shares.
+
+Sources: Stuff, "High Court orders Commerce Commission to reconsider Foodstuffs merger", 18 December 2026; Newswire, "High Court sends Foodstuffs merger back to the Commerce Commission", 19 December 2026; Newswire, "New Zealand business confidence eases in December" (ANZ Business Outlook), 19 December 2026; 1News, "NZ economy grows 0.3% in September quarter", 17 December 2026; ABC News business live blog, 18 December 2026; ABC News, "Wine drinkers turn to low- or no-alcohol wine options this Christmas", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 19 December: Philippines removes Sara Duterte, EU fines TikTok a record €1.9 billion`,
+    summary: `The Philippine Senate has convicted Vice-President Sara Duterte, ending her bid for the presidency. The EU has fined TikTok over features it says keep users scrolling.`,
+    body: `An impeachment in the Philippines, a record European fine for TikTok and a new attack on the Crimean bridge lead today's world news.
+
+Philippine Senate convicts Sara Duterte
+
+The Philippine Senate has convicted Vice-President Sara Duterte over unexplained wealth, removing her from office and barring her from public positions in future, the ABC reported. The decision ends her bid for the 2028 presidential election.
+
+Fifteen senators voted to convict, four voted not guilty and one abstained, meeting the two-thirds threshold. House prosecutors alleged that she and her husband built up about 817 million pesos (about US$19.9 million) in undeclared assets and income between 2022 and 2025. Duterte rejected the allegations and called the trial "political persecution". Her lawyer said they disagreed with the verdict but would respect the senators' decision. The outcome matters for the region, including Australia, given the Philippines' central place in tensions over the South China Sea.
+
+EU fines TikTok over addictive design
+
+The European Commission has fined TikTok 1.9 billion euros (about NZ$3.8 billion), a record under the EU's Digital Services Act, 1News reported. The Commission targeted infinite scroll and autoplay, and wants addictive features switched off, effective screen-time breaks added and young people blocked from using the app at night.
+
+TikTok said it "strongly" disagreed with the decision and would appeal to the EU courts. The case will be watched in Australia and New Zealand, where governments have been debating how to protect children online.
+
+Ukraine targets the Crimean bridge again
+
+Ukraine attacked the Kerch Bridge linking Russia to occupied Crimea on Friday, according to the Moscow-installed governor of Crimea, Sergei Aksyonov, the ABC reported. Traffic was suspended, and Ukraine had not commented. It was the second attack on the bridge in two months.
+
+The attack came a week before the first of three 48-hour holiday ceasefires agreed by both countries, covering Western Christmas, New Year and Orthodox Christmas between 24 December and 8 January. US President Donald Trump pushed for the truces, and Russia said on Thursday it would extend them to the Black Sea.
+
+Burnham denies rift with the King over Lords
+
+British Prime Minister Andy Burnham has denied a rift with King Charles over his plan to replace the unelected House of Lords with an elected "Senate of the Nations and Regions", the ABC reported. In a rare comment on a political issue, Buckingham Palace said it was discussing the plan's practicalities with the government and stressed the "existing strengths" of the Lords.
+
+Burnham called the palace statement reasonable and said Britain should not become "a museum state". A bill must still pass the House of Commons, and he has not said when it will be introduced. He wants the change made before the next general election, due by 2029.
+
+Japan lifts interest rates to a 31-year high
+
+The Bank of Japan has raised its policy rate from 1.25 per cent to 1.5 per cent, its highest level in 31 years, the ABC reported. Seven board members voted for the rise and two against. Japanese core inflation was 2.6 per cent in the year to November. Rising global interest rates affect borrowing costs and currencies around the world, including the Australian and New Zealand dollars.
+
+Sources: ABC News, "Philippines Senate convicts Vice-President Sara Duterte over unexplained wealth", 17 December 2026; 1News, "TikTok fined $3.8b as EU targets features that keep users scrolling", 18 December 2026; ABC News, "Ukraine targets Crimean bridge, one week before Christmas ceasefire", 18 December 2026; ABC News, "British Prime Minister Andy Burnham denies rift with King Charles over House of Lords overhaul", 19 December 2026; ABC News business live blog, 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 19 December: Four guilty of manslaughter over Loafers Lodge fire, coalition talks hit a snag`,
+    summary: `A jury has found four people guilty of manslaughter over the 2023 Loafers Lodge fire in Wellington. Six weeks after the election, Christopher Luxon says Opportunity's leader overreached in coalition talks.`,
+    body: `Guilty verdicts over one of New Zealand's deadliest fires in recent years and a public disagreement in the coalition talks lead today's New Zealand news.
+
+Four guilty over Loafers Lodge fire
+
+Four people have been found guilty of manslaughter over the May 2023 fire at Loafers Lodge in Newtown, Wellington, in which five people died, 1News reported. The verdicts came after a trial of about two months in the High Court in Wellington. The charges related to the building's fire safety systems and how it was managed.
+
+Those found guilty were Gregory Mein, a director; Marie Murphy, a part-time property manager; Glenn McAllister, a resident who was the building's fire warden; and Barry Collins, a resident who worked on site. All had pleaded not guilty. Mein and McAllister were convicted on alternate charges of breaching health and safety law and thereby committing manslaughter.
+
+The fire was lit by Esarona Lologa, who was sentenced to life imprisonment for murder last year. The four will be sentenced on 24 March 2027.
+
+Luxon says Wong overreached
+
+Prime Minister Christopher Luxon has told Opportunity leader Qiulae Wong she overreached by suggesting a governing deal could be done without talking to New Zealand First leader Winston Peters, Newswire reported. Wong had said such a deal was technically possible but not her preference. Opportunity stood by her comments.
+
+Six weeks after the 7 November election, there is still no new government. National is negotiating separate agreements with ACT, New Zealand First and Opportunity. Wong and Peters have not met or spoken, and the four leaders have not met together. Parliament must open by 14 January. Newswire also noted that the Governor-General's term ends in March 2027.
+
+First accredited digital photo ID launched
+
+New Zealanders can now carry a digital version of the Kiwi Access Card, formerly the 18+ Card, on their phones, 1News reported. The Kiwi Access Digital Credential, developed by Hospitality New Zealand and NEC, is the first photo ID accredited under the government's digital identity trust framework. It costs $70 and sits in the Govt.nz app wallet.
+
+Bar and shop staff check it with the NZ Verify app, and buyers do not have to reveal their full date of birth to prove they are old enough to buy alcohol. Physical cards remain valid.
+
+Greymouth landowner told to fix illegal hillside work
+
+Councils on the West Coast have approved the first stage of repairs to a hillside above central Greymouth where about 1.5km of tracks were bulldozed without resource consent earlier this year, 1News reported. The land on Chunns Hill, above Tindale Road and Freyberg Terrace, is owned by BL Group 2013 Ltd.
+
+The Grey District and West Coast Regional councils say the first stage deals mainly with stormwater on the site. The company missed a 20 November deadline under abatement notices, and both councils refused to extend it. They hope work will start before Christmas, weather permitting, which matters to residents living below the slope.
+
+Sources: 1News, "Four found guilty of manslaughter over Loafers Lodge blaze", 18 December 2026; Newswire, "Luxon says Qiulae Wong overreached on Winston Peters as New Zealand coalition talks drag on", 19 December 2026; 1News, "New Zealand's first accredited digital photo ID unveiled", 18 December 2026; 1News, "Landowner urged to get moving on fixing illegal hillside work", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-19-december-2026',
+    publishedAt: '2026-12-18T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 19 December: Antisemitism royal commission delivers final report, Alan Jones trial ends`,
+    summary: `The royal commission set up after the Bondi attack has made 74 recommendations, and the federal and NSW governments have accepted them in principle. Alan Jones will learn the verdict in his trial in March.`,
+    body: `The final report of the royal commission set up after last year's Bondi attack dominates today's Australian news, along with the end of a long criminal trial in Sydney and a warning about online security.
+
+Royal commission makes 74 recommendations
+
+Commissioner Virginia Bell handed the final report of the Royal Commission on Antisemitism and Social Cohesion to Governor-General Sam Mostyn on Friday morning, the ABC reported. The commission heard from more than 340 witnesses, received more than 20,000 submissions and held 62 days of hearings in Sydney and Melbourne.
+
+It made 74 recommendations. According to SBS, they include a ban on encampments at universities, antisemitism training for university and visa staff, a digital duty of care for online platforms, and a power for police to seek court orders stopping protests on public safety grounds. The commission also recommended that every Australian police force set up an armed rapid response unit like the one in New South Wales. It found no systemic bias at the public broadcasters. Some material remains confidential to protect criminal proceedings against the surviving gunman.
+
+Governments accept the report in principle
+
+Prime Minister Anthony Albanese said the federal government accepted in principle all the recommendations directed at the Commonwealth, the ABC reported, with Attorney-General Michelle Rowland leading the work. NSW Premier Chris Minns also accepted the recommendations in principle. Albanese would not commit to bringing back the hate speech laws that failed in January.
+
+Opposition Leader Angus Taylor said some recommendations were sensible but criticised the length of the inquiry and gaps on border protection. SBS reported him saying that no recommendation mentioned Islamist extremism, which he said was "not good enough". Jewish community groups gave a mixed response. The Executive Council of Australian Jewry called the report "just the starting point", while the Jewish Council of Australia warned that restricting protest was not an effective way to fight extremism. The Australian Human Rights Commission said any limits on protest must be reasonable and proportionate.
+
+Former security chiefs question intelligence finding
+
+The commission found there was no reasonable basis to conclude that an intelligence failure caused the Bondi attack, or that agencies could reasonably have prevented it. It did find that NSW Police "did not act with maximum effectiveness" in granting a firearms licence to one of the gunmen, while saying it is not known whether refusing it would have stopped the attack.
+
+Several former security officials have disputed the intelligence finding, the ABC reported. Former federal police commissioner Mick Keelty said: "By definition, a successful terrorist act is an intelligence failure." Others questioned why the evidence behind the finding was not public. The government has also given ASIO an extra $310 million over four years. Home Affairs Minister Tony Burke said the money met growing demand and was not an admission of past failure, adding that six major plots had been disrupted since Bondi.
+
+Alan Jones trial ends
+
+The judge-alone trial of broadcaster Alan Jones has finished in Sydney's Downing Centre Local Court after 82 days, the ABC reported. Jones faces 21 counts of indecent assault and sexual touching relating to five men, and has denied all the allegations. Judge Glenn Walsh said he would deliver his judgment on 31 March 2027. Jones told the ABC he felt "100 per cent" and was happy with how his lawyers presented the case.
+
+Microsoft urges faster encryption upgrade
+
+Microsoft has warned that organisations need to upgrade their encryption urgently, because artificial intelligence may soon be able to break the security that protects data, the ABC reported. Mark Russinovich, the chief technology officer of Microsoft's Azure cloud business, said the company had moved its own deadline forward two years, to the end of 2027. The Australian Signals Directorate has called for older encryption methods to be phased out by 2030. Russinovich said banks, health providers and governments also need to be ready.
+
+Sources: ABC News, "Royal Commission on Antisemitism and Social Cohesion delivers final report", 18 December 2026; SBS News, "The antisemitism royal commission's findings, recommendations and reactions", 18 December 2026; SBS News, "Jewish groups respond to antisemitism royal commission report", 18 December 2026; ABC News, "Albanese defends Bondi attack response as Coalition criticises antisemitism royal commission", 18 December 2026; ABC News, "Bondi royal commission's 'no intelligence failure' finding fails to satisfy security veterans", 19 December 2026; ABC News, "Alan Jones upbeat as marathon indecent assault and sexual touching hearing ends", 19 December 2026; ABC News, "Microsoft says world needs 'urgent' encryption upgrade to avoid AI exposing data", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-19-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'pay-equity-appeal-caretaker-opportunity-should-have-it-dropped-2026',
     publishedAt: '2026-12-17T21:30:00.000Z',
     category: 'editorial-view',
