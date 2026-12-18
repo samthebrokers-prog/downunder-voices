@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '19 December 2026',
+    image: '/editorial-cartoons/2026-12-19-nine-pavlovas.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a supermarket dessert aisle hung with tinsel just before Christmas. A cheerful fictional grandmother in glasses, a curly perm, cardigan and pleated skirt pushes a trolley stacked with nine pavlovas in clear boxes, past a shelf sign reading Please buy only what you need — thank you, the store. She tells a fictional staff member in a Santa hat, apron and clipboard: Only what we need, love. There’s four of us. He raises his eyebrows beside stacked milk crates and shelves with a few gaps. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Buy only what you need, they said. Nan needs nine pavlovas',
+    headline: 'Buy only what you need, they said. Nan needs nine pavlovas',
+    summary:
+      'ABC News reported on 18 December that Coles asked Christmas shoppers to shop early and buy only what they need this weekend, adding extra deliveries of milk, bread and fresh produce while Woolworths deals with supply problems. The cartoon imagines one shopper with a generous idea of what “need” means at Christmas.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924',
+    sourceLabel: 'ABC News — Coles asks Christmas shoppers to shop early and buy only what they need',
+    question: 'What’s the one Christmas food your family always buys too much of? Tell us below.',
+  },
+  {
     "date": "18 December 2026",
     "image": "/editorial-cartoons/2026-12-18-make-yourselves-at-home.jpg",
     "alt": "Black-and-white satire: two cricket batters roll out a welcome mat marked 134 runs down the Adelaide Oval pitch as Australian fielders look on.",
