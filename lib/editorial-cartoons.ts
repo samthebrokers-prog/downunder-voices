@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '20 December 2026',
+    image: '/editorial-cartoons/2026-12-20-are-we-charged-yet.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon at an electric-car fast-charging station on the Hume Highway during the Christmas road-trip rush. A fictional dad in a Santa hat, Hawaiian shirt, cargo shorts and thongs holds up his phone and announces: Good news, kids! We’re up to 62 per cent! His hatchback, with a wreath on the front, tinsel and a roof pod, is plugged into a charger showing 41 min, while two bored children slump in the back seat. A fictional mum in a sun hat sits in a camp chair beside an esky, reading a very thick copy of War and Peace. A long queue of cars, one with a kayak, one with bikes and one with reindeer antlers and a sleeping driver, stretches back past a sign reading Queue starts here, with a pie shop, gum trees, hills and a kangaroo behind. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The kids stopped asking “Are we there yet?” Now it’s “Are we charged yet?”',
+    headline: 'The kids stopped asking ‘Are we there yet?’ Now it’s ‘Are we charged yet?’',
+    summary:
+      'ABC News reported that about 200,000 more electric cars are on Australian roads than last summer while fast-charging sites have grown more slowly, so queues are expected on busy holiday days such as 19 December and Boxing Day, especially along the Hume Highway. The cartoon imagines one family settling in for a long wait, with a good book and a full esky.',
+    sourceUrl: 'https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600',
+    sourceLabel: 'ABC News — Charging queues forecast as more electric cars head out on summer road trips',
+    question: 'What’s the longest wait you’ve ever had on a holiday road trip? Tell us below.',
+  },
+  {
     date: '19 December 2026',
     image: '/editorial-cartoons/2026-12-19-nine-pavlovas.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a supermarket dessert aisle hung with tinsel just before Christmas. A cheerful fictional grandmother in glasses, a curly perm, cardigan and pleated skirt pushes a trolley stacked with nine pavlovas in clear boxes, past a shelf sign reading Please buy only what you need — thank you, the store. She tells a fictional staff member in a Santa hat, apron and clipboard: Only what we need, love. There’s four of us. He raises his eyebrows beside stacked milk crates and shelves with a few gaps. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Buy only what you need, they said. Nan needs nine pavlovas',
