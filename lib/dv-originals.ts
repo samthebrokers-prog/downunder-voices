@@ -31,6 +31,540 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'ten-overhang-seats-deciding-who-governs-fix-mmp-before-next-vote-2026',
+    publishedAt: '2026-12-19T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Ten overhang seats are shaping who governs. Fix MMP before New Zealand votes again`,
+    summary: `New Zealand's 2026 Parliament has 130 MPs because of a record ten overhang seats, and the tie they helped create is still blocking a government six weeks after polling day. Labour, the Greens and Opportunity should make overhang reform a first-term priority, whoever ends up in office.`,
+    body: `Six weeks after New Zealanders voted, there is still no government. Coalition talks drag on, a second election is openly discussed, and Christopher Luxon has signalled the negotiations may run past Christmas.
+
+Much of the attention has gone to personalities: who will talk to whom, and who is overreaching. But underneath the drama sits a plain design fault in our voting system. This Parliament was shaped by a record number of overhang seats, and fixing that should be the first job of whoever governs next.
+
+What happened
+
+Under MMP, the party vote is supposed to decide the share of seats each party gets. Electorate seats are filled first, and list seats top each party up to its fair share. An overhang happens when a party wins more electorates than its party vote entitles it to. The extra MPs keep their seats, and Parliament simply grows.
+
+That used to be a small quirk. In 2026 it became the main event. The Spinoff's breakdown of the final results found National won six overhang seats and Te Pāti Māori four. The previous record was three. National became the first major party since MMP began to win no list MPs at all.
+
+The result is a 130-seat Parliament. According to The Spinoff's count of the final results, National has 40 seats, Labour 36, the Greens 17, ACT 13, New Zealand First 12, Opportunity 7 and Te Pāti Māori 5. A majority needs 66.
+
+The National, ACT and New Zealand First bloc has 65. Labour, the Greens and Te Pāti Māori have 58. If Opportunity sides with the left, the House splits 65 to 65. Electoral law expert Andrew Geddis pointed out that the tie exists only because National ended up with two more overhang seats than Te Pāti Māori.
+
+In other words, the arithmetic now deciding who governs New Zealand rests heavily on a rule most voters do not understand.
+
+Voters know something is wrong
+
+That is not a guess. A poll by Anacta, reported by The Spinoff on 23 November, found 67 per cent of people had heard of the overhang, but only 45 per cent understood how one happens. The same poll found 44 per cent wanted to change the electoral system, against 31 per cent who wanted to keep it. In 2017, those numbers were the other way round.
+
+A Horizon poll reported by The Spinoff on 4 December went further. Only 9 per cent wanted to keep MMP exactly as it is. Almost half wanted a fresh election if no deal could be made, and the Electoral Commission has warned a second election could cost as much as $180 million.
+
+When large numbers of people stop trusting how seats are counted, that is a warning for every party, not just the ones who lost out.
+
+Gaming the rules
+
+Part of the problem is behaviour. During the campaign there was open debate about parties trying to manufacture overhangs by urging supporters to split their votes. Toby Manhire noted in The Spinoff that National, which denounced that tactic, ended up with a bigger overhang than Te Pāti Māori.
+
+No party broke the law. Every party played by the rules it was given. That is exactly why the rules need to change. A voting system should not reward clever vote-splitting campaigns or punish parties that decline to run them.
+
+We have been warned before
+
+None of this is new. In 2012 the Electoral Commission's review of MMP recommended abolishing the provision for overhang seats, NZ Herald reported at the time. Successive governments, including Labour-led ones, did not act. That was a mistake, and Labour should say so.
+
+In late 2023 the Independent Electoral Review set up under the last Labour government delivered its final report. When it was released in January 2024, RNZ reported that it recommended lowering the party-vote threshold from 5 per cent to 3.5 per cent, among other changes. The current government rejected several of the review's proposals and left others to gather dust.
+
+The cost of that inaction is now obvious. A Parliament ten seats bigger than intended, a tied House, and a country waiting for a government over the summer break.
+
+The options
+
+There is no perfect fix, and honest debate should admit that. Henry Cooke, writing in The Post, set out the main choices, as summarised in Bryce Edwards' Democracy Project briefing on 19 December.
+
+One is to add compensating list seats for every other party, which keeps the result proportional but can make Parliament much larger. Another is the German approach, where a party cannot keep more electorate seats than its party vote earns, so some electorate winners miss out. A third, floated by Labour leader Chris Hipkins, would weight the votes of overhang MPs so they count for less.
+
+Each has drawbacks. Removing seats from electorate winners will upset local voters. Weighted voting is new and untested here. Compensation seats cost money.
+
+But doing nothing is the worst option. It leaves the next election open to the same tactics and the same stalemate.
+
+What the centre-left should do
+
+Labour, the Greens and Opportunity all say they believe in a fair, proportional Parliament. They should prove it by agreeing on a common reform package early in the new term, whether they sit in government or opposition.
+
+That package should do four things. End overhang seats, using the approach that best keeps electorates meaningful. Lower the threshold to 3.5 per cent, as the 2023 review recommended, so fewer votes are wasted. Abolish the rule that lets a party that wins one electorate bring in list MPs below the threshold, which the 2012 review also wanted gone. And send the final design to an independent body, so no party writes rules for its own benefit.
+
+Opportunity, which has campaigned on fixing politics rather than playing it, is well placed to make electoral reform part of any deal it signs. Labour and the Greens should offer their votes for that reform in advance, so it does not depend on who wins the coalition talks.
+
+The other side
+
+National and ACT argue that electorate MPs are chosen directly by local voters and should never lose their seats because of national arithmetic, and that overhangs are a fair result of how people chose to vote. Some on the right also say MMP itself is the problem and want a wider review of the system. Those are reasonable positions, and they deserve a hearing in any reform process.
+
+But voters on every side should agree on one thing. A government should be decided by how many people support each party, not by how cleverly parties use a loophole. The 2026 result has shown how much is at stake. The fix should be in place long before New Zealand votes again.
+
+This is an opinion column.
+
+Sources: The Spinoff, "A better visual breakdown of the final 2026 election results", 27 November 2026; The Spinoff, final election results live updates, 27 November 2026; The Spinoff, "Two-thirds of Opportunity Party voters want them to go left – new poll", 23 November 2026; The Spinoff, "New poll reveals appetite for a second election", 4 December 2026; Stuff, "Luxon calls Wong's suggestion of a deal without speaking to Peters 'an overreach'", 18 December 2026; Bryce Edwards, Democracy Project, "News Briefing: 19 December 2026" (summarising The Post and The Spinoff), 18 December 2026; RNZ, "Government rejects four voting changes as review lands", 16 January 2024; NZ Herald, "MMP review recommends lower party threshold", 2012.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/ten-overhang-seats-deciding-who-governs-fix-mmp-before-next-vote-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'retail-crime-panel-2-3-million-money-should-go-to-victims-2026',
+    publishedAt: '2026-12-19T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: $2.3 million on a retail crime panel that fell apart. That money should have helped shop workers directly`,
+    summary: `The government's retail crime advisory group cost more than $2.3 million before it was wound up early. Money taken from criminals should go to frontline protection and victim support, not consultants and office rent.`,
+    body: `Ask anyone who works behind a dairy counter or a supermarket checkout what would make them safer. You will hear about more staff on shift, better lighting, police who turn up quickly, and help after something frightening happens.
+
+You will probably not hear "a ministerial advisory group".
+
+Yet that is where a large sum of public money went. RNZ reported this week that the government's Ministerial Advisory Group for Victims of Retail Crime cost more than $2.3 million, and that its chair invoiced about $420,000, according to a summary of the report in Bryce Edwards' Democracy Project briefing.
+
+What the money bought
+
+The group was set up in July 2024. It was meant to run until September 2026. Instead, after three of its five members resigned between December 2025 and January 2026, the government decided to wind it up early, in May, 1News reported in February.
+
+Among those who left was Retail NZ chief executive Carolyn Young, who told 1News the group lacked a strategic plan. The ODT reported that the group had faced criticism over catered meetings and an Auckland office costing about $120,000 a year. In February, 1News reported that figures obtained by Labour showed $971,000 had been paid for policy advisers, administrative support and a social media contractor.
+
+The government points to results. Justice Minister Paul Goldsmith has described the group as very successful and said it helped speed up policy work, including changes to citizen's arrest law, the ODT and 1News reported. RNZ's latest report says that work led to a law allowing citizen's arrests during the day as well as at night.
+
+But even here the evidence is thin. According to the RNZ report as summarised by the Democracy Project, Young says few retailers actually let staff make citizen's arrests, and she credits more visible policing for any improvement. A proposal to let retailers carry pepper spray drew opposition from Retail NZ and the Security Association, the ODT reported.
+
+Labour's police spokesperson Ginny Andersen has called the group "a clear waste of taxpayer money". Hard to argue with that verdict when the panel ended early, half-empty, with its chief industry voice gone.
+
+Whose money was it?
+
+There is an extra sting. The ODT reported the group was funded from the proceeds of crime fund, money seized from criminals and meant to reduce harm in communities.
+
+$2.3 million from that fund could have paid for a lot of practical help. It could have funded security upgrades and panic alarms for small shops in high-crime areas. It could have paid for trauma support for staff who have been threatened or assaulted. It could have helped community programmes that keep young people out of trouble in the first place.
+
+Those are the things shop workers keep asking for. They are also the kinds of spending Labour, the Greens and Opportunity should champion: evidence-based, aimed at prevention, and measured by whether people are actually safer.
+
+The government's case
+
+The government says outside appointees brought retail experience and pace that the public service lacked. Associate Justice Minister Nicole McKee has said bringing in outside recruits sped up reforms retailers wanted, according to the RNZ report. Supporters of the group also argue that tougher laws send a message to offenders and that the cost is small next to the losses retail crime causes each year. Chair Sunny Kaushal told 1News in February that he believed the money had been well spent.
+
+Those are fair points to put on the record. But a panel that loses most of its members and closes early is not a model to repeat.
+
+What should happen next
+
+Whoever forms the next government should do three simple things.
+
+First, publish a full account of what the group cost and what each recommendation achieved, so the public can judge.
+
+Second, set a clear rule that proceeds of crime money goes mainly to frontline prevention and victim support, with any advisory spending capped and reported.
+
+Third, design retail crime policy with the people who face it every day: shop workers, their unions and small business owners, alongside police and researchers.
+
+Retail crime is real and frightening. The response should be judged by whether it protects the person behind the counter, not by how many press releases it produces.
+
+This is an opinion column.
+
+Sources: Bryce Edwards, Democracy Project, "News Briefing: 19 December 2026" (summarising RNZ, "More than $2.3 million spent on retail crime advisory group, chair invoices for $420,000", 18 December 2026); 1News, "Kaushal defends near $1m contractor bill as retail crime group winds down", 19 February 2026; ODT, "Retail crime advisory group shuts up shop four months early", February 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/retail-crime-panel-2-3-million-money-should-go-to-victims-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'naoero-detention-4-5-billion-australians-deserve-to-see-the-bill-2026',
+    publishedAt: '2026-12-19T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: $4.5 billion on Naoero detention, with key details blacked out. Australians deserve to see the bill`,
+    summary: `Freedom of information documents show Australia has spent $4.5 billion on offshore processing in Naoero over ten years, including millions per detainee. Labor should open the books and let an independent audit test whether this money is doing any good.`,
+    body: `Some numbers are so large they stop meaning anything. Here is one that should not: about $3.7 million per person.
+
+That is roughly what Australia spent on each person held under its offshore processing arrangements in Naoero (Nauru) in 2024-25, according to freedom of information documents obtained by the ABC and reported on Sunday.
+
+The documents show $4.5 billion spent on regional processing arrangements in Naoero over the ten years to 2025-26. In the first nine months of the current financial year alone, $278.6 million went out, including a $175 million hosting fee paid to Naoero's government.
+
+A shrinking program with a growing price per person
+
+The ABC's figures show how the arrangement has changed. In 2016-17, an average of 1,141 people were held at the centre or in the community, and the program cost $538 million that year. By 2024-25, the average had fallen to 99 people, but the yearly bill was still in the hundreds of millions.
+
+Separately, the government committed $408 million in September 2025 to resettle about 280 non-citizens from the so-called NZYQ group in Naoero, the ABC reported. And the 2025-26 budget sets aside $971.6 million for offshore processing, including infrastructure and logistics.
+
+Then there is what we cannot see. Greens immigration spokesperson David Shoebridge told the ABC that accounting footnotes in the documents were blacked out, and said there had been no real public oversight of where the money goes. The Department of Home Affairs was asked for comment, and the ABC's report included no response.
+
+Why this matters to every taxpayer
+
+You do not have to share one view on border policy to be uneasy about this.
+
+When a program costs millions of dollars per person and the government will not show the detail, the public cannot tell whether that money is achieving anything. We cannot tell how much goes to contractors, how much to Naoero's government, how much to the people held there, or what each payment is for.
+
+Kon Karapanagiotidis of the Asylum Seeker Resource Centre put the moral case bluntly: "Australia has turned human suffering into a cash cow." Human rights groups have spent years documenting the harm offshore detention causes to people held for long periods with no clear end in sight.
+
+There is also a plain value-for-money argument. Over a decade, $4.5 billion could have built a great deal of social housing, funded thousands of nurses, or cleared community legal centre backlogs. Every dollar spent in Naoero is a dollar not spent on Australians who are struggling right now.
+
+Labor promised better
+
+On offshore detention, Labor has largely kept the system it inherited from the Coalition and added a costly new resettlement deal.
+
+That is a choice, and Labor should be honest about it. If the government believes this spending is worth it, it should be willing to show its working.
+
+The government's case
+
+Labor, like the Coalition before it, argues that keeping offshore processing in place deters people smugglers and stops dangerous boat journeys, and that the arrangements with Naoero support a Pacific partner. The government has also argued that the NZYQ resettlement deal deals with a difficult group of non-citizens who cannot legally be kept in indefinite detention in Australia. Those arguments have supporters across both major parties.
+
+What should change
+
+Three steps would make a real difference.
+
+First, publish the full accounts, without blacked-out footnotes, so taxpayers can see where every dollar goes.
+
+Second, ask the Auditor-General to examine whether the arrangements deliver value for money, and report publicly.
+
+Third, set a clear plan to move the remaining people held offshore into permanent safety, as the Greens and refugee advocates have long urged, and wind down a system whose cost per person keeps rising.
+
+Australians are entitled to argue about border policy. They are also entitled to know what they are paying for. Right now, they do not.
+
+This is an opinion column.
+
+Sources: ABC News, "First look at Naoero offshore detention payments since Albanese took power", 20 December 2026; Human Rights Watch, "Australia: 25 years of abusive offshore detention", 9 September 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/naoero-detention-4-5-billion-australians-deserve-to-see-the-bill-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 20 December: Head and Inglis keep Australia in Adelaide Test, Auckland FC win the derby again`,
+    summary: `New Zealand hold a narrow lead going into day four in Adelaide after Travis Head's century and Josh Inglis's 99. Auckland FC beat A-League leaders Wellington Phoenix 3-1 to stay unbeaten in the derby.`,
+    body: `The trans-Tasman Test in Adelaide is finely balanced after a big day for both sides, Auckland FC won a derby days after losing their coach, and an Australian set a new NBA record. Here is the day in sport.
+
+Adelaide Test in the balance
+
+Australia fought back on day three of the second Test against New Zealand at Adelaide Oval, but the Black Caps still hold the advantage, cricket.com.au reported.
+
+Replying to New Zealand's first innings of 384, Australia were rescued by Travis Head, who made 151, and Josh Inglis, who fell agonisingly one short of a century on 99. Paceman Nathan Smith took five wickets for New Zealand, which earned the visitors a first-innings lead of 21 runs.
+
+The ABC described Head's innings as another of his regular Adelaide centuries, and praised Inglis for his patience. New Zealand's openers Devon Conway and Tom Latham then batted through to stumps without loss, reaching 0-25 in their second innings.
+
+The first Test was drawn, so this match could decide who takes the lead in the series. The third Test is at the MCG from 26 December and the fourth at the SCG from 4 January.
+
+Auckland FC stay unbeaten against the Phoenix
+
+Auckland FC beat A-League Men leaders Wellington Phoenix 3-1 at Hnry Stadium in Wellington on Saturday night, 1News reported.
+
+Lachie Bayliss scored twice, including a long-range strike in the seventh minute, and Lachie Brook also found the net, with an own goal adding to Auckland's tally. The win came just days after Auckland parted ways with coach Pedro Moreira, with Luke Casserly in charge as interim coach.
+
+Auckland have now gone eight derbies without defeat against Wellington, and the Phoenix have still never won the fixture. For Phoenix fans, it was a frustrating night for a team that leads the competition.
+
+Giddey makes Australian NBA history
+
+Josh Giddey set a new record for an Australian in the NBA as the Chicago Bulls beat the San Antonio Spurs 111-107 in Texas, AAP reported.
+
+Giddey had 13 points, 10 rebounds and 10 assists for his 34th regular-season triple-double, one more than Ben Simmons. The Spurs' Victor Wembanyama scored 28 points with 13 rebounds and five blocks, but could not stop the Bulls handing San Antonio only its sixth loss of the season.
+
+AAP also reported that Australian Matisse Thybulle hurt his right knee early in the Los Angeles Lakers' win over the Minnesota Timberwolves and did not return.
+
+Breakers game postponed
+
+The NBL postponed the New Zealand Breakers' home game against the Tasmania JackJumpers at Claudelands Arena in Hamilton because of a problem with the playing surface, ESPN and AAP reported. Repairs could not be finished in time for tip-off, and the league says a new date will be announced.
+
+The postponement was a disappointment for Waikato fans who rarely get to see the Breakers play close to home.
+
+Sources: cricket.com.au, "Head, Inglis superb but New Zealand keep Test in balance", 19 December 2026; ABC News, "Travis Head's annual Adelaide ton and Josh Inglis's patience rescue Australia on day three", 19 December 2026; 1News, "Auckland FC beat Wellington Phoenix 3-1 to extend derby unbeaten run", 19 December 2026; AAP, "Giddey breaks NBA record and guides Bulls past Wemby", 19 December 2026; ESPN/AAP, "Playing surface forces NBL to postpone NZ Breakers clash vs. Tasmania JackJumpers", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 20 December: WA road toll reaches a decade high, Mauao stays closed with extra security`,
+    summary: `A two-year-old's death in Perth has taken Western Australia's road toll to its highest level in at least ten years. In Tauranga, extra security will guard the closed Mauao over summer, and two people were hurt in a marina explosion.`,
+    body: `From a sad milestone on Western Australia's roads to free summer swimming in west Auckland, here are the community stories from across both countries.
+
+WA road toll at its highest in a decade
+
+A two-year-old girl died after being struck by a Transperth bus on Baroness Road in Baldivis, in Perth's south, on Friday evening, the ABC reported. She was taken to Rockingham General Hospital in a critical condition but could not be saved. Major Crash investigators are asking witnesses to come forward.
+
+Her death and a separate fatal crash at Haynes later that night took the state's road toll to 196, the ABC said. That is the highest in at least a decade, passing the 195 deaths recorded in 2016, with 12 days of the year still to go. Police are urging extra care on the roads over the holidays.
+
+Extra security around Mauao
+
+Tauranga City Council will step up security around Mauao, the mountain at Mount Maunganui, to stop people breaching the cordon over the holidays, Local Democracy Reporting said in a story published by 1News.
+
+Mauao has been closed since a January storm brought down dozens of landslides, including one that killed six people at the holiday park at its base. Repair work began in May. The council says permanent fencing, signs and security monitoring will be boosted at busy times such as New Year's Eve.
+
+There is still no reopening date. The Mauao Trust, which represents the iwi that own the maunga, has said it will not reopen before 29 January. Visitors are reminded that the rest of Mount Maunganui remains open.
+
+Two hurt in Tauranga marina blast
+
+Two people were injured, one critically, when a vacuum cleaner exploded on a boat at Tauranga Marina, Stuff reported. The vacuum had been used to suck up petrol. The incident is a reminder that ordinary household appliances must never be used around fuel, especially as boaties prepare for summer trips.
+
+Free swimming at nine school pools in west Auckland
+
+Families in west Auckland can swim for free at nine school pools this summer, from December until February, Auckland Council's OurAuckland service announced.
+
+The pools include Avondale Intermediate, Blockhouse Bay Primary, Glen Eden Primary and Rutherford College. The local boards say West Wave, the area's only public pool, gets overcrowded in summer, and some local beaches and waterways are not always safe for swimming. Lifeguards are provided at each site, and opening hours vary by school.
+
+Graveside recognition for a goldfields woman
+
+In central Victoria, a woman whose 1863 death was never properly recognised as a murder has finally been given a headstone, the ABC reported.
+
+Annie Kemp, a storekeeper and hotel owner on the Castlemaine goldfields, was found dying at her home in German Gully. An inquest returned an open verdict even though doctors suspected foul play. After research by historian Charlotte Bathurst, the Public Record Office Victoria re-recorded her cause of death as injuries from an assault. Descendants gathered at Castlemaine Cemetery this month as a new stone, donated by a local quarry, was unveiled over her once-unmarked grave.
+
+Sources: ABC News, "Toddler, 2, dies after Transperth bus crashes into her at Baldivis", 19 December 2026; 1News/Local Democracy Reporting, "Extra security to stop Mauao cordon breaches over holiday period", 19 December 2026; Stuff, "Two injured, one critically, after vacuum cleaner used to suck up petrol", 18 December 2026; OurAuckland, "Free swimming this summer in west Auckland, sorted", 9 December 2026; ABC News, "Castlemaine's Annie Kemp given graveside justice 163 years after her murder", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 20 December: Indigenous tenants make up most WA public housing evictions, doubts over NZ prison rehab push`,
+    summary: `New figures show more than half of public housing evictions in Western Australia involve Aboriginal households. In New Zealand, experts question whether the government's remand rehabilitation programme can cut reoffending.`,
+    body: `Housing, prisons and food relief lead today's social issues news from both sides of the Tasman.
+
+Most WA public housing evictions involve Indigenous tenants
+
+Aboriginal and Torres Strait Islander households made up more than half of public housing evictions in Western Australia between 2018-19 and 2023-24, averaging 54 per cent, the ABC reported. In New South Wales, the average was 14 per cent.
+
+The ABC's analysis, based on freedom of information requests and answers to parliamentary questions, found Indigenous tenants in WA were evicted at 4.9 times the NSW rate. Total evictions in WA have fallen, from 688 in 2018-19 to 240 in 2023-24.
+
+Murdoch University researcher Kate Davis described WA as an "outlier" in its use of no-grounds terminations and said states should publish eviction data. Tina Ugle of Noongar Mia Mia called for early intervention and culturally appropriate tenancy support. WA's Department of Housing and Works said comparisons between states should be treated with caution and that ending a tenancy is a last resort.
+
+Experts doubt NZ remand rehab will cut reoffending
+
+The New Zealand government's push to offer rehabilitation to people held on remand is only partly in place, and experts doubt it will make a big dent in reoffending, RNZ reported in a story also published by 1News.
+
+Remand prisoners completed about 1,710 courses in the year to June, up from about 930 the year before, most of them focused on alcohol and drug harm. But only 14 remand prisoners finished the more intensive Short Rehabilitation Programme. The government earmarked $78 million for the policy.
+
+University of Waikato criminal psychologist Devon Polaschek said Corrections was short of specialist staff and cells. "You can't just pour it over everyone's heads and hope that it works," she said. Corrections says the programme will expand as it recruits more staff, and Corrections Minister Mark Mitchell said it would take time to judge the results.
+
+Food charities stretched before Christmas
+
+Small food charities in Australia say they are struggling to keep up, the ABC reported from Boronia in Melbourne's outer east.
+
+Liz Bullen runs Ben's Place seven days a week. She told the ABC the public needs to understand "we can't run on nothing". The ABC cited an earlier OzHarvest survey which found two-thirds of charities needed more food to meet demand and one in five people seeking help were turned away. OzHarvest said its own waiting list of charities is now longer than the number it can supply, for the first time in its history.
+
+Wellington's costly social housing problem
+
+Wellington City Council faces a shortfall of up to half a billion dollars over 20 years on its social housing, The Post reported in an investigation summarised by Bryce Edwards' Democracy Project briefing.
+
+The paper found the council had assumed about 10 per cent of tenants would leave each year, but tenants stayed much longer. Only new tenants qualify for an income-related rent subsidy, and just 28 per cent now receive it. Mayor Andrew Little called the old turnover assumption "absolute rubbish" and is weighing options for the council's housing portfolio. The outcome will matter for hundreds of low-income tenants and for ratepayers.
+
+Sources: ABC News, "More than half of public housing evictions in WA are Indigenous tenants", 18 December 2026; 1News/RNZ, "'Wishful thinking': Experts cast doubt on Government's push to cut reoffending", 19 December 2026; ABC News, "Ben's Place brings hope as more families seek support from food charities", 20 December 2026; Bryce Edwards, Democracy Project, "News Briefing: 19 December 2026" (summarising The Post, "How Wellington's social housing dream became a billion-dollar nightmare"), 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 20 December: Drones hit three ships off Romania, Iran targets tanker transfers near Hormuz`,
+    summary: `Romania's president has blamed Russia for drone strikes on three merchant ships in the Black Sea. Iran's Revolutionary Guards say they will target ship-to-ship oil transfers near the Strait of Hormuz, and Australia is lifting its fuel stock rules.`,
+    body: `Attacks on shipping in two of the world's busiest trade routes lead today's trade news, along with a major Pacific gas project and new fuel rules in Australia.
+
+Three ships hit by drones off Romania
+
+Three merchant ships were struck by drones in Romanian waters near Sulina, at the mouth of the Danube, on Friday evening, AP reported. They were the Panama-flagged tanker Oris Sofi, the Cyprus-flagged Queen B II and the Togo-flagged GMA Sultan. Fires broke out on two of the vessels.
+
+Romanian President Nicusor Dan blamed Russia, saying they were "Russian drones sent from the Crimean Peninsula." Russia has repeatedly denied involvement in such incidents. AP said Romanian F-16 pilots also shot down a drone that entered Romanian airspace on Saturday. The Black Sea is a key route for grain and fuel exports, and repeated attacks push up insurance and freight costs that eventually flow through to importers worldwide.
+
+Iran widens its campaign against tankers
+
+Iran's Revolutionary Guards say they will monitor and act against what they call "unauthorised" ship-to-ship oil transfers near the Strait of Hormuz, Al Jazeera reported. Iran says such tankers have struck mines and caught fire, though its claims have not been independently verified.
+
+The UK Maritime Trade Operations centre recorded eight attacks in the Strait of Hormuz in the week before its Friday report, and verified 174 transits in the week to 16 December, about 80 per cent below pre-war levels, according to Al Jazeera. Gulf News reported that foreign ministers from eight countries met in Berlin and called for safe navigation through Hormuz and the Bab al-Mandeb strait.
+
+The disruption matters for both countries because much of the fuel used in Australia and New Zealand is refined in Asia from Middle East crude.
+
+Australia to lift onshore fuel stocks
+
+Energy Minister Chris Bowen says Australia has enough fuel for Christmas and will raise minimum stockholding rules next year, the ABC reported.
+
+The rules were relaxed after the war in Iran began. From February 2027 they return to pre-war levels of 27 days for petrol, 32 days for diesel and 27 days for jet fuel. From July 2027 they rise again, to about 30, 34 and 29 days. Bowen said increases must be gradual to avoid pushing up prices. The opposition wants a target of at least 60 days of supply, the ABC said.
+
+Papua LNG gets the green light
+
+ExxonMobil and its partners, including TotalEnergies and Australia's Santos, have made a final investment decision on the Papua LNG project in Papua New Guinea, the Oil and Gas Journal reported. The project is expected to produce about 5.6 million tonnes of liquefied natural gas a year, with first production expected in 2031.
+
+Reports put the cost at about US$14 billion. The PNG government has welcomed the decision, which is expected to bring jobs and revenue to one of Australia's closest neighbours and add a new source of gas for Asian buyers.
+
+Sources: AP via ABC News (US), "Romanian president blames Russia for drone attacks on 3 ships in Black Sea", 19 December 2026; Al Jazeera, "Iran targets ship-to-ship transfers: Can it drive down Hormuz shipping?", 19 December 2026; Gulf News, "Middle East war: New US sanctions on Iran, Saudi energy attacks and Hormuz security talks", 19 December 2026; ABC News, "Energy minister says fuel is secure for Christmas, with new rules to lift onshore supply next year", 19 December 2026; Oil and Gas Journal, "ExxonMobil takes final investment decision on Papua LNG", 17 December 2026; Quartz, "ExxonMobil approves about $14 billion Papua LNG project", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 20 December: Kmart and The Warehouse caught up in data breaches, David Jones closes more stores`,
+    summary: `Kmart, The Warehouse and AMP Bank are the latest businesses to report customer data breaches through outside suppliers. David Jones has started closing stores, and IKEA workers in Auckland are on strike again.`,
+    body: `More data breaches through outside suppliers, department store closures and a pre-Christmas strike lead today's business news.
+
+Kmart and The Warehouse report breaches
+
+Kmart says an "unauthorised third party" accessed customers' names, email addresses, order numbers and products bought, through Yotpo, an outside company that runs product reviews and loyalty programmes for many retailers, the ABC reported. Kmart said phone numbers, addresses, passwords and payment details were not accessed.
+
+Yotpo told the ABC it first became aware of the problem on 10 December. Other brands that use it include David Jones, Bonds, Kathmandu and Rip Curl.
+
+In New Zealand, The Warehouse said the personal details of 1,840 customers were accessed through an attack on its Marketplace portal, 1News reported. Names, emails, phone numbers and delivery addresses were exposed, but not passwords or bank details. The portal has been shut down while the company investigates, and the Privacy Commissioner has been told.
+
+Both companies urge customers to be wary of emails claiming to come from them and never to share passwords or verification codes.
+
+AMP Bank home loan data exposed
+
+AMP Bank says the personal details of about 4,950 home loan customers were exposed through a breach at Simpology, a technology supplier used in mortgage applications, the ABC reported. Identity documents and mortgage application records were among the information accessed. AMP said savings and transaction accounts were not affected and it is contacting the people involved.
+
+The breaches add to pressure on the Australian and New Zealand governments to tighten rules on how businesses and their suppliers protect customer data.
+
+David Jones begins closing stores
+
+David Jones has started closing stores, with its Woden store in Canberra and Garden City store in Perth shutting on 19 December, ChannelNews reported. Carousel in Perth follows on 22 December, and West Lakes in Adelaide and Maitland in regional NSW on 28 December.
+
+The department store chain entered voluntary administration in November. About 1,700 of its roughly 6,240 staff were already facing job losses, ChannelNews said, and staff are owed about $25.5 million in entitlements. There is also about $46 million in unused gift cards, so shoppers holding them should check the rules before the stores near them close.
+
+IKEA workers strike for a third time
+
+About 300 workers at IKEA's Sylvia Park store in Auckland and an outside warehouse went on strike for two days this weekend, the third strike this year, 1News reported.
+
+The First Union says IKEA will not pay New Zealand staff the weekend rates it pays workers overseas and has refused to share financial information. IKEA said it was "incredibly disappointed" a first collective agreement had not been reached after about six months of talks, and that staff were lifted to at least $30 an hour in the annual pay review. Shoppers may see disruption at the store during the busy pre-Christmas weekend.
+
+Sources: ABC News, "Kmart, Officeworks latest to reveal customer data breach via third party", 19 December 2026; 1News, "The Warehouse, Kmart join growing list of retailers hit by cyber attacks", 19 December 2026; ABC News, "Financial services giant AMP Bank confirms cyber attack affecting nearly 5,000 people", 18 December 2026; ChannelNews, "David Jones faces seven more store closures as receivers accelerate Christmas shutdowns", December 2026; 1News, "Hundreds of IKEA workers strike for third time this year", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 20 December: UN to name a caretaker chief, US moves to deport Somali refugees`,
+    summary: `The UN Security Council has failed again to pick a new secretary-general and will appoint a caretaker. The United States has cleared the way to deport thousands of Somali refugees without green cards.`,
+    body: `A leadership gap at the United Nations, a major US immigration decision and a long sentence in a high-profile murder case lead today's world news.
+
+UN turns to a caretaker leader
+
+The UN Security Council has again failed to agree on a successor to Secretary-General Antonio Guterres, whose term ends on 31 December, and has resolved to appoint a caretaker instead, Reuters reported.
+
+In the council's 11th informal straw poll, none of the seven candidates won the nine votes needed without a veto from a permanent member. Costa Rica's Rebeca Grynspan led with ten positive votes but faced opposition from two permanent members. Guyanese UN official Catherine Pollard has been put forward as caretaker, initially for two months. No secretary-general has ever reached the end of a term without a replacement in place.
+
+US clears way to deport Somali refugees
+
+The Trump administration has cleared the way to deport Somali refugees who do not hold permanent residency, CBS News and AP reported. Secretary of State Marco Rubio determined that their presence has serious adverse foreign policy consequences for the United States.
+
+The State Department said more than 150,000 Somalis have been admitted as refugees since 1991, and about 4,400 have not qualified for green cards. The Council on American-Islamic Relations in Minnesota condemned the move and urged people to know their rights. New Zealand and Australia both resettle refugees from Somalia, and advocates will watch closely for any wider effects.
+
+Mangione sentenced to 35 years
+
+Luigi Mangione has been sentenced to 35 years in a US federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson in New York in 2024, ABC News (US) reported. He had pleaded guilty.
+
+Judge Margaret Garnett called the killing horrific but described it as "aberrant conduct for this defendant". Prosecutors had sought life in prison. Mangione still faces a separate New York state murder trial, scheduled for February.
+
+Ukraine charges suspect over Kyiv car bombing
+
+Ukraine's security service has charged a 66-year-old man with terrorism over a car bombing in central Kyiv that killed four people, including three military officers, the ABC reported. Investigators say the targets were lured with fake invitations to a defence industry forum, and that the suspect fled to Belarus via Poland.
+
+The war continued elsewhere, with Ukraine saying it struck an oil refinery in Russia's Krasnodar region, and Russian strikes killing civilians in Zaporizhzhia and Cherkasy.
+
+Houthis target Saudi energy sites as US adds sanctions
+
+Yemen's Houthi movement claimed attacks on Saudi energy facilities, including a refinery and a power station in Riyadh, Gulf News reported. Saudi Arabia's coalition said a power distribution station in Jazan was hit. Separately, the US State Department announced fresh sanctions on Iran's oil and petrochemical trade, as the regional war continues.
+
+China pulls Dune premiere
+
+China cancelled the premiere and early screenings of Dune: Part Three after the film's costume designer said a robe worn by its star was inspired by the Dalai Lama, the ABC reported. No official reason was given. It is unclear whether the film's full release in China on 31 December will go ahead.
+
+Sources: Reuters via GSM Global News, "Security Council still deadlocked on next UN chief", 18 December 2026; CBS News Minnesota/AP, "Rubio clears way for DHS to deport Somali refugees who don't have permanent residence", 19 December 2026; ABC News (US), "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO Brian Thompson", 18 December 2026; ABC News, "Ukrainian authorities charge suspect in deadly car bombing as Russia and Ukraine trade strikes", 20 December 2026; Gulf News, "Middle East war: New US sanctions on Iran, Saudi energy attacks and Hormuz security talks", 19 December 2026; ABC News, "China cancels Dune: Part Three screenings after costume designer cites Dalai Lama as inspiration", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 20 December: Coalition talks may run past Christmas, prominent Aucklanders call for probe of mayor`,
+    summary: `Christopher Luxon has signalled coalition talks could stretch beyond Christmas. Dozens of prominent Aucklanders want an independent investigation into Mayor Wayne Brown, and Nelson's council has asked its mayor to apologise.`,
+    body: `Slow coalition talks, pressure on two mayors and a call from a Pike River father lead today's New Zealand news.
+
+Coalition talks could go past Christmas
+
+With a week to go until Christmas, National leader Christopher Luxon signalled that coalition negotiations could stretch beyond 25 December, Stuff reported. He said there were still "a lot of difficult conversations" ahead.
+
+Luxon described as an overreach a suggestion by Opportunity leader Qiulae Wong that her party could reach a deal without first speaking to New Zealand First leader Winston Peters. Stuff reported on 17 December that Opportunity had tried to reach Peters and would keep trying, while describing its policy talks with National as constructive.
+
+National, ACT and New Zealand First hold 65 of the 130 seats in Parliament, one short of a majority, so Opportunity's seven seats remain the key to forming a government, according to The Spinoff's count of the final results.
+
+Calls for independent probe of Auckland's mayor
+
+A group of prominent Aucklanders has called on Auckland Council to commission an independent investigation into Mayor Wayne Brown, RNZ reported in a story also published by the ODT. The open letter, organised by PR consultant Deborah Pead, was signed by people including former governor-general Dame Silvia Cartwright and businesswoman Dame Theresa Gattung.
+
+It follows an incident at an event on Tuesday night. Brown has apologised for crude insults aimed at a journalist, who has also alleged that he threatened her. Through a spokesperson, Brown said he would engage defamation lawyers if one woman's account of his behaviour was published. The council will hold an extraordinary meeting next week to decide how to respond, including whether to formally censure him.
+
+Nelson mayor asked to apologise
+
+Nelson City Council has asked Mayor Nick Smith to formally apologise, take part in mediation and stop behaviour identified in an investigator's report, after finding he breached its code of conduct, Local Democracy Reporting said in a story published by 1News.
+
+The investigator found three breaches relating to respect and professional behaviour, but no bullying, intimidation or harassment. Smith said bullying claims against him were "totally unsubstantiated" and that he was willing to apologise and take part in mediation. The council will hold an emergency meeting on 22 December.
+
+Pike River father says others should face charges
+
+Dean Dunbar, whose 17-year-old son Joseph died on his first shift at the Pike River mine in 2010, says the man charged with manslaughter over the disaster "should not be facing this alone," 1News reported.
+
+Police announced this week that an overseas-based man faces 29 charges of manslaughter. He has interim name suppression and is awaiting extradition. Police have confirmed he is not the company's former chief executive. Dunbar said others in charge at the time should also be prosecuted.
+
+Sources: Stuff, "Luxon calls Wong's suggestion of a deal without speaking to Peters 'an overreach'", 18 December 2026; Stuff, "Opportunity still aiming for Christmas deal despite no talks with Winston Peters", 17 December 2026; The Spinoff, final election results live updates, 27 November 2026; ODT/RNZ, "'A line has been crossed': Prominent Aucklanders want independent probe of mayor", 18 December 2026; 1News/Local Democracy Reporting, "'I am who I am': Nick Smith unrepentant over code of conduct breaches", 18 December 2026; 1News, "Man charged over Pike River 'should not be facing this alone' - victim's father", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-20-december-2026',
+    publishedAt: '2026-12-19T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 20 December: Security veterans question Bondi finding, Tyrrell inquest findings due Monday`,
+    summary: `Former security chiefs are challenging the royal commission's finding that no intelligence failure caused the Bondi attack, as the row over a national gun buyback continues. A coroner will hand down findings on William Tyrrell's disappearance on Monday.`,
+    body: `The fallout from the antisemitism royal commission continues to dominate Australian politics, while a long-running missing child case nears a milestone and an astronaut's hopes are dashed.
+
+Security veterans challenge 'no intelligence failure' finding
+
+Former security officials are questioning the royal commission's conclusion that there was no reasonable basis to find an intelligence failure caused the Bondi attack in December 2025, the ABC reported.
+
+Commissioner Virginia Bell's final report, released on Friday, cleared agencies of any failure that could reasonably have prevented the massacre. Former Australian Federal Police commissioner Mick Keelty told the ABC: "By definition, a successful terrorist act is an intelligence failure." Others, including former home affairs secretary Mike Pezzullo, defended the conclusion but asked why ministers were not called to give evidence.
+
+A chapter on intelligence and policing has been withheld so it does not prejudice the criminal case against the surviving accused gunman. Prime Minister Anthony Albanese says new funding of $310 million for ASIO over four years is not an admission of failure.
+
+Gun buyback row continues
+
+The royal commission backed a national gun buyback, calling it "an obvious and preventative measure," and recommended limits on the number and type of guns a person can own, the ABC reported.
+
+So far only New South Wales and the ACT have signed buyback deals with the Commonwealth. WA Premier Roger Cook urged other states to show courage, while South Australia and Victoria said they would consider the findings. Opposition Leader Angus Taylor ruled out Coalition support for the buyback and said the focus on guns was an insult to the Jewish community. Albanese said states that refuse would have to explain themselves.
+
+Tyrrell inquest findings expected Monday
+
+NSW Deputy State Coroner Harriet Grahame is expected to hand down her findings on Monday into the disappearance of William Tyrrell, the ABC reported. The three-year-old vanished from his foster grandmother's yard at Kendall, on the NSW Mid North Coast, in September 2014, and no trace of him has been found.
+
+The inquest ran from 2019 to 2024. Criminologist Xanthe Weston told the ABC she expects an open finding on what happened to William, but the coroner could also make recommendations on how missing child cases are investigated. William's foster parents have always denied any involvement in his disappearance.
+
+Australian astronaut will not fly
+
+The federal government has confirmed that Australian of the Year Katherine Bennell-Pegg will not fly on an upcoming European Space Agency-backed mission, after the two sides failed to agree on costs, the ABC reported. The proposal was understood to carry a $100 million price tag.
+
+Attorney-General Michelle Rowland said the government made "best efforts" but a deal did not come to fruition. The Space Industry Association of Australia said it remained determined to secure a role on a future mission, and scientists warned the decision could dampen young people's interest in science careers.
+
+Sources: ABC News, "Bondi royal commission's 'no intelligence failure' finding fails to satisfy security veterans", 19 December 2026; ABC News, "Gun control row rumbles on despite royal commission vindicating PM's stance", 19 December 2026; ABC News, "Coroner to hand down findings following inquest into William Tyrrell's disappearance", 20 December 2026; ABC News, "Australia's space sector disappointed by government's failure to agree terms for spaceflight", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-20-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'foodstuffs-merger-court-ruling-next-government-must-not-let-grocery-reform-die-2026',
     publishedAt: '2026-12-18T21:30:00.000Z',
     category: 'editorial-view',
