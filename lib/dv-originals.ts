@@ -31,6 +31,502 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'remand-waitangi-tribunal-lock-up-fewer-innocent-people-2026',
+    publishedAt: '2026-12-20T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Most people on remand are never sent to prison. The next government should stop locking them up first`,
+    summary: `The Waitangi Tribunal says New Zealand's custodial remand system holds thousands of people who do not need to be there, most of them Māori, at a cost of billions. Fixing bail, not building more cells, should be a priority for Labour, the Greens and Opportunity in any new Parliament.`,
+    body: `Imagine being arrested, refused bail and held in a high-security prison for months. You have not been convicted of anything. When your case is finally dealt with, you walk free, or you get a sentence that does not involve prison at all.
+
+For a great many New Zealanders, that is not imagined. It is how our remand system works. Last week the Waitangi Tribunal set out just how badly it is failing, and the coalition talks now under way should not be allowed to bury its findings.
+
+What the Tribunal found
+
+The Tribunal's report on custodial remand, released on 18 December and reported by RNZ, found that thousands of people are being held in custody unnecessarily. In 2025/26, 19,593 people spent time on custodial remand. Among them, 59 per cent of the men and 69.1 per cent of the women were Māori, even though Māori make up 17.6 per cent of the population.
+
+The report cites Ministry of Justice figures showing that 55 per cent of people held on remand are later released without a conviction or without a prison sentence. Most remand prisoners face no violence charges, yet many are held in high-security conditions, sometimes for months or years while their cases wait for court time.
+
+The Tribunal also found that racial bias can influence police decisions about whether to charge someone, what to charge them with, and whether to oppose bail. Its conclusion was blunt: "Needless incarceration of Māori breaches both the Treaty and human rights norms."
+
+The human cost is the hardest part to read. Writing in Newsroom on 18 December, researcher Liz Gordon highlighted the Tribunal's estimate that at least a quarter of people held on remand did not need to be in prison at all, and noted that most of the suspected suicides in prisons over the past decade involved people on remand. These are people the state was supposed to be holding safely until a court decided their case.
+
+The financial cost
+
+Even if you set fairness aside, remand is a terrible deal for taxpayers. The Tribunal put the total cost of custodial remand over the next ten years, including fiscal, economic and social costs, at $30.6 billion. It estimated that cutting the number of people entering remand by 25 per cent over five years, starting in July 2027, could save about $4.6 billion by 2036.
+
+That is money that could pay for nurses, teachers or houses. Instead, it pays for cells holding people who will mostly never be sentenced to prison.
+
+The government's answer is not working
+
+The outgoing National-led government's answer was to offer rehabilitation to people on remand, a promise National made in its 2023 campaign. RNZ's Lillian Hanly looked at how that is going, in a report published on 19 December.
+
+Corrections told RNZ that about 1,710 rehabilitation courses were completed by remand prisoners in the year to June, up from about 930 the year before. But 1,590 of those were alcohol and drug courses. The main offence-focused course, the Short Rehabilitation Programme, is open only to remand prisoners who have already been convicted. Just 14 men completed it in that year. Corrections says the programme is complex to run, has been offered at only three sites so far, and will expand as more staff are hired.
+
+The policy came with $78 million, of which $59 million was for extra staff such as corrections officers, psychologists and programme facilitators. Yet the Otago Daily Times reported in an editorial, as summarised in Bryce Edwards' Democracy Project briefing, that only about $4 million of that money had been spent by the end of March.
+
+University of Waikato criminal psychologist Devon Polaschek told RNZ the courses will help some people but doubted they could reach enough high-risk prisoners to lower reoffending overall. "You can't force treatment on people, and it isn't a panacea," she said. She also argued the tough-on-crime approach has made things worse by pushing up imprisonment.
+
+That is the heart of the problem. Running more courses inside prison does little for the majority of remand prisoners, who should not be in prison in the first place.
+
+What a better system looks like
+
+The Tribunal's main recommendation is simple: grant bail more often, and back that up with more and better supervision in the community. That is not soft. It is how a justice system keeps people connected to jobs, homes and families while it decides whether they are guilty.
+
+Labour, the Greens and Opportunity should take that recommendation seriously and build on it. A sensible package would include:
+
+Supervised bail and bail support. Many people are refused bail not because they are dangerous but because they have no stable address or no one to vouch for them. Funding supported bail accommodation and community supervision, run with iwi and community providers, would keep low-risk people out of prison.
+
+Faster courts. Months on remand often reflect court delays rather than risk. Clearing the backlog, with more judges and court staff, is cheaper than housing people in prison while they wait.
+
+Independent checks on bias. The Tribunal's finding that racial bias can shape charging and bail decisions should be tested openly, with published data on bail decisions by ethnicity and region, and independent review of police practice.
+
+A remand reduction target. The Tribunal's 25 per cent reduction over five years is a reasonable goal. Writing it into policy, with progress reported to Parliament every year, would make every agency accountable for it.
+
+Use the savings well. If remand falls, the savings should go to mental health, addiction treatment and housing, the services whose absence lands so many people in court in the first place.
+
+Opportunity has campaigned on evidence-based policy. The Greens and Labour have long argued that prisons should be a last resort. This is a chance for all three to show voters that being serious about crime and being serious about evidence are the same thing.
+
+The government's case
+
+National, ACT and New Zealand First argue that public safety and victims must come first, and that judges, not politicians, decide bail case by case. Corrections Minister Mark Mitchell told RNZ it will take time to know whether the remand programmes reduce reoffending, but that evidence from similar courses suggests they will work, and Corrections says the programme will grow as staff are recruited. Supporters of tougher bail laws also point out that some people released on bail go on to offend again, and that communities have a right to feel safe. Those concerns are real and any reform has to answer them.
+
+But the Tribunal's evidence points the other way. Locking up people who are mostly never sent to prison does not make communities safer. It breaks up families, costs jobs and homes, and in too many cases ends in tragedy. Whoever forms the next government should start by reading this report, and then act on it.
+
+This is an opinion column.
+
+Sources: RNZ (published by Te Ao Māori News), "Custodial remand inhumane and unjust, Waitangi Tribunal says", 18 December 2026; RNZ (published by 1News), "'Wishful thinking': Experts cast doubt on Government's push to cut reoffending", 19 December 2026; Newsroom, Liz Gordon, "Custodial remand in NZ is state-sponsored cruelty", 18 December 2026 (as summarised in the Democracy Project); Otago Daily Times, editorial "Remand reform overdue" (as summarised in the Democracy Project); Bryce Edwards, Democracy Project, "News Briefing: 21 December 2026", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/remand-waitangi-tribunal-lock-up-fewer-innocent-people-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'banking-competition-33-recommendations-next-government-must-finish-the-job-2026',
+    publishedAt: '2026-12-20T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Two inquiries, 33 recommendations, and the big four banks barely noticed. The next government must finish the job`,
+    summary: `Almost every party agrees New Zealand's banks are not competitive enough, yet the big four's grip on the market has hardly moved. A cross-party plan led by Labour, the Greens and Opportunity could save mortgage holders billions a year.`,
+    body: `There are not many things New Zealand's political parties agree on this summer. Whether banks face enough competition is one of them. That makes the lack of real change all the more frustrating.
+
+A long column by financial regulation lawyer Simon Jensen, published on interest.co.nz on 19 December, sets out the numbers. They should worry anyone with a mortgage, a business loan or a savings account.
+
+Lots of reports, little change
+
+In August 2024 the Commerce Commission's market study into personal banking made 14 recommendations, and the government accepted all of them. In August 2025 Parliament's Finance and Expenditure Committee finished its own banking inquiry with 19 more recommendations, which the government accepted or partly accepted.
+
+That is 33 recommendations in total. According to Jensen, well over half have seen little meaningful progress. The big four banks' share of the market is essentially unchanged. Their net interest margins have reportedly fallen only slightly, from about 2.45 per cent to about 2.35 per cent, which is still well above Australia at about 1.8 per cent and Scandinavia at about 1.4 per cent.
+
+Jensen's verdict is memorable: "New Zealand continues to enjoy the stability of the graveyard."
+
+Why it matters at the kitchen table
+
+Bank margins can sound abstract, but they are money out of household budgets. Jensen cites modelling by Andrew Body that puts the cost of poor regulation and weak competition at $10 billion or more a year.
+
+He also calculates that cutting margins by half a percentage point would save mortgage holders about $2 billion a year and businesses about $1 billion. On an average $400,000 mortgage, that is roughly $2,000 a year, at a time when many families are cutting back on food, insurance and doctor's visits.
+
+Banks owned in Australia earn large profits here. Kiwi households and small firms pay for them. A more competitive market would leave more of that money in New Zealand pockets.
+
+The centre-left has a head start
+
+The good news is that the groundwork is already done. Labour's Barbara Edmonds chaired the select committee during the inquiry, and Jensen writes that she pushed for competition to be taken seriously even against Reserve Bank advice. Green co-leader Chlöe Swarbrick has argued that it is for politicians, not officials and regulators, to decide the shape of the banking market. That is exactly right.
+
+Jensen proposes a ten-year, cross-party vision for banking with clear goals: a more diverse market where New Zealand-owned banks hold at least a fifth of the market, margins no higher than Australia's, and a fair, simpler set of rules for smaller lenders. He also suggests overhauling credit law, putting a Commerce Commissioner on the Reserve Bank board, and removing hidden advantages the big four enjoy.
+
+Labour, the Greens and Opportunity should pick up that framework and own it. Kiwibank, which is owned by New Zealanders, should be backed to grow into a genuine challenger. Smaller banks, building societies and credit unions should face rules that match their size rather than rules designed for giants. And Parliament's finance committee should get independent support to track progress every year, so promises do not quietly disappear.
+
+Opportunity has made fairness in markets a theme of its politics. A banking competition plan with measurable targets would be a natural part of any agreement it signs, whichever side of the House it ends up on.
+
+The other side
+
+National, ACT and New Zealand First also say banking competition matters. NZ First pushed for the banking inquiry, and David Seymour has sought to bring financial regulation into the Ministry for Regulation's work. Some on the right argue the answer is lighter regulation, not more state direction, and warn that pushing banks too hard could weaken financial stability. Those are fair points to test.
+
+But after two major inquiries and years of agreement that something is wrong, the market has barely moved. The next government, whoever leads it, should stop studying the problem and start fixing it.
+
+This is an opinion column.
+
+Sources: interest.co.nz, Simon Jensen, "There is broad political agreement that New Zealand has a problem with banking competition, so why…", 19 December 2026; Bryce Edwards, Democracy Project, "News Briefing: 21 December 2026", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/banking-competition-33-recommendations-next-government-must-finish-the-job-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'mable-uber-for-disability-platforms-need-rules-before-a-billion-dollar-float-2026',
+    publishedAt: '2026-12-20T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Unpaid invoices, harassment and fake billing on an "Uber for disability" app. Labor should make platforms answer for what happens on them`,
+    summary: `An ABC investigation into the disability support platform Mable has raised concerns about unpaid workers, unsafe jobs and claims of NDIS billing fraud. New safety standards start in January, and Labor should make sure they have real teeth.`,
+    body: `The National Disability Insurance Scheme was built on a simple promise: disabled Australians should have choice and control over their support. App-based platforms say they deliver exactly that. But an ABC investigation published on 21 December shows what can go wrong when a platform takes a cut of every job without taking enough responsibility for what happens on it.
+
+What the ABC found
+
+The ABC's Alison Branley reported on Mable, a platform often described as the "Uber" for support workers. NDIS participants post jobs, workers bid for them, clients approve hours in the app, and Mable issues the invoice. It charges clients 7.95 per cent and providers 10 per cent. According to the ABC, it has more than 24,000 operators and is reportedly discussing a possible stock market float worth around $1 billion.
+
+Workers told a different story about life on the platform. Gardener James Clifton said he was owed up to $6,000 in unpaid invoices. He told the ABC the unpaid amount built up within a single year. He also described a client whose NDIS account was drained after another provider repeatedly sent the same approval requests, which she signed off.
+
+One operator said female staff had been sexually harassed and propositioned by clients. Another said a client asked to be driven to a drug dealer's house. The ABC also heard of workers being asked to bill the NDIS for work that was never done and split the money.
+
+Workers also said undercutting has pushed some rates as low as $20 an hour.
+
+The company's response
+
+Mable disputes much of this. Chief executive Emma Barry told the ABC that where the company finds false invoicing, it restricts or removes the people involved. Mable says more than 99 per cent of invoices are paid within 90 days, that workers are vetted and screened, that it monitors in-app chat, and that its support workers earn an average of $59 an hour.
+
+Those are reasonable claims for a company to make, and they deserve to be tested. But the accounts the ABC gathered point to a system where the platform earns fees on every transaction, while workers, participants and taxpayers carry most of the risk.
+
+Rules are coming, but they need teeth
+
+To its credit, the Albanese government has started to act. The NDIS Quality and Safeguards Commission made registration compulsory for NDIS digital platforms in July 2026, and minimum quality and safety standards begin in January 2027. The ABC reported that these reforms followed an inquiry that identified significant safeguarding concerns.
+
+That is the right direction. Labor should now make sure the standards are strong enough to matter. Four things would help.
+
+Platforms should share responsibility for unpaid invoices. If a company takes a percentage of every job, it should guarantee that workers get paid for approved hours within a set time.
+
+Fraud checks should be built in. Repeated or duplicate approval requests should be flagged automatically, and suspicious billing reported to the NDIA, rather than left for a disabled person to notice after their plan is drained.
+
+Safety must cover workers too. Women working alone in clients' homes deserve clear reporting channels, quick responses and protection from retaliation when they speak up.
+
+Pay floors matter. The Australian Services Union is asking the Fair Work Commission to set industry standard rates. A race to the bottom on pay will drive good workers out of the sector, and disabled Australians will pay the price in poorer care.
+
+The union's Angus McFarland called it "a really laissez-faire system". That is a fair description of a market where billions of dollars of public money flow through private apps with light oversight.
+
+The other side
+
+Platforms argue they give NDIS participants real choice, let them pick workers they trust, and keep costs down compared with traditional agencies. Many participants value that flexibility. Disability advocates have been clear about this too. Cherry Baylosis of Disability Advocacy Network Australia told the ABC that choice is worth preserving, but not at the cost of people's safety.
+
+That is the balance Labor must strike. Choice and control should stay. But when a platform is valuable enough to be talking about a billion-dollar float, it is valuable enough to take responsibility for the people who make it work.
+
+This is an opinion column.
+
+Sources: ABC News, Alison Branley, "Fake invoices, sexual harassment, drug deals on 'Uber' for disability" (Disability support work app Mable facing financial and safety concerns), 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/mable-uber-for-disability-platforms-need-rules-before-a-billion-dollar-float-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 21 December: Australia face a record chase in Adelaide, athletics great Pam Kilborn-Ryan dies`,
+    summary: `New Zealand have set an injury-hit Australia 351 to win the second Test in Adelaide, with a full final day to come. Australia has lost one of its greatest hurdlers, Pam Kilborn-Ryan, at 87.`,
+    body: `The trans-Tasman Test in Adelaide goes into a gripping final day, Australia mourns an Olympic medallist, and a New Zealand teenager has broken a record that stood for a decade. Here is the day in sport.
+
+Black Caps set Australia a record target
+
+New Zealand declared their second innings at 8-329 about 20 minutes before stumps on day four of the second Test, leaving Australia 351 to win, according to cricket.com.au and 1News. Australia reached 0-9 by the close, with Travis Head and Matt Renshaw at the crease, and need another 342 runs on the final day with all ten wickets in hand.
+
+Devon Conway made 86 and Glenn Phillips 65 for New Zealand, while Scott Boland and Michael Neser took three wickets each. Cricket.com.au noted that the highest successful fourth-innings chase at Adelaide Oval is 315, by England in 1902.
+
+It was a bruising day for the hosts. The ABC reported that Mitchell Starc was sent for scans on a hamstring problem and wicketkeeper Alex Carey for a finger injury, with Josh Inglis taking the gloves. Cricket Australia said Carey "is expected to return for the batting innings". Captain Pat Cummins is already missing this Test with a shoulder injury, with Steve Smith standing in. The first Test in Perth was drawn, so a New Zealand win would put them ahead before the Boxing Day Test at the MCG.
+
+Pam Kilborn-Ryan dies at 87
+
+Australian hurdling great Pam Kilborn-Ryan has died aged 87, the ABC reported. Born in Melbourne in 1939, she won six Commonwealth Games gold medals across Perth 1962, Jamaica 1966 and Edinburgh 1970, an Olympic bronze medal in Tokyo in 1964 and silver in Mexico City in 1968.
+
+She set eight world records and in 1970 became the first woman to carry Australia's flag at a Commonwealth Games opening ceremony. Tributes have flowed from the athletics community for a champion who went on to spend decades coaching.
+
+Teenager breaks Zoe Hobbs' record
+
+Kendra Scally-Tu'i, 18, ran 11.47 seconds over 100 metres at the Night of 5s meeting in Auckland, breaking Zoe Hobbs' New Zealand under-20 record of 11.53, 1News reported. Hobbs set that mark at the world under-20 championships in Poland in 2016. The new time is subject to ratification.
+
+"I definitely know I can achieve so much more," Scally-Tu'i told 1News.
+
+Morris sets a Scorchers record
+
+Fast bowler Lance Morris took 5-11 from four overs as the Perth Scorchers beat the Hobart Hurricanes by six wickets at Optus Stadium, AAP reported. The Hurricanes were bowled out for 130, and Morris's figures are the best by a Scorchers men's player. With Starc injured, AAP said Morris is among the fast bowlers in contention for the Boxing Day Test.
+
+In Sydney, Kiwi quicks Lockie Ferguson and Trent Boult helped the Thunder beat the Sixers by five runs in a rain-shortened derby, cricket.com.au reported. Ferguson took three wickets in one over to finish with 3-38, giving the Thunder their first win of the season.
+
+Paro loses world title fight
+
+Australian boxer Liam Paro lost his IBF welterweight title to American Devin Haney in San Francisco, the ABC and AAP reported. Haney won a unanimous decision to unify the IBF and WBO belts, and knocked Paro down in the fifth round. "He was the better man tonight, no excuses," Paro said.
+
+Sources: cricket.com.au, "Injury-hit Australia face record chase on final day", 20 December 2026; 1News/AP, "Black Caps set injury-hit Australia a record chase on day four", 21 December 2026; ABC News, "Alex Carey, Mitchell Starc injured on horror day for Australia — quick hits", 20 December 2026; ABC News, "Australian athletics great Pam Kilborn-Ryan dies aged 87", 21 December 2026; 1News, "The teenager who broke Zoe Hobbs' 10-year-old record", 20 December 2026; AAP, "Wild Thing stars for Scorchers. Is Test call-up next?", 20 December 2026; cricket.com.au, "Kiwi quicks help Thunder flip script on Sixers", 19 December 2026; ABC News/AAP, "Australia's Liam Paro outclassed by Devin Haney in welterweight unification bout", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 21 December: Wet Christmas and cyclone watch for Queensland, acid spill shuts central Dunedin`,
+    summary: `Queensland is set for a rainy Christmas with a small chance of a cyclone forming off Cape York. In Dunedin, hundreds of litres of sulphuric acid leaked onto State Highway 1.`,
+    body: `Christmas weather is on many minds this week, with very different forecasts either side of the Tasman. Here are the community stories that matter today.
+
+Rain and a cyclone watch for Queensland
+
+The Bureau of Meteorology is forecasting rain from the Gold Coast to Cairns on Christmas Day and Boxing Day, the ABC reported, with only outback areas likely to stay dry. Brisbane, the Sunshine Coast, Mackay and Rockhampton could see up to 15mm on Christmas Day.
+
+Forecasters are also watching a tropical low expected to form in the Gulf of Carpentaria, cross Cape York on Christmas Day and move into the Coral Sea. The bureau gives it a 15 per cent chance of becoming a cyclone. "We're keeping a really close eye on it," forecaster Sarah Scully told the ABC. A heatwave warning is also in place for parts of the north for Christmas Day, so families travelling or camping should keep checking warnings.
+
+Acid spill closes SH1 in Dunedin
+
+Hundreds of litres of concentrated sulphuric acid leaked from a container on a truck and trailer on Cumberland Street in central Dunedin on Sunday, 1News reported. Fire and Emergency said it believed 600 to 700 litres had spilled. The driver raised the alarm just before 11am and pulled over.
+
+The southbound State Highway 1 route was closed with detours in place, and four fire crews and a hazardous materials team worked to keep the acid out of stormwater drains. No one was injured and the cause was not yet clear.
+
+One dead after jetboat flips near Christchurch
+
+One person died and four were taken to hospital with moderate to serious injuries after a jetboat flipped on the Waimakariri River near Clarkville, North Canterbury, late on Saturday night, the Otago Daily Times reported. Police said a scene examination was planned and no names have been released. "Our thoughts are with the deceased's loved ones at this difficult time," Inspector Peter Cooper said. The accident is a reminder of the risks on rivers as summer holidays begin.
+
+Sunny Christmas for Northland
+
+MetService meteorologist Alec Holden told 1News that Northland looks like the best place to be on Christmas Day, with most of the North Island in the low to mid 20s and Hawke's Bay and Gisborne possibly near 30 degrees. The South Island's West Coast and areas either side of Cook Strait are the most likely to get rain, cloud and stronger winds, while Invercargill and Gore may be a little cooler than usual.
+
+Darwin girl honoured for kindness
+
+Eleven-year-old Emma Ryan from Darwin has been named the Fred Hollows Foundation's Humanity Awards Northern Territory Junior Ambassador, the ABC reported. When she was nine she visited Tyrell Nundhirribala in Royal Darwin Hospital after he was badly injured by a crocodile near Numbulwar in 2024, and helped him open up about what happened. She also volunteers with St John Ambulance.
+
+Fiji extends drought emergency
+
+In the Pacific, Fiji's Cabinet has extended its national state of disaster over drought by 30 days, to 16 January, Fijivillage reported. Twenty-nine of the 44 water sources monitored by the Water Authority of Fiji are at critical levels, and about 73 million litres of water have been delivered to communities. The Fiji Meteorological Service does not expect real relief before March, which will concern Fijian families on both sides of the Tasman.
+
+Sources: ABC News, "Rain forecast across Qld for Christmas Day with chance of cyclone forming", 21 December 2026; 1News, "'Avoid the area': Acid spill from truck closes roads in central Dunedin", 20 December 2026; Otago Daily Times, "One dead after jetboat flips on Canterbury river", 19 December 2026; 1News, "Northland set for sunny Christmas, but who's getting the rain?", 21 December 2026; ABC News, "How a little girl helped a crocodile attack survivor who 'thought he was going to die' laugh again", 21 December 2026; Fijivillage, "Fiji's State of Disaster extended until 16th January next year", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 21 December: Thousands of first-home buyers in negative equity, older Kiwis squeezed by living costs`,
+    summary: `Up to 11,000 Australians who bought with a 5 per cent deposit now owe more than their homes are worth. In New Zealand, Age Concern says about 60 per cent of older people are struggling with the cost of living.`,
+    body: `Housing, health care and the cost of living dominate today's social issues news, from falling home values in Brisbane to older New Zealanders choosing between food and bills.
+
+First-home buyers slip into negative equity
+
+Up to 10,992 Australians who used the federal 5 per cent deposit scheme between October 2025 and September 2026 were in negative equity by November, SBS News reported, citing PropTrack. That is about 18 per cent of buyers in the scheme, up from an estimated 4,808 a month earlier.
+
+Brisbane has been hit hardest. Cotality figures reported by SBS show values there are down 11.7 per cent since their May peak. The Reserve Bank says fewer than 1 per cent of all borrowers are in negative equity, but the figures show how exposed recent buyers with small deposits are after five rate rises this year. One 25-year-old nurse told SBS the stress had been "destroying" her mental health.
+
+Older New Zealanders struggling
+
+About 60 per cent of older New Zealanders are being squeezed by the cost of living, Age Concern chief executive Karen Billings-Jensen told 1News. She said about 40 per cent live only on NZ Super, and food banks and budgeting services are seeing more older people ask for help.
+
+She described older people "making decisions about the type of food they'll eat" to cover other costs. The warning comes as many families head into an expensive Christmas period.
+
+Baby sent home with a brain bleed
+
+A four-month-old boy from Cobram in regional Victoria was sent home from Goulburn Valley Health in Shepparton without a CT scan after a fall, despite advice from the state's paediatric team, the ABC reported. A scan at Wangaratta Hospital the next morning found a skull fracture and a large bleed, and he was flown to the Royal Children's Hospital for surgery.
+
+GV Health has apologised. The ABC reported that only 41 per cent of the most urgent category 2 emergency patients in the region were seen on time in April to June. AMA Victoria president Simon Judkins said such outcomes are "very, very rarely the fault of one individual", pointing to wider pressure on emergency departments.
+
+Children on the streets at night in the NT
+
+In Amoonguna, south of Alice Springs, groups of children are roaming at night to escape hot, overcrowded and unsafe homes, the ABC reported. MacDonnell Regional Council's community safety officers patrol until midnight on weeknights, taking children home and checking on families.
+
+Local member Chansey Paech blamed poverty and poor housing and called for investment in housing, education, health and youth services. "It's so much more than just parental responsibility," he said.
+
+School rolls fall in New Zealand
+
+New Zealand's national school roll has fallen for the first time in years, according to Ministry of Education figures first reported by RNZ. The roll at 1 July was 855,061, down 1,351 on last year's record. Auckland and Canterbury grew, while Wellington fell to its lowest level since 2015. The fall was concentrated in primary and state schools, reflecting fewer school-age children, and the ministry projects rolls will keep falling over the next decade, with implications for school funding and teacher jobs.
+
+Sources: SBS News, "Bailey feared being locked out of the housing market. Now she's afraid of being trapped in it", 19 December 2026; 1News, "'People have to decide whether to eat': 60% of older Kiwis struggle with cost of living", 19 December 2026; ABC News, "Baby sent home from hospital in regional Victoria with brain bleed", 19 December 2026; ABC News, "Parenting, poverty and boredom behind kids roaming streets at night in NT communities", 20 December 2026; RNZ, "Number of school children enrolled drops", 20 December 2026 (figures as reported by B2B News, 20 December 2026).
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 21 December: Australia to lift fuel stockpiles, 223kg of meth found in Tauranga container`,
+    summary: `Canberra will raise the amount of fuel importers must hold onshore in two steps next year. New Zealand Customs has found 223kg of methamphetamine hidden in a shipping container at the Port of Tauranga.`,
+    body: `Fuel security, drug smuggling through ports and fragile island supply lines lead today's trade and logistics news.
+
+Australia to raise fuel stockholding rules
+
+Energy Minister Chris Bowen has announced that the minimum amount of fuel importers must hold onshore will return to pre-war levels in February 2027 and rise further in July, the ABC reported. From February the requirement will be 27 days of petrol, 32 days of diesel and 27 days of jet fuel. From July it rises to 30, 34 and 29 days.
+
+The rules were relaxed by about five or six days after the Iran war disrupted tanker traffic. Bowen said 38 fuel ships were on their way and that Australia holds as much fuel as it did when the war began. The international benchmark is 90 days, and the government's longer-term goal is at least 50. The Coalition wants at least 60 days and opposes a government-owned reserve. "If we get this wrong we could see fuel prices go up as a result," Bowen said.
+
+Meth hidden in Tauranga container
+
+New Zealand Customs found about 223kg of methamphetamine in eight duffel bags inside a 40-foot shipping container at the Port of Tauranga, 1News reported. The container arrived on 12 December from Florida via Kingston, Jamaica. The bags were hidden among legitimate cargo using the "rip on, rip off" method, where drugs are slipped into a container without the shipper's knowledge.
+
+Customs estimated the street value at $66 million and the harm to communities at more than $233 million. It was the second large seizure in two days. Separately, 1News reported on a cross-agency assessment warning that cartels are targeting New Zealand and the Pacific, with offshore cocaine seizures linked to New Zealand rising from 592kg in 2025 to more than 4.6 tonnes in the first 11 months of 2026.
+
+King Island supply ship breaks down
+
+About 1,600 King Island residents face delays to groceries, liquor and other goods after the supply ship John Duigan broke down, the ABC reported. Operator Bass Island Line expects the ship to leave Devonport on 27 December, pending repairs and testing. The local IGA told customers "nobody needs to panic-buy" and said it was working around the delay. The story shows how dependent island communities are on a single vessel.
+
+Woolworths hack still hitting suppliers
+
+The cyber attack on Woolworths is still disrupting the grocery supply chain. AAP reported that distribution centres are back online but working at limited capacity, leaving shortages of fresh produce, meat and deli lines in most states, though Western Australia, Tasmania and the Northern Territory have been less affected. Woolworths says it has contacted more than 1,500 suppliers and is trucking some milk, eggs and poultry straight to stores.
+
+Farmers are paying the price. Western Australian strawberry grower Neil Handasyde told AAP he had stopped picking half his farm. "It's just killing us," he said. The National Farmers' Federation supports a proposed parliamentary inquiry, and the ABC reported that Tasmanian shoppers have been less affected than those in other states.
+
+Sources: ABC News, "Energy minister says fuel is secure for Christmas, with new rules to lift onshore supply next year", 19 December 2026; 1News, "223kg of meth found in duffel bags in shipping container at Tauranga", 19 December 2026; 1News, "Exclusive: Why cartels are eyeing NZ as report warns of cocaine threat", 20 December 2026; ABC News, "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed", 21 December 2026; AAP via SmartCompany, "'Just killing us': Farmers count the cost of Woolworths cyber attack", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 21 December: Christmas costs 28 per cent more than in 2019, Westpac NZ weighs climate risk in lending`,
+    summary: `Prices have risen 28 per cent since Christmas 2019, with eggs, petrol and postage among the biggest jumps. Westpac NZ's new climate-risk lending approach could be a sign of things to come for Australian home owners.`,
+    body: `The cost of Christmas, climate risk in home lending and soaring insurance quotes lead today's business and cost of living news.
+
+Christmas costs far more than before COVID
+
+Overall consumer prices in Australia are up 28 per cent since Christmas 2019, according to an ABC analysis by Jessica Irvine of Australian Bureau of Statistics data. If inflation had stayed in the middle of the Reserve Bank's target band, the rise would have been about 19 per cent.
+
+Some festive staples have jumped far more. Eggs are up 45 per cent, prawns 22 per cent and roast chicken or turkey 17 per cent. Postage is up 46 per cent and petrol 37 per cent, while international flights and accommodation are up 38 per cent. Not everything is dearer: socks and underwear are slightly cheaper, and so are train and bus fares.
+
+Westpac NZ brings climate risk into mortgages
+
+Westpac NZ has started giving mortgage applicants climate information about a property's risk of flooding, landslides and coastal erosion, and may lend less or shorten loan terms on high-risk homes, the ABC reported. The bank says it is not moving to risk-based pricing and does not expect to turn down loans on climate risk alone.
+
+The policy does not apply in Australia, and no Australian bank has formally adopted a similar approach. But UNSW's Kristle Romero Cortes told the ABC she "wouldn't be surprised" to see it reach the Australian market, which could affect values in flood-prone suburbs.
+
+$25,000 to insure a fire-resilient home
+
+A couple in Buchan, East Gippsland, who rebuilt with an earth-covered, fire-resilient home after losing their house in the Black Summer fires were quoted $25,000 a year to insure it, the ABC reported. Another local who rebuilt to a higher bushfire standard saw her premium rise from under $1,000 to almost $5,000.
+
+The Resilient Building Council says its resilience ratings are recognised by about half the insurance market, with discounts of up to 60 per cent on the bushfire part of a premium. The ABC noted APRA's estimate that one in four households may be uninsured by 2050, up from one in seven now.
+
+NZ's slow growth may delay rate rises
+
+New Zealand's economy grew just 0.3 per cent in the September quarter, half the Reserve Bank's forecast of 0.6 per cent, interest.co.nz reported, with construction the biggest drag. ASB senior economist Mark Smith told Newstalk ZB he still expects the official cash rate to rise from 3 per cent to 3.5 per cent next year, but said the weak figures could change the timing. That would be welcome news for mortgage holders facing refixing in 2027.
+
+Markets start Christmas week higher
+
+Australian shares were expected to rise on Monday after a third straight day of gains on Wall Street, the ABC reported. ASX 200 futures were up 0.3 per cent early, after the index closed Friday at 8,788. The Australian dollar was buying about 64.6 US cents and Brent crude was around US$90 a barrel. The Bureau of Statistics releases November lending data today, giving a fresh read on home loans before the holidays.
+
+Sources: ABC News, "How the cost of Christmas has changed since COVID", 21 December 2026; ABC News, "NZ bank's climate risk policy holds a warning for Australian home owners", 21 December 2026; ABC News, "Bushfire rebuilders share frustrations at insurers ignoring home resilience", 21 December 2026; interest.co.nz, "NZ's economy grew 0.3% in the September quarter", 17 December 2026; Newstalk ZB via NZCity, "Last week's weaker-than-expected GDP figures could slow the pace of next year's OCR hikes", 21 December 2026; ABC News, "Markets live updates: ASX set to gain as Wall Street rally rolls on", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 21 December: Violent protests test Israel's new government, Ukraine strikes Crimean bridge again`,
+    summary: `Israel's new prime minister Gadi Eisenkot has condemned violent protests after Benjamin Netanyahu urged supporters to bring down his government. Ukraine launched another large attack on the bridge linking Crimea to Russia, days before agreed Christmas ceasefires.`,
+    body: `Political turmoil in Israel, fresh attacks in the Ukraine war and a deadly mine disaster in India lead today's world news.
+
+Israel's new government faces violent protests
+
+Thousands of Benjamin Netanyahu's supporters protested in Tel Aviv on Saturday night against the new government of Prime Minister Gadi Eisenkot, blocking the Ayalon Highway and clashing with police, according to Reuters and AP reports carried by the ABC and The Irish Times. Police said 43 officers were injured and 45 people were arrested.
+
+In a video address, Netanyahu urged supporters to keep protesting until the government fell. At Sunday's cabinet meeting, Eisenkot said violence was a line that must not be crossed. "We will not surrender to violence," he said, according to Reuters. Eisenkot replaced Netanyahu in a parliamentary vote on 10 December following October's election.
+
+Ukraine attacks the Crimean bridge
+
+Ukraine launched another large attack on the bridge linking Russia to occupied Crimea on Sunday, AFP reported via the ABC. The Moscow-installed Crimean leader Sergei Aksyonov said more than 200 drones and missiles were fired and traffic was suspended. Ukraine's military confirmed a mass drone attack and said it had hit the bridge's arch, a support pillar and railway tracks, though the damage could not be independently verified.
+
+The attack comes days before three-day ceasefires that Russia and Ukraine have agreed for Christmas, New Year and Orthodox Christmas, following US-mediated contacts.
+
+US arms sales to Israel draw Democrat anger
+
+The Trump administration has notified Congress of arms sales worth nearly US$7 billion, including large numbers of heavy bombs and interceptor missiles for Israel, Reuters reported via the ABC. The administration bypassed the usual informal review by congressional committees, angering senior Democrats including Gregory Meeks, the top Democrat on the House Foreign Affairs Committee. The move comes days before President Donald Trump is due to meet Eisenkot in Florida.
+
+India mine blast toll reaches 50
+
+Rescuers have recovered 50 bodies from the Chinakuri No. 3 underground coal mine near Asansol in West Bengal, Reuters reported, with about eight workers still missing. The suspected cause is a build-up of methane gas. Families have complained about a lack of information. "They are not telling us anything," Sohni Devi, a relative of a trapped miner, told Reuters. The state-owned operator's subsidiary is seeking to suspend the private contractor that ran the mine.
+
+Deadly car explosion near Tehran
+
+A car exploded at Safadasht, west of Tehran, killing two people, AFP reported via the ABC. Iranian state-linked media described it as a targeted assassination and said one victim was a technology expert who owned a private company, while the other was his driver. No group has claimed responsibility. Iran regularly blames Israeli intelligence for such killings, and Israel's military did not immediately comment.
+
+Vance heckled at Turning Point gathering
+
+US Vice President JD Vance was heckled by groups of young men chanting "Never Vance" and "End the War" while speaking at Turning Point USA's AmericaFest in Phoenix, Arizona, Reuters and AP reported via the ABC. Some called for an end to the US-Israeli war with Iran. The chants were drowned out by supporters, and the episode follows heavy Republican losses in November's midterm elections.
+
+Sources: ABC News (AP), "New Israeli PM Gadi Eisenkot condemns violent pro-Netanyahu protests", 21 December 2026; The Irish Times (Reuters), "Eisenkot condemns violence as thousands take to the streets in Tel Aviv", 20 December 2026; ABC News (AFP), "Ukraine carries out further attacks on key Crimean bridge to Russia", 21 December 2026; ABC News (Reuters), "Top Democrats condemn US approval of nearly $US7 billion weapons sale to Israel", 20 December 2026; Kathmandu Post (Reuters), "Grief and anger mount as death toll rises to 50 in India mine blast", 20 December 2026; ABC News (AFP), "Deadly car explosion in Iran labelled 'targeted assassination'", 21 December 2026; ABC News (Reuters/AP), "JD Vance heckled while trying to rally Turning Point USA crowd after midterm defeat", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 21 December: Peters and Wong still apart as talks drag on, record 37 Māori MPs head to Parliament`,
+    summary: `Coalition talks remain stuck with Winston Peters questioning what he can discuss with the Opportunity Party. The new Parliament will have a record 37 Māori MPs and new bench seating to fit 130 members.`,
+    body: `Six weeks after the election, New Zealand still has no new government, and Parliament is quietly preparing for a bigger, more diverse House. Here are today's national stories.
+
+Coalition talks still stuck
+
+National is negotiating three separate deals, with ACT, New Zealand First and the Opportunity Party, 1News reported. As of Friday, Opportunity leader Qiulae Wong and NZ First leader Winston Peters still had not met. One of Opportunity's bottom lines is that it will not support a government in which Peters is Foreign Minister, and Peters has previously called Opportunity "pinko-communists".
+
+According to Bryce Edwards' Democracy Project briefing, which summarised reporting in The Post, Peters has now questioned how constructive talks can be with a party that has fixed bottom lines. The briefing also said ACT leader David Seymour's deadline for draft deals has passed. The briefing, summarising the NZ Herald, said Prime Minister Christopher Luxon was cool on an offer from Labour leader Chris Hipkins to help open Parliament before Christmas so a Speaker could be elected. Parliament must meet by 14 January whether or not a government has formed.
+
+Parliament makes room for 130 MPs
+
+Parliament has replaced single chairs in the back rows of the debating chamber with long green leather benches to fit 130 MPs, 1News reported. The House is larger than usual because of a record ten overhang seats, six for National and four for Te Pāti Māori, after parties won more electorates than their party vote entitled them to. A spokesperson confirmed the change to "bench style seating in the back row of either side of the Chamber".
+
+Record number of Māori MPs
+
+The 55th Parliament will include a record 37 Māori MPs, Te Ao Māori News reported. The previous Parliament started with 34. Labour has nine Māori MPs, the Greens eight, NZ First six, National and Te Pāti Māori five each, ACT three and Opportunity one, so every party in the House is represented.
+
+Ngāpuhi has the most MPs with 12, followed by Ngāti Porou with six and Ngāti Kahungunu with four. Te Ao reported that the youngest MP, Hana-Rāwhiti Maipi-Clarke, counts 24 of the 37 as relatives, a reminder of the family ties that cross party lines.
+
+No legal right to delete your data
+
+A run of cyber attacks has exposed a gap in New Zealand privacy law, 1News reported: people have no direct legal right to make companies delete their personal information. Woolworths has warned New Zealand Everyday Rewards members that names, addresses, phone numbers and dates of birth may have been exposed in an attack on its Australian parent, and several other retailers have reported breaches in recent weeks.
+
+Privacy Commissioner Michael Webster has called for a right to deletion to be added to the Privacy Act. Otago law lecturer Sean Whittaker told 1News: "we don't have a direct right to request the deletion of our data." The issue is likely to land on the desk of whichever minister takes the justice portfolio in the new government.
+
+Sources: 1News (RNZ), "Luxon bristles after Wong says she doesn't need to speak to Peters", 18 December 2026; Bryce Edwards, Democracy Project, "News Briefing: 21 December 2026" (summarising The Post and NZ Herald), 20 December 2026; 1News, "Backbenchers get real benches as Parliament makes room for 130 MPs", 19 December 2026; Te Ao Māori News, "55th Parliament: Whanaungatanga across the political divide", 20 December 2026; 1News, "Loyalty schemes, hacked data, and no legal right for Kiwis to delete it", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-21-december-2026',
+    publishedAt: '2026-12-20T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 21 December: Cyber attack hits Home Affairs, Victorian parliament returns for law and order bills`,
+    summary: `The Department of Home Affairs has taken some online services offline after a cyber attack. Victoria's new Coalition government brings parliament back this week to push five law and order bills.`,
+    body: `A cyber attack on a federal department, a busy week in Victoria's parliament and new questions about pollution and justice lead today's Australian news.
+
+Cyber attack on Home Affairs
+
+The Department of Home Affairs is investigating what it called a "cyber incident affecting a limited number of non-core online services", the ABC reported. Some online forms and portals have been taken offline while it investigates, and the department says alternative arrangements are in place. It has not said which services are affected or whether any data has been taken.
+
+The ABC reported that more than 60 Australian organisations have been hit by cyber attacks in recent weeks, including the Attorney-General's Department and government agencies in New South Wales and Queensland.
+
+Victoria's parliament returns for crime bills
+
+Premier Jess Wilson's Coalition government is bringing Victoria's parliament back this week to pass five law and order bills, possibly sitting until Christmas Eve, the ABC reported. They include "Adult Crime, Adult Time" laws, "One Strike Bail", and stronger police move-on powers at protests. The government also wants to scrap the Emergency Services and Volunteers Fund levy and lift the payroll tax threshold.
+
+The Coalition holds 74 of 88 lower house seats but needs support in the upper house. One Nation has given in-principle support to the crime reforms. Wilson said "Victorians have given us a strong mandate", while legal experts warned the rushed bills could have unintended consequences.
+
+Documents reveal NT pollution concerns
+
+Freedom of information documents obtained by the Environment Centre NT show the Northern Territory Environment Protection Authority repeatedly raised concerns about emissions from Santos's Darwin LNG plant before approving extra days of "hot venting", the ABC reported. The vented gas includes volatile organic compounds such as benzene, a known carcinogen.
+
+Santos was already allowed 36 venting days this year; the EPA added 26 more, taking the total to 62. EPA chair Paul Vogel concluded the extra venting "presents a low risk", and Santos says its monitoring shows a negligible impact on air quality.
+
+Justice clinic halts work over lost evidence
+
+The University of Newcastle's Justice Clinic, which investigates possible wrongful convictions and whose earlier work was linked to Kathleen Folbigg's exoneration, has paused its casework after an internal review found "significant shortcomings", the ABC reported. A key piece of evidence in one family's case, a jacket handed to the clinic in a sealed evidence bag, cannot be found, and files from one client's case were sent to another family. The university has apologised to those affected.
+
+Murdered police witness: family wants answers
+
+The father of Charlie Gander, a 19-year-old police witness murdered near Shepparton on Christmas Eve 2022, wants a coronial investigation into why his son was not better protected, the ABC reported. A judge found his killers were motivated by revenge for him talking to police. Former Crown prosecutor Gavin Silbert KC said: "He should have been protected; there's no question about that." Victoria Police said it followed standard processes and will await any coroner's findings.
+
+Sources: ABC News, "Australia's Department of Home Affairs hit by cyber attack affecting online services", 20 December 2026; ABC News, "Victorian parliament resumes as Premier Jess Wilson puts forward law and order bills", 21 December 2026; ABC News, "FOI documents show the NT EPA worried about Santos pumping out carcinogens. It approved extra pollution anyway", 21 December 2026; ABC News, "University clinic linked to Kathleen Folbigg exoneration halts work amid lost evidence review", 21 December 2026; ABC News, "Family of murdered police witness Charlie Gander wants coronial investigation into his death", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-21-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'ten-overhang-seats-deciding-who-governs-fix-mmp-before-next-vote-2026',
     publishedAt: '2026-12-19T21:30:00.000Z',
     category: 'editorial-view',
