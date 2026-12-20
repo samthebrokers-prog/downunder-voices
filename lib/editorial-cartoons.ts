@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '21 December 2026',
+    image: '/editorial-cartoons/2026-12-21-iou-book.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon inside a country-town gift shop decorated with tinsel before Christmas. The card machine on the counter reads No network and a hand-written sign says EFTPOS down — cash, transfer or the book. A fictional shopkeeper with grey hair in a bun and glasses writes in an open ledger headed IOU, beside a stack of full IOU ledgers and a corkboard covered in IOU slips, and says: Teddy, two candles, one tea towel… no worries, love — I’ll put it in the book. A fictional customer in a wide-brimmed hat and checked shirt puts a gift on the counter while holding his phone high looking for signal, and through the window a man stands on a ute tray doing the same. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says No signal for five days. The IOU book has never been busier.',
+    headline: 'No signal for five days. The IOU book has never been busier',
+    summary:
+      'ABC News reported on 20 December that a five-day Telstra mobile outage in Harvey, and an NBN outage that hit about 4,200 homes and businesses around Collie and Donnybrook, left shops in WA’s South West unable to take card payments in the busy week before Christmas. The cartoon imagines a country shopkeeper falling back on the oldest payment system in town: trust and a pencil.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-20/telstra-mobile-outage-harvey/107519790',
+    sourceLabel: 'ABC News — Telstra and NBN outages disrupt Christmas trade in WA’s South West',
+    question: 'How would your town cope if the card machines went down for a week before Christmas? Tell us below.',
+  },
+  {
     "date": "20 December 2026",
     "image": "/editorial-cartoons/2026-12-20-sausage-trailers.jpg",
     "alt": "Black-and-white satire: a dog at Perth’s Stadium Park Christmas Festival ignores the outdoor cinema and watches the sausage truck instead.",
