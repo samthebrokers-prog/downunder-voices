@@ -11,6 +11,15 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    "date": "20 December 2026",
+    "image": "/editorial-cartoons/2026-12-20-sausage-trailers.jpg",
+    "alt": "Black-and-white satire: a dog at Perth’s Stadium Park Christmas Festival ignores the outdoor cinema and watches the sausage truck instead.",
+    "headline": "He came for the sausage trailers",
+    "summary": "Optus Stadium’s Christmas Festival on 19 December invited families to bring their dogs and advertised free film screenings and food trucks. In the cartoon, one four-legged filmgoer finds the concession stand more gripping than the movie.",
+    "sourceUrl": "https://optusstadium.com.au/whats-on/christmas-festival",
+    "sourceLabel": "Optus Stadium — Christmas Festival at Stadium Park, 19 December 2026"
+  },
+  {
     date: '20 December 2026',
     image: '/editorial-cartoons/2026-12-20-are-we-charged-yet.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon at an electric-car fast-charging station on the Hume Highway during the Christmas road-trip rush. A fictional dad in a Santa hat, Hawaiian shirt, cargo shorts and thongs holds up his phone and announces: Good news, kids! We’re up to 62 per cent! His hatchback, with a wreath on the front, tinsel and a roof pod, is plugged into a charger showing 41 min, while two bored children slump in the back seat. A fictional mum in a sun hat sits in a camp chair beside an esky, reading a very thick copy of War and Peace. A long queue of cars, one with a kayak, one with bikes and one with reindeer antlers and a sleeping driver, stretches back past a sign reading Queue starts here, with a pie shop, gum trees, hills and a kangaroo behind. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The kids stopped asking “Are we there yet?” Now it’s “Are we charged yet?”',
