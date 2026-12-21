@@ -31,6 +31,450 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'act-public-service-overhaul-19-departments-wrong-price-for-a-coalition-deal-2026',
+    publishedAt: '2026-12-21T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Fewer departments, more power for ministers. ACT's public service plan is the wrong price for a coalition deal`,
+    summary: `ACT says shrinking 43 government departments to 19, with ministers free to hire and fire their chief executives, is a major priority in coalition talks. Labour, the Greens and the Opportunity Party should make the case that New Zealand needs a capable, politically neutral public service, not another round of cuts.`,
+    body: `While most New Zealanders are winding down for Christmas, one of the biggest decisions about how the country is run is being quietly bargained over in Wellington. ACT leader David Seymour told RNZ this week that his party's overhaul of the public service is a "major priority" in its coalition negotiations with National.
+
+That should worry anyone who relies on a government agency to answer the phone, process a benefit, issue a passport, inspect a building or give a minister honest advice. Which is to say, all of us.
+
+What ACT wants
+
+ACT's plan, launched at its party rally in June, would merge 43 departments into 19 and collapse 28 ministers into 18, with each department answering to a single minister for its budget and results. Ministers would appoint chief executives on fixed terms and could remove them for reasons including poor performance or disagreement over policy direction. The Public Service Commission, the body that currently protects the independence of those appointments, would go. ACT also campaigned on cutting the number of public servants.
+
+On top of that sits the cutting programme National already began. According to RNZ's reporting, the public service shrank from 65,699 full-time roles in December 2023 to 62,654 in June this year, before climbing back to 64,346 in September. The May Budget, delivered by then Finance Minister Nicola Willis, was built on getting the core public service down to about 55,000 by mid-2029, a loss of around 8,700 roles, with agency operating budgets cut by 2 per cent and then 5 per cent in each of the following two years. The government said that would save $2.4 billion over the forecast period.
+
+Restructures cost money too
+
+When two Victoria University of Wellington academics questioned the plan, Seymour's response was to dismiss them as hacks and to say he could not be bothered engaging with their detailed comments. That is not how a serious party should treat evidence.
+
+Barbara Allen, head of the university's School of Government, made a simple point. "The evidence does not show that restructuring or these cuts necessarily saves money," she told RNZ. Her colleague Chris Eichbaum warned that giving ministers more power over departmental bosses would weaken the free and frank advice that good government depends on.
+
+They are not alone. In a paper published in May, Allen and fellow professors Jonathan Boston and Michael Macaulay noted research counting 484 restructuring initiatives across the public sector between 2018 and 2021. Every one of those reorganisations carries real costs: redundancy payments, new letterheads and IT systems, months of lost focus, and experienced staff walking out the door. The researchers also pointed out that only 5.7 per cent of public servants are policy analysts, which undercuts the familiar picture of Wellington stuffed with people writing reports. Most public servants deliver services.
+
+Their wider warning is that efficiency and cost cutting are not the same thing. A department that loses its specialists does not stop needing specialist work. It buys it back from consultants, or it simply does the job worse.
+
+Politics in charge of advice
+
+The part of ACT's plan that should concern voters most is not the number of departments. It is the idea that ministers should be able to sack chief executives whose advice does not match the government's policy.
+
+New Zealand's public service is built on the principle that officials serve whichever government is elected, and tell it what it needs to hear, not what it wants to hear. Ministers make the decisions; officials give advice without fear of losing their jobs over it. Remove that protection and you invite departments run by people who are chosen for loyalty. As Eichbaum put it to RNZ, the choice is between valuing a neutral, merit-based service or politicising the process.
+
+We have seen how this works elsewhere. When governments treat senior officials as political appointees, advice gets thinner, mistakes get buried, and every change of government brings another clear-out. That is the opposite of the "simpler" government ACT promises.
+
+The human cost of "less"
+
+When Willis announced the cuts in May, the Public Service Association's national secretary Duane Leo summed up the effect in three words: "Less means less." Fewer staff means slower, lower quality and fewer services. Labour leader Chris Hipkins said at the time that the government could not cut thousands of public servants without touching frontline services, and that the effects would be felt in every community. The Greens' public services spokesperson Francisco Hernandez said the cuts broke an earlier promise that the frontline would be protected.
+
+Those warnings are not abstract. Waiting times, unanswered calls and slower decisions land hardest on the people with the least: beneficiaries, people with disabilities, small businesses waiting on consents, and families dealing with Oranga Tamariki or Immigration. Wellington's economy, already under strain, absorbs the job losses.
+
+The government's case
+
+ACT and National argue, fairly, that the public service grew quickly between 2017 and 2023. Willis said headcount rose from 47,250 to 65,700 over that period, and 1News reported that New Zealand has 39 departments and ministries administering budgets, compared with 16 in Australia, 24 in the United Kingdom and about 12 in Finland. ACT says "Sprawling, tangled bureaucracy is expensive", that frontline nurses, teachers and police would not be affected, and that Police, the Defence Force and the intelligence service would keep their independence by law. Seymour says that without the savings the government would have to borrow billions more. Those are real arguments about value for money, and any government should be willing to merge agencies that genuinely overlap.
+
+What the Opportunity Party should do
+
+This is where the Opportunity Party matters. RNZ reported that Opportunity has taken no formal position on public service reform. At the Budget it backed greater efficiency but warned that cuts without structural reform could damage services. That is a sensible instinct, and Opportunity should hold to it. A party that prides itself on evidence-based policy has every reason to insist on evidence here: published business cases for any merger, an independent check on whether savings are real, and no weakening of the rules that keep chief executives independent.
+
+Labour and the Greens, who will sit in opposition if National forms a government, should make the same case loudly in the new Parliament. The alternative to ACT's plan is not a bigger bureaucracy for its own sake. It is a public service that is properly resourced to do its job, that uses technology to improve services rather than as an excuse for cuts, and that is free to tell ministers the truth.
+
+Reorganising government is one of the slowest and most expensive things a country can do. It should be done carefully, on the evidence, and in public. It should not be a bargaining chip traded away in a coalition deal over the summer holidays.
+
+This is an opinion column.
+
+Sources: 1News (RNZ, Russell Palmer), "'Bunch of hacks': Seymour dismisses critics of public service overhaul", 22 December 2026; ACT New Zealand, "ACT unveils plan for radically simpler, smaller government", 28 June 2026; 1News, "Thousands of public service jobs to go, major Govt shake-up announced", 19 May 2026; 1News (Justin Hu), "Election-year clash over job cuts: Union calls losses 'cruel and deep'", 19 May 2026; Victoria University of Wellington, "The push for a smaller public service risks coming at a larger cost for New Zealanders, researchers say", 25 May 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/act-public-service-overhaul-19-departments-wrong-price-for-a-coalition-deal-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'luxon-should-have-taken-labours-offer-open-parliament-end-the-limbo-2026',
+    publishedAt: '2026-12-21T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Luxon should have taken Labour's offer. Open Parliament and stop leaving the country in limbo`,
+    summary: `Chris Hipkins offered to help swear in MPs and elect a Speaker before Christmas, and Christopher Luxon said no. Meanwhile infrastructure firms are cutting staff while projects wait for a government to form.`,
+    body: `New Zealand voted weeks ago. It still has no new government, no new Speaker and no sitting Parliament. Last week Labour leader Chris Hipkins offered a practical way to make a start, and Prime Minister Christopher Luxon turned it down. He should think again.
+
+A sensible offer
+
+RNZ reported that Hipkins wrote to Luxon proposing that Parliament's Commission Opening, the formal sitting where MPs are sworn in and a Speaker is elected, take place this week, before Christmas. The State Opening and the Speech from the Throne, where a new government sets out its plans, would wait until after Auckland Anniversary weekend at the end of January.
+
+Hipkins said this would give parliamentary staff certainty about their plans for the next month and avoid the extra cost of opening Parliament in mid-January. He even said Labour would support National MP Barbara Kuriger as Speaker, after Gerry Brownlee lost his seat. Kuriger told RNZ she would stand if that was Parliament's wish. In other words, the opposition was offering to help the likely governing party fill the most important neutral job in the House.
+
+Luxon thanked Hipkins for the spirit of the offer but said his immediate focus was on "negotiations and forming a government". Parliament must sit before 14 January regardless, so the question is not whether it opens, but whether it opens in an orderly way or in a rush.
+
+The cost of waiting
+
+This is not only about parliamentary procedure. Every week without a government is a week in which ministers are in caretaker mode, avoiding big new decisions, and businesses wait.
+
+According to NZ Herald reporting summarised by B2B News, at least three infrastructure consultancies are cutting staff before Christmas, one of them for the first time in four decades. Infrastructure New Zealand has written to five caretaker ministers asking them to keep projects moving while the government is formed. Its October survey of 290 people in the industry found 91 per cent said the election was creating uncertainty about investment, 44 per cent of firms had cut staff, and 48 per cent had lost people to jobs overseas.
+
+Economist Shamubeel Eaqub has estimated that New Zealand's stop-start approach to infrastructure has cost the country $11.8 billion since 2000. His advice was blunt: "Fund the pipeline, don't just publish it." Infrastructure New Zealand chief executive Nick Leggett told the Herald the problem started well before the election, which is fair. But a long, open-ended limbo makes it worse.
+
+Meanwhile National itself has not settled its own house. 1News reported that the party's caucus was meeting in person today for the first time since 10 November, still without a deputy leader and with its choice for Speaker yet to be confirmed.
+
+The government's case
+
+Luxon's argument is that forming a stable government comes first, and that is a reasonable priority. Under MMP, negotiations take time, and National is negotiating three separate deals, with ACT, New Zealand First and the Opportunity Party. A Prime Minister might also prefer to open Parliament once, with a government in place and a programme ready, rather than in two stages. Some will see Hipkins' letter as an attempt to score a point at National's expense.
+
+Why it still matters
+
+Even so, accepting the offer would have cost National nothing. Swearing in MPs and electing a Speaker does not decide who governs. It would have let the 130 newly elected members, including dozens of new MPs, start drawing on Parliament's services, and it would have shown voters that their elected House is up and running while talks continue.
+
+Labour, the Greens and the Opportunity Party have all, in different ways, argued for a more open and less drawn-out style of politics. A government in waiting that cannot agree to a simple, cross-party step on the timing of Parliament is not a promising sign of the collaboration MMP needs. Infrastructure firms are asking for exactly that kind of cross-party agreement: 93 per cent of respondents to Infrastructure New Zealand's survey wanted the parties to agree on priorities.
+
+The honest answer to a hard negotiation is not to stall everything else. It is to get the basic machinery of democracy working, then keep talking. Luxon still has time to say yes before the January deadline. He should.
+
+This is an opinion column.
+
+Sources: 1News (RNZ, Giles Dexter), "Luxon turns down Hipkins' offer to return Parliament before Christmas", 21 December 2026; RNZ (Giles Dexter), republished by Farmers Weekly, "Luxon declines Labour offer to open Parliament before Christmas", 21 December 2026; B2B News, "Infrastructure layoffs: stop-start building cost NZ $11.8bn", 21 December 2026 (citing NZ Herald reporting of 20 December 2026); 1News, "Mark Mitchell won't be drawn on deputy role as National caucus meets", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/luxon-should-have-taken-labours-offer-open-parliament-end-the-limbo-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'older-australians-stuck-in-hospital-beds-labor-must-build-aged-care-places-2026',
+    publishedAt: '2026-12-21T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Almost 4,000 older Australians are stuck in hospital beds. Labor must build the aged care places to get them home`,
+    summary: `Older patients cleared to leave hospital are waiting months, and sometimes years, for a nursing home place. Record spending is welcome, but the Albanese government needs to fix aged care funding so people with high needs are not left behind.`,
+    body: `Imagine being told you are well enough to leave hospital, and then staying there for three years. According to the ABC, that is what happened to one Queensland patient, who spent 1,125 days in a public hospital bed waiting for a place in a nursing home.
+
+That case is extreme, but the problem behind it is not. The ABC reported this week that almost 4,000 patients across Australia are stuck in public hospital beds waiting for an aged care placement. In Queensland alone there are 1,481 long-stay patients, more than 1,200 of them older people who are medically ready to go.
+
+A family's story
+
+The ABC told the story of Graham Logan, 79, who has Parkinson's disease and has been in Sunshine Coast University Hospital for more than three months with no end date. His wife Rosemary, 73, cared for him at home for 23 years. She has made 35 phone calls and applied to five nursing homes across more than 120 kilometres without success. The hospital's social worker made 38 approaches. The family has now hired a paid advocate.
+
+Because Rosemary still lives in the family home, they cannot pay a refundable accommodation deposit, a lump sum that typically runs from $300,000 to $800,000. The government subsidises places for people who cannot afford one, but those beds are scarce.
+
+Why it matters to everyone
+
+This is not only a tragedy for families. Every bed taken by someone waiting for aged care is a bed not available for someone arriving at the emergency department. Queensland Health Minister Tim Nicholls says long-stay patients cost the state about $3.7 million a day and take up 12.7 per cent of its public hospital beds. The ABC linked the backlog to packed emergency departments and ambulance ramping. In Tasmania, the ABC separately reported that 622 ambulances were ramped for more than an hour at Royal Hobart Hospital in October.
+
+The cost is also measured in lives. The ABC reported that more than 6,400 older Australians died waiting for home care last year, up by more than a third on the year before.
+
+The government's case
+
+The federal government says it is making record investments in residential aged care, and that annual aged care spending has nearly doubled, from $24 billion in 2021-22 to $44 billion in 2026-27. That is a substantial increase, and Labor deserves credit for lifting aged care wages and spending after years of neglect. A government spokesperson acknowledged the "big challenge ahead" in building enough nursing home capacity, and pointed to the rapid growth in the number of Queenslanders turning 80. State governments, including Queensland's LNP government, are quick to blame Canberra, but states also control hospital discharge planning and some aged care services of their own.
+
+What Labor should do next
+
+Spending more is necessary but not enough. Brendon Radford of National Seniors Australia told the ABC that the funding model for residential care, known as AN-ACC, does not pay enough for people with high needs, so providers choose residents with simpler needs because it is better for their bottom line. That is exactly the group stuck in hospital: people with complex conditions such as advanced Parkinson's or dementia.
+
+Radford also pointed to the levy the Aged Care Royal Commission recommended to fund care properly. "Both sides of politics walked away from that," he said. He is right, and it is time to reopen that conversation honestly.
+
+A centre-left government should do three things. First, change the funding formula so that a person with high care needs is worth taking on, not a financial risk. Second, use public money, including through public and not-for-profit providers, to build beds where the market has failed, especially in regional areas where families are driving more than 100 kilometres between homes. Third, stop letting access to care depend on whether a family can raise a deposit the size of a house. A spouse still living in the family home should not mean the other spouse waits in a hospital corridor.
+
+Labor has spent more on aged care than any government before it. The test now is whether that money reaches the people who need it most. For almost 4,000 Australians waiting in hospital this Christmas, the answer is not yet.
+
+This is an opinion column.
+
+Sources: ABC News (Emma Pollard, Janelle Miles), "Thousands of older Australians stranded for months, sometimes years in public hospital beds", 22 December 2026; ABC News (Lucy MacDonald), "Tasmanian ambulance paramedic told to 'dump' patient at Launceston hospital", 20 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/older-australians-stuck-in-hospital-beds-labor-must-build-aged-care-places-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 22 December: Black Caps stun Australia in Adelaide, Starc out of the Boxing Day Test`,
+    summary: `New Zealand bowled Australia out late on the final day to win the second Test by 77 runs and lead the series 1-0. Australia head to the MCG with an injury crisis.`,
+    body: `A famous New Zealand win in Adelaide dominates today's sport, with Australia now scrambling to field a fit side for Boxing Day. Here are the stories that matter.
+
+Black Caps win a thriller in Adelaide
+
+New Zealand beat Australia by 77 runs in the second Test at Adelaide Oval, taking the last seven Australian wickets after tea on the fifth day in extreme heat, Reuters and cricket.com.au reported. Set 351 to win, Australia were bowled out for 273 late on Monday.
+
+Matt Fisher took 4-48, Rachin Ravindra 3-28, including the final wicket, and Michael Rae 2-52. A direct-hit run-out by Glenn Phillips ended a key partnership between Cameron Green and Steve Smith. Smith made 61 and passed Allan Border to become Australia's second-highest Test run scorer, and Travis Head made 55. cricket.com.au said it was New Zealand's first Test win in Adelaide and only their second in their past 28 Tests in Australia. "I certainly want to take my hat off to the bowlers," captain Tom Latham said.
+
+A first Trans-Tasman Trophy in 33 years is in reach
+
+The win gives New Zealand a 1-0 lead in the four-match series after a drawn first Test. AAP, reported by 1News, said one more win from the last two Tests would give New Zealand the Trans-Tasman Trophy for the first time in 33 years. They won in Adelaide without front-line quicks Matt Henry, Kyle Jamieson and Will O'Rourke, with Nathan Smith, Rae and Fisher stepping up. Latham said the victory was right up there among his best, but was not the end goal. The third Test starts at the MCG on 26 December, with the fourth at the SCG from 4 January.
+
+Australia's injury list grows
+
+Mitchell Starc has been ruled out of the Boxing Day Test with a right hamstring strain, cricket.com.au reported, although scans showed it was less serious than feared and he has an outside chance for Sydney. Alex Carey fractured his left ring finger but hopes to play, possibly as a specialist batter with Josh Inglis keeping wicket. Spinner Matt Kuhnemann tore a hamstring while fielding as a substitute and is out of the series, and Matt Renshaw will be assessed. Captain Pat Cummins and Josh Hazlewood were due to train in Melbourne on Tuesday as they push to return.
+
+Sydney to Hobart: easterlies possible for the start
+
+The 81st Sydney to Hobart starts on Sydney Harbour at 1pm on Boxing Day, and the Bureau of Meteorology says easterly or north-easterly winds are the leading possibility, according to the race's official site. Stronger southerlies are possible if a cold front crosses New South Wales first, and forecasters said the models had not yet aligned. Around 100 yachts entered, with the 100-footers InfoTrack, Tribeca LOYAL, Palm Beach XI and Wild Thing 100 tipped for line honours. Defending overall winner Jiang Lin, the first woman and first two-handed crew to win, returns in a new boat.
+
+United Cup ahead
+
+Tennis returns early in the new year with the United Cup, running from 1 to 10 January in Perth and Sydney, according to Tennis Australia. Australia will be represented by Talia Gibson and Rinky Hijikata, both making their United Cup debuts, in the Sydney group. The final is at Ken Rosewall Arena on 10 January, and the wider field includes Coco Gauff, Linda Noskova and Emma Raducanu.
+
+Sources: Reuters via Otago Daily Times, "Black Caps captain hails bowlers' grit in 'special' win over Australia", 21 December 2026; cricket.com.au (Louis Cameron), "Relentless Kiwis storm to famous Test win late on day five", 21 December 2026; AFP via SuperSport, "New Zealand beat Australia by 77 runs to win second test thriller", 21 December 2026; AAP via 1News, "'Not the end game for us': Black Caps determined to capitalise on Adelaide heroics", 22 December 2026; cricket.com.au (Louis Cameron), "Starc out of Boxing Day Test as Aussies manage injury crisis", 21 December 2026; Rolex Sydney Hobart, "Easterlies possible for Rolex Sydney Hobart start", 18 December 2026; Rolex Sydney Hobart, "History makers and glory chasers launch 2026 Rolex Sydney Hobart", 26 November 2026; United Cup (Tennis Australia), "Major champions Gauff, Noskova, Raducanu among blockbuster United Cup 2027 field", 11 November 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 22 December: Iranian-Australian families hit by visa refusals, Fiji sets its election date`,
+    summary: `Families say relatives in Iran are still being refused visitor visas months after a travel ban ended. Fiji will hold its election and a constitutional referendum on 3 February.`,
+    body: `Families kept apart, a childcare centre closed, holiday safety warnings and a date for Fiji's election lead today's community news from Australia, New Zealand and the Pacific.
+
+Iranian-Australians say visitor visas are being refused across the board
+
+Iranian-Australian families say their relatives are still being refused visitor visas, even though a six-month entry ban imposed in March under new laws expired in September, the ABC reported. Refusal letters cite Iran's changed political and economic situation, and families say the letters appear to be templates and sometimes contain errors. Others say relatives were given only six-month visas instead of longer ones. "It just creates uncertainty for all of us," Perth resident Raihane Navid told the ABC. The Department of Home Affairs says each application is assessed case by case.
+
+Melbourne childcare centre shut down
+
+Victoria's early childhood regulator has suspended Woodlands St Kilda Road, a childcare centre on the top floor of a 13-storey building south of Melbourne's CBD, for 60 days after one child was burnt and another was fed food they were allergic to, the ABC reported. The operator went into voluntary liquidation soon after. The centre had faced earlier problems, including a fault in the fence of its 12th-floor playground and 15 charges laid in October over children allegedly left unsupervised. The City of Port Phillip is helping families find other care over the holidays.
+
+Coolah emergency department cuts its hours
+
+Staff shortages mean the emergency department in Coolah, in central western New South Wales, will open only from 7am to 3.30pm until 4 January, the ABC reported. Outside those hours, residents are being told to go to Dunedoo, Dubbo or Mudgee, or to call triple zero. Acute and aged care services at the facility are not affected. It is a reminder of how thin health services can be in country towns over the holidays, when many locals and visitors are on the roads.
+
+A mother's water-safety plea as drownings rise
+
+A New Zealand coroner has ruled that Ian Cruickshank and his 15-year-old son Samuel drowned accidentally after being caught in rips at unpatrolled Ōpoutere Beach on the Coromandel in January 2023, RNZ reported. Surf Life Saving told the coroner they were the 24th and 25th people to drown in that area since 2011, and Samuel's mother is now urging families to learn about rips and swim between the flags. RNZ reported that 78 people had drowned in New Zealand this year as of 19 December, equal to the whole of last year, and Water Safety New Zealand says El Niño summers bring more drownings.
+
+Christmas weather: sun in Northland, heat in the east
+
+MetService expects Northland to have the best of the weather on Christmas Day, while the West Coast and both sides of Cook Strait are most likely to see rain and wind, 1News reported. Hawke's Bay and Gisborne could reach around 30 degrees, and Christchurch about 32 on Christmas Eve, while Invercargill and Gore will be closer to 16 or 17. Forecasters said the exact path of the rain was still uncertain, so anyone heading away should check the latest forecasts.
+
+Fiji goes to the polls on 3 February
+
+Fiji will hold its general election and a referendum on whether a new constitution should replace the 2013 Constitution on 3 February, the Fiji Sun reported. President Ratu Naiqama Lalabalavu issued the writs after Parliament was dissolved on 20 December on the advice of Prime Minister Sitiveni Rabuka. The constitutional amendment bill passed its final reading on 17 December, and the referendum will be Fiji's first national vote of its kind. The vote matters to the large Fijian communities in Australia and New Zealand, and to both countries' relationships in the Pacific.
+
+Sources: ABC News, "Families fear 'blanket' visitor visa refusals keeping them apart", 22 December 2026; ABC News, "Melbourne childcare centre shut down after child burnt, another fed allergens", 21 December 2026; ABC News, "Central West and Western Plains local news briefing", 21 December 2026; RNZ (Finn Blackwell), republished by Otago Daily Times, "'We didn't know': Mother advocates for water safety after accidental drowning deaths of husband and son", 21 December 2026; 1News, "Northland set for sunny Christmas, but who's getting the rain?", 21 December 2026; Fiji Sun (Inoke Rabonu), "General Election and referendum set for February 3", 21 December 2026; PINA, "Fiji PM Rabuka confirms 03 February date for election and referendum writs", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 22 December: Rents up 69 per cent as homelessness grows, Tasmania's ramping ban falls short`,
+    summary: `A major report finds Australia's housing crisis is pushing more working and older people into homelessness. Tasmanian data shows ambulance ramping remains common despite a promised ban.`,
+    body: `Housing stress, hospital pressure, disability services and falling school rolls lead today's social issues news from Australia and New Zealand.
+
+Housing crisis driving homelessness, report finds
+
+The Australian Homelessness Monitor 2026, from UNSW's City Futures Research Centre and Homelessness Australia, found median advertised rents rose 69 per cent between 2020 and 2026 and now take a record 33.4 per cent of median income. Among people seeking help from homelessness services, the number citing rental stress rose by a third in six years, the number who are employed rose 30 per cent, and the number aged 65 and over rose 50 per cent. Social housing now makes up about 4 per cent of households, down from about 6 per cent in the 1990s. "Homelessness is not inevitable. We know what works," lead author Dr Andrew Clarke said.
+
+Tasmania's ramping ban not working, figures show
+
+Right to Information data obtained by the Tasmanian Greens shows 622 ambulances were ramped for more than an hour at Royal Hobart Hospital in October, and 358 at Launceston General, the ABC reported. The statewide median ambulance response time reached a record 17 minutes that month, and nearly 17,000 triple zero callers last financial year had no ambulance immediately available. One paramedic told the ABC she was instructed in November to leave a patient at Launceston General without a full handover. The government says total ramping hours have more than halved and has announced $17 million for ambulance services.
+
+After-hours GP service to close in the Southern Highlands
+
+The Southern Highlands GP After-Hours Service in New South Wales, which has run for 25 years, will close its weekend clinic on 3 January after Commonwealth funding for the region's after-hours program ended in June, the ABC reported. GP Vince Roche said the service had lost about $600,000 a year. Aged care homes made about half of its roughly 1,000 calls a year, and providers warn more residents will end up in hospital. The nearest urgent care clinic is about an hour away in Campbelltown. NSW Health Minister Ryan Park said he would raise the closure with the federal government.
+
+NDIS regulator bans couple from disability sector
+
+The NDIS Quality and Safeguards Commission has permanently banned Adrian and Chiedza Mtungwazi, directors of Perth-based Adachi Disability Services, from working in the disability sector, the ABC reported, following an ABC investigation. Adachi had been banned in 2024. Liquidators allege the couple then used company funds to buy a Victorian provider, Daily Living Disability Services, while a former employee held the shares on their behalf; that company went into liquidation in March. The two companies owe about $8 million to the tax office, staff and other creditors. No charges have been laid, and the ABC was unable to reach the couple for comment.
+
+School rolls fall as New Zealand's birth rate drops
+
+School enrolments are falling in most parts of New Zealand as the birth rate declines, Newstalk ZB reported. Wellington enrolments fell by 865 to about 80,600, the lowest since 2015, while Canterbury grew by 630 to about 105,000. Secondary Schools Association chair Steve McCracken said smaller classes can improve the ratio of teachers to students, but falling rolls also mean less funding for schools, which is paid largely per student.
+
+Sources: UNSW City Futures Research Centre and Homelessness Australia, Australian Homelessness Monitor 2026, media release republished by National Tribune, "Housing crisis driving homelessness across Australia, new report finds", 18 December 2026; ABC News (Lucy MacDonald), "Tasmanian ambulance paramedic told to 'dump' patient at Launceston hospital", 20 December 2026; ABC News, "Southern Highlands GP closure puts aged care residents at risk, providers warn", 20 December 2026; ABC News, "Regulator bans couple who tried to conceal their ownership of an NDIS business", 21 December 2026; Newstalk ZB via NZCity, "Hope that smaller school enrolment numbers will be better for students", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 22 December: More ships hit in Hormuz, NZ trade deficit widens to $1.3 billion`,
+    summary: `At least two more vessels were struck in the Strait of Hormuz at the weekend as shipping security stays at its highest threat level. New Zealand's monthly goods deficit widened as fuel imports surged.`,
+    body: `Attacks on Gulf shipping, a wider New Zealand trade gap, a softer outlook for Australian iron ore and busy borders lead today's trade and logistics news.
+
+More ships struck in the Strait of Hormuz
+
+A tanker and a bulk carrier were hit by projectiles in the Strait of Hormuz on Sunday, Al Jazeera reported, with the tanker's fire put out and no casualties reported. gCaptain also reported a tanker hit off Sohar in Oman, with all crew safe. The ships have not been named and responsibility has not been established. The shipping security centre JMIC kept its threat level at "severe" and has counted at least a dozen vessels struck in the strait since 1 December. Traffic through the strait remains well below pre-war levels, which matters for fuel prices in Australia and New Zealand.
+
+New Zealand's trade deficit widens
+
+New Zealand's goods exports rose 8.4 per cent to $7.4 billion in November, but imports jumped 22 per cent to $8.7 billion, leaving a monthly deficit of $1.3 billion, Stats NZ figures show. Petroleum imports rose $513 million, or 64 per cent, and imports from South Korea rose 83 per cent. Dairy exports of milk powder, butter and cheese rose 5.8 per cent to $2.4 billion. Exports to China and the United States both grew, while exports to Japan fell. The deficit for July to November reached $9.9 billion, compared with $5.4 billion a year earlier.
+
+Iron ore earnings forecast to fall
+
+Australia's iron ore export earnings are forecast to fall by a quarter over five years, to $77 billion, from about $103 billion this financial year, according to the federal government's latest Resources and Energy Quarterly, reported by the ABC. Prices are expected to ease from US$79 a tonne to US$71. Natural gas is expected to overtake gold as the country's second most valuable resource export, and total resource exports are forecast to rise 7 per cent to $430 billion in 2026-27. Separately, industry data showed November iron ore shipments fell more than 10 per cent from October.
+
+Fruit fly larvae and giant snails stopped at New Zealand's border
+
+Biosecurity New Zealand found 19 lesser Queensland fruit fly larvae in undeclared blackberries carried by an arriving traveller, who was issued an infringement notice, according to its December border newsletter. Officers also found two more giant African snails in empty containers from American Samoa, one with nearly 300 eggs. The larvae were stopped at the border and there is no fruit fly response under way in the community. MPI expected about 21,500 international arrivals at Auckland Airport on its busiest day before Christmas.
+
+$6 million in unapproved peptides seized
+
+Border agencies stopped more than 1,400 parcels of unapproved peptides between September and November, holding more than 65,000 units worth about $6 million, 1News reported. Almost all were injectable powder vials. Ministry of Health chief medical officer Dr Joe Bourne said there are no quality checks for these products and their safety is unknown, and people have reported illness including kidney injuries needing hospital care.
+
+Container rates keep climbing
+
+Drewry's World Container Index rose 6 per cent to US$4,609 per 40-foot container in the week to 17 December, its third straight weekly rise, according to Shipping and Freight Resource. Carriers have announced higher January rates, and attacks in the Red Sea continue to keep traffic through the Bab el-Mandeb strait well below 2023 levels. Higher freight costs eventually feed into the price of imported goods on Australian and New Zealand shelves.
+
+Sources: Al Jazeera, "Two more ships attacked in Hormuz as Iran remains defiant", 21 December 2026; gCaptain, "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens", 21 December 2026; Stats NZ, "Overseas merchandise trade: November 2026", 18 December 2026 (republished by National Tribune); interest.co.nz, daily briefing, 18 December 2026; ABC News, business live blog, 21 December 2026; GMK Center, "Australia saw iron ore exports fall by 10.4% m/m in November", 8 December 2026; Biosecurity New Zealand, "The Border Space" newsletter, issue 71, December 2026; 1News, "Around $6m of unapproved peptides seized at border in three months", 21 December 2026; Shipping and Freight Resource, "Trade Moves – 21 Dec 2026", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 22 December: NZ mortgage rates rise this week, Australian recession odds a "coin toss"`,
+    summary: `Higher floating mortgage rates from ANZ, BNZ and Kiwibank take effect over the holidays after the Reserve Bank's hike. In Australia, full-time jobs fell and one strategist puts the chance of a 2027 recession at even money.`,
+    body: `Rising mortgage costs in New Zealand, a softer Australian jobs market and a strike at Ikea lead today's business and cost of living news.
+
+NZ floating mortgage rates go up this week
+
+Borrowers on floating rates will pay more from this week after the Reserve Bank lifted the official cash rate from 2.75 to 3 per cent on 9 December. NZ Adviser reported that ANZ, BNZ and Kiwibank all passed on the full 0.25 percentage point rise. ANZ's floating rate for existing customers goes to 6.54 per cent and BNZ's standard variable rate to 6.59 per cent from 23 December, with Kiwibank's floating rate rising to 6.5 per cent from 29 December. The Reserve Bank's forecasts point to further gradual rises, and its next decision is on 10 February.
+
+New Zealand ends the year on a soft note
+
+The BNZ-SEEK job ads index fell 2.6 per cent in November, its third monthly fall in a row, and consumer confidence dipped in December while inflation expectations rose to 4.3 per cent, interest.co.nz reported. Petrol is more than 25 per cent dearer and diesel more than 50 per cent dearer than a year ago. Stats NZ figures showed the economy grew 0.3 per cent in the September quarter, 1News reported, with household spending up but construction down 1.2 per cent.
+
+Australia: a recession "coin toss"
+
+Private sector credit grew faster than expected in November, but market strategist Gerard Minack told the ABC that the chance of a recession in 2027 is a "coin toss" because there are now outright job losses. Unemployment has risen 0.8 points since the start of the year, he said. Economists at CBA expect headline inflation to ease from 4.9 per cent to 4.4 per cent when November figures are released on 6 January. The ASX 200 rose 1 per cent on Monday.
+
+Jobless rate dips, but full-time jobs fall
+
+Australia's unemployment rate edged down to 4.8 per cent in November from 4.9 per cent, Reuters reported, but the detail was weaker: 41,800 full-time jobs were lost and all the growth was in part-time work, while hours worked fell. The Reserve Bank, which raised its cash rate five times this year to 4.85 per cent, held rates on 9 December and does not meet again until February. Westpac expects the first cut in August 2027.
+
+Ikea workers strike for a third time
+
+About 300 workers at Ikea's Sylvia Park store in Auckland and a nearby warehouse went on strike for two days over the weekend, 1News and RNZ reported, in a dispute over weekend pay rates in their first collective agreement. Talks have run for six months and no further meetings are scheduled. "Kiwi workers aren't worth any less than anyone else," First Union organiser Jas Giri said. Ikea says staff received a pay rise to at least $30 an hour and that it is disappointed some matters remain unresolved.
+
+Bluff Oyster Festival cancelled for 2027
+
+Organisers have cancelled next year's Bluff Oyster and Food Festival after ticket sales fell about 45 per cent and amid uncertainty over the oyster season, 1News reported. The festival is estimated to bring about $4 million into the Southland town, and organisers have previously said the cost of living and fuel prices hurt attendance.
+
+Sources: NZ Adviser, "Banks lift floating mortgage rates after Reserve Bank hike to 3%", 15 December 2026; interest.co.nz (David Chaston), daily briefing, 18 December 2026; 1News, "NZ economy grows 0.3% in September quarter", 17 December 2026; ABC News, "ASX gains 1 per cent in broad rally; market strategist says 2027 recession a 'coin toss'", 21 December 2026; Reuters via Business Recorder, "Australia unemployment dips in Nov", 20 December 2026; Westpac Wire, "RBA's last hold of the year comes with a catch", 9 December 2026; 1News (with RNZ), "Hundreds of IKEA workers strike for third time this year", 19 December 2026; 1News, "Bluff Oyster & Food Festival cancelled for 2027 after tough year", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 22 December: Russia's holiday truces due to start, Iran threatens to break US blockade`,
+    summary: `Russia's first Christmas truce in Ukraine is due to begin late on 23 December as fighting continues. Iran's Revolutionary Guard says it can break the US naval blockade when it chooses.`,
+    body: `Holiday truces in Ukraine, rising tension in the Gulf, a deadly mine collapse in Sudan and El Niño floods in South America lead today's world news.
+
+Ukraine: holiday truces due to start as fighting continues
+
+Russia's Defence Ministry has confirmed three holiday truces in Ukraine, the first beginning at 11.01pm Kyiv time on 23 December and running to 25 December, followed by pauses over New Year and Orthodox Christmas, the Kyiv Independent reported. The truces followed a phone call between Donald Trump and Vladimir Putin on 11 December. Ukraine says Russia broke an Easter truce earlier this year thousands of times. Fighting continued at the weekend: Reuters and the BBC, summarised by Just Security, reported Russian shelling killed two people in Zaporizhzhia, and Ukraine said it struck an oil refinery in Russia's Krasnodar region.
+
+Iran threatens to break the US naval blockade
+
+A commander in Iran's Revolutionary Guard said Iran is ready to break the US naval blockade whenever it decides, Al Jazeera reported, as port restrictions continue to hurt Iran's economy. The Saudi-led coalition said a projectile fired by Yemen's Houthis hit a floating pier at Saudi Arabia's Jazan port; Reuters, cited by Just Security, reported one worker was killed. In Washington, incoming Senate Foreign Relations Committee chair Chris Coons plans an inquiry into how the US entered the war. Any escalation in the Gulf affects fuel prices across Australia and New Zealand.
+
+Sudan gold mine collapse kills dozens
+
+A gold mine collapsed in Kassala state in eastern Sudan on Monday, killing more than 30 people according to two government officials cited by Reuters, Al Jazeera reported. AFP put the toll at 43 or more, so the final number is not yet clear. The state mining company said a ladder inside the shaft broke, that trapped miners had been rescued, and that investigators had been sent to the site. Sudan has been devastated by civil war, and informal gold mining is a key source of income for many families.
+
+El Niño floods kill 19 in Ecuador
+
+Floods and mudslides have killed 19 people in Ecuador's Manabí province, with one person still missing, Al Jazeera reported. A nationwide state of emergency was declared on Sunday and the armed forces rescued 55 people by helicopter. At least 85 people have died in severe weather in Ecuador since late August, and the European Union pledged about US$1.3 million in aid. The same El Niño pattern is behind the drought that has hit Pacific nations including Fiji and Tonga.
+
+Trump says he will meet Kim Jong Un next year
+
+Donald Trump told Reuters that a meeting with North Korean leader Kim Jong Un would be scheduled sometime next year. The two met three times during Trump's first term. Trump has described North Korea as a nuclear power and said he discussed the country briefly with China's Xi Jinping. "I have a very good relationship with Kim Jong Un," he said. Stability on the Korean peninsula matters to Australia and New Zealand, whose biggest export markets are in North Asia.
+
+Sources: Kyiv Independent, "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays", 14 December 2026 (updated 17 December); Just Security, "Early Edition: December 21, 2026", 21 December 2026 (summarising Reuters and BBC); Al Jazeera, "Iran war live: IRGC threatens to break US blockade 'whenever we decide'", 21 December 2026; Al Jazeera, "Sudan gold mine collapse kills at least 30 people", 21 December 2026; Al Jazeera, "Death toll rises to 19 in Ecuador floods linked to El Nino", 21 December 2026; Reuters via The Star, "Trump says a meeting with North Korean leader will be scheduled next year", 19 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 22 December: Luxon says no to opening Parliament early, inquiry into Defence chief's exit`,
+    summary: `The Prime Minister has turned down Labour's offer to swear in MPs and elect a Speaker before Christmas. The Inspector-General of Defence will look into the departure of former Defence Force chief Tony Davies.`,
+    body: `Parliament's timing, National's leadership, ACT's public service plans and a new defence inquiry lead today's New Zealand news.
+
+Luxon turns down early opening of Parliament
+
+Prime Minister Christopher Luxon has declined an offer from Labour leader Chris Hipkins to hold Parliament's Commission Opening this week, RNZ reported. That sitting swears in MPs and elects a Speaker; Hipkins proposed leaving the Speech from the Throne until late January. Luxon said his focus was on negotiations and forming a government. Parliament must sit before 14 January. Labour said it would back National MP Barbara Kuriger as Speaker after Gerry Brownlee was not re-elected, and Kuriger told RNZ she would stand if Parliament wished.
+
+National caucus meets with deputy role still empty
+
+National's MPs were meeting in Wellington this morning, their first in-person caucus since 10 November apart from farewells, 1News and the Otago Daily Times reported. The party has been without a deputy leader since Nicola Willis left Parliament, and Mark Mitchell and Louise Upston are seen as the leading contenders. "I'm not getting into any discussions around deputy leadership," Mitchell told 1News. The party's choice for Speaker may also be discussed, though neither decision has a deadline.
+
+Seymour pushes public service overhaul
+
+ACT leader David Seymour told RNZ that his plan to cut the number of government departments from 43 to 19, with each answering to a single minister who could appoint and dismiss chief executives, is a major priority in coalition talks. He dismissed two Victoria University of Wellington academics who questioned the plan. RNZ reported that the Opportunity Party, also negotiating with National, has not taken a formal position on public service reform.
+
+Inquiry into former Defence chief's departure
+
+The Inspector-General of Defence, Tim Brewer, has begun an inquiry into the circumstances in which Air Marshal Tony Davies left the role of Chief of Defence Force, 1News and RNZ reported. Davies' successor, Vice Admiral Mathew Williams, requested the inquiry. Its terms of reference include allegations received on 22 October concerning the Air Force's 40 Squadron; Davies resigned the following day. No completion date has been given.
+
+Body found in Tonga in search for missing New Zealand woman
+
+Tonga Police are investigating after a body was found in bush at 'Utulau, during the search for 38-year-old New Zealander 'Ilimaile Finau, who was reported missing on 11 December, the Otago Daily Times and Stuff reported. Formal identification has not been completed. Police have arrested a 44-year-old local man in connection with her disappearance.
+
+Northland police target meth pipes in shops
+
+Police in Whangārei have begun warning central city shops that selling drug utensils such as meth pipes is illegal, RNZ reported, after a campaign started by local woman Jodie Rameka. Individuals face fines of up to $1,000 or three months in jail, and companies up to $5,000. Customs seized almost 40,000 drug utensils at the border in the first seven months of this year.
+
+Sources: 1News (RNZ, Giles Dexter), "Luxon turns down Hipkins' offer to return Parliament before Christmas", 21 December 2026; 1News, "Mark Mitchell won't be drawn on deputy role as National caucus meets", 22 December 2026; Otago Daily Times, "National caucus meeting today, deputy leader could be chosen", 21 December 2026; 1News (RNZ, Russell Palmer), "'Bunch of hacks': Seymour dismisses critics of public service overhaul", 22 December 2026; 1News, "Inquiry launched into sudden departure of defence chief Tony Davies", 21 December 2026; Otago Daily Times, "Body found in bush in Tonga linked to missing NZ woman", 21 December 2026; Stuff, "Body found in Tonga amid search for missing New Zealand woman", 21 December 2026; RNZ (Peter de Graaf) via 1News, "'Shocked': Campaign to get meth pipes out of shops prompts police action", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-22-december-2026',
+    publishedAt: '2026-12-21T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 22 December: Coroner finds William Tyrrell is dead, thousands rally for Victoria's Treaty`,
+    summary: `The NSW coroner found William Tyrrell is dead but could not say how he died, and rejected the police theory about his foster mother. Crowds rallied in Melbourne as Victoria's new government pledged to repeal the state's Treaty law.`,
+    body: `A long-awaited coronial finding, a large rally in Melbourne and national cabinet's response to cyber attacks lead today's Australian news.
+
+Coroner finds William Tyrrell is dead
+
+NSW Deputy State Coroner Harriet Grahame has found that William Tyrrell, who vanished from his foster grandmother's yard in Kendall in September 2014, is dead, but she could not say where, when or how he died, the ABC and SBS reported. She found it likely that another person was involved. "I do not accept he just wandered off and was lost," she said. The coroner found no evidence linking William's foster mother or her family to his disappearance, and rejected the police theory that he died in a fall and his body was hidden. NSW Police say they will carry out a comprehensive review, and the foster parents want a new team of investigators.
+
+Thousands rally for Victoria's Treaty
+
+Thousands of people rallied outside Victoria's Parliament on Monday as Premier Jess Wilson's new Coalition government sat for the first time, the ABC and AAP reported. Police estimated the crowd at about 17,500. The government has pledged to repeal the Statewide Treaty Act within 100 days and abolish the Treaty body Gellung Warl, saying it will save more than $1 billion over a decade. The Treaty Authority has warned that a one-sided repeal would breach Treaty law. Liberal minister Brad Battin said Victorians had voted for the change. The Greens became Victoria's official opposition for the first time.
+
+National cabinet meets on cyber attacks
+
+State and territory leaders are meeting online today with Prime Minister Anthony Albanese to discuss the wave of cyber attacks, the ABC reported. The head of the Australian Signals Directorate, Abigail Bradshaw, will brief them. More than 50 major businesses have been hit in the past month, including Woolworths, Australia Post, David Jones and Aldi. South Australian Premier Peter Malinauskas described the attacks as "a new normal", and NSW Premier Chris Minns said governments were a long way from solving the problem.
+
+ICAC to investigate alleged council fraud
+
+The NSW Independent Commission Against Corruption will hold a public inquiry into allegations that employees of Canterbury-Bankstown Council dishonestly awarded contracts and works since 2023 in return for benefits, and into alleged false invoicing, the ABC and ICAC reported. The inquiry, called Operation Alpine, starts on 15 February and is expected to run for three weeks. The allegations have not been tested, and the council said it would make no further comment.
+
+Mick Gatto charged
+
+Victoria Police's Taskforce Hawk has charged Mick Gatto with fraud and weapons offences, the ABC reported. Police allege he and his wife Cheryl Gatto, who has also been charged, dishonestly reduced debts owed to a government agency. Gatto told the ABC it was the first he had heard of the charges. The charges have not been tested in court. Cheryl Gatto is due in Melbourne Magistrates' Court in April, and Mick Gatto in June.
+
+QantasLink pilot strike cancels flights
+
+About 250 pilots employed by National Jet Systems, part of QantasLink, are on strike over pay, cancelling dozens of A220 flights to and from Sydney, Melbourne and Brisbane, the ABC reported. The action began on 20 December and is expected to run until 27 December, affecting routes including Melbourne to Hobart and Brisbane to Cairns. Qantas says the pilots want a 60 per cent rise over four years, while the union says it is seeking about 15 per cent initially and then 3 per cent a year. Affected passengers can rebook or cancel for free.
+
+Sources: ABC News, "Coroner finds William Tyrrell is dead but circumstances still a mystery", 21 December 2026; ABC News (Lia Harris), "Why coroner dismissed NSW Police theory on how William Tyrrell vanished", 22 December 2026; SBS News, "William Tyrrell is dead, coroner finds, while addressing key questions at heart of inquest", 21 December 2026; ABC News (Kate Ashton), "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria", 21 December 2026; The New Daily/AAP, "Rally for treaty overshadows parliament", 21 December 2026; ABC News, "National cabinet to discuss cyber attacks as premiers warn of further disruption", 22 December 2026; ABC News (Nick Dole), "ICAC to investigate alleged fraud at Canterbury-Bankstown Council", 21 December 2026; NSW ICAC, media release, 21 December 2026; ABC News, "Underworld figure Mick Gatto charged with fraud, weapons offences", 21 December 2026; ABC News, "Flights cancelled as QantasLink pilots strike ahead of Christmas", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-22-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'remand-waitangi-tribunal-lock-up-fewer-innocent-people-2026',
     publishedAt: '2026-12-20T21:30:00.000Z',
     category: 'editorial-view',
