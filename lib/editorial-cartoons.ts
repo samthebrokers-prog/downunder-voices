@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '22 December 2026',
+    image: '/editorial-cartoons/2026-12-22-nans-cone.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a country-town main street just reopened after months of roadworks, days before Christmas. Old shopfronts with verandahs — a bakery, newsagency, café and chemist — are hung with tinsel and bunting, and the freshly sealed road has 40 painted on it beside a new 40 area sign. A fictional roadworker in a hard hat, hi-vis vest, shorts and boots stands by a ute loaded with stacked traffic cones and reaches for one more, saying: Right, that’s the last cone, love. A fictional grandmother in glasses, pearls and a cardigan sits in a folding chair on the footpath with a cup of tea, her arm around a traffic cone decorated with tinsel, baubles and a star like a Christmas tree, and replies: It’s our tree now, dear. You can have it back in March. Her small dog sits beside her. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Nine months of roadworks. Nan’s grown attached to the cones.',
+    headline: 'Nine months of roadworks. Nan’s grown attached to the cones',
+    summary:
+      'Region Canberra reported that Queanbeyan’s main street, Monaro Street, was due to reopen to traffic on 20 December after being closed since March for an upgrade that ran past its September target because of an unexpected stormwater main. The cartoon imagines one local who has become rather fond of the traffic cones, just in time for Christmas.',
+    sourceUrl: 'https://region.com.au/new-speed-limit-coming-with-queanbeyans-monaro-street-opening/1023139/',
+    sourceLabel: 'Region Canberra — Queanbeyan’s Monaro Street reopens with a new 40 km/h limit after months of roadworks',
+    question: 'What’s the longest your street or town has lived with roadworks? Tell us below.',
+  },
+  {
     date: '21 December 2026',
     image: '/editorial-cartoons/2026-12-21-iou-book.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon inside a country-town gift shop decorated with tinsel before Christmas. The card machine on the counter reads No network and a hand-written sign says EFTPOS down — cash, transfer or the book. A fictional shopkeeper with grey hair in a bun and glasses writes in an open ledger headed IOU, beside a stack of full IOU ledgers and a corkboard covered in IOU slips, and says: Teddy, two candles, one tea towel… no worries, love — I’ll put it in the book. A fictional customer in a wide-brimmed hat and checked shirt puts a gift on the counter while holding his phone high looking for signal, and through the window a man stands on a ute tray doing the same. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says No signal for five days. The IOU book has never been busier.',
