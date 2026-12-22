@@ -31,6 +31,470 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'cyber-attacks-five-eyes-warning-new-zealand-needs-cyber-defence-plan-2026',
+    publishedAt: '2026-12-22T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Empty shelves, delayed exam marks and a Five Eyes warning. New Zealand needs a real plan for cyber attacks`,
+    summary: `The Five Eyes told New Zealand's cyber security agency to "brace for impact" months ago, yet this December shoppers faced bare supermarket shelves and students faced delayed NCEA marking. Labour is right that the caretaker government has been too slow, and the next Parliament should make cyber resilience a national priority.`,
+    body: `New Zealanders have had a crash course in cyber security this December, whether they wanted one or not. Supermarket shoppers found gaps on the shelves. Online grocery customers had their orders cancelled. Students waiting on NCEA results were told marking was running behind after government education systems were taken offline to patch a weakness.
+
+Now we learn that the country was warned. RNZ reported this week, in a story republished by 1News on 23 December, that the Five Eyes intelligence partners told our National Cyber Security Centre in April to "brace for impact" from the most advanced artificial intelligence models. Two months later, in June, the cyber agencies of all five countries went public with a joint statement warning that frontier AI can find and exploit software flaws faster and at a bigger scale than before, and that organisations should prepare now for more incidents and the disruption that follows.
+
+The question for the caretaker government, and for whoever forms the next one, is simple: what has been done with that warning?
+
+What has happened this month
+
+The biggest incident is Woolworths. According to The Spinoff, a criminal cyber attack detected in early December hit the supermarket chain on both sides of the Tasman, disrupting its loyalty programme, online shopping, supply chain and stock systems. More than 1,000 suppliers were moved to manual invoicing, with ordering done by email, spreadsheet and paper. Supplier deliveries were suspended at three distribution centres. Woolworths told the ASX the attacks would cost about A$180 million in lost sales, around NZ$218 million.
+
+The Spinoff later reported that the run of attacks this year has also touched government bodies including the Ministry of Foreign Affairs and Trade, the Defence Force and Crown Law, as well as media and retail businesses, and that Woolworths' breach involved the details of more than 10 million shoppers.
+
+Then, last Friday night, education systems were shut down to fix a vulnerability found in a government-wide security review, 1News reported. Caretaker Education Minister Erica Stanford said she had not been told of any breach and that the shutdown was a precaution, but NCEA marking fell a couple of days behind. She was right to put student data first. But the episode shows how quickly a security problem turns into a public service problem.
+
+Why "business as usual" is not good enough
+
+The head of the National Cyber Security Centre, Catriona Robinson, told RNZ the agency expected a rise in attacks and planned for it. She said most attacks are opportunistic attempts to make money from stolen data, and that the main change is their speed and volume. In an earlier interview with interest.co.nz in July, she said AI tools would greatly amplify the ability of people who mean harm, and stressed the basics: "It reinforces the importance of just doing the cyber basics really well."
+
+That is sound advice. The problem is that the basics are not being done well enough across the economy, and the government's public message has lagged behind events. Prime Minister Christopher Luxon said on Tuesday that the government had been closely monitoring the threat for months. Mark Mitchell, the associate minister for national security and now National's deputy leader, pointed to extra cyber security funding, though no figure was given, and a new coordination unit in the Prime Minister's department. He also said businesses and individuals should take some responsibility for their own security.
+
+Earlier this month, according to The Spinoff, Mitchell rejected the idea that the country faced a crisis and called Labour leader Chris Hipkins' comments irresponsible. Hipkins had accused the government of being "asleep at the wheel and not doing anything" while the problem grew.
+
+On the evidence of this month, Hipkins has the stronger case. When a supermarket chain feeding a large share of the country cannot run its own supply system, when government departments are among those hit, and when exam marking is delayed by a security patch, that is not a private matter for each organisation to sort out alone.
+
+What a serious response looks like
+
+First, critical services need binding rules, not just guidance. Robinson told interest.co.nz in July that the Department of the Prime Minister and Cabinet was consulting on making expectations for critical infrastructure providers more mandatory. That work should be finished and legislated early in the new Parliament. Supermarkets, fuel suppliers, banks, ports, telecommunications and health providers should face clear minimum standards and must report serious incidents quickly.
+
+Second, privacy law needs teeth. The Spinoff reported that the strongest penalty under New Zealand's Privacy Act is $10,000, compared with up to $50 million in Australia. Privacy lawyer Daimhin Warner, who leads the New Zealand arm of the International Association of Privacy Professionals, has called for civil penalties, more funding for the Privacy Commissioner and less data collection by businesses. Companies that hoard customer data they do not need, and then lose it, should face consequences that matter to their boards.
+
+Third, plan for the day the systems go down. University of Auckland computer scientist Ulrich Speidel told The Spinoff that the country needs backup arrangements so fuel can be dispensed and payments made without the internet, and public messaging so people know how to cope without computers. That is the kind of practical resilience planning ordinary families and small businesses would notice.
+
+Fourth, fund the public service to defend itself. Every agency cut makes it harder to keep old systems patched and to hire the specialists who can spot trouble early. It is hard to square calls for stronger cyber defences with plans to keep shrinking the public sector.
+
+Where Labour, the Greens and Opportunity come in
+
+Labour has made the political case loudly, and it should now bring a detailed cyber resilience plan to the new Parliament, including mandatory standards for critical infrastructure and serious privacy penalties. The Greens have long argued for strong public services and protections for people's personal information, and should push for data minimisation so companies collect less in the first place. The Opportunity Party, which is in talks with National, prides itself on evidence-based policy. The evidence here is clear, and it should make cyber resilience part of any agreement it signs.
+
+The government's case
+
+The caretaker government says the threat has been monitored for months, that agencies are responding, that cyber security funding has increased, and that the new coordination unit will bring government and business together. Robinson said New Zealand is well placed to handle a critical cyber emergency, and Mitchell has argued that talking up a crisis risks causing panic. Those points deserve weight: officials have been working on this, and calm public messaging matters.
+
+But calm is not the same as complacent. The warning came in April. By December, shoppers were looking at empty shelves and students were waiting on marks. The next government should not wait for the next attack to act.
+
+This is an opinion column.
+
+Sources: 1News (RNZ, Anya Fielding), "Five Eyes warned NZ to 'brace for impact' from AI cyber threats", 23 December 2026; National Cyber Security Centre, "Leaders of Five Eyes Cyber Security Agencies Call to Action on AI Preparedness", 23 June 2026; interest.co.nz (Anna Whyte), interview with NCSC head Catriona Robinson, 23 July 2026; The Spinoff (Henry Oliver), "Gaps on shelves, spreadsheets and paper records: Woolworths' cyber disruption continues", 15 December 2026; The Spinoff (Joel MacManus), "Government accused of downplaying cyber risks as attacks continue", 17 December 2026; 1News, "NCEA marking runs behind as systems shut down over cybersecurity flaw", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/cyber-attacks-five-eyes-warning-new-zealand-needs-cyber-defence-plan-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'wellington-council-flats-37-degrees-healthy-homes-rules-must-cover-heat-2026',
+    publishedAt: '2026-12-22T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Council flats that could hit 37C, and no law to fix them. Healthy homes rules must cover heat as well as cold`,
+    summary: `An engineering report found about 171 Wellington council flats fail an overheating standard, and their landlord says there is no legal duty to deal with it. Labour gave New Zealand rules for warm, dry rentals; the next step, backed by the Greens, should be rules that keep homes safely cool.`,
+    body: `For years, New Zealand's housing debate has been about cold, damp homes. That fight is far from over, but a new report from Wellington shows the other half of the problem is arriving fast.
+
+RNZ reported on 21 December, in a story republished by 1News, that about 171 apartments in Wellington City Council's Newtown Park Flats failed an international overheating standard under current conditions. The council-commissioned report by engineering firm Beca found that a bedroom in one block could reach 37C, with rooms in two blocks expected to sit at roughly 30 to 36C. Under future climate conditions, one room could pass 38C.
+
+The cause is not mysterious. The 1960s blocks have large panes of glass, and since the 1990s the windows have been restricted to opening about 100mm to stop children falling. There is little other ventilation. Tenant Joan Buchanan put it plainly: "It's absolutely debilitating, it's horrendously hot."
+
+No legal duty to act
+
+The most striking line in the report came from the landlord itself. Seb Bishop of Te Toi Mahana, which runs the council's housing, said landlords currently have no legal obligation to deal with overheating.
+
+That is not a new discovery. In August 2025 RNZ reported that residents of the same complex were covering windows in tinfoil, avoiding cooking and leaving home in the evenings to escape the heat. Buchanan had taken a claim to the Tenancy Tribunal for the cost of a portable air conditioner and lost, because the tribunal found no legal requirement to cool buildings. Otago University researchers who monitored seven homes found bedrooms were too hot for between 8 and 37 per cent of sleeping time. Researcher Dr Kimberley O'Sullivan told RNZ there was nothing to stop homes being too hot.
+
+Overheating is not just discomfort. Victoria University's Dr Michael Donn told RNZ it is a risk to tenants' health and wellbeing, and the Beca report warned of heat illness, fatigue and poor sleep. The people living in social housing are often older, unwell or on low incomes, the people least able to escape.
+
+Labour started the job
+
+The healthy homes standards came out of the Labour-led government's work in 2018, when Housing Minister Phil Twyford released proposals for minimum heating, insulation, ventilation, moisture and draught-stopping standards in rentals. They have made a real difference to winter health. But they were designed for cold. They say nothing about how hot a home can get.
+
+The Greens have pushed to make the standards stronger. In June 2025, housing spokesperson Tamatha Paul called for a rental warrant of fitness "certified by independent certifiers, not self-certified by landlords," with higher fines for breaches. That is the right model, and it should include a summer test.
+
+What should change
+
+First, add a cooling standard to the healthy homes rules. It need not mean air conditioning in every flat. It could require windows that open safely with security grills, as Donn suggests, external shading, reflective window film and proper ventilation, with a maximum indoor temperature that rentals must be able to stay under.
+
+Second, fix public housing first. Councils and Kāinga Ora should audit their stock for overheating and publish the results, starting with older blocks.
+
+Third, do not push the cost onto tenants. The council's spokesperson acknowledged that the quickest fix would leave tenants paying ongoing power bills, and Donn noted many cannot afford to run air conditioning. Cheaper fixes like shading and safe ventilation should come first, and where cooling is needed, support with power costs should go with it.
+
+The other side
+
+The council says it remains committed to finding solutions, and Te Toi Mahana says it helps tenants get finance for cooling appliances and transfer to cooler flats. In 2025 the building ministry, MBIE, told RNZ that overheating mainly comes from poor design and that it was looking at improving design rules for new homes. Landlords will also argue, reasonably, that older buildings are expensive to retrofit and that any new standard needs a sensible lead-in time.
+
+Those are fair points about how, not whether. A design rule for new homes does nothing for the tenants living in Newtown Park Flats this summer. Summers are getting hotter. New Zealand made it the law that rentals must be warm and dry. It is time to make sure they are not dangerously hot as well.
+
+This is an opinion column.
+
+Sources: 1News (RNZ, Ellen O'Dwyer), "Over-heating risk revealed in Wellington council housing flats", 21 December 2026; RNZ, "Wellington social housing residents' desperate measures during unbearable summer heat", 12 August 2025; Green Party of Aotearoa New Zealand, "Healthy Homes standards need more teeth", 30 June 2025; Ministry of Housing and Urban Development, "Healthy homes discussion document", September 2018.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/wellington-council-flats-37-degrees-healthy-homes-rules-must-cover-heat-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'ndis-agency-70-million-lawyers-get-decisions-right-first-time-2026',
+    publishedAt: '2026-12-22T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: $70 million on lawyers to fight people with disability, and it loses most appeals. Labor must get NDIS decisions right the first time`,
+    summary: `The NDIS agency spent a record $70.5 million on outside lawyers at the review tribunal last financial year, while 64 per cent of appealed decisions were changed. Labor wants the scheme to be sustainable; it should start by fixing bad first decisions instead of paying law firms to defend them.`,
+    body: `The Albanese government has spent much of this year telling people with disability that the National Disability Insurance Scheme must live within its means. It is a fair aim. But new figures show one part of the scheme's budget is moving in exactly the wrong direction.
+
+According to Freedom of Information data obtained by the ABC and published on 23 December, the National Disability Insurance Agency spent a record $70.5 million on external lawyers at the Administrative Review Tribunal in 2025-26. That is up from $60 million the year before and $37 million in 2023-24. The money went to four law firms, one of which received $22.6 million.
+
+The agency usually loses
+
+What makes the bill hard to defend is the result. The ABC reported that the tribunal changed 64 per cent of the NDIS decisions appealed to it last year, the highest rate of any type of case, well ahead of migration at 37 per cent. Back in June, the ABC reported that about 73 per cent of NDIS cases in the tribunal's first eight months ended with the agency's decision overturned.
+
+In plain terms, the agency is paying top dollar to defend decisions that, most of the time, turn out to be wrong or are changed once fuller information comes in. Every one of those appeals means months of stress for a participant and their family, often while they go without the support they need.
+
+Disability Advocacy Network Australia chief executive Emma Bennison called the spending "disturbing" and argued that financial sustainability has to apply to the agency as well as to participants. She is right. If the government asks participants to accept tighter plans in the name of sustainability, it must apply the same discipline to its own legal budget.
+
+Fighting the wrong battles
+
+This is not a new warning. In June, Queensland Advocacy for Inclusion chief executive Matilda Alexander told the ABC the agency was "fighting the wrong battles", and that the money would be better spent making the right decisions in the first place.
+
+The pressure on the system is growing. More than 9,350 NDIS review applications were lodged in 2025-26, and almost 3,000 more in the first three months of this financial year, the ABC reported. Legislation passed in August is expected to remove 240,000 participants from the scheme over four years, saving more than $38 billion. If decisions about who stays and who goes are made with the same accuracy as now, the tribunal and the law firms will be busier than ever.
+
+What Labor should do
+
+First, invest in better first decisions. That means planners with the time and expertise to understand a person's disability, and a duty to ask for missing evidence before saying no rather than after an appeal is lodged.
+
+Second, set a target to bring external legal spending down, and publish progress every quarter alongside the share of decisions changed on review.
+
+Third, fund independent disability advocates properly. The Justice and Equity Centre's Mitchell Skipsey told the ABC there is a feeling of power imbalance when participants face the agency's lawyers. A small share of that $70 million would go a long way in levelling it.
+
+The government's case
+
+The agency says appeals are rising because the scheme is bigger, now supporting more than 792,000 people, and that many matters are settled without a hearing when new information supports a different outcome. Minister Jenny McAllister's office said only 3 per cent of tribunal matters needed a substantive hearing and that the agency must only fund supports that are reasonable and necessary. The government also points out that scheme growth has slowed from about 22 per cent a year in 2022, under the Coalition, to 9.8 per cent now.
+
+Those are real points, and Labor deserves credit for getting a grip on a scheme that was growing too fast. But a system where most appealed decisions are changed is not working as it should. The cheapest legal bill is the one you never run up, because the decision was right the first time.
+
+This is an opinion column.
+
+Sources: ABC News (Evan Young and Nas Campanella), "NDIS agency spends record $70m on external lawyers amid cost-cutting efforts", 23 December 2026; ABC News (Sarah Richards), "Disability community says the NDIS is 'fighting the wrong battles' over funding plans at review tribunal", 8 June 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/ndis-agency-70-million-lawyers-get-decisions-right-first-time-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 23 December: Cummins and Hazlewood push for Boxing Day return, Fraser-McGurk hits fastest BBL ton`,
+    summary: `Pat Cummins and Josh Hazlewood bowled in Melbourne as Australia call up Todd Murphy, while New Zealand welcome back Mitchell Santner. Jake Fraser-McGurk hit a 32-ball century, the fastest in Big Bash history.`,
+    body: `Australia's fitness race before Boxing Day, a boost for New Zealand's spin attack and a record-breaking Big Bash innings lead today's sport. Here are the stories that matter.
+
+Cummins and Hazlewood bowl as Murphy and Konstas join the squad
+
+Australian captain Pat Cummins and fast bowler Josh Hazlewood both bowled at Melbourne's Junction Oval on Tuesday as they push to return for the third Test against New Zealand, AAP reported. Cummins, who missed Adelaide with a shoulder problem, said he bowled 12 deliveries at full pace and expected to be fit, with a harder session planned for Christmas Eve. "It was fine, just building up to 100 per cent," he said. Hazlewood, sidelined by lower back soreness, is also tracking for a return.
+
+Off-spinner Todd Murphy has been called into the squad to replace the injured Matt Kuhnemann, and opener Sam Konstas has been added as batting cover, 1News and AAP reported. Murphy, 26, has played seven Tests, all overseas, and could make his home Test debut. Alex Carey (finger) and Matt Renshaw (hamstring) still have to prove their fitness. Nathan Lyon was again left out. Their return would be a major lift for an Australian side that trails 1-0 and must win at least one of the last two Tests to keep the Trans-Tasman Trophy.
+
+Santner back for New Zealand, Jamieson returns
+
+New Zealand have been strengthened for the MCG, 1News reported, with all-rounder Mitchell Santner cleared to return from a broken hand and fast bowler Kyle Jamieson, who was rested in Adelaide, also back. Ajaz Patel, called in as spin cover, will head home to play in the Super Smash. Matt Henry, who missed the second Test with a bulging disc, could be available, although 1News said selectors may be reluctant to rush him given the form of Michael Rae and Matt Fisher. Stuff's Andrew Voerman noted the Black Caps have only a four-day turnaround after their Adelaide win.
+
+What to expect from the MCG pitch
+
+MCG curator Matt Page told AAP, via 1News, that he does not expect the Boxing Day pitch to turn as much as recent Sheffield Shield surfaces at the ground. "I don't think it will spin as much as that," he said. Page said he was aiming to replicate the 2024 Boxing Day pitch, which produced a result late on day five. Rain of between 1 and 15 millimetres is forecast, which could affect preparations. Play starts on Saturday, with Australia training at the MCG today while New Zealand have the day off.
+
+Fraser-McGurk smashes the fastest BBL century
+
+Jake Fraser-McGurk reached his hundred off just 32 balls for the Melbourne Renegades against the Sydney Sixers at the SCG on Tuesday night, the fastest century in Big Bash history, ESPNcricinfo reported. He went on to make 136 from 50 balls, with 12 fours and 11 sixes, breaking a record Craig Simmons had held since the 2013-14 season. The Renegades made 9-228 and won by 25 runs after restricting the Sixers to 8-203, according to SEN.
+
+Heat beat the Stars as Vidler returns
+
+On Monday night, the Brisbane Heat beat the Melbourne Stars by five wickets at Junction Oval, cricket.com.au reported. Fast bowler Callum Vidler took 4-35, often bowling close to 150 km/h and dismissing Glenn Maxwell, before Hugh Weibgen hit 55 from 26 balls to set up the chase of 150. "I'm so grateful to be back," Vidler said. SEN's results list shows the Heat have now won two of their three matches, their only loss coming against the Sixers.
+
+Sydney to Hobart: crews make final preparations
+
+With the race starting on Sydney Harbour at 1pm on Boxing Day, the official race site profiled crews returning to unfinished business, including Hobart owner Chris Dare's GP42 Ambition, which retired from last year's race with hull damage. Victorian Matt Fahey is back with his Sydney 38 after breaking a wheel in 2019. "It's one of the top three races in the world," Fahey said. The 628-nautical-mile race's forecast remains uncertain, AAP reported, with most models favouring easterly or north-easterly winds at the start but one model pointing to a rougher southerly.
+
+Sources: AAP (Oliver Caffrey and Roger Vaughan) via Sport Nation, "Cummins, Hazlewood bowl as Murphy added to Test squad", 22 December 2026; 1News, "Black Caps boosted by Santner return as Australia face injury crisis", 22 December 2026; Stuff (Andrew Voerman), "Black Caps strengthen for Boxing Day test; Australia lose star quick Mitchell Starc", 22 December 2026; AAP via 1News, "How will MCG pitch play for Boxing Day Test?", 23 December 2026; ESPNcricinfo, "Fraser-McGurk smashes 32-ball century, the fastest in BBL history", 22 December 2026; SEN, "BBL Hub", updated 22 December 2026; cricket.com.au (Callum Godde, AAP), "Speed demon on show as Stars wilt in BBL loss to Heat", 21 December 2026; Rolex Sydney Hobart, "Ambitious projects bring Dare and others to the Rolex Sydney Hobart", 22 December 2026; AAP (Annabelle Banfield), "Uncertain weather forecast leaves sailors bracing", December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 23 December: Heatwave fires force evacuations, storms and flood risk before Christmas`,
+    summary: `Fires forced leave-now warnings in Victoria, South Australia and Tasmania during Tuesday's heatwave. A sharp cool change brings storms and possible flooding to the south-east ahead of Christmas.`,
+    body: `Fires driven by extreme heat across three states, a sharp cool change bringing storms and possible flooding before Christmas, and drought and grief in Tonga lead today's community news.
+
+Fires flare across Victoria, South Australia and Tasmania
+
+Tuesday's heatwave brought fast-moving fires and leave-now warnings to communities in three states. In Victoria, people in and around Dereel, Corindhap, Rokewood and Rokewood Junction, south of Ballarat, were told to leave immediately as two grassfires ran south, the ABC reported. A relief centre opened in Bannockburn and the Colac–Ballarat Road was closed. One Dereel resident told the ABC people were "a bit wondering when we're going to be able to go back in". AAP later reported the warning near Rokewood was downgraded to watch and act.
+
+In South Australia, a grass fire at Pata, south of Loxton in the Riverland, closed the Karoonda Highway, the ABC reported, with the CFS warning it "is not under control and may spread quickly". It was later downgraded. About 11,000 homes and businesses on the Yorke and Eyre peninsulas had their power deliberately switched off to reduce the risk of fires starting from power lines, Premier Peter Malinauskas said, according to The New Daily. On Tasmania's Flinders Island, a fire that has burned for weeks broke its containment lines, and residents of Five Mile Jim and Lughrata were told to leave, Pulse Tasmania and AAP reported. No homes were reported lost in the stories we reviewed.
+
+Cool change brings storms and flood risk for Christmas Eve
+
+Temperatures were expected to drop by as much as 20 degrees on Wednesday after highs near 40 in Melbourne, Adelaide and Hobart, AAP reported via The New Daily. But the change brings a new risk: Weatherzone forecast 100 to 200 millimetres of rain from Wednesday to Saturday in parts of south-east New South Wales, eastern Victoria and eastern Tasmania, which could cause flooding, with severe storms possible in NSW and southern Queensland. Christmas Day is expected to be milder, with Perth the hottest capital at 34 degrees. People driving to family over the holidays are being urged to check conditions before setting out.
+
+Australia ships water to drought-hit Tonga
+
+Australia is sending drinking water, desalination equipment and technical help to Tonga, which is in severe drought linked to a strong El Niño, AAP reported. The Australian Defence Vessel Reliant arrived on 14 December with 400,000 litres of water, focused on remote islands including Ha'apai, and Tonga's Prime Minister, Lord Fatafehi Fakafanua, extended the national state of emergency by four weeks on 17 December. Australia has committed about $2.7 million. In Fiji, which has declared a state of national disaster over the drought, the United States says it is providing nearly US$5 million through the World Food Programme and Red Cross for water tanks, desalination units and help for about 10,000 households, PACNEWS reported. For Pacific families in Australia and New Zealand, the drought means worry for relatives in the islands over the holidays.
+
+Murder charge after New Zealand woman found dead in Tonga
+
+A 44-year-old man has been charged with murder in Tonga after a body believed to be that of a New Zealand woman was found buried on a property in Utulau, RNZ and 1News reported. The woman flew from New Zealand in November and was last seen on 25 November; her family reported her missing in December. Kaniva Tonga News reported the man, who was deported from New Zealand in 2007, was first held on charges of causing bodily harm, which were upgraded. He has not been named and was due in court on Wednesday. The charge has not been tested in court.
+
+Teen pleads guilty over Perth Zoo crocodile incident
+
+A 17-year-old has pleaded guilty in the Perth Children's Court over a night-time break-in at Perth Zoo's crocodile enclosure, the ABC reported. The court heard he and a 16-year-old broke locks and banged on the walls to agitate Dangalabba, a 4.2-metre saltwater crocodile, and the 17-year-old then hit the animal with a metal pole, causing minor injuries. He admitted criminal damage and causing unnecessary harm to an animal, and will be sentenced next year.
+
+Sources: ABC (Anna McGuinness), "Authorities fear property losses likely as communities told to evacuate Dereel fires", 22 December 2026; ABC (George Yankovich, Sam Bradbrook, Matthew Agius and Josephine Lim), "Grass fire burns in Riverland amid catastrophic fire danger day", 22 December 2026; The New Daily / AAP, "Power cut, fires flare as heatwave creates 'catastrophic' danger", 22 December 2026; Pulse Tasmania, "Flinders Island bushfire threatens Lughrata and Five Mile Jim", 22 December 2026; The New Daily / AAP, "Cool change expected after fires in southern states", 23 December 2026; AAP (Annika Rhoades), "Australia sends emergency water to drought-hit Tonga", via PACNEWS, 22 December 2026; PACNEWS / U.S. Embassy Suva, "U.S Embassy Suva announces emergency assistance for Fiji's drought response", 22 December 2026; 1News / RNZ, "Tongan man charged with murder of NZ woman who went missing", 22 December 2026; Kaniva Tonga News (Kalino Latu), "NZ deportee faces murder charge in Tonga following search for missing woman", 22 December 2026; ABC, "Perth local news briefing: Tuesday, December 22, 2026", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 23 December: Older Australians stranded in hospital, NDIS legal bill hits record`,
+    summary: `Almost 4,000 older Australians are stuck in public hospitals waiting for aged care places. The NDIS agency spent a record $70.5 million on outside lawyers fighting appeals last financial year.`,
+    body: `Older Australians stuck in hospital beds, rising NDIS legal bills, overheating council flats in Wellington and delays to NCEA marking lead today's social issues news from Australia and New Zealand.
+
+Thousands of older Australians stranded in hospital
+
+Almost 4,000 older patients across Australia are waiting in public hospitals for a place in aged care, some for months or years after being cleared to go home, the ABC reported. In Queensland, 1,481 long-stay patients take up 12.7 per cent of public hospital beds at an estimated cost of $3.7 million a day, and one patient waited 1,125 days for a nursing home place. "We need government help, it's as simple as that," said Rosemary Logan, whose husband has been in a Sunshine Coast hospital for more than three months.
+
+A separate ABC report found 334 older Victorians were stranded in hospital in December, 88 more than a year earlier. Queensland's Health Minister Tim Nicholls blamed the federal government, while a federal spokesperson acknowledged a big challenge in adding nursing home beds and said aged care spending has almost doubled since 2021-22. Beds blocked by patients waiting for aged care mean longer waits in emergency departments for everyone else.
+
+NDIS agency's legal bill hits record $70 million
+
+The National Disability Insurance Agency spent a record $70.5 million on external lawyers fighting appeals at the Administrative Review Tribunal in 2025-26, up from $37 million two years earlier, according to Freedom of Information data obtained by the ABC. Tribunal figures show 64 per cent of NDIS decisions that were appealed were changed, a higher rate than for any other type of case.
+
+Disability Advocacy Network Australia chief executive Emma Bennison called the spending "disturbing", arguing the agency should apply the same cost discipline to itself as to participants. The agency said rising appeals reflect a larger scheme and that it is working on better first decisions, while Minister Jenny McAllister's office said testing contested cases at the tribunal is responsible. The figures come as legislation passed in August is expected to remove 240,000 participants from the scheme over four years.
+
+Wellington council flats fail overheating test
+
+About 171 apartments in Wellington City Council's Newtown Park Flats failed an international standard for overheating, according to a council-commissioned engineering report covered by RNZ and republished by 1News. The hottest rooms are expected to reach 37C in current conditions. The 1960s blocks have large windows that have been restricted to opening about 100mm since the 1990s. "It's absolutely debilitating, it's horrendously hot," tenant Joan Buchanan said.
+
+Air conditioning is the simplest fix, but many tenants could not afford the power bills, the report noted. The council's housing operator, Te Toi Mahana, said landlords have no legal duty to deal with overheating. The findings matter for tenants as summers get hotter, because there is no legal requirement for rental homes to stay cool.
+
+NCEA marking delayed by cyber security shutdown
+
+NCEA marking is running a couple of days behind after education systems were taken offline on Friday night to patch a security weakness, 1News reported. Caretaker Education Minister Erica Stanford said she had not been told of any breach and that the shutdown was a precaution after the flaw was found in a government-wide security review. "Hopefully we can catch up," she said, adding that marking could be pushed out if lost time could not be recovered.
+
+Melbourne childcare centre shut down
+
+Victoria's childcare regulator has suspended Woodlands St Kilda Road, a centre at the top of a 13-storey building in Melbourne, for 60 days after one child was burnt and another was fed foods they were known to be allergic to, the ABC reported. The operator went into voluntary liquidation soon after. The centre had already been charged with 15 offences in October over incidents in which young children were allegedly left unsupervised, and those charges have not yet been decided. The ABC said it had contacted the operator for comment. Local council staff are helping families find other care, a reminder of how hard it can be to find a childcare place at short notice.
+
+Sources: ABC News (Emma Pollard and Janelle Miles), "Thousands of older Australians stranded for months, sometimes years in public hospital beds", 22 December 2026; ABC News (Jean Bell), "More than 330 older Victorians stranded in hospital amid aged care bed shortage", 22 December 2026; ABC News (Evan Young and Nas Campanella), "NDIS agency spends record $70m on external lawyers amid cost-cutting efforts", 23 December 2026; 1News (RNZ, Ellen O'Dwyer), "Over-heating risk revealed in Wellington council housing flats", 21 December 2026; 1News, "NCEA marking runs behind as systems shut down over cybersecurity flaw", 22 December 2026; ABC News, "Melbourne childcare centre shut down after child burnt, another fed allergens", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 23 December: Oil jumps on Gulf attacks, insurers face billions for trapped ships`,
+    summary: `Oil prices rose more than 3 per cent as attacks on tankers and Saudi energy sites continued. Insurers could face up to US$15 billion in claims for about 400 ships trapped in the Gulf.`,
+    body: `Rising oil prices, a fresh tanker attack in the Gulf, billion-dollar insurance claims for trapped ships, higher insurance costs for container lines and a tobacco smuggling route through South Korea lead today's trade and logistics news.
+
+Oil jumps more than 3 per cent
+
+Oil prices rose more than 3 per cent in the latest trading session, Reuters reported on 22 December, with Brent crude settling at US$93.90 a barrel and US crude at US$84.34, both their highest closes in almost three weeks. Reuters said traders were reacting to Houthi claims of attacks on Saudi energy sites and a run of tanker strikes off Iraq and the United Arab Emirates. "The recent uptick in Iranian attacks on shipping has added a layer of caution," KCM Trade analyst Tim Waterer said. Both countries import most of their fuel, so crude prices feed through to what drivers pay at the pump.
+
+Tanker attacks continue off Oman and Iraq
+
+Seatrade Maritime News reported on 22 December that the tanker hit off Sohar in Oman on Monday has been identified by maritime security firm Vanguard Tech as the Bani Yas, operated by the Abu Dhabi state company ADNOC's shipping arm. All crew were reported safe, and ADNOC has not commented. In a separate analysis, Seatrade counted at least 27 reported and confirmed attacks on shipping in the region between 1 and 21 December, including at least four tankers involved in incidents in Iraqi waters between 15 and 20 December. Iraq's state oil company said exports continued without interruption. Iraq's southern crude exports had recovered to about 3.15 million barrels a day in November, close to pre-war levels, according to Kpler data cited by Seatrade.
+
+Insurers face up to US$15 billion in claims for trapped ships
+
+About 400 ships have been stuck inside the Gulf since the war began on 28 February, and many could be declared total losses once they have been trapped for 12 months, Seatrade Maritime News reported on 22 December. Nick Francis, a partner at the law firm Kennedys in Singapore, estimated such claims could reach US$5 billion to US$15 billion, not counting cargo, around ten times the estimate for ships trapped in Ukraine's ports in 2023. Shipping insurance is one of the costs carried in freight rates paid by importers and exporters in Australia and New Zealand.
+
+Container ship insurance costs to rise almost a quarter
+
+Owners of container ships will pay 23.9 per cent more for the shared reinsurance cover of the International Group of P&I Clubs in the 2027-28 policy year, while most other vessel types face rises of 2.5 per cent, Seatrade Maritime News reported on 21 December. The report noted that more than US$2.8 billion has been set aside for claims involving the container ship Dali, which brought down Baltimore's Francis Scott Key Bridge in 2024, the largest claim in the programme's history. It is the third large annual rise in a row for container ships, which carry most of the consumer goods imported into Australia and New Zealand.
+
+South Korea used as smuggling route for illegal tobacco
+
+South Korea has become a transit point for illegal tobacco shipped into Australia, the ABC reported on 23 December. Korean customs tip-offs to Australian authorities in 2025 led to the seizure of about 63,500 kilograms of tobacco, the ABC said, with cigarettes often declared as goods such as nylon rope or rubber mats. In March, Korean authorities referred 11 people to prosecutors over an alleged syndicate accused of smuggling 900,000 packs to Australia and New Zealand; the allegations have not been tested in court. Australian authorities seized 41 million illicit cigarettes arriving by sea in New South Wales between September and November, according to the report.
+
+Sources: Reuters via Investing.com (Seher Dareen and Laila Kearney), "Oil prices up more than 3% on escalating Middle East attacks", 22 December 2026; Seatrade Maritime News (Marcus Hand), "ANDOC tanker attacked off Sohar", 22 December 2026; Seatrade Maritime News (Noam Raydan), "Ship attacks resume in Iraqi waters as crude exports recover", 22 December 2026; Seatrade Maritime News (Marcus Hand), "Marine insurers face billions in total loss claims for ships trapped inside Hormuz", 22 December 2026; Seatrade Maritime News (Gary Howard), "Containership reinsurance costs to jump 24% in 2027", 21 December 2026; ABC News (Danny Tran), "South Korea grows as a transit point in Australia's illicit tobacco smuggling chain", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 23 December: RBA warns of a challenging 2027, Woolworths NZ shelves still patchy`,
+    summary: `Minutes from the Reserve Bank of Australia show rates could move either way next year, offering mortgage holders little hope of early relief. In New Zealand, Woolworths says supply is recovering after a cyber attack but online shopping stays offline until January.`,
+    body: `The Reserve Bank's view of a hard year ahead, gaps on Woolworths shelves in New Zealand, the cost of staying cool in summer and a backdown on apprentice subsidies lead today's business and cost of living news.
+
+RBA minutes leave rate cuts uncertain
+
+Minutes of the Reserve Bank of Australia's December meeting, released on Tuesday, show the board voted unanimously to hold the cash rate at 4.85 per cent and expects a "challenging policy environment in 2027", the ABC reported. Board members said they could see plausible paths in which rates would need to go higher next year, and others in which they could come down. According to investingLive, staff expect inflation to stay above 3 per cent until late 2027, and members said policy would probably need to stay restrictive for some time to bring it back to target.
+
+For mortgage holders, that means little sign of early relief. The ABC said market pricing on Tuesday showed almost no chance of a move in February, with a first cut seen as roughly even odds by May. The next key data, December-quarter inflation, is due on 27 January, ahead of the board's 9 February decision, investingLive reported.
+
+Consumers still gloomy, but slightly less so
+
+The ANZ-Roy Morgan consumer confidence index rose 0.8 points to 69.6, the ABC reported, but the average for 2026 was 71, well below 2025's 86. Westpac's housing sentiment index rose 3.9 per cent to 87 points, still in pessimistic territory, with fewer people saying it is a good time to buy. ANZ expects household spending growth to slow to 0.7 per cent over the year to late 2027.
+
+Empty shelves linger at Woolworths in New Zealand
+
+Woolworths New Zealand says its supply chain is back on track after a criminal cyber attack on 8 December, but some shoppers are still finding bare shelves, 1News reported. Long-life milk, cereals and canned goods were scarce at one Auckland store, though the company said its Auckland and Palmerston North distribution centres were now at full capacity and Christmas produce was "all looking fantastic in store". Online shopping will not return until January at the earliest, the NZ Herald-sourced report on SunLive said, and the company has reported about A$180 million in lost sales. Suppliers have raised concerns about cash flow, and the outage is hardest on customers who depend on home delivery.
+
+The cost of keeping cool
+
+An ABC investigation published today warns that rising power bills are leading some Australians to ration air conditioning during heatwaves, with possible risks to health. The ABS reports electricity prices rose 25.2 per cent over the past year. Western Sydney University researcher Thomas Longden told the ABC that many people hold back on cooling for fear of bill shock. About 15,000 homes in the Northern Territory, Western Australia, South Australia and Queensland use prepaid power, and NT customers lose supply roughly once a week. "People choose power in the hot weather," Alice Springs resident Vanessa Napaltjari Davis said.
+
+Apprentice subsidy backdown for cooks, bakers and butchers
+
+The federal government has given apprentice cooks, bakers and butchers a 12-month grace period before they are removed from the priority list for the apprenticeship wage subsidy, the ABC reported. Hospitality groups had fought the change, which matters to small cafes, bakeries and butcher shops struggling to find staff. Restaurant and Cafe Association chief Wes Lambert welcomed the delay but said it did not solve the underlying problem. From 1 January, payments for most eligible trades will be $2,500 each for apprentices and employers, while employers of housing construction and energy apprentices will receive $4,000, down from $5,000. Businesses with 200 or more staff are not eligible.
+
+Freedom Furniture pays Black Friday penalty
+
+Freedom Furniture has paid $39,000 in penalties after the competition regulator issued two infringement notices over misleading Black Friday promotions, the ABC reported. ACCC commissioner Luke Woodward warned retailers about advertising sale end dates that are not genuine, a reminder for shoppers heading into the Boxing Day sales to treat countdown deadlines with caution.
+
+Markets: ASX extends its run as oil jumps
+
+The ASX 200 closed up 0.2 per cent at 8,891 points on Tuesday, its fourth straight gain, and futures pointed to a small rise today, the ABC reported. Overnight, Wall Street fell, with the Nasdaq down 1.6 per cent as AI stocks slid, while Brent crude jumped 3.6 per cent to US$93.80 a barrel after fresh attacks in the Middle East. The Australian dollar was at about 65 US cents. The ASX closes early on Christmas Eve and is shut on 25 and 28 December.
+
+Sources: ABC News, "ASX battles to keep gains as RBA minutes warn of challenging outlook for 2027 — as it happened", 22 December 2026; investingLive (Eamonn Sheridan), "RBA minutes keep hikes and cuts in play for 2027, cooling hopes of early easing", 22 December 2026; 1News, "Empty shelves linger at Woolworths as Christmas shopping rush begins", 22 December 2026; SunLive (Herald Reporters), "Woolworths online shopping offline until next year", 17 December 2026; ABC News (Shive Prema, James Elton, Bridget Brennan and Amy Roil), "Being priced out of cooling during extreme heat increases risk of disease and death", 23 December 2026; ABC News (Holly Tregenza), "Government bows to pressure on apprenticeship wage subsidy overhaul for cooks, bakers and butchers", 21 December 2026; ABC News (Stephen Letts), "Markets live updates: Wall Street retreats on Nvidia credit downgrade", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 23 December: Iran vows revenge over Iraq strike, Ukraine's bridges hit before truce`,
+    summary: `Iran has promised retaliation after a drone strike in Iraq killed three Iranians, as its Revolutionary Guard claimed an attack on a base in Kuwait. Russia's first holiday truce in Ukraine is due to start tonight after attacks on bridges in Zaporizhzhia.`,
+    body: `A deadly strike in Iraq that has angered Tehran, attacks on Ukraine's bridges hours before a holiday truce, another fatal landslide in Peru, winter deaths in Gaza and a widening inquiry into Serbia's factory explosion lead today's world news.
+
+Iran vows revenge after drone strike in Iraq
+
+Iran has promised to retaliate after a drone strike in Iraq killed four people, three of them Iranian nationals, Al Jazeera reported on 22 December. Iran's security chief Mohsen Rezaei pledged "painful revenge" for what he called "hasty assassinations". Democracy Now, citing the Associated Press, reported that the vehicle was hit on the road between Karbala and Basra and that Iran's Foreign Ministry blamed the United States, which has not claimed the strike. US Central Command declined to comment. Iraq condemned the attack and ordered an investigation.
+
+Separately, Iran's Revolutionary Guard said it had targeted a Patriot missile defence system at Kuwait's Ali al-Salem Air Base, Al Jazeera reported, and the Khaleej Times live blog said Kuwait's air defences responded to missile and drone threats early on Tuesday. A UN official said France, Italy and other countries were discussing a multinational force for Lebanon, according to the same blog. Any widening of the conflict keeps pressure on fuel prices in Australia and New Zealand.
+
+Ukraine: bridges targeted before Christmas truce
+
+Russia's first holiday truce is due to begin at 11.01pm Kyiv time tonight, according to the Russian Defence Ministry as reported by the Kyiv Independent, but fighting continued into its final hours. The Kyiv Independent reported on 22 December that President Volodymyr Zelensky accused Russia of trying to cut the city of Zaporizhzhia in two by destroying its bridges over the Dnipro River, with the regional governor saying some crossings may be limited to pedestrians. Zelensky said he had spoken to Donald Trump by phone about air defence and that more interceptor missiles were expected soon.
+
+Zelensky also said Ukraine had used its own FP-7 ballistic missile successfully against a Russian military target for the first time. Ukraine's military said it hit two bridges linking occupied Kherson region with Crimea. Democracy Now reported that Ukrainian officials said Russian attacks killed six people in Zaporizhzhia, and that at least five were killed in Kharkiv over the past week.
+
+Peru landslide kills at least 23
+
+A landslide buried part of the Interoceanic Highway in Peru's Puno region on Monday night, killing at least 23 people and injuring 47, Reuters reported in a story published by Sharjah 24 on 22 December. The local mayor said more people could be trapped in vehicles, including two buses. The slide cut road links between Puno and the Amazon region of Madre de Dios. It came a week after another landslide killed at least 25 people in Huancavelica. Peru is under a nationwide emergency because of heavy rain linked to El Niño, the same weather pattern behind drought in parts of the Pacific.
+
+Gaza: more babies die from cold
+
+Two more infants have died from cold in Gaza, Democracy Now reported on 22 December, as Israeli strikes killed at least 11 Palestinians on Monday, according to Gaza's Health Ministry. Gulf News, citing AFP, reported on 20 December that a 38-day-old girl who died at the weekend was the fourth baby to die of hypothermia this winter. UNICEF estimates about 1.7 million of Gaza's 2.1 million people are displaced, many living in tents and damaged buildings.
+
+Serbia blast: toll rises, Russia link alleged
+
+The European Union is sending experts to help investigate the explosions at the Prva Iskra explosives factory near Belgrade, which have now killed at least 20 people and injured nearly 1,800, Democracy Now reported on 22 December. It said The New York Times reported that US intelligence believes Russia may have caused the blast; Russia has denied any involvement and the allegation has not been proven. Radio Free Europe/Radio Liberty earlier reported that the factory is one of relatively few TNT producers in Europe and that EU Defence Commissioner Andrius Kubilius urged Serbia to examine whether state-backed "terrorism" was involved.
+
+Sources: Al Jazeera, "Iran war live: Tehran pledges 'painful revenge' after deadly strike in Iraq", 22 December 2026; Democracy Now, "Headlines for December 22, 2026", 22 December 2026 (citing the Associated Press and The New York Times); Khaleej Times, US-Israel-Iran war live updates, 22 December 2026; Kyiv Independent, "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays", 14 December 2026; Kyiv Independent, "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense", 22 December 2026; Reuters via Sharjah 24, "Latest landslide in southern Peru kills at least 23 people", 22 December 2026; Gulf News (AFP), "Gaza infant deaths from cold rise to four this winter", 20 December 2026; Radio Free Europe/Radio Liberty, "As Serbia Mourns Factory Blast Victims, EU Urges Probe Into Possible 'Terrorism'", 14 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 23 December: Mitchell named National deputy, Five Eyes AI cyber warning`,
+    summary: `Mark Mitchell has been elected unopposed as National's deputy leader while coalition talks continue into the holidays. New Zealand's cyber security chief says the Five Eyes warned the country to brace for AI-driven attacks.`,
+    body: `National's new deputy leader, a cyber security warning from the Five Eyes, a Supreme Court bail ruling and a dispute over moa bones lead today's New Zealand news.
+
+Mark Mitchell becomes National's deputy leader
+
+Whangaparāoa MP Mark Mitchell was elected unopposed as deputy leader of the National Party at a caucus meeting in Wellington on Tuesday, 1News and interest.co.nz reported. He replaces Nicola Willis, who did not return to Parliament at the November election. Prime Minister Christopher Luxon described Mitchell as "highly regarded across Parliament". Mitchell, a former police officer, entered Parliament in 2011 and is currently caretaker minister for emergency management and associate minister for national security.
+
+The appointment fills a gap at the top of the party while a new government is still being negotiated. According to 1News, National is working on three separate agreements, with ACT, NZ First and the Opportunity Party, and hopes of a deal before Christmas have faded. National's choice for Speaker had not been announced and could slip into the new year. Parliament must formally open before 14 January, although a government does not have to be formed by then.
+
+Five Eyes warned NZ to "brace for impact" from AI attacks
+
+The Five Eyes intelligence partners warned New Zealand's National Cyber Security Centre in April to "brace for impact" from the most advanced artificial intelligence models, the centre's head Catriona Robinson told RNZ, in a report republished by 1News. Robinson said the centre had expected a rise in attacks and planned for it, and that the main change was the speed and volume of attacks, most of which are opportunistic attempts to make money from stolen data.
+
+The comments come after a run of cyber attacks on retailers and other businesses, including the Woolworths breach. Luxon said the government had been monitoring the threat for months, and Mitchell, as associate national security minister, pointed to extra cyber security funding and a new coordination unit in the Prime Minister's department. He also said businesses and individuals should take some responsibility for their own security.
+
+Supreme Court grants bail in Dunedin bus hub case
+
+The Supreme Court has granted bail to the teenager convicted of the manslaughter of 16-year-old Enere McLaren-Taana at a Dunedin bus hub in May 2024, RNZ reported in a story published by 1News on 22 December. The teen, who has name suppression, was acquitted of murder and is appealing his conviction and sentence, which the Court of Appeal reduced in May to two years and seven months.
+
+The court has reserved its decision and said it could not deliver judgment before its vacation. It granted bail because of concern that the delay risked the appeal "being rendered nugatory", meaning a successful appeal could come too late to matter. Conditions include a 24-hour supervised curfew, a social media ban and no contact with the victim's family. The Crown has argued the appeal should be dismissed.
+
+Ministry says moa bone exported without approval
+
+The Ministry for Culture and Heritage says US biotech firm Colossal Biosciences never applied for permission to export fossilised moa bone material, 1News reported, citing RNZ. Colossal says it plans to use genetic engineering to recreate the extinct bird. The ministry says such fossils may be protected New Zealand objects that need export approval, and that it may assess items after the fact and could seek their return.
+
+Colossal did not respond to RNZ's questions before deadline, and has not been charged with any wrongdoing. The Ngāi Tahu Research Centre, which the company says is a partner, said it had no involvement in or knowledge of any fossil export. The case raises questions about how New Zealand protects taonga and scientific material that leaves the country.
+
+Arrest after Christchurch firearms incident
+
+Police arrested a person after a firearms incident in the Christchurch suburb of Bryndwr at about 2.15am on Wednesday, 1News reported. No one was hurt. Police believe it is linked to an assault in Dallington on Sunday night that left a man in hospital in a critical condition. Detective Inspector Craig Farrant called the behaviour "completely unacceptable" and asked residents not to touch unfamiliar items on their properties, but to call police instead.
+
+Sources: 1News, "Mark Mitchell elected unopposed as National's new deputy leader", 22 December 2026; interest.co.nz (Anna Whyte), "Mark Mitchell named as National's new deputy leader", 22 December 2026; 1News (RNZ, Anya Fielding), "Five Eyes warned NZ to 'brace for impact' from AI cyber threats", 23 December 2026; 1News (RNZ), "Dunedin bus hub killer granted bail", 22 December 2026; 1News, "Moa de-extinction: Ministry says US firm never sought export approval", 23 December 2026; 1News, "Arrest as gun incident believed linked to critical Christchurch assault", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-23-december-2026',
+    publishedAt: '2026-12-22T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 23 December: Cyber attacks blamed on criminal gangs, duress alarms for all federal MPs`,
+    summary: `National cabinet was told offshore criminal syndicates, not foreign states, are behind the wave of cyber attacks. The federal government will give every MP and senator a duress alarm and home security after the alleged attack on Helen Haines.`,
+    body: `Leaders' response to the wave of cyber attacks, new security measures for federal politicians and a shake-up of the opposition frontbench lead today's Australian news.
+
+National cabinet: criminals, not foreign states, behind the hacks
+
+Australia's leaders held an emergency online national cabinet meeting on Tuesday about the cyber attacks that have hit more than 50 major businesses, including Woolworths and Australia Post, the ABC reported. Abigail Bradshaw, head of the Australian Signals Directorate, told leaders the attacks appear to be the work of offshore criminal syndicates motivated by money, not foreign governments, according to the ABC and SBS. She also said the banks had not been hacked. The ABC reported that the directorate has received 1,089 domestic incident reports since 1 July, up from 639 over the same period last year.
+
+Leaders agreed to urge people to keep their software up to date, strengthen account security and avoid buying more than they need at supermarkets, to ease pressure on supply chains. Prime Minister Anthony Albanese asked people to "shop as you normally would, buy what you need", the ABC reported. Home Affairs Minister Tony Burke warned that stolen data could be used in a second wave of scams, including fake AI-generated voices, and said Australians need "the human firewall as well", SBS reported. People are being urged to check unexpected requests by calling a trusted number.
+
+Duress alarms and home security for all federal MPs
+
+The federal government has agreed in principle to all 12 recommendations of a fast-tracked safety review ordered after independent MP Helen Haines was struck by a car outside her Wangaratta office in October, the ABC reported. Every MP and senator will be offered a GPS-enabled personal duress alarm linked to triple zero, along with funded home security and an audit of electorate offices, according to the ABC and The Sydney Morning Herald. The Herald reported that the Australian Federal Police received 785 security reports about federal politicians in the first six months of this year.
+
+Special Minister of State Don Farrell said "Australians deserve a strong democracy", the Herald reported. The cost has not been released but was included in the mid-year budget update. A 43-year-old man has been charged over the incident and is due in court in February; the charges have not been tested.
+
+Taylor reshuffles frontbench, creates AI role
+
+Opposition Leader Angus Taylor has made Western Australian MP Andrew Hastie shadow minister for home affairs and cyber security, and created a new shadow portfolio for artificial intelligence, to be held by Victorian MP Aaron Violi, the ABC reported. The changes follow the departure from parliament of former home affairs spokesman Jonathon Duniam and senator Leah Blyth's move to One Nation. Mr Taylor said the changes "make cybersecurity and artificial intelligence a clear priority", according to the ABC. SBS reported that he linked the reshuffle to the growing threat of cyber attacks.
+
+Greens leader stands by post criticised by royal commission
+
+Greens leader David Shoebridge has defended a social media post about a $124 million security grant to the Executive Council of Australian Jewry, after the royal commission into antisemitism described the claim in it as malicious and wrong, the ABC reported. The commission's report, handed down on Friday, did not name him, but J-Wire reported that the council identified him as the author on Monday. Commissioner Virginia Bell found the grant's terms limited the money to physical security measures. Senator Shoebridge told ABC Radio National his post was about funding given to one organisation without a tender, and said the commission had not contacted his office. "We should always be careful in how we respond on social media," he said.
+
+Victoria's crime bills face an upper house test
+
+Victoria's new Coalition government is trying to pass six bills before Christmas, including a "one strike" bail rule, an expanded "Adult Crime, Adult Time" law, stronger police move-on powers at protests and a repeal of the emergency services levy, AAP reported via The Nightly. The government needs support from Labor, the Greens or One Nation in the upper house. One Nation has said the bail changes are too weak and the Greens oppose them, so the bail bill may not pass in its current form, according to AAP. Premier Jess Wilson's office said the laws would help Victorians "feel safe in their home, at work and in their community". Parliament may sit until Christmas Eve.
+
+Sources: ABC (Holly Tregenza and Courtney Gould), "Criminals, not foreign actors, responsible for cyber attacks", 22 December 2026; SBS News (Jack Revell), "Who's behind Australia's cyber attacks? New details emerge amid warning of second wave", 22 December 2026; ABC (Clare Armstrong), "Security overhaul for federal MPs fast-tracked following alleged attack on Helen Haines", 23 December 2026; The Sydney Morning Herald (Nick Newling), "Triple Zero alarms, home security upgrades rolled out for all politicians after Haines alleged attack", 22 December 2026; ABC (Courtney Gould), "Angus Taylor unveils shadow cabinet shake-up with new AI portfolio", 22 December 2026; SBS News (Kerrin Thomas), "Bushfire warnings issued for Australia's southeast", 22 December 2026; ABC (Joshua Boscaini), "Greens leader defends 'malicious and wrong' social media post on Jewish security funding", 22 December 2026; J-Wire, "ECAJ singles out Greens leader over 'malicious and wrong' funding claim", 21 December 2026; The Nightly / AAP (William Ton), "Vic Premier Jess Wilson's new government faces battle to pass laws before Christmas shutdown", 23 December 2026; Premier of Victoria, "Wilson Government delivers on commitment to get tough on crime", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-23-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'act-public-service-overhaul-19-departments-wrong-price-for-a-coalition-deal-2026',
     publishedAt: '2026-12-21T21:30:00.000Z',
     category: 'editorial-view',
