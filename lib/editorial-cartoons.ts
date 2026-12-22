@@ -11,6 +11,15 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    "date": "22 December 2026",
+    "image": "/editorial-cartoons/2026-12-22-four-seasons.jpg",
+    "alt": "Black-and-white satire: a child brings both a sunhat and a scarf to Melbourne’s Christmas Wonderland.",
+    "headline": "Mum said pack for all four seasons",
+    "summary": "Melbourne’s Christmas Wonderland scheduled a 21 December session at Caulfield Racecourse. The cartoon imagines a family packing for Christmas in Melbourne: sunscreen, a sunhat and a scarf, just in case.",
+    "sourceUrl": "https://www.melbourneschristmaswonderland.com.au/datesandtimes",
+    "sourceLabel": "Melbourne’s Christmas Wonderland — official programme, 21 December 2026"
+  },
+  {
     date: '22 December 2026',
     image: '/editorial-cartoons/2026-12-22-nans-cone.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a country-town main street just reopened after months of roadworks, days before Christmas. Old shopfronts with verandahs — a bakery, newsagency, café and chemist — are hung with tinsel and bunting, and the freshly sealed road has 40 painted on it beside a new 40 area sign. A fictional roadworker in a hard hat, hi-vis vest, shorts and boots stands by a ute loaded with stacked traffic cones and reaches for one more, saying: Right, that’s the last cone, love. A fictional grandmother in glasses, pearls and a cardigan sits in a folding chair on the footpath with a cup of tea, her arm around a traffic cone decorated with tinsel, baubles and a star like a Christmas tree, and replies: It’s our tree now, dear. You can have it back in March. Her small dog sits beside her. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Nine months of roadworks. Nan’s grown attached to the cones.',
