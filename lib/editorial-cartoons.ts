@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '23 December 2026',
+    image: '/editorial-cartoons/2026-12-23-either-direction.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon in a suburban Australian kitchen a few days before Christmas. A fictional girl with pigtails and a striped T-shirt sits at the kitchen table writing a letter to Santa beside a glass of milk, a plate of biscuits and a carrot, while her dog sits under the table eyeing the biscuits. She says: Dear Santa, depending on what’s under the tree, I’m ready to adjust my behaviour in either direction. Her fictional dad, in a Santa hat, reading glasses, a holly-print shirt, cargo shorts and thongs, holds a mug and a newspaper headlined Rates could go either way, and says: She’s been reading the RBA minutes again. Behind them are a decorated Christmas tree with presents, a window looking out on a gum tree, kitchen cupboards, a kettle, a covered pavlova and a fridge with a December calendar with the 25th circled. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The RBA says 2027 could go either way. So could the nice list.',
+    headline: 'The RBA says 2027 could go either way. So could the nice list',
+    summary:
+      'ABC News reported on 22 December that the minutes of the Reserve Bank’s December board meeting pointed to a challenging policy environment in 2027, with the board ready to adjust interest rates in either direction. The cartoon imagines one young letter-writer who has picked up the same flexible approach for Santa.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828',
+    sourceLabel: 'ABC News — RBA minutes flag a challenging 2027, with rates able to move either way',
+    question: 'What are you hoping 2027 brings for your household budget? Tell us below.',
+  },
+  {
     "date": "22 December 2026",
     "image": "/editorial-cartoons/2026-12-22-four-seasons.jpg",
     "alt": "Black-and-white satire: a child brings both a sunhat and a scarf to Melbourne’s Christmas Wonderland.",
