@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '24 December 2026',
+    image: '/editorial-cartoons/2026-12-24-full-price.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon on a shopping street on Christmas Eve, under a verandah hung with tinsel and baubles. In the window of a toy shop called The Toy Box, a teddy bear, a rocking horse, alphabet blocks and a toy train are all tagged 50% off, with stickers reading Everything 50% off and Shop late, pay less! A fictional shop assistant in an apron stands on a step ladder taping up a banner that says Boxing Day Sale — Now On! and says over her shoulder: Sorry, love — Boxing Day started early this year. On the footpath, Santa Claus stands with a bulging sack of presents over his shoulder and a long receipt marked Total trailing to the ground, eyes wide in shock, and says: Hang on… I paid full price for the whole sack? Next door is the Gum Leaf Café with a chalkboard advertising a Boxing Day brunch sale, an outdoor table and a seagull perched on a rubbish bin. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Boxing Day beat Christmas this year. Santa paid full price.',
+    headline: 'Boxing Day beat Christmas this year. Santa paid full price',
+    summary:
+      'ABC News reported on 24 December that Boxing Day spending is tipped to reach a record $1.64 billion, though growth is running below inflation, and that many retailers had already started their Boxing Day discounts before Christmas. The cartoon imagines the one shopper who did all his buying early and at full price.',
+    sourceUrl: 'https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444',
+    sourceLabel: 'ABC News — Record Boxing Day spending tipped, with many sales already running before Christmas',
+    question: 'Are you a Boxing Day sales shopper, or do you stay well away? Tell us below.',
+  },
+  {
     date: '23 December 2026',
     image: '/editorial-cartoons/2026-12-23-either-direction.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon in a suburban Australian kitchen a few days before Christmas. A fictional girl with pigtails and a striped T-shirt sits at the kitchen table writing a letter to Santa beside a glass of milk, a plate of biscuits and a carrot, while her dog sits under the table eyeing the biscuits. She says: Dear Santa, depending on what’s under the tree, I’m ready to adjust my behaviour in either direction. Her fictional dad, in a Santa hat, reading glasses, a holly-print shirt, cargo shorts and thongs, holds a mug and a newspaper headlined Rates could go either way, and says: She’s been reading the RBA minutes again. Behind them are a decorated Christmas tree with presents, a window looking out on a gum tree, kitchen cupboards, a kettle, a covered pavlova and a fridge with a December calendar with the 25th circled. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says The RBA says 2027 could go either way. So could the nice list.',
