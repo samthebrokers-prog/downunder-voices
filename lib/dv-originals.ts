@@ -31,6 +31,422 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'nz-unemployment-174000-out-of-work-jobs-must-be-first-test-next-government-2026',
+    publishedAt: '2026-12-23T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 174,000 out of work and interest rates going up. Jobs must be the first test for whoever governs New Zealand`,
+    summary: `Unemployment is at its highest level in more than a decade, wages are falling behind prices and the Reserve Bank says more rate rises are likely. As coalition negotiators go home for Christmas with no deal, Labour, and the Opportunity Party's ideas on tax and income support, point to a better plan than waiting for the jobs market to fix itself.`,
+    body: `Coalition negotiators have gone home for Christmas. Stuff reported on Christmas Eve that there was still no update from National leader Christopher Luxon, more than six weeks after the 7 November election. The politicians will be back in the new year. For a growing number of New Zealand families, though, there is no holiday from the problem that should sit at the top of every negotiating table: there are not enough jobs, and the ones people have are not keeping up with the cost of living.
+
+The numbers are stark. Stats NZ figures reported by interest.co.nz in November showed the unemployment rate rose to 5.7 per cent in the September quarter. That is 174,000 people looking for work and unable to find it, the highest rate since 2015. Underutilisation, which also counts people who want more hours, reached 13.8 per cent, or 438,000 people. For Māori it was 22.3 per cent and for Pacific people 21.2 per cent. One in seven young people aged 15 to 24 was not in employment, education or training.
+
+Wages are not saving anyone either. Annual wage growth was 2.1 per cent, interest.co.nz reported, while consumer prices rose 3.7 per cent. In plain terms, the typical worker went backwards over the year.
+
+The squeeze is getting tighter
+
+On 9 December the Reserve Bank lifted the official cash rate by a quarter of a percentage point to 3 per cent. Its Monetary Policy Statement, published on 16 December, said it was the third increase since the Middle East conflict disrupted global energy markets. The bank expects annual inflation to rise to 4.3 per cent in the December quarter before easing next year. It said "further increases in the OCR are likely to be required", and its projections show the rate rising to about 3.5 per cent.
+
+The same statement projects unemployment staying above 5 per cent until early 2029. Read that again. The central bank's own forecast is for more than three more years of high joblessness, while mortgage holders pay more each month.
+
+The Reserve Bank has a job to do on inflation, and much of the fuel shock started overseas. But that is exactly why the government's choices matter so much. When monetary policy has to lean against inflation, it is fiscal policy and the government's own spending decisions that decide whether people who lose work get a hand back into it or are simply left to wait.
+
+Economists are not promising a quick turnaround. Kiwibank economists Alexandra Turcu and Elliott Lowe told interest.co.nz that hours worked fell 1.6 per cent in the quarter as businesses cut costs. "We expect the peak in unemployment is still ahead," they said.
+
+Labour's warning was right
+
+Labour spent the campaign warning that this was coming. On the day the September figures came out, Labour finance spokesperson Barbara Edmonds said in a statement that unemployment had been 3.9 per cent when Labour left office and that 51,000 more people were out of work since National took office. She pointed to job losses in construction and the public service. "Three years of Christopher Luxon's leadership and he's made everything worse," she said.
+
+You do not have to accept every line of a campaign press release to see the point. Cutting public sector jobs and slowing public building projects at the same time as the private economy was weakening was always going to push unemployment up. That is not an accident of the global economy. It was a choice.
+
+Chris Hipkins has said Labour won the most party votes in November, according to Stuff. Whether or not Labour leads the next government, its argument that the economy needs active support, not just spending cuts, deserves a central place in the coming term.
+
+What a jobs-first plan would look like
+
+First, keep the pipeline of public building moving. Hospitals, schools, state housing and transport projects that are already designed should not be paused while 174,000 people are looking for work. Every stalled project means builders, engineers and apprentices leaving the industry, or leaving for Australia.
+
+Second, protect young people from scarring. A 14.1 per cent NEET rate means tens of thousands of young New Zealanders at risk of starting adult life without a foothold. Paid apprenticeships, training places and wage subsidies for first jobs cost far less than a decade of lost earnings and higher benefit spending.
+
+Third, take the Opportunity Party's tax ideas seriously. Opportunity leader Qiulae Wong told interest.co.nz in July that her party wanted to broaden the tax base and shift some of the tax burden onto property, describing it as a tax switch: a land tax, offset for many people by a citizens' income. The Opportunity Party is now at the centre of coalition talks, because, as RNZ reported in December, National, ACT and New Zealand First need its support to form a government. A guaranteed basic income for every adult, paid for by taxing land rather than work, would give people who lose their jobs a floor to stand on and reward work rather than property speculation.
+
+Wong has also said her party would not join a government only to "just be there for the votes". That is the right instinct. If Opportunity backs a National-led government, it should insist on real movement on tax fairness and income support, not a token review.
+
+Fourth, measure success by people in work, not just by a balanced spreadsheet. A government that hits a deficit target while unemployment sits near 6 per cent has not succeeded.
+
+The government's case
+
+National's position is that the job market is close to turning. National's Nicola Willis said in November that she expected unemployment to fall in the coming months, interest.co.nz reported. The government argues that controlling spending helps bring down inflation and therefore interest rates, and that the fuel price shock from the Middle East conflict is outside New Zealand's control. Those are fair points about the forces at work. But the Reserve Bank's own forecasts do not show unemployment falling below 5 per cent until 2029, and waiting for the world economy to improve is not a plan.
+
+Do not let the limbo become an excuse
+
+The coalition talks have dragged on for weeks. Every week without a government is another week in which no one is answerable for the jobs crisis. When negotiators return in January, the first question for every party should be simple: what will you do for the 174,000?
+
+Labour has made its case. Opportunity has ideas on tax and income that could make a real difference. National needs to show that it has learned something from an election in which voters clearly did not hand it a mandate to carry on as before. New Zealanders who are out of work this Christmas deserve more than a promise that things will improve by themselves.
+
+This is an opinion column.
+
+Sources: Stuff (Glenn McConnell), "Government negotiators go home for Christmas, leaving Christopher Luxon alone", 24 December 2026; interest.co.nz (Mandy Te and Anna Whyte), "New Zealand's jobless rate increased to 5.7% in the September quarter", 4 November 2026; interest.co.nz (Mandy Te), "There's no guarantee September quarter 5.7% unemployment rate is the peak, Kiwibank economists say", 5 November 2026; Reserve Bank of New Zealand, Monetary Policy Statement December 2026, 16 December 2026; New Zealand Labour Party (Barbara Edmonds), "Luxon's failed record laid bare", 4 November 2026; Stuff, "Hipkins not convinced Labour lost the election", 15 December 2026; interest.co.nz (Mandy Te and Anna Whyte), interview with Opportunity leader Qiulae Wong, 30 July 2026; RNZ (Jo Moir and Lauren Crimp) via Otago Daily Times, "Big step forward for coalition talks", 10 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nz-unemployment-174000-out-of-work-jobs-must-be-first-test-next-government-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'pegasus-golf-course-second-fast-track-bid-communities-need-a-real-say-2026',
+    publishedAt: '2026-12-23T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 16,000 signatures, a ministerial no, and now a second fast-track bid before Christmas. Communities need a real say`,
+    summary: `A developer is again seeking to use fast-track to turn the Pegasus golf course into about 1,000 homes, months after the Infrastructure Minister declined the first attempt. The case shows why Labour was right to warn that the fast-track law locks communities out, and why the next Parliament should rebalance it.`,
+    body: `In August, residents of Pegasus in North Canterbury thought they had won. Infrastructure Minister Chris Bishop declined to refer developer Wolfbrook's plan to replace the town's 18-hole golf course with about 1,000 homes to the fast-track process. More than 16,000 people had signed a petition against it.
+
+Four months later, the fight is back. 1News reported on 23 December that Waimakariri mayor Dan Gordon said Wolfbrook intends to make another bid through fast-track to rezone the land. Local National MP Matt Doocey, who opposes the plan, said residents have only twenty days to respond. "How is forcing this on families days before Christmas, with only twenty days to respond, both thoughtful and respectful?" he asked.
+
+It is a fair question, and it goes to the heart of what is wrong with the fast-track law.
+
+How we got here
+
+RNZ reported in June that Wolfbrook bought the 77-hectare course in a mortgagee sale after the previous owner went into liquidation. The land is zoned for a golf course, not housing. Rather than go through the district plan, where residents, the council and iwi all have a voice, the developer looked to fast-track.
+
+The Fast-track Approvals Act was passed by the National-led government to speed up projects considered regionally or nationally significant. When it passed, the NZ Herald reported that ministers had selected 149 projects for the law, including 58 housing or land developments. Labour opposed it. Its environment spokesperson Rachel Brooking said it was bad news for the environment, and Labour said the law "locks communities out of decision-making."
+
+Pegasus shows that warning was not hysteria. A law designed for nationally significant infrastructure is being used to try to override a local zoning decision on a golf course that thousands of residents want to keep.
+
+The council is not against growth
+
+This is not a story of nimbys blocking housing. Waimakariri District Council said in August that it is not opposed to growth and that its district plan has capacity for up to 17,000 new homes over 30 years. It supports fast-track for complex projects such as the Woodend Bypass. What it objects to is fast-track being used for large residential developments that ignore locally developed plans.
+
+Nor is Pegasus the only case. Chris Lynch Media reported in August that the proposed Ōhoka development, about 879 lots on rural land that the council had already rejected through the normal process, remains before a fast-track expert panel, with a decision not expected until March. When a project can be turned down locally and then try again through a back door, ordinary people are left fighting the same battle over and over.
+
+Labour MP Dan Rosewarne credited the Pegasus Residents Group and the petition signers when the first bid was declined. "This is a significant win for the community," he said. That win should not be undone by persistence and a Christmas deadline.
+
+What should change
+
+The answer is not to scrap every faster consent process. New Zealand does need to build more homes and infrastructure. But the next Parliament should tighten the law so that fast-track is reserved for genuinely significant projects, not for overturning local zoning decisions on land that a district plan has already set aside.
+
+At minimum, a developer whose referral is declined should have to wait a reasonable period before applying again. Communities should get a fair response time, not twenty days over the holidays. And councils that already have plenty of planned housing capacity should be able to say so with weight.
+
+The Greens have gone further, pledging before the election to revoke fast-track consents for coal, hard-rock gold and seabed mining projects, RNZ reported. Labour has been more cautious about revoking consents already granted. Both parties are right that the balance has tipped too far towards ministers and developers.
+
+The government's case
+
+Chris Bishop declined the first Pegasus referral, which shows the system can say no, and National MP Doocey has said fast-track is not a rubber stamp. Supporters of the law argue that the old consenting system was too slow and too costly, that it held back housing and energy projects, and that expert panels can still refuse or attach conditions. Those are reasonable arguments for speeding up approvals. They are not arguments for making a community fight the same proposal twice in one year.
+
+Pegasus residents should be able to enjoy Christmas without worrying about a deadline set by a developer. The next government should make sure no other town has to.
+
+This is an opinion column.
+
+Sources: 1News, "'Contempt': Pegasus housing battle reignites days before Christmas", 23 December 2026; RNZ (Keiller MacDuff) via Otago Daily Times, "Township hopes to buy back golf course", 2 June 2026; Waimakariri District Council, "Pegasus Golf Course declined fast-track", 19 August 2026; Chris Lynch Media, "Pegasus victory puts Ōhoka fast track battle firmly in spotlight", 21 August 2026; NZ Herald, "Fast-track Approvals Bill passes final reading in Parliament", December 2024; RNZ, "Greens pledge to revoke fast-track consents for coal, hard-rock gold, seabed mining projects", 17 November 2025.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/pegasus-golf-course-second-fast-track-bid-communities-need-a-real-say-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'victoria-treaty-repeal-premier-wilson-should-listen-not-tear-it-up-2026',
+    publishedAt: '2026-12-23T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Tens of thousands rallied for Victoria's Treaty. Premier Wilson should listen before she tears it up`,
+    summary: `Victoria's new Coalition government plans to repeal the state's Treaty with First Peoples early in 2027, saying it will save more than $1 billion. New modelling suggests the Treaty's benefits outweigh its costs, and a visiting delegation from New Zealand's Waikato-Tainui shows what decades of treaty settlement can build.`,
+    body: `On Premier Jess Wilson's first sitting day, thousands of Victorians gathered outside Parliament House in Melbourne. Police estimated about 17,500 people, the ABC reported, while organisers said the crowd was far larger. They came with one message: do not repeal the Treaty.
+
+Two days later, a senior delegation from Waikato-Tainui, one of New Zealand's largest iwi, was in Victoria to meet the Indigenous bodies behind the state's treaty process. "Our values are the same, and now is the time for us to stand together," Waikato-Tainui's Tuku Morgan told 1News.
+
+The new government should pay attention to both.
+
+What is at stake
+
+The Treaty was signed by the previous Labor government after years of negotiation. According to the ABC, it created Gellung Warl, a permanent body controlled by the elected First Peoples' Assembly, which advises government and can question ministers. It has no veto over laws. That point matters, because opponents have often painted the Treaty as handing power away. It does not. It gives Aboriginal Victorians a formal, ongoing voice in decisions that affect them.
+
+Premier Wilson has promised to repeal it within her first 100 days, 1News reported, with legislation expected in early 2027. She says repeal will save more than $1 billion over the next decade and that a new standalone department, First Nations Victoria, will deliver greater accountability, stronger leadership and economic empowerment.
+
+The economics do not support repeal
+
+Cost is the government's main argument, so it is worth testing. According to 1News, an analysis by Mandala estimated the Treaty would deliver about $2.3 billion in benefits over a decade, roughly two and a half times its costs. Even if those estimates prove generous, they suggest that tearing up the Treaty to save money could end up costing more, in poorer health, education and economic outcomes that governments then pay for in other ways.
+
+New Zealand's experience offers a lesson here. Waikato-Tainui's visit was about sharing four decades of economic development after its treaty settlement, 1News reported, including investments in commercial property, infrastructure and natural resources. A treaty is not just a symbol. Done well, it creates institutions that can plan, invest and hold governments to account over the long term.
+
+Breaking promises has a price
+
+The ABC reported that an independent Treaty Authority warned the incoming government that repealing the agreement would breach its own Treaty laws. Governments change, but agreements made in good faith by the state should not be thrown out at the first change of government. If they are, why would anyone, Indigenous or not, trust the state's word next time?
+
+Aunty Jill Gallagher put it simply at the rally. "Victorians voted for change — not to repeal Treaty," she said, according to the ABC. Wilson won an election. That is not the same as a mandate to undo every reform her predecessors made, especially one built on years of negotiation with Aboriginal communities.
+
+A better path
+
+If the Premier has concerns about accountability, she can fix them inside the Treaty framework. Set clear targets. Publish independent reports on what Gellung Warl and the Treaty bodies are achieving. Fund the outcomes that work and change what does not. That would show strength and confidence, not a rush to scrap something because the previous government built it.
+
+Labor, which signed the Treaty, and the Greens, whose leader Ellen Sandell joined the rally, should keep making that case in Parliament and in the community.
+
+The government's case
+
+The Wilson government argues that the Treaty bodies add cost and bureaucracy without guaranteed results, and that a single department answerable to ministers will be more accountable and better focused on economic opportunity for Aboriginal Victorians. The ABC noted that the Treaty had bipartisan support until the then opposition withdrew support in 2024, and One Nation campaigned on repeal. Those views are held sincerely by many voters, and the government is entitled to argue them. But it should weigh them against the evidence on benefits and against the damage done when the state walks away from its own agreements.
+
+Seventeen thousand people, and a delegation from across the Tasman, are asking the Premier to pause. She should.
+
+This is an opinion column.
+
+Sources: ABC News (Kate Ashton), "Thousands rally in support of Victoria's historic Treaty on Premier Jess Wilson's first sitting day", 21 December 2026; 1News, "'Same values': Iwi meets with Australian treaty groups", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/victoria-treaty-repeal-premier-wilson-should-listen-not-tear-it-up-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 24 December: Cummins and Hazlewood face make-or-break MCG session, Steve Smith's pay rise in Pakistan`,
+    summary: `Australia's two senior fast bowlers have one last session to prove they are fit for the Boxing Day Test against New Zealand. Steve Smith has been retained by the Multan Sultans on a reported A$1.1 million a season, and Ballarat will host a Pacific club football tournament.`,
+    body: `A crunch fitness test on Christmas Eve, a big Pakistan Super League deal for an Australian great and a Pacific football tournament heading to regional Victoria lead today's sport.
+
+Cummins and Hazlewood's last chance to prove fitness
+
+Captain Pat Cummins and fast bowler Josh Hazlewood face what AAP described as a "defining training session" at the MCG today to show they are ready for the third Test against New Zealand, which starts on Boxing Day. The pair, who have 643 Test wickets between them, bowled at the Junction Oval on Tuesday and pulled up well on Wednesday, AAP reported. If they handle the higher intensity today, they are likely to be named.
+
+Australia trail the four-Test series 1-0 after New Zealand won the second Test in Adelaide by 77 runs, according to the ABC, and AAP noted Australia are trying to avoid losing the Trans-Tasman Trophy for the first time in 33 years. Mitchell Starc is out with a hamstring injury. Opener Matt Renshaw is struggling with a hamstring problem, and AAP said Jake Weatherald would be likely to partner Travis Head if Renshaw is ruled out. Wicketkeeper Alex Carey has a fractured ring finger, but coach Andrew McDonald is hopeful he will play. Selectors are also weighing up off-spinner Todd Murphy after Mitchell Swepson's 3-186 in Adelaide.
+
+Steve Smith retained by Multan Sultans
+
+Pakistan Super League franchise Multan Sultans have kept Steve Smith ahead of the 2027 season, the ABC reported, carrying a Reuters story. Citing ESPNcricinfo, the report said his base salary will rise to about US$700,000 (about A$1.1 million) a season, up from US$505,000 last year. Smith, 37, scored 380 runs in 11 matches for the Sultans last season. "Steve plays a leadership role in the dressing room," the franchise said. The PSL season begins on 18 March, and the deal shows how valuable experienced Australian players remain on the global T20 circuit even late in their careers.
+
+Titans boss backs Harry Grant to deliver a premiership
+
+Gold Coast Titans chief executive Steve Mitchell says recruit Harry Grant could be the key to the club's first NRL premiership, the ABC reported. The Titans have signed the 28-year-old hooker from Melbourne Storm on a four-year deal starting in 2028. Grant has not yet won a premiership, but Mitchell believes he can do it under coach Josh Hannay. "He's a competitor, he wants to win," Mitchell said. The signing is a statement of intent from a club that has long struggled to turn its large local market into success on the field.
+
+Ballarat to host Pacific club football tournament
+
+Ballarat will host a FIFA-backed international club football tournament next February, the ABC reported. Eight Pacific clubs will play 12 matches over six days as part of the second round of the Oceania Football Confederation competition. It will be the first time all eight teams have competed in one location, with games at the redeveloped Eureka Stadium and the Ballarat Regional Soccer Facility. For Pacific communities in Victoria, it is a rare chance to see their home clubs play nearby, and for Ballarat it means visitors and international exposure during the off-season.
+
+Sources: AAP (Oliver Caffrey) via Yahoo News Australia, "Star quicks aim to prove their fitness for MCG Test", 23 December 2026; ABC News (AAP/ABC), "Australia captain Pat Cummins hoping to play Boxing Day Test against New Zealand at MCG", 22 December 2026; ABC News (Reuters), "Steve Smith signs new deal with Multan Sultans in Pakistan Super League", 24 December 2026; ABC News, "Gold Coast local news briefing", 23 December 2026; ABC News, "Ballarat and South West Victoria local news briefing", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 24 December: Christchurch could match its December heat record, grassfires near Ballarat`,
+    summary: `Christchurch is forecast to reach 36C on Christmas Eve, equalling its December record, while grassfires forced evacuation alerts south of Ballarat. Australia faces a mixed Christmas, and a Victorian country town has recorded the country's biggest jump in new residents.`,
+    body: `Extreme heat in the South Island, fires in western Victoria, a very mixed Christmas forecast across Australia and a population boom in a goldfields town lead today's community news.
+
+Christchurch braces for a record-equalling scorcher
+
+Christchurch could hit 36C on Christmas Eve, matching the city's December record set on 21 December 2015, 1News reported. Records go back to 1954. Ashburton was forecast to reach 34C, Blenheim 32C and Oamaru 29C, with Gisborne on 31C in the North Island. Forecasters said the heat was being driven by clear skies and a strengthening northwesterly wind that warms as it comes down the eastern side of the Southern Alps. "We could potentially even see record-breaking temperatures on Christmas Eve," a forecaster told 1News. MetService expected to issue heat alerts for Blenheim, Christchurch and Ashburton, and people were urged to stay hydrated, seek shade and check on older neighbours, pets and livestock.
+
+Grassfires prompt evacuation alerts south of Ballarat
+
+Two grassfires at Dereel, south of Ballarat, prompted evacuation alerts for nearby communities, the ABC reported. The warning was later downgraded from evacuate immediately to watch and act, and residents of Berringa, Corindhap, Dereel, Enfield, Grenville and Mount Mercer were urged to stay close to shelter. The State Control Centre said property losses were likely, but it was not yet clear whether they included homes or only sheds and outbuildings. The fires came after a week of heatwave warnings across Victoria and Tasmania.
+
+A very mixed Christmas across Australia
+
+Australians face a patchwork Christmas, according to The Nightly. Perth was forecast to be the hottest capital on Christmas Day at 34C after a 38C Christmas Eve, while Melbourne was expected to reach just 22C after 41C earlier in the week. Hobart was forecast to drop to 21C, Canberra 21C, Brisbane 29C and Sydney 23C with up to 20mm of rain. Authorities warned some areas were facing their worst fire danger in years, and heatwave warnings had been issued for parts of Victoria and many parts of Tasmania. For families travelling or hosting outdoor lunches, the advice is to check local warnings before setting out.
+
+Maryborough records the biggest jump in new residents
+
+Maryborough in central Victoria has recorded the biggest increase in people moving to an Australian region, according to new Regional Australia Institute figures reported by the ABC. Net migration to the Central Goldfields area rose by more than 300 per cent in the past year. By contrast, the gain in new residents fell by almost a third in Ballarat and by 27 per cent in Bendigo. The shift suggests people priced out of larger centres are looking further afield, which brings new life to smaller towns but also puts pressure on local housing, schools and health services.
+
+Sources: 1News (James Ball), "Christchurch could match December record with 36C Christmas Eve scorcher", 23 December 2026; ABC News, "Ballarat and South West Victoria local news briefing", 23 December 2026; The Nightly (Katherine Kraayvanger), "Christmas weather in Australia: Rain on East Coast, sweltering conditions in WA in mixed bag across country", updated 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 24 December: Neurosurgeon worked for months without a practising certificate, NT youth detention at record high`,
+    summary: `Health New Zealand says its processes failed to pick up that a Wellington Hospital neurosurgeon's practising certificate had lapsed. The Northern Territory has a record number of children in detention, and Victoria's new bail laws face a final pre-Christmas test.`,
+    body: `A failure in hospital checks in Wellington, record numbers of children locked up in the Northern Territory and a fight over Victoria's bail laws lead today's social issues news.
+
+Neurosurgeon worked without a current practising certificate
+
+A neurosurgeon worked at Wellington Hospital for months without a current practising certificate, 1News reported. His certificate expired in February, but the lapse was not discovered until 8 October. Health New Zealand had wrongly recorded a payment receipt as proof of renewal, so its systems showed he could keep working. He was removed as soon as the problem was found and has not practised since. 1News reported that the UK's medical tribunal service had also investigated him and removed him from the UK medical register in October.
+
+Health NZ has started an employment process and a clinical review of his surgical cases, and says all his patients have been contacted or attempts have been made to contact them. "It's clear our processes failed to identify that the practising certificate had not been renewed," National Chief Medical Officer Dame Helen Stokes-Lampard said. The case raises questions for patients about how well the health system checks the credentials of the specialists it employs.
+
+Record number of children in NT detention
+
+A record 87 children and young people were in detention in the Northern Territory at the end of November, the National Indigenous Times reported, an increase of almost 50 per cent in less than two months. When the Country Liberal Party was elected in 2024, the average was 31. Nearly all are on remand, meaning they have not been sentenced, and the vast majority are Aboriginal. The Office of the Children's Commissioner warned that "high numbers can affect the ability of detention centres to safely accommodate young people." With many of these children spending Christmas locked up, advocates say the figures show bail and remand settings are falling hardest on Aboriginal families.
+
+Victoria's bail laws face a Christmas Eve test
+
+Victoria's new Coalition government planned a snap final sitting of the lower house on Christmas Eve to pass its crime and tax laws, AAP reported. The centrepiece is the "Break Bail, Face Jail" bill, which would deny bail to people charged with any of 46 serious and violent offences if they were already on bail for one of those offences. The Greens have ruled out supporting it, and One Nation's Colleen Harkin says it is too weak. Liberty Victoria has expressed grave concern about the bill, pointing to already-full remand centres and prisons. The package also includes Aidan's Law on attacks on good Samaritans, and plans to repeal the emergency services tax and cut payroll tax. Premier Jess Wilson said One Nation's proposal was "just not reasonable - it's not practical."
+
+Disputes Tribunal privacy to be reviewed after Ellerslie killings
+
+The Ministry of Justice will independently review how New Zealand's Disputes Tribunal collects, handles and discloses personal information, 1News reported. The review follows the 2023 murders of an Ellerslie couple, after a police review found that the tribunal's disclosure of the victims' home address to one of the killers, in correspondence about an insurance dispute, was a "significant factor" in the planning of the crime. Ministry secretary Andrew Kibblewhite said physical addresses are no longer shared between parties, a change that took effect in April last year. Terms of reference are due in the new year, and the review will consider whether improvements should apply to other tribunals.
+
+Sources: 1News, "Neurosurgeon worked for months at hospital without practising certificate", 23 December 2026; National Indigenous Times (Dechlan Brennan), "NT youth detention numbers hit record high as commissioner raises alarm", 7 December 2026; AAP, "Christmas deadline nears for crime, tax reform promises", 23 December 2026; 1News, "Independent review of tribunal privacy after Ellerslie couple's killings", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 24 December: Scarborough ships its first LNG to Japan, Gulf shipping attacks hit wartime high`,
+    summary: `Woodside's Scarborough project has sent its first cargo of liquefied natural gas to Japan. Attacks on Gulf shipping have reached their highest intensity since the war began, while New Zealand's border staff face their busiest season.`,
+    body: `A milestone for Western Australian gas exports, a sharp rise in attacks on Gulf shipping and summer pressure at New Zealand's border lead today's trade and logistics news.
+
+Scarborough ships its first LNG cargo
+
+Woodside has shipped the first cargo from its Scarborough gas project to Japan, the ABC reported, with its shares closing 2.3 per cent higher on Wednesday. Gas is piped from a floating production unit about 375 kilometres off the Pilbara coast to the Pluto facilities onshore, according to the ABC. At full operation the project is expected to produce 8 million tonnes of LNG a year. Woodside's separate Browse proposal is still under state and federal environmental review. The first shipment matters for Australia's export earnings and for energy-hungry Asian buyers at a time when Middle East supplies are disrupted.
+
+Gulf shipping attacks reach their highest intensity
+
+Attacks on merchant ships in the Gulf have hit their highest intensity since the war began, gCaptain reported on 18 December, citing Orbital Risk Intelligence, with 14 ships struck over four days and seven hit on 16 December alone. Seatrade Maritime News reported that the International Maritime Organization's confirmed list stood at 169 incidents and 27 seafarer deaths since the conflict began on 28 February. The UK Maritime Trade Operations centre said traffic through the Strait of Hormuz remained about 80 per cent below pre-conflict levels. Orbital attributes the attacks to Iran, while UKMTO does not name those responsible. "Iran is attacking more often, across a wider area," an Orbital analyst wrote. For Australia and New Zealand, the disruption feeds through to fuel prices and freight costs. Brent crude spiked more than 3 per cent during Wednesday before easing to about US$93 a barrel, according to the ABC.
+
+Supply chains strain as Woolworths systems stay down
+
+The cyber attack on Woolworths, which hit its ordering, inventory and supply chain systems earlier this month, is pushing produce through other channels, the ABC reported. Sydney Markets said daily stock rose 40 per cent for Christmas, and vendors were handling 10 to 20 per cent more produce because of diverted stock. Coles said about 16 million cartons were being delivered to its stores between Monday and Christmas Day. "It's almost like a bus pulls in and takes everything," one independent retailer told the ABC.
+
+Busiest season at New Zealand's border
+
+Biosecurity New Zealand says summer is the busiest time of year for its officers, according to the December edition of its Border Space newsletter. Auckland Airport's busiest day was expected to bring about 21,500 arrivals needing checks. In October, arrivals rose to 620,464 from 588,616 a year earlier, with 6,386 risk items seized and 728 infringement notices issued. Officers found 19 live lesser Queensland fruit fly larvae in 172 grams of undeclared blackberries carried by one traveller at Auckland Airport. A single fruit fly incursion can shut exports from growing areas, so travellers are urged to declare all food.
+
+A detector dog for a tree-killing pest
+
+In Western Australia, a seven-year-old golden labrador named Dallas has become the first dog trained to sniff out the polyphagous shot-hole borer, the ABC reported. The beetle, first detected in Perth in 2021, attacks a wide range of trees. Dallas joins the state's biodiversity and conservation department, where an officer said the dog would be essential to future management of the pest.
+
+Sources: ABC News, "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened", 23 December 2026; ABC News, "Perth local news briefing", 23 December 2026; gCaptain (Mike Schuler), "Gulf shipping attacks reach wartime high", 18 December 2026; Seatrade Maritime News (Gary Howard), "Flurry of attacks may mark record day in Middle East conflict", 17 December 2026; ABC News (Declan Bowring and others), "Independent retailers experience Christmas sales boom amid Woolworths cyber attack", 23 December 2026; Ministry for Primary Industries, The Border Space newsletter, issue 71, December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 24 December: Coles gains $360 million from Woolworths' cyber outage, ASIC goes offline for the holidays`,
+    summary: `Coles estimates it picked up about $360 million in extra sales while Woolworths' online shopping has been down. ASIC and the ATO are taking some online services offline over the break, and New Zealand rural insurer FMG says client files were accessed in a cyber attack.`,
+    body: `The fallout from a string of cyber attacks dominates the business news this Christmas Eve, from supermarket sales to government websites and a major rural insurer.
+
+Coles wins as Woolworths' losses mount
+
+Coles estimates it gained about $360 million in extra supermarket sales between 8 and 22 December while its rival dealt with a cyber attack, the ABC reported. Woolworths' online shopping has been offline since 8 December and will stay down through Christmas and into 2027. Analyst Craig Woolford estimated Woolworths was losing close to $200 million in sales a week and could face a loss of up to $1.6 billion for the financial year if systems are back by the end of January. Coles withdrew its earlier guidance and now expects first-half earnings to be higher than a year ago, the ABC's business coverage reported, and its shares closed up almost 2 per cent. Independent butchers, growers and wholesalers in New South Wales also reported a surge in customers, the ABC said.
+
+ASIC and the ATO take services offline over the break
+
+The corporate regulator ASIC suspended its online registers, portals and transactional services from 5pm on 23 December until 9am on 4 January 2027, the ABC reported, describing the move as a precaution against cyber attacks rather than a response to a hack. The Australian Taxation Office is taking some services offline from 24 December, but said individual, business and agent online services would remain available and that its systems had not been breached. Pet retailer Petbarn also reported a cyber breach between 18 and 19 December, saying card numbers and security codes were not accessed. Small businesses needing company searches or filings over the holidays should plan around the outage.
+
+FMG hit by cyber attack
+
+In New Zealand, rural insurer FMG says 13,242 files were accessed in a cyber attack, some containing client information, 1News reported. Chief executive Adam Heath told clients the company was still working out who was affected and would contact them. "Our core insurance, banking and credit card systems have not been accessed," he said. The FMG Connect online platform has been switched off as a precaution, but clients can still make claims by phone and email. Heath warned that scammers could use stolen details to impersonate FMG or other trusted organisations.
+
+Westpac NZ glitch fixed
+
+Westpac NZ customers were warned that scheduled payments might not go out on time after a fault disrupted online banking two days before Christmas, 1News reported. The bank later said the problem was resolved and was not cyber-related, and that customers did not need to reschedule payments. It has not said what caused the fault or how many customers were affected.
+
+Coles wins Kalgoorlie supermarket appeal
+
+The Australian Competition Tribunal has overturned the ACCC's decision to block Coles from building a supermarket and liquor store in West Kalgoorlie, the ABC reported. The ACCC had used its new merger powers in July, arguing the store would likely push out smaller independents. The tribunal found the closest rival, an IGA, was unlikely to close, calling that "a remote possibility only." It was the first tribunal review under the new merger regime, and the ACCC chair said the reasoning would guide future decisions on supermarket land deals.
+
+Markets lift in a short session
+
+The ASX 200 rose 0.9 per cent to 8,969 points in Wednesday's shortened session, the ABC reported, while the Australian dollar eased to 64.86 US cents. The ACCC also reported that east coast spot gas prices averaged about $10 a gigajoule through September, down from about $12 in 2025, according to the ABC.
+
+Sources: ABC News (Nassim Khadem), "Coles trumpets sales boost as losses mount for Woolworths", 23 December 2026; ABC News, "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened", 23 December 2026; ABC News (Declan Bowring and others), "Independent retailers experience Christmas sales boom amid Woolworths cyber attack", 23 December 2026; 1News, "Rural insurer FMG hit by cyberattack, more than 13,000 files accessed", 23 December 2026; 1News, "Westpac glitch resolved, bank says payments issue not cyber-related", 23 December 2026; ABC News, "Coles wins landmark legal challenge to overturn ACCC decision blocking Kalgoorlie supermarket", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 24 December: Ukraine's Christmas pause due to begin, China reports first MERS cases since 2015`,
+    summary: `A Russian holiday pause in fighting in Ukraine is due to begin on Christmas Eve, if Kyiv reciprocates. China has reported three MERS cases, including a death, and the WHO warns thousands of amputees in Gaza need prosthetic care. Clint Eastwood has died at 96.`,
+    body: `A fragile holiday pause in Ukraine, a rare virus in north-western China, a warning about Gaza's amputees and the death of a Hollywood great lead today's world news.
+
+Ukraine's Christmas pause due to start
+
+Russia's Defence Ministry has announced a pause in hostilities for Western Christmas from 24 to 26 December, Al Jazeera reported, with further pauses planned for New Year from 31 December to 2 January and for Orthodox Christmas from 6 to 8 January. The pauses were reportedly requested by US President Donald Trump, and Moscow says they apply only if Ukraine reciprocates. Kyiv has responded positively. "We would really like to avoid having to return to war after this truce," President Volodymyr Zelenskyy said. Al Jazeera noted that US mediators have made little progress towards a full ceasefire, so the coming days will test whether short pauses can build any trust.
+
+China reports first MERS cases in a decade
+
+China has told the World Health Organization of three laboratory-confirmed cases of Middle East respiratory syndrome in Urumqi, the capital of Xinjiang, Al Jazeera reported, carrying an AFP story. One patient, a 79-year-old woman, has died, and two others are in hospital. All three were over 50 with underlying conditions, and none had left the Urumqi area in the two weeks before falling ill. None reported contact with camels or other MERS patients. "The sources of infection at this time remain undetermined," the WHO said. No secondary cases have been found. China's only previous case was imported in 2015.
+
+Thousands of Gaza amputees need prosthetic care
+
+About 6,600 people with amputations in Gaza need prosthetic and rehabilitation services, the WHO's lead for rehabilitation in emergencies, Peter Skelton, said, according to Ahram Online. They include 2,758 people who have had amputations since October 2023 and remain in Gaza, 434 of them children. Prostheses there wear out about 30 per cent faster than normal, and about 65 per cent of the population is living in tents or makeshift shelters. Skelton warned that a shortage of plaster powder "could halt manufacturing within three months" unless new supplies are allowed in. Al Jazeera reported last week on an eight-year-old girl whose bionic hand battery was seized.
+
+Clint Eastwood dies at 96
+
+Actor and Oscar-winning director Clint Eastwood has died aged 96 at his ranch in Carmel, California, according to a family spokeswoman, 1News reported. His screen career spanned about seven decades, from A Fistful of Dollars and Dirty Harry to Unforgiven and Million Dollar Baby, which he directed. Tributes flowed from across Hollywood. "Clint has been my pal since we met in 1971," Steven Spielberg said.
+
+Sources: Al Jazeera, "Russia agrees additional holiday pause in hostilities against Ukraine", 14 December 2026; Al Jazeera (AFP), "China confirms three MERS cases to WHO", 21 December 2026; Ahram Online, "WHO warns of worsening rehabilitation crisis as 6,600 amputees in Gaza need prosthetic services", 20 December 2026; Al Jazeera, "Gaza girl, 8, finally got a bionic hand. Israel seized its battery", 17 December 2026; 1News, "Arnold Schwarzenegger, Steven Spielberg in tributes to Clint Eastwood", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 24 December: Coalition negotiators break for Christmas without a deal, Pike River manslaughter case in court`,
+    summary: `Coalition negotiators have gone home for Christmas with no announcement on a new government. A man charged with 29 counts of manslaughter over the Pike River disaster has appeared in court, and Auckland's mayor is taking leave after being censured.`,
+    body: `Coalition talks pausing for Christmas, a first court appearance in the Pike River case, a censure for Auckland's mayor and a renewed housing fight in North Canterbury lead today's New Zealand news.
+
+Coalition talks break for Christmas
+
+Coalition negotiators have gone home for Christmas without an announcement on a new government, Stuff reported on Christmas Eve, with no update yet from National leader Christopher Luxon. The 7 November election result means National, ACT and New Zealand First need the support of the Opportunity Party to govern, RNZ reported earlier this month, and the alternative could be a hung Parliament and another election. Opportunity leader Qiulae Wong has said her party is keeping its promise to talk first with the party with the most seats. "New Zealanders expect us all to be making progress and we are," she said in a statement this month. For now, a caretaker government remains in place over the holidays.
+
+Pike River: man appears on 29 manslaughter charges
+
+A man charged with 29 counts of manslaughter over the 2010 Pike River mine explosion has made his first appearance in the Christchurch District Court, 1News reported. The charges were laid on 3 September and suppressed until his arrest overseas on 15 December, after which he was extradited to New Zealand. Interim name suppression was extended. Judge Jonathan Krebs granted bail on conditions, including that he stay in New Zealand. "There is no doubt that the charges here are serious," the judge said. He is due back in court on 4 February. For the families of the 29 men killed, the case marks a major moment after more than 16 years.
+
+Wayne Brown censured, takes leave
+
+Auckland councillors voted 20-0 at an extraordinary meeting to censure Mayor Wayne Brown over an outburst at journalist Anna Fifield at a Helen Clark Foundation event on 15 December, 1News reported. Fifield alleges Brown swore at her and threatened to kill her. Councillors asked him to undertake coaching and agreed to start a new process to look into further allegations. Brown said he accepts the censure but will not resign. He is taking leave until 1 February and will attend anger management counselling. "I crossed a line and am deeply ashamed," he said.
+
+Pegasus golf course fight reignites
+
+Developer Wolfbrook intends to make a second bid through the fast-track process to rezone the Pegasus golf course in North Canterbury for about 1,000 homes, 1News reported, citing Waimakariri mayor Dan Gordon. Infrastructure Minister Chris Bishop declined to refer the first proposal in August, after more than 16,000 people signed a petition against it. Local MP Matt Doocey opposes the new bid and says residents have only twenty days to respond. Wolfbrook was contacted for comment.
+
+Sources: Stuff (Glenn McConnell), "Government negotiators go home for Christmas, leaving Christopher Luxon alone", 24 December 2026; RNZ (Jo Moir and Lauren Crimp) via Otago Daily Times, "Big step forward for coalition talks", 10 December 2026; 1News, "Pike River: Man appears in court facing 29 counts of manslaughter", 23 December 2026; 1News, "'I'm a straight shooter': Wayne Brown responds to censure over conduct", 23 December 2026; 1News, "'Contempt': Pegasus housing battle reignites days before Christmas", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-24-december-2026',
+    publishedAt: '2026-12-23T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 24 December: Search for five people off Tasmania's east coast, Waikato-Tainui backs Victoria's Treaty groups`,
+    summary: `Police are searching for two men and three children whose boat failed to return from a cray trip off Bicheno. A senior Waikato-Tainui delegation has met Victoria's treaty bodies as the new government plans repeal, and a light plane has crashed in Queensland's Main Range National Park.`,
+    body: `A major sea search in Tasmania, a show of trans-Tasman solidarity on Victoria's Treaty, a plane crash in Queensland and questions over a murder investigation on the Gold Coast lead today's Australian news.
+
+Search for five people off Tasmania's east coast
+
+An air and sea search is under way for five people, two men in their 50s and three children under 15, whose boat failed to return from a trip to check craypots off Bicheno on Tasmania's east coast, the ABC reported. The 5.1-metre boat left about 6.45am on Wednesday, and a relative raised the alarm when it did not return by lunchtime. Police vessels, two helicopters and an Australian Maritime Safety Authority rescue jet searched overnight, with the helicopter scouring the coast from Coles Bay to St Helens. "The search has not yet located any sign of the vessel," Tasmania Police Commander Jason Elmer said early on Christmas Eve. The group is from the Launceston area.
+
+Waikato-Tainui meets Victoria's treaty bodies
+
+A senior delegation from Waikato-Tainui, one of New Zealand's largest iwi, has met the Indigenous bodies behind Victoria's treaty process, 1News reported, including Gellung Warl, co-chaired by Meriki Onus. The visit comes as Premier Jess Wilson has promised to repeal Victoria's Treaty within her first 100 days, citing cost. "Our values are the same, and now is the time for us to stand together," Waikato-Tainui's Tuku Morgan said. 1News reported that an analysis by Mandala estimated the Treaty would deliver about $2.3 billion in benefits over a decade. The ABC reported that police estimated about 17,500 people rallied outside Parliament in Melbourne in support of the Treaty on Monday. The government says repeal will save more than $1 billion over a decade.
+
+Light plane crashes in Main Range National Park
+
+A light plane that disappeared from radar shortly after taking off from Boonah, south-west of Brisbane, on Tuesday afternoon is believed to have crashed into a large tree in thick bushland in Main Range National Park, 1News reported. The pilot was the only person on board and was flying to Warwick. The site could be reached only by helicopter, with rescuers winched in, and poor weather hampered the search. "We are hoping for a miracle," police said.
+
+Queensland minister rejects call for murder investigation review
+
+Queensland Police Minister Dan Purdie would not commit to a review of how officers handled the homicide investigation into former Gold Coast councillor Ryan Bayldon-Lumsden, the ABC reported. Bayldon-Lumsden, 34, was acquitted this week of murdering his stepfather in August 2023 after a two-week Supreme Court trial, during which a lead homicide detective admitted he had failed in his professional duty by dismissing evidence about the dead man's behaviour, according to the ABC. "Police are always learning from these things," Purdie said.
+
+Sources: ABC News, "Police search for five people after boat missing from cray trip off Tasmania's east coast", 24 December 2026; Tasmania Police, "Major search continues for overdue vessel in waters off Bicheno", 24 December 2026; 1News, "'Same values': Iwi meets with Australian treaty groups", 23 December 2026; ABC News (Kate Ashton), "Thousands rally in support of Victoria's historic Treaty on Premier Jess Wilson's first sitting day", 21 December 2026; 1News, "Police 'hope for a miracle' in Queensland after missing plane found", 23 December 2026; ABC News, "Gold Coast local news briefing", 23 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-24-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'cyber-attacks-five-eyes-warning-new-zealand-needs-cyber-defence-plan-2026',
     publishedAt: '2026-12-22T21:30:00.000Z',
     category: 'editorial-view',
