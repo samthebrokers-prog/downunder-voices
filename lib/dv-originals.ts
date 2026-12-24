@@ -31,6 +31,430 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'child-hardship-169000-children-christmas-new-zealand-can-end-this-2026',
+    publishedAt: '2026-12-24T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 169,000 children in hardship this Christmas. New Zealand chose to let it grow, and it can choose to end it`,
+    summary: `One in seven New Zealand children now lives in material hardship, more than when the National-led government took office, and a new year-end report card ranks the country near the bottom of the rich world for children's wellbeing. Labour, the Greens and the Opportunity Party have the ideas and the leverage to turn that around in 2027.`,
+    body: `Christmas is supposed to be about children. Today, in houses across New Zealand, parents will do their best to make the day feel special. For a growing number of families that means skipping meals so the kids can eat, putting off the doctor, or explaining why there is no present this year.
+
+The numbers are not in dispute. According to the Children's Commissioner, Dr Claire Achmad, 169,300 children were living in material hardship in the year to June 2025, up from 158,800 the year before. That is 14.3 per cent of all children, or about one in seven. The Treasury's own child poverty report, published with Budget 2026, records the same 14.3 per cent and shows it rising from 13.5 per cent the year before and above the 2017/18 starting point of 13.3 per cent.
+
+Material hardship is not an abstract statistic. It measures whether families go without things most of us take for granted: enough food, a warm and dry home, shoes that fit, the ability to pay an unexpected bill. When the rate goes up, more children are going without.
+
+A report card nobody should be proud of
+
+This week the University of Waikato law professor Alexander Gillespie published his annual New Zealand report card in The Conversation, tracking how the country fared across 30 global and domestic rankings in 2026. The picture for children is grim. Citing the Treasury and Stats NZ, he noted that the share of children in material hardship has climbed from 10.3 per cent in 2022 to 14.3 per cent. Citing UNICEF's latest Report Card, he wrote that New Zealand ranked 32nd of 37 high-income countries for overall child wellbeing, and last for children's mental wellbeing.
+
+Last. In a country that likes to see itself as a good place to raise a family, that should stop us in our tracks.
+
+The burden is not shared evenly. The Children's Commissioner reported that 25.1 per cent of Māori children and 31 per cent of Pacific children live in material hardship, roughly double the rate for all children. Achmad's verdict was blunt: "standing still is nowhere near good enough".
+
+This did not happen by accident
+
+Child poverty rises and falls with political choices. Under the Labour-led government the trend went the right way: the Treasury puts the 2017/18 baseline at 13.3 per cent, and Gillespie's figures show it down to 10.3 per cent by 2022. Since then it has risen again. Over that same period the cost of living has bitten, jobs have become harder to find, and the National-led government has made decisions that took money out of the pockets of the poorest families.
+
+The Child Poverty Action Group, which analysed Budget 2026 in detail, concluded that the Budget "doesn't meaningfully shift the dial on child poverty". It welcomed a temporary $50 a week increase to the In-Work Tax Credit, but pointed out that children in families on income support are excluded from it. In other words, the children in the deepest hardship got nothing from the headline measure. CPAG also criticised the decision to raise Income-Related Rent from 25 to 30 per cent of income, which it said would mean rent rises averaging around $31 a week for about 84,000 households, and cuts to Temporary Additional Support.
+
+The Treasury's forecasts back up the concern. Its Budget 2026 child poverty report says the tax and transfer changes reduce child poverty in 2026/27, driven by that temporary tax credit increase, but that the effects in later years are small and not statistically significant. By 2030 it forecasts 17.8 per cent of children will still be in low-income households after housing costs. The Treasury model cannot even estimate what will happen to material hardship.
+
+Labour's child poverty spokesperson Jan Tinetti put the trend simply in February: "There are now 23,700 more children living in hardship compared to two years ago." The Greens' co-leader Marama Davidson made the same point in August: "One in seven children, 169,300 of them, are now in material hardship."
+
+What would actually work
+
+The good news is that child poverty is not a mystery. We know what reduces it, because New Zealand did it only a few years ago.
+
+First, put money where the children are. Any support for families should reach children whose parents are out of work, sick, disabled or caring full-time, not only those in paid jobs. A child does not choose whether their parent has a job. The Greens have called for benefits to keep rising with inflation and for sanctions to be abolished; those are practical steps that would protect the poorest children.
+
+Second, fix housing costs. Rent is the biggest bill most low-income families face. Raising the share of income that state tenants pay in rent pushes families backwards. Gillespie's report card notes that public housing stock has grown since mid-2023, but that supply is still behind demand. Building more public and affordable homes, and keeping rents tied to what families can pay, is child poverty policy.
+
+Third, cut the cost of staying healthy. Labour has promised three free doctor's visits a year for every New Zealander. For a family choosing between groceries and a GP appointment for a child with a chest infection, that matters.
+
+Fourth, make work pay properly. The Greens want living wages paid more widely. Good jobs with fair pay are the most lasting route out of hardship, and with unemployment climbing, the next government has to treat job creation as a core part of its child poverty plan rather than leaving it to the market.
+
+The Opportunity Party's moment
+
+There is a real chance to change direction in 2027. The coalition negotiations that broke for Christmas include the Opportunity Party, alongside National, ACT and New Zealand First, according to RNZ. Opportunity has built its brand on evidence-based policy and on rethinking the tax and welfare system so that it rewards work without leaving anyone behind.
+
+If Opportunity ends up holding the balance, it should use that leverage for children. A coalition agreement that commits to measurable reductions in material hardship, and to support that reaches every low-income child, would be a far better legacy than a few extra policy wins at the margins. And Labour and the Greens should keep the pressure on from outside, both in Parliament and in public, whatever government is formed.
+
+The government's case
+
+The caretaker government would point to the temporary $50 increase in the In-Work Tax Credit, which the Treasury estimates will reduce child poverty in 2026/27. It would also note that the Treasury describes the most recent year-on-year changes in its measures as not statistically significant, that the after-housing-costs low-income rate is well below its 2017/18 level, and that public housing numbers have grown. Those are fair points, but none of them explains why more children are going without the basics now than when this government took office.
+
+A choice for the new year
+
+The Child Poverty Reduction Act passed in 2018 with near-unanimous support in Parliament. It was meant to make sure every government would be held to account for what happens to the poorest children. The latest numbers say that accountability is failing.
+
+New Zealand cut child hardship once, and it can do it again. It will take a government willing to put children first in its Budget, not last. That should be the first test of whatever coalition emerges in the new year. For the 169,000 children for whom today will be harder than it should be, it cannot come soon enough.
+
+This is an opinion column.
+
+Sources: Te Kāhui Mana Mokopuna, Children's Commissioner (Dr Claire Achmad), "Still no progress for children living in material hardship", 26 February 2026; New Zealand Treasury, Budget 2026 Child Poverty Report, "Progress in the last financial year" and "Child poverty forecasts", 2026; The Conversation (Alexander Gillespie, University of Waikato), "NZ report card 2026: how the country fared in 30 key global and domestic rankings", 22 December 2026; Child Poverty Action Group, "Budget 2026 doesn't move the dial on child poverty rates", 2026; New Zealand Labour Party (Jan Tinetti), "More children living in hardship under Luxon", 26 February 2026; Green Party of Aotearoa New Zealand (Marama Davidson), "47,500 more children in poverty under Luxon Government", 27 August 2026; RNZ via Otago Daily Times, "'Real progress' but no coalition deal before Christmas — Luxon", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/child-hardship-169000-children-christmas-new-zealand-can-end-this-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'canterbury-fires-state-of-emergency-new-zealand-must-get-ready-for-hotter-summers-2026',
+    publishedAt: '2026-12-24T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: A Christmas state of emergency in Canterbury. New Zealand must get serious about hotter, drier fire seasons`,
+    summary: `Christchurch and Selwyn woke on Christmas morning to evacuations and a state of emergency as wildfires burned on both sides of the Waimakariri River. Firefighters deserve thanks, but the next government must back them with a real plan for climate-driven fire risk.`,
+    body: `For families on the western edge of Christchurch, Christmas began not with presents but with emergency phone alerts. Between 12.45am and 4.30am, three alerts went out as wildfires burned along both sides of the Waimakariri River, 1News reported. Evacuations were ordered along Old West Coast Road, firefighters rescued three people trapped by the blaze at West Melton Aerodrome, and a state of emergency was declared for Christchurch and Selwyn.
+
+"The fire is still not contained or controlled," Fire and Emergency New Zealand said on Christmas morning. Christchurch Mayor Phil Mauger said the declaration meant the city was "better able to coordinate our response" across agencies.
+
+Our first thought should be with the people who have spent Christmas in an evacuation centre, and with the firefighters, pilots and volunteers who worked through the night. They are doing extraordinary work.
+
+But we should also be honest. This was not a bolt from the blue.
+
+A fire season we were warned about
+
+The Christmas fires are part of a run of blazes in the same area. A week earlier, a fire in Eyrewell Forest burned through about 150 hectares, and fire restrictions were brought in across Christchurch and the Kaikōura, Hurunui, Waimakariri and Selwyn districts, 1News reported. On Christmas Eve that fire reignited outside its containment lines in 35-degree heat and strong winds. By late that night, Chris Lynch Media reported, four fires covered about 62 hectares, with about 30 fire appliances on the ground after air support stood down.
+
+Back in September, Environment Canterbury warned that the forecast El Niño would bring dry conditions and raise fire risk across the region, noting that Earth Sciences New Zealand said El Niño was strengthening rapidly and could become the strongest on record. ECan's regional parks team leader, Karen Elliott, made a point every government should take to heart: "Fire preparedness doesn't start when we get the first really hot week of summer."
+
+El Niño is a natural cycle. But it now arrives on top of a warming climate, and that makes hot, dry, windy days more dangerous. Fire risk in Canterbury is not going to go back to what it was.
+
+New Zealand is falling behind on climate
+
+That is why it matters that New Zealand is slipping on climate action. In his annual report card in The Conversation this week, University of Waikato professor Alexander Gillespie noted that New Zealand fell three places to 47th in the Climate Change Performance Index, where it is rated a "low" performer.
+
+Labour, the Greens and the Opportunity Party should insist that the next government delivers stronger, more credible climate policy. It needs to deliver it on two fronts at once: cutting emissions, and preparing communities for the heat and fire that are already locked in.
+
+What getting ready looks like
+
+Preparation means fire services that are properly funded for longer and harder seasons, with enough aircraft, crews and rural volunteers. It means councils and landowners managing fuel loads near homes and forestry. It means planning rules that take wildfire risk seriously when new subdivisions are built on the urban fringe.
+
+It also means making sure people can be warned. Across the Tasman this week, the ABC reported that residents near Dereel in Victoria, where grassfires destroyed 12 homes, said emergency text alerts arrived hours late, and that mobile towers in other fire-hit towns had failed when the power went out. A Victorian inquiry has recommended standards so that towers can run for at least 48 hours without mains power. New Zealand should not wait for its own disaster to ask the same questions about our rural networks.
+
+The other side
+
+Some will say it is wrong to talk about policy while fires are still burning, and that a single week of fires cannot be pinned on climate change. They are right that the cause of the Christmas fires is still undetermined, and that El Niño is a major driver this summer. Fire and Emergency's large and fast response this week also shows the system working under pressure. But a run of fires in the same district, in a season experts warned about months ago, is exactly the moment to ask whether we are ready for the summers ahead.
+
+The people of Canterbury will rebuild and look after each other, as they always do. The least the politicians negotiating our next government can do is promise them that the next fire season will be met with a plan, not just courage.
+
+This is an opinion column.
+
+Sources: 1News, "State of emergency for Christchurch and Selwyn as blaze continues", 25 December 2026; 1News, "State of emergency, evacuations as firefighters battle Canterbury blazes", 25 December 2026; 1News, "'Stay indoors' warning issued after fire reignites in Canterbury", 24 December 2026; Chris Lynch Media, "Four wildfires burn on both sides of Waimakariri River", 24 December 2026; Environment Canterbury, "Preparing now for a higher-risk Canterbury fire season", 3 September 2026; The Conversation (Alexander Gillespie), "NZ report card 2026: how the country fared in 30 key global and domestic rankings", 22 December 2026; ABC News, "Communities fear 'flying blind' after mobile phone failures during fires", 25 December 2026; ABC News, "A dozen homes destroyed by grassfires that swept through communities south of Ballarat", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/canterbury-fires-state-of-emergency-new-zealand-must-get-ready-for-hotter-summers-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'victoria-adult-time-adult-crime-laws-rushed-wrong-answer-on-youth-crime-2026',
+    publishedAt: '2026-12-24T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Victoria rushed through "adult time" laws for children before Christmas. It is the wrong answer to youth crime`,
+    summary: `In its first sitting week, Jess Wilson's Coalition government expanded the offences for which children can be tried as adults from eight to 32, with One Nation's help and very little debate. Victorians want safer communities, but locking more children into the adult system is a slogan, not a solution.`,
+    body: `The first law passed by Victoria's new Coalition government was not about housing, hospitals or the cost of living. It was about putting more children in front of adult courts.
+
+On Christmas Eve the Legislative Council passed the government's "adult time, adult crime" bill without amendment, 25 votes to 15, with the support of One Nation, the ABC reported. The law lets young offenders be tried in the County Court for serious offences, including rape, kidnapping and armed robbery. According to the ABC, it raises the number of offences for which accused children can be tried in adult courts from eight to 32.
+
+Premier Jess Wilson said the government was "delivering exactly what we said we would". Attorney-General James Newbury said: "We are talking about fixing the justice system."
+
+Nobody disputes that serious violent crime has to be taken seriously. Victims deserve justice, and communities deserve to feel safe. But a law that quadruples the list of offences for which children can be treated as adults deserves careful scrutiny. It did not get it.
+
+Rushed in a single week
+
+The bill was pushed through in the government's first sitting week, alongside a pile of other legislation, in a rush to have something to show before Christmas. Greens leader Ellen Sandell criticised the "ramming through" of laws with "very little debate", warning of consequences for human rights, liberty and the public purse. The Greens walked out of the Legislative Assembly in protest.
+
+The rush did not even work on its own terms. The ABC reported that only three of the six bills the government wanted passed before Christmas made it. Its one-strike bail laws were pushed back to February, protest move-on powers were delayed, and its tax bill will return next year. "The first week of parliament and Jess Wilson's agenda has collapsed," Sandell said.
+
+When a government cannot get its own priorities through in an orderly way, that is a sign it is governing by slogan.
+
+Why "adult time" is the wrong approach
+
+Children are not small adults. Their brains are still developing, they are more impulsive and more easily led, and they are more capable of change. That is why every Australian state has a separate youth justice system, with courts and sentences designed to stop young people from becoming lifelong offenders.
+
+Moving more children into the adult system risks the opposite. Adult courts and adult penalties are built around punishment, not rehabilitation. A child who spends formative years in the adult justice system is more likely to come out with stronger criminal connections and fewer chances of a job, an education or a stable home. That does not make the community safer in the long run.
+
+The better path is less dramatic but more effective: early intervention for children who are disengaging from school, support for families under pressure, programs that keep young people connected to culture and community, and quick, consistent consequences within the youth system when they do offend. These approaches do not fit on a campaign billboard, but they are what reduces offending.
+
+There is also a fairness question. Official data have long shown Aboriginal children are heavily over-represented in youth justice across Australia. Any law that pushes more children into adult courts should have been examined for how it would fall on them, with First Nations communities at the table, before it was rushed through in a single week, and in the same week that tens of thousands of Victorians rallied to save the state's Treaty.
+
+The government's case
+
+The government says it was elected on a law-and-order platform and is keeping its promise. The Premier argues Victorians have been asking for action on crime, and supporters of the bill say that the most serious violent offences committed by young people should face the full weight of the courts, whatever the offender's age. Those are views held sincerely by many voters, and the government does have a mandate to act on crime.
+
+But a mandate is not a blank cheque to skip proper scrutiny. If the government is confident this law will reduce youth crime, it should commit to publishing independent data on how it works: how many children are tried as adults, for what offences, with what sentences, and what happens to them afterwards. Victorians deserve evidence, not just a slogan.
+
+This is an opinion column.
+
+Sources: ABC News, "Victoria passes youth crime legislation as upper house delays bail reforms", 24 December 2026; ABC News, "Victorian premier passes major reforms in first week but faces delays in upper house", 25 December 2026; ABC News, "Large crowds gather to protest axing of Treaty as Victorian parliament returns", 21 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/victoria-adult-time-adult-crime-laws-rushed-wrong-answer-on-youth-crime-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 25 December: Cummins and Hazlewood one session from Boxing Day return, White Ferns complete Bangladesh sweep`,
+    summary: `Australia's senior quicks came through a key MCG session on Christmas Eve and face one final test today before the third Test against New Zealand. The White Ferns finished a clean sweep of Bangladesh, and the Sydney to Hobart fleet faces a tricky forecast.`,
+    body: `A Christmas Day fitness check at the MCG, a perfect home summer for the White Ferns and a stormy outlook for the Sydney to Hobart lead today's sport.
+
+Cummins and Hazlewood move closer to Boxing Day return
+
+Pat Cummins and Josh Hazlewood are on track to return for the third Test against New Zealand at the MCG, which starts on Boxing Day, after a positive session on Christmas Eve, the ABC reported. Cummins, coming back from a shoulder problem, padded up indoors and then bowled off his full run in the outdoor nets without visible discomfort, while Hazlewood, who has had a lower back issue, jogged lightly on the MCG turf. Both still need to come through a final session on Christmas Day before they are named.
+
+Australia trail the four-Test series 1-0 after their loss in Adelaide and are trying to avoid losing the Trans-Tasman Trophy to New Zealand for the first time in 33 years. The ABC reported Matt Renshaw did not bat in the nets and was missing from his usual spot at first slip because of hamstring soreness, making Jake Weatherald the likely partner for Travis Head. Sam Konstas, recalled to the squad as batting cover, also batted. Mitchell Starc is already ruled out with a hamstring injury, and off-spinner Todd Murphy could play. Australia could make as many as five changes.
+
+For New Zealand, 1News reported spinner Mitchell Santner is back in the squad after recovering from a broken hand. MCG curator Matt Page told 1News the pitch was being prepared to resemble the 2024 Boxing Day surface and he did not expect it to spin as much as recent Sheffield Shield wickets. The forecast has turned showery, with 1 to 15mm of rain possible.
+
+White Ferns finish summer series with a clean sweep
+
+The White Ferns beat Bangladesh by five wickets in the third one-day international at Mount Maunganui, completing a sweep of the three-match series after also winning all three T20 internationals, 1News reported. Captain Melie Kerr said the manner of the wins pleased her even more than the results. "The way we've played is probably the most pleasing thing," she said. The team's next international assignment is the Champions Trophy in India in February, and the run of six straight wins gives them confidence heading into it.
+
+Sydney to Hobart fleet faces challenging start
+
+The Sydney to Hobart yacht race starts on Sydney Harbour on Boxing Day, and the weather could make it a testing one. The ABC reported that a low-pressure system off the New South Wales coast could bring strong winds and "potentially challenging conditions" for the start, with the Bureau of Meteorology warning of hazardous surf along the coast on Christmas Day. Among the boats to watch is the supermaxi Tribeca Loyal, formerly Comanche, the 2025 line honours winner and race record holder, owned and skippered by Anthony Bell, with Tom Slingsby as sailing master, the ABC reported in October.
+
+Sources: ABC News, "Cummins and Hazlewood in line for Boxing Day return after key training session", 24 December 2026; 1News, "How will MCG pitch play for Boxing Day Test?", 23 December 2026; 1News, "White Ferns captain Melie Kerr impressed after Bangladesh series win", 24 December 2026; ABC News, "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine", 24 December 2026; ABC News, "Anthony Bell brings Sydney to Hobart record-holder back for 2026 race", 27 October 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 25 December: Fire-hit towns fear "flying blind" without mobile coverage, Sydney braces for a wild, wet Christmas`,
+    summary: `Victorian communities hit by grassfires say emergency alerts arrived hours late and phone towers failed during outages. Severe weather warnings cover the NSW coast on Christmas Day, a tropical low could become a cyclone off Queensland, and a father has died in a kayaking accident on the Central Coast.`,
+    body: `Concerns about emergency warnings in fire country, a cold and stormy Christmas for parts of the east coast, a possible cyclone in Queensland's north and a tragedy on a NSW lake lead today's community news.
+
+Fire-hit communities fear "flying blind"
+
+Residents of Dereel, south of Ballarat, where two fast-moving grassfires destroyed 12 homes and burned about 2,000 hectares this week, say emergency alerts arrived too late, the ABC reported. One resident said an emergency text reached her at 5pm, hours after an evacuation warning had gone out on the VicEmergency app, which many locals cannot use because of poor internet access. The ABC also reported that in Simpson, in south-west Victoria, mobile service dropped out during a nine-hour power cut in a fire in January, and that in the Upper Murray a mobile tower's battery lasted only about two hours.
+
+Telstra said power outages and extreme heat were the main causes of network interruptions, that its network performed as expected during the Dereel fires, and that a new tower is planned at Rokewood in early 2027. A state inquiry has recommended federal standards so mobile towers can run for at least 48 hours without mains power. Victoria's Emergency Services Minister Brad Battin said he was working on a full response. The federal government has released emergency funding for relief payments, and police are investigating the cause of the Dereel fires, the ABC reported.
+
+Cold, wet and wild Christmas for parts of the east coast
+
+Sydney could have its coldest Christmas Day in almost two decades, with a top of 21 degrees and a 90 per cent chance of rain, the ABC reported, and the Bureau of Meteorology has issued severe weather warnings for damaging winds, heavy rain and powerful surf along the NSW coast into Boxing Day. "This is not the year to have your Christmas swim," the bureau's David Crock said. A strong cold change brought a light dusting of summer snow to the Snowy Mountains on Christmas Eve, with Thredbo dropping below zero, according to the ABC. Perth is the exception, with a sunny 34 degrees forecast.
+
+Tropical low could become a cyclone off Queensland
+
+Most of Queensland has clear skies for Christmas, but a tropical low moving from the Gulf of Carpentaria into the Coral Sea has a moderate chance of becoming a tropical cyclone on Saturday and Sunday, the ABC reported, citing the Bureau of Meteorology. Rain is expected from Cape York down to around Townsville and Proserpine whether or not it forms a cyclone, and unusually high tides from Mackay to the NSW border could cause minor coastal flooding over the next few days. Holidaymakers in the north are being urged to keep watching forecasts.
+
+Father dies after kayak capsizes on Budgewoi Lake
+
+A 35-year-old man died after his kayak capsized in rough weather on Budgewoi Lake on the NSW Central Coast on Christmas Eve, the ABC reported. He had been kayaking with his seven-year-old daughter, who was wearing a life jacket and was taken to Wyong Hospital with non-life-threatening injuries. Marine Rescue volunteers pulled the man from the water, but he could not be revived. With dangerous conditions forecast along the coast over Christmas, the death is a sad reminder to wear life jackets and stay off the water when warnings are in place.
+
+Flying Doctor lands on the Eyre Highway
+
+A Royal Flying Doctor Service plane was forced to land on the Eyre Highway near the WA-SA border late last week because wet weather had made the nearby Eucla airstrip unusable, the ABC reported. The crew was transferring a patient from Eucla to Perth, while a nearby bushfire meant coordination with WA Police and fire services. In October the ABC reported that the Eucla airstrip was still unsealed, and highway landings remain a reminder of how stretched health access can be for remote communities.
+
+Sources: ABC News, "Communities fear 'flying blind' after mobile phone failures during fires", 25 December 2026; ABC News, "A dozen homes destroyed by grassfires that swept through communities south of Ballarat", 24 December 2026; ABC News, "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine", 24 December 2026; ABC News, "Snow falls on Christmas Eve in NSW Snowy Mountains", 24 December 2026; ABC News, "Christmas Day sunshine for most of Qld while tropical low develops in far north", 25 December 2026; ABC News, "Man, 35, killed and daughter rescued after kayak flips on Central Coast", 24 December 2026; ABC News, "Royal Flying Doctor Service makes landing on highway near WA/SA border", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 25 December: Jobseekers' disability and Centrelink details exposed in MatchWorks hack, disability workers left unpaid`,
+    summary: `An employment services provider has told 25,000 clients that their Centrelink, health and disability information may have been accessed in a cyber attack. A Fair Work commissioner has condemned a Tasmanian NDIS provider for repeatedly paying staff late, and volunteer host families are helping homeless teenagers in Auckland.`,
+    body: `A data breach affecting some of Australia's most vulnerable jobseekers, unpaid disability support workers in Tasmania and a community answer to youth homelessness in Auckland lead today's social issues news.
+
+MatchWorks cyber attack exposes jobseekers' sensitive data
+
+Employment services provider MatchWorks has notified 25,000 clients that their personal information may have been accessed in a cyber attack, the ABC reported. According to an email sent to clients, the information can include Centrelink customer reference numbers and allowance details, disability type, and medical and health information, as well as names, phone numbers, email addresses and dates of birth. MatchWorks said the data varied from person to person and that some records only showed a "flag", such as a payment type without the amount.
+
+The breach matters because the people affected are already among the most vulnerable: jobseekers, many living with disability or health conditions, who are required to share private details with government-funded providers to receive support. MatchWorks said it had secured its systems, apologised, set up a 24-hour counselling line and was working with Services Australia on extra protections. Services Australia said a customer reference number alone cannot be used to access personal records. Clients are being urged to watch for suspicious emails, texts and calls.
+
+Disability provider condemned for paying workers late
+
+A Fair Work commissioner has described the conduct of a Tasmanian NDIS provider as unacceptable after it failed to pay staff on time, the ABC reported. The Health and Community Services Union took Elite Disability Care to the Fair Work Commission after workers were not paid on 11 December, following several late payments since October. Commissioner Ben Redford said the conduct "may warrant inquiry" by disability oversight bodies and ASIC, and planned to raise it with the Fair Work Ombudsman. ASIC documents show administrators were appointed to the company in May. The company's general manager told the hearing that staff would be paid on Christmas Day. For workers living week to week, late wages at Christmas can cause real hardship.
+
+Host families give homeless teens a safe place to stay
+
+In west Auckland, a programme called The Safety Net places young people with nowhere to live in volunteer host homes for short stays while longer-term housing is found, RNZ reported in a story carried by the Otago Daily Times. Massey Community Trust general manager Josh Hendry said 36 young people had found stable housing after short-term hosting, more than 80 per cent of those hosted had been housed, and about 30 per cent had safely reconnected with whānau. "There's very little youth specific housing for our young people," he said. A Kick Back report cited in the story found 22 per cent of young people were sleeping rough when they first sought support. The programme is funded by grants and has six host homes.
+
+Child hardship rate remains high
+
+New Zealand's annual report card, published by University of Waikato law professor Alexander Gillespie in The Conversation this week, found the share of children living in material hardship rose from 10.3 per cent in 2022 to 14.3 per cent, about 169,000 children, citing Treasury and Stats NZ data. It also reported that UNICEF ranked New Zealand last of 37 high-income countries for children's mental wellbeing. The figures are a reminder that for many families, the holidays bring extra financial pressure rather than relief.
+
+Sources: ABC News, "Employment services provider MatchWorks targeted in cyber attack", 24 December 2026; ABC News, "Elite Disability Care slammed by Fair Work commissioner over failure to pay workers properly", 23 December 2026; RNZ (Amy Williams) via Otago Daily Times, "Host families open doors to homeless teens"; The Conversation (Alexander Gillespie), "NZ report card 2026: how the country fared in 30 key global and domestic rankings", 22 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 25 December: US trade body backs lamb quotas with tariffs up to 30%, US-China truce extended`,
+    summary: `New Zealand and Australian lamb could face country-specific US import quotas after a recommendation from the US International Trade Commission. Washington and Beijing have extended their tariff truce by six months, attacks on Gulf shipping continue, and Australia's air traffic control shortage is under scrutiny.`,
+    body: `A threat to New Zealand's lamb trade with the United States, a six-month reprieve in the US-China tariff fight, continuing attacks on Gulf shipping and pressure on Australia's air traffic controllers lead today's trade and logistics news.
+
+US trade body recommends lamb quotas
+
+The US International Trade Commission has recommended four years of country-specific import quotas on lamb from New Zealand and Australia, 1News reported. For New Zealand, the first 20,000 tonnes or so would face the current 12.5 per cent tariff plus a 1 per cent most-favoured-nation rate, rising to 22 per cent up to 29,600 tonnes and 30 per cent beyond that. New Zealand exported about 30,000 tonnes of lamb to the US in 2026.
+
+It is a recommendation, not a final decision. The Meat Industry Association's independent chair Nathan Guy said a hearing was expected in February, with a decision not likely before March 2027. Beef + Lamb New Zealand chair Kate Acland said tariff costs would reach about $130 million a year at current trade levels and argued the measures would hurt the very US producers they were meant to help. Caretaker Trade Minister Todd McClay called the recommendation disappointing, said about two-thirds of current export volumes would not be affected, and has been invited to Washington to meet US Trade Representative Jamieson Greer.
+
+US and China extend tariff truce to July 2027
+
+The United States and China have agreed to extend their trade truce by six months to 10 July 2027, the White House announced, in a story carried by 1News from the Associated Press. Under the truce both sides keep tariffs on each other's goods low and ease export restrictions, including on China's rare earths. Officials said the extension avoids unnecessary disruption, but tensions remain over a bill passed by Congress to limit China's access to US computer chips. For Australia and New Zealand, whose biggest customer is China, a stable truce between the world's two largest economies reduces the risk of sudden shocks to demand and shipping.
+
+Gulf shipping attacks continue as oil eases
+
+Attacks on merchant ships in and around the Strait of Hormuz resumed after a brief lull, Seatrade Maritime News reported, with a drone hitting a tanker off Iraq and a bulk carrier and a tanker struck and set on fire in the strait on 20 December. Eight vessels were reportedly hit on a single day on 16 December. Oil prices have come off their highs: the ABC reported Brent crude was trading around US$90 a barrel on Christmas Eve, well below the near US$118 reached in October, though still high enough to keep fuel and freight costs elevated for importers across the region.
+
+Air traffic controller shortage under the spotlight
+
+Near misses at Sydney Airport this year, plus flight delays and cancellations, have put the pressure on Australia's air traffic controllers under the spotlight, the ABC reported. The Transport Workers' Union says controllers are overworked and understaffed and wants the federal government to set up an aviation industry coordination council. A UNSW Canberra aviation lecturer and the union back wider use of an air traffic control simulator at the Australian Defence Force Academy to train more civilian controllers. Airservices Australia said it is recruiting more controllers and described its training as world-class. Reliable air traffic control matters for air freight as well as passengers, especially in the busy holiday season.
+
+Sources: 1News, "NZ lamb faces US tariffs of up to 30% in proposed import quotas", 24 December 2026; 1News (Associated Press), "White House says US and China agree to extend trade truce for 6 months", 24 December 2026; Seatrade Maritime News (Marcus Hand), "Four vessels struck off Iraq and in Strait of Hormuz", 21 December 2026; ABC News, "ASX rose across the day following gains on Wall Street, oil price dropped — as it happened", 24 December 2026; ABC News, "Simulators, more training opportunities touted as solution to air traffic control headaches", 25 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 25 December: Record Boxing Day spend forecast but below inflation, Qantas pilots' strike cancels flights`,
+    summary: `Australians are expected to spend a record $1.64 billion in the Boxing Day sales, but growth is running below inflation as retailers struggle. QantasLink pilot strikes have cancelled dozens of flights, a collapsed Victorian energy company has been referred to federal police, and online shoppers have been hit by a card skimming attack.`,
+    body: `Boxing Day spending, a pilots' pay dispute disrupting holiday travel, questions over a failed energy upgrades business and a card skimming attack on an online fashion store lead today's business and cost of living news.
+
+Record Boxing Day spend, but shoppers are cautious
+
+Australians are expected to spend a record $1.64 billion in the Boxing Day sales, up 3.6 per cent on last year, according to Australian Retail Council and Roy Morgan figures reported by the ABC. But that growth is below inflation of 4.9 per cent, meaning shoppers are buying less in real terms. Spending between Christmas Day and New Year's Eve is forecast at more than $4 billion.
+
+The ABC reported that retail insolvencies spiked in November, David Jones has started closing stores after entering voluntary administration, and General Pants has also collapsed into administration. CreditorWatch chief economist Ivan Colhoun said spending was "moving out of December and into November" as people shopped earlier. With the Reserve Bank's cash rate at 4.85 per cent, an 18-year high after five rises this year, and fuel prices still elevated, household budgets remain stretched, according to the ABC's business coverage.
+
+QantasLink pilots' strike cancels Christmas Eve flights
+
+At least 50 Qantas domestic flights were cancelled on Christmas Eve because of industrial action by about 250 pilots who fly QantasLink's Airbus A220s, the ABC reported. The pilots, employed by Qantas subsidiary National Jet Systems, are seeking a 60 per cent pay rise over four years and have banned flying between Sydney, Melbourne and Brisbane. Qantas said about 10 per cent of domestic customers were affected and it had added 25 extra services.
+
+The pilots' union said it had been negotiating "for more than a year without success", while QantasLink chief executive Mark Dal Pra said the airline could not agree to the pay claim but had offered significant improvements. Qantas said affected customers would be contacted directly.
+
+Collapsed energy company referred to federal police
+
+The collapse of Melbourne-based Cyanergy, which sold solar panels, hot water heat pumps and air conditioners under Victoria's Energy Upgrades scheme, has been referred to the Australian Federal Police, ASIC and AUSTRAC by a debt collector representing creditors, the ABC reported. Creditors are owed about $17 million. The liquidator has reported about $1.4 million sent overseas and millions in potentially voidable transactions, according to the ABC. The AFP confirmed it had received a report. Director Saddam Hossain Naiem denies poor record keeping and blamed commercial and financial challenges. No charges have been laid. The case is a warning for small installers and tradies who work as subcontractors for fast-growing energy rebate businesses.
+
+Supré shoppers hit by card skimming
+
+Fashion retailer Supré has confirmed hackers stole card details from shoppers on its online store between 10 November and 24 December, the ABC reported. Malicious code added through a third-party website tool showed a fake checkout page and captured card numbers, expiry dates, security codes and contact details. Supré said it switched off the tool and the site is now secure. There is no indication Apple Pay, Google Pay or PayPal payments were affected. Customers who shopped online with a card should check their statements and ask their bank for a replacement card if worried. Separately, the ABC reported Fantastic Furniture customers' names, emails and order details may have been exposed in a breach at a third-party provider.
+
+Sources: ABC News, "Boxing Day sales to drive record numbers but growth points to changing landscape", 24 December 2026; ABC News, "ASX rose across the day following gains on Wall Street, oil price dropped — as it happened", 24 December 2026; ABC News, "At least 50 Qantas domestic flights cancelled on Christmas Eve", 24 December 2026; ABC News (Elise Kinsella), "Collapse of Victorian energy company Cyanergy referred to Australian Federal Police", 25 December 2026; ABC News (Ange Lavoipierre), "Supré customers' card details stolen by hackers in six-week mass skimming attack", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 25 December: Russia and Ukraine trade accusations as Christmas truce begins, floods kill more than 115 in Kinshasa`,
+    summary: `Ukraine and Russia have accused each other of breaching a US-brokered holiday ceasefire that began after a deadly barrage on Ukrainian cities. Floods have killed at least 115 people in Congo's capital, a suicide bombing has killed at least 27 mourners in Pakistan, and a Dutch court has banned sales of Meta's smart glasses.`,
+    body: `A fragile Christmas truce in Ukraine, deadly flooding in Congo, a bombing at a funeral in Pakistan, US military exercises near Cuba and a landmark privacy ruling in Europe lead today's world news.
+
+Accusations fly as Ukraine's holiday truce begins
+
+Ukraine and Russia accused each other of breaking a US-brokered holiday ceasefire within hours of it taking effect on 24 December, the ABC reported. The arrangement covers three separate 48-hour truces over Christmas, New Year and Orthodox Christmas on 7 January. Russia's Defence Ministry claimed 346 Ukrainian violations, without giving details, while President Volodymyr Zelenskyy said Russia used drones and shelling on the front line, though not missiles or mass drone attacks. Russian President Vladimir Putin said the ceasefire was being observed "on the whole". None of the claims has been independently verified. Zelenskyy wants the truces extended to cover the full two weeks, which Moscow has rebuffed.
+
+The pause came straight after one of the heaviest attacks of the war. The ABC reported Russia fired 76 missiles and 240 drones at Ukrainian cities overnight before the truce, killing at least 19 people, including nine in Zaporizhzhia, and damaging the Red Cross delegation building in Kyiv. Thousands of Kyiv residents spent the night sheltering in metro stations.
+
+Floods kill at least 115 in Kinshasa
+
+At least 115 people have died in several days of flooding in Kinshasa, the capital of the Democratic Republic of Congo, the ABC reported. Authorities said 81 of the deaths happened between Wednesday and Thursday, at least 5,600 households have been affected and 12 people are missing. Kinshasa Governor Daniel Bumba blamed "collapsing walls, landslides and rivers overflowing". The health ministry has called for urgent water purification to prevent a cholera outbreak, and rapid urban growth and poor drainage have made the flooding worse.
+
+Suicide bombing kills mourners in Pakistan
+
+A suspected suicide bomber killed at least 27 people and wounded about 20 at a funeral in Khyber district in Pakistan's north-west, the ABC reported. Authorities declared an emergency at local health facilities and warned the death toll was likely to rise. President Asif Ali Zardari called the attack an act of extreme cowardice. The bombing came a day after Pakistani air strikes in Afghanistan, which Kabul and the United Nations said killed civilians.
+
+US begins military training near Cuba
+
+The US Southern Command has confirmed a series of maritime and amphibious training exercises near its naval base at Guantánamo Bay, the ABC reported. US officials told the Associated Press the drills were linked to the campaign against drug traffickers, not any operation against Cuba. But the exercises come after months of rising tension, including President Donald Trump's threat in March to "take" Cuba. Experts interviewed by the ABC were divided on whether a US strike was likely.
+
+Dutch court halts Meta smart glasses sales
+
+A court in Amsterdam has ordered Meta to immediately stop selling its smart glasses in the Netherlands, ruling that the devices pose an unacceptable privacy threat by making covert filming easy, the ABC reported. The court also barred Meta from using recordings of people living in the Netherlands to train AI. Fines of €100,000 a day begin on 18 January if it does not comply. Meta said it disagrees with the ruling and will appeal.
+
+Sources: ABC News, "Ukraine and Russia accuse each other of breaching holiday ceasefire", 25 December 2026; ABC News, "Russia-Ukraine holiday ceasefire takes effect after heavy strikes on Kyiv", 24 December 2026; ABC News, "Flooding in Congo capital Kinshasa kills at least 115 people", 25 December 2026; ABC News, "Suicide bomber kills at least 27, injures dozens at Pakistan funeral", 24 December 2026; ABC News (Luke Cooper), "Experts weigh in on whether US military training off Cuba may lead to an attack", 25 December 2026; ABC News, "Dutch court bans sale of Meta glasses, citing privacy concerns", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 25 December: State of emergency as wildfires burn near Christchurch, Auckland mayor on leave after censure`,
+    summary: `A state of emergency has been declared for Christchurch and Selwyn as fires burn on both sides of the Waimakariri River, with evacuations overnight. Auckland councillors have censured Mayor Wayne Brown, who is taking leave until February, and coalition talks will resume after Christmas.`,
+    body: `Wildfires on Christchurch's doorstep, the fallout from Auckland Mayor Wayne Brown's conduct, the state of coalition talks and a fatal crash on the West Coast lead today's New Zealand news.
+
+State of emergency as Canterbury fires burn
+
+A state of emergency was declared early on Christmas Day for Christchurch and Selwyn as wildfires burned on both sides of the Waimakariri River, 1News reported. Evacuations were ordered along Old West Coast Road between Range Road and Chattertons Road, three emergency mobile alerts were sent between 12.45am and 4.30am, and firefighters rescued three people trapped by the fire at West Melton Aerodrome. An evacuation centre opened at the West Melton Community and Recreation Centre. Fire and Emergency said on Christmas morning the main fire was "still not contained or controlled", with five helicopters and two planes working on it. The cause is not yet known.
+
+The fires follow a blaze in Eyrewell Forest a week ago that burned about 150 hectares. That fire reignited on Christmas Eve in 35-degree heat and strong winds, and by late that night four fires covered about 62 hectares, Chris Lynch Media reported. Health New Zealand has advised people in Selwyn and western Christchurch to stay indoors with windows and doors shut because of smoke, and FENZ has warned people not to return to evacuated areas.
+
+Auckland mayor censured and on leave
+
+Auckland councillors voted 20-0 to censure Mayor Wayne Brown over his behaviour at a 15 December event, where journalist Anna Fifield says he swore at her and threatened to kill her, 1News reported. Brown has acknowledged his conduct was a material breach of the code of conduct and said he "crossed a line" and was deeply ashamed. He is taking voluntary leave until 1 February, will attend coaching, conflict resolution training and anger management counselling, and has pledged not to drink alcohol at public functions. He says he will not resign. Deputy Mayor Desley Simpson is acting as mayor, and the council has agreed to start a process to look into further allegations against him.
+
+Coalition talks to resume after Christmas
+
+There is still no deal to form a government more than six weeks after the 7 November election. Caretaker Prime Minister Christopher Luxon said on Christmas Eve that National, ACT, New Zealand First and the Opportunity Party had worked through almost 600 policy commitments and made "real progress", but important issues remain, RNZ reported. National will work through draft agreements and keep talking to the other parties in the week after Christmas. ACT leader David Seymour said he remained confident a deal would be reached.
+
+One dead in crash near Hokitika bridge
+
+One person died and another was taken to Greymouth Hospital in a moderate condition after a three-vehicle crash just south of the Hokitika River Bridge on State Highway 6 on Christmas Eve, 1News reported. The Serious Crash Unit attended and the highway was closed for some time.
+
+Forestry plan for Tairāwhiti
+
+Forestry groups in Tairāwhiti have proposed a 100-day action plan to deal with woody debris, environmental risks and storm preparation, Local Democracy Reporting said in a story carried by 1News. The plan, starting on 6 January, responds to Gisborne District Council's independent review of forestry consenting. The council welcomed the approach but said its standard consent conditions were sound. Forestry made up 32 per cent of the region's tradeable economy in 2024, according to the Eastland Wood Council.
+
+Sources: 1News, "State of emergency for Christchurch and Selwyn as blaze continues", 25 December 2026; 1News, "'Stay indoors' warning issued after fire reignites in Canterbury", 24 December 2026; Chris Lynch Media, "Four wildfires burn on both sides of Waimakariri River", 24 December 2026; 1News, "Wayne Brown vows no alcohol at public events as council weighs censure", 23 December 2026; RNZ via Otago Daily Times, "'Real progress' but no coalition deal before Christmas — Luxon", 24 December 2026; 1News, "One dead as three-vehicle crash closes Hokitika bridge", 24 December 2026; 1News (Local Democracy Reporting), "Gisborne forestry plan targets debris, consents and storm prep", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-25-december-2026',
+    publishedAt: '2026-12-24T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 25 December: Three children found dead after boat capsizes off Bicheno, Victoria's Coalition passes half its pre-Christmas agenda`,
+    summary: `The bodies of three children have been found and two men are still missing after a crayfishing boat overturned off Tasmania's east coast. Victoria's new government passed three of its six priority bills before Christmas, and Queensland police have been told to limit passengers in their RAV4s.`,
+    body: `A tragedy at sea off Tasmania, a mixed first sitting week for Victoria's new government and a weight problem in Queensland's police fleet lead today's Australian news.
+
+Three children found dead off Bicheno
+
+Rescuers have found the bodies of three children, aged 11, 12 and 14, and an upturned boat off Bicheno on Tasmania's east coast, the ABC reported. The 5.1-metre aluminium boat left Bicheno at about 6.45am on 23 December to check crayfish pots. Two brothers, aged 62 and 57, are still missing, and police said their chances of survival were very slim, though the search continues. The group was from the Launceston area. "This is an absolute tragedy," Tasmania Police Commander Jason Elmer said.
+
+Victoria's Coalition passes three of six bills before Christmas
+
+Premier Jess Wilson's government passed three of the six bills it wanted through Parliament before Christmas, the ABC reported. Laws passed include an expansion of "adult time, adult crime" rules, raising the number of offences for which accused children can be tried in adult courts from eight to 32; Aidan's Law, which requires courts to treat attacks on good Samaritans as an aggravating factor in sentencing; and protection orders for retail and other public-facing workers, which passed with One Nation and Labor support.
+
+One-strike bail reform has been delayed to February after Labor, the Greens and One Nation voted against the government on urgency, protest move-on powers have been put off, and a tax bill including promised payroll tax cuts will return next year, according to the ABC. Greens leader Ellen Sandell said the government's agenda had "collapsed" in its first week. The government says it is delivering on its election promises on crime.
+
+Queensland police told to carry no more than two in RAV4s
+
+Queensland police officers have been told that their Toyota RAV4 hybrids should carry no more than two people, including the driver and anyone in custody, because of concerns about the weight of the fully equipped vehicles, the ABC reported. More passengers will be allowed only for a genuine operational need with senior approval, and officers will be given weight calculators. The service bought 400 of the vehicles, rolled out in 2025. The Queensland Police Union called the directive a welcome step but said there was a bigger issue with vehicles being fit for purpose, while Opposition Leader Steven Miles called it a "band-aid fix". The government blamed the previous Labor government for the purchase.
+
+Sources: ABC News, "Bodies of three children found, two adults still missing in search for boat off Tasmania's east coast", 24 December 2026; ABC News, "Victorian premier passes major reforms in first week but faces delays in upper house", 25 December 2026; ABC News, "Victoria passes youth crime legislation as upper house delays bail reforms", 24 December 2026; ABC News (Joshua McIntosh), "Queensland Police officers told not to carry more than two people in vehicles due to weight concerns", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-25-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'christmas-ducks-turkeys-killed-can-we-stop-this-2026',
     publishedAt: '2026-12-24T13:50:00.000Z',
     category: 'editorial-view',
