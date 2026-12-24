@@ -12,6 +12,7 @@ const informationLinks = [
   { label: 'Submit a Story', href: '/submit' },
   { label: 'Contact', href: '/contact' },
   { label: 'Latest News', href: '/latest' },
+  { label: 'Donate', href: '/donate' },
   { label: 'Advertise', href: '/advertise' },
 ]
 

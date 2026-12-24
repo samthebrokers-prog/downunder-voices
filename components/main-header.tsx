@@ -67,7 +67,7 @@ export function MainHeader() {
           <Link href="/weather" className="font-black text-sky-300 hover:text-white">☀ WEATHER</Link>
           <a href="https://www.fuelwatch.wa.gov.au/" target="_blank" rel="noopener noreferrer" className="hidden font-black text-amber-300 hover:text-white sm:inline">⛽ WA FUEL</a>
           <Link href="/radio" className="font-black text-neutral-400 hover:text-white">● RADIO</Link>
-          <Link href="/advertise" className="font-bold hover:text-neutral-400">Advertise</Link>
+          <Link href="/donate" className="rounded-full bg-white px-3 py-0.5 font-black text-slate-950 hover:bg-neutral-300">Donate</Link>
         </div>
       </div>
     </div>
