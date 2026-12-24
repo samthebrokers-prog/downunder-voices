@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { StoryCard } from '@/components/story-card'
+import { latestSportsVideo } from '@/lib/sports-video'
 import { getStoriesByCategory } from '@/lib/story-service'
 
 export const metadata: Metadata = {
@@ -22,6 +23,8 @@ export default async function SportsPage() {
       new Date(b.publishedAt ?? b.date ?? 0).getTime() -
       new Date(a.publishedAt ?? a.date ?? 0).getTime(),
     )
+  const video = await latestSportsVideo()
+  const roundUp = stories.find((story) => story.slug?.startsWith('sport-today-news-roundup-'))
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
@@ -37,39 +40,38 @@ export default async function SportsPage() {
         </p>
       </header>
 
-      <section className="mb-10 overflow-hidden rounded-xl border border-border bg-card shadow-sm">
-        <div className="grid gap-0 md:grid-cols-[1.2fr_1fr]">
-          <div className="bg-black">
-            <div className="relative aspect-video w-full">
-              <iframe
-                className="absolute inset-0 h-full w-full"
-                src="https://www.youtube-nocookie.com/embed/XtfgwJani0E"
-                title="Wales v New Zealand | Match Highlights | Nations Championship"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
+      {video && (
+        <section className="mb-10 overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+          <div className="grid gap-0 md:grid-cols-[1.2fr_1fr]">
+            <div className="bg-black">
+              <div className="relative aspect-video w-full">
+                <iframe
+                  className="absolute inset-0 h-full w-full"
+                  src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+                  title={video.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+              <p className="px-5 py-3 text-xs text-zinc-300">
+                Latest highlights. Video: cricket.com.au via YouTube.
+              </p>
             </div>
-            <p className="px-5 py-3 text-xs text-zinc-300">
-              Sports Video of the Day: Wales v New Zealand match highlights, Nations Championship. Video: SuperSport via YouTube.
-            </p>
-          </div>
 
-          <div className="flex flex-col justify-center p-7">
-            <p className="text-xs font-black uppercase tracking-[0.18em] text-neutral-900">
-              Current AU/NZ sport
-            </p>
-            <h2 className="mt-2 font-serif text-2xl font-black">
-              Wales 35, All Blacks 28
-            </h2>
-            <p className="mt-3 text-sm leading-6 text-muted-foreground">
-              Wales beat New Zealand for the first time since 1953. Watch the highlights, then read our full story.
-            </p>
-            <a href="/story/wales-beat-all-blacks-73-year-drought-ends-cardiff-2026" className="mt-4 inline-block font-black underline">
-              Read: History in Cardiff →
-            </a>
+            <div className="flex flex-col justify-center p-7">
+              <p className="text-xs font-black uppercase tracking-[0.18em] text-neutral-900">
+                Latest highlights
+              </p>
+              <h2 className="mt-2 font-serif text-2xl font-black">{video.title}</h2>
+              {roundUp && (
+                <a href={`/story/${roundUp.slug}`} className="mt-4 inline-block font-black underline">
+                  Read: {roundUp.title} →
+                </a>
+              )}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {stories.length > 0 && (
         <section>

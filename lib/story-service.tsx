@@ -106,6 +106,13 @@ function createFallbackImage(category: CategorySlug, title: string): string {
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`
 }
 
+// Show the Australian/NZ calendar day, not the UTC day (a 5am Perth article is still "yesterday" in UTC).
+function localDay(iso: string): string {
+  const time = new Date(iso)
+  if (Number.isNaN(time.getTime())) return iso.slice(0, 10)
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit' }).format(time)
+}
+
 function rowToStory(row: StoryRow): Story {
   const isOriginal = row.import_method === 'automated-editorial'
   const savedCategory = normaliseCategorySlug(row.category)
@@ -116,7 +123,7 @@ function rowToStory(row: StoryRow): Story {
     slug: row.slug,
     title: isOriginal ? decodeNewsText(row.title ?? '') : fixHeadline(decodeNewsText(row.title ?? '')),
     category,
-    date: (row.published_at ?? row.created_at).slice(0, 10),
+    date: localDay(row.published_at ?? row.created_at),
     summary: isOriginal ? row.summary : cleanSummary(decodeNewsText(row.summary ?? '')),
     sourceName: displaySourceName(row.source_name, row.source_url),
     sourceUrl: row.source_url,
@@ -153,7 +160,7 @@ function originalsAsStories(): Story[] {
     slug: a.slug,
     title: a.title,
     category: normaliseCategorySlug(a.category),
-    date: a.publishedAt.slice(0, 10),
+    date: localDay(a.publishedAt),
     summary: a.summary,
     sourceName: 'Downunder Voices Original Analysis',
     sourceUrl: `https://www.downundervoices.com/story/${a.slug}`,
@@ -216,7 +223,7 @@ export async function getStoriesByCategory(category: CategorySlug, limit = 30): 
     }
 
     const encodedCategories = acceptedCategories.map((value) => `"${value}"`).join(',')
-    const publicationFilter = normalisedCategory === 'social-issues' ? '&import_method=eq.automated-editorial' : ''
+    const publicationFilter = normalisedCategory === 'social-issues' ? '&or=(import_method.eq.automated-editorial,source_url.like.%22https://www.downundervoices.com/*%22)' : ''
     const rows = await dbRequest<StoryRow[]>('stories', {
       query: '?select=*' + '&status=eq.published' + publicationFilter + `&category=in.(${encodedCategories})` + '&order=published_at.desc.nullslast,created_at.desc' + `&limit=${limit}`,
     })

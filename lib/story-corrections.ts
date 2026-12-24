@@ -56,8 +56,8 @@ const CELEBRITY = /\b(britney spears|kardashian|taylor swift|beyonc[ée]|kanye|j
 const BUSINESS_WORDS = /\b(business|businesses|company|companies|economy|economic|industry|jobs|bank|banks|interest rates?|inflation|retail|retailer|profit|profits|investment|market|markets|shares|stores|trade|tariffs?)\b/i
 const CONFLICT_WORDS = /\b(soldiers|troops|military|army|airstrikes?|strikes|raid|raids|war|ceasefire|journalist arrested|arrest|arrested|blindfolded)\b/i
 
-const SPORT_TITLE = /\b(cricket|rugby|football|soccer|netball|nrl|afl|tennis|golf|olympics?|goalkeeper|striker|wicket|innings|ufc|mma|boxing|formula 1|f1|supercars|grand prix|all blacks|wallabies|matildas|socceroos|black caps|world cup|test match|nations championship|six nations|bledisloe|premier league|a-league|champions league)\b/i
-const STRONG_SPORT = /\b(rugby|cricket|football|soccer|netball|nrl|afl|olympics?|tennis|golf|basketball|all blacks|wallabies|matildas|socceroos|black caps|a-league|premier league|world cup|grand slam|racing|motorsport|formula 1|f1|supercars|boxing|ufc|mma|goalkeeper|striker|midfielder|wicket|innings|test match|nations championship|six nations|rugby league|grand prix|la liga|serie a|bundesliga|champions league|socceroos|kiwis league|super rugby|black ferns|silver ferns|diamonds|wimbledon|bledisloe)\b/i
+const SPORT_TITLE = /\b(cricket|rugby|football|soccer|netball|nrl|afl|tennis|golf|olympics?|goalkeeper|striker|wicket|innings|ufc|mma|boxing(?! day)|formula 1|f1|supercars|grand prix|all blacks|wallabies|matildas|socceroos|black caps|world cup|test match|nations championship|six nations|bledisloe|premier league|a-league|champions league)\b/i
+const STRONG_SPORT = /\b(rugby|cricket|football|soccer|netball|nrl|afl|olympics?|tennis|golf|basketball|all blacks|wallabies|matildas|socceroos|black caps|a-league|premier league|world cup|grand slam|racing|motorsport|formula 1|f1|supercars|boxing(?! day)|ufc|mma|goalkeeper|striker|midfielder|wicket|innings|test match|nations championship|six nations|rugby league|grand prix|la liga|serie a|bundesliga|champions league|socceroos|kiwis league|super rugby|black ferns|silver ferns|diamonds|wimbledon|bledisloe)\b/i
 const FREIGHT_WORDS = /\b(freight|forwarder|forwarders|shipping|container|containers|cargo|logistics|supply chain|ports?|terminal|carriers?|dsv|kuehne|k\+n|maersk|msc|dhl)\b/i
 const EARNINGS_WORDS = /\b(earnings|profit|profits|revenue|quarterly|q[1-4]|shares|shareholders|investors|analysts?|stock)\b/i
 
@@ -79,12 +79,18 @@ function sameRegion(category: string, region: Region): boolean {
   return category === region
 }
 
+/** Our own articles are filed by hand, so their section is never second-guessed. */
+export function isOwnStoryUrl(url?: string | null): boolean {
+  return /(^|\.)downundervoices\.com$/i.test(hostOf(url))
+}
+
 export function correctFeedCategory(
   category: CategorySlug,
   title: string,
   summary: string,
   sourceUrl?: string | null,
 ): CategorySlug {
+  if (isOwnStoryUrl(sourceUrl)) return category
   const cleanTitle = (title ?? '').trim()
   const fullText = `${cleanTitle} ${summary ?? ''}`
 
@@ -198,9 +204,11 @@ export function removeDuplicateStories<T extends { title: string; image?: string
   for (const story of stories) {
     const image = story.image && !story.image.startsWith('data:') ? story.image.split('?')[0] : ''
     const link = story.sourceUrl ? story.sourceUrl.split('?')[0] : ''
-    if (image && seenImages.has(image)) continue
+    if (image && seenImages.has(image) && !(story.sourceUrl ?? '').includes('-news-roundup-')) continue
     if (link && seenLinks.has(link)) continue
-    if (kept.some((other) => similarTitles(other.title, story.title))) continue
+    // Our daily round-ups share wording ("Sport today, …") from day to day; each day is a separate article.
+    const isRoundUp = isOwnStoryUrl(link) && link.includes('-news-roundup-')
+    if (!isRoundUp && kept.some((other) => similarTitles(other.title, story.title))) continue
     if (image) seenImages.add(image)
     if (link) seenLinks.add(link)
     kept.push(story)
