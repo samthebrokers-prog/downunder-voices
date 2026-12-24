@@ -1,31 +1,30 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-import { ElectionCountdown } from '@/components/election-countdown'
-import { closeSeats, electionInfo, parties, updates } from '@/lib/nz-election-2026'
+import { electionInfo, flippedSeats, parties, updates } from '@/lib/nz-election-2026'
 
 export const revalidate = 300
 
 const pageUrl = 'https://www.downundervoices.com/nz-election-live'
 const description =
-  'Live: NZ Election 2026 is too close to call. Seats, party vote, the tightest electorates and why special votes from Kiwis overseas could decide it. Official result 27 November.'
+  'NZ Election 2026 official results: seats, party vote, the electorates that changed hands and the latest on coalition talks.'
 
 export const metadata: Metadata = {
-  title: 'LIVE: NZ Election 2026 Results — Too Close to Call',
+  title: 'NZ Election 2026: Official Results and Coalition Talks',
   description,
   alternates: { canonical: '/nz-election-live' },
   openGraph: {
-    title: 'LIVE: NZ Election 2026 — too close to call',
+    title: 'NZ Election 2026: official results and coalition talks',
     description,
     url: pageUrl,
     type: 'article',
     images: [{ url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bowen_House_Beehive_Parliament.JPG?width=1200', alt: 'The Beehive and Parliament House, Wellington' }],
   },
-  twitter: { card: 'summary_large_image', title: 'LIVE: NZ Election 2026 — too close to call', description },
+  twitter: { card: 'summary_large_image', title: 'NZ Election 2026: official results and coalition talks', description },
 }
 
 const share = encodeURIComponent(pageUrl)
-const shareText = encodeURIComponent('NZ Election 2026 is too close to call — live seats and countdown:')
+const shareText = encodeURIComponent('NZ Election 2026: official results and coalition talks')
 const shareLinks = [
   { label: 'Share on Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${share}` },
   { label: 'WhatsApp', href: `https://wa.me/?text=${shareText}%20${share}` },
@@ -43,11 +42,10 @@ export default function NzElectionLivePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'LiveBlogPosting',
-    headline: 'NZ Election 2026 live: too close to call',
+    headline: 'NZ Election 2026: official results and coalition talks',
     description,
     url: pageUrl,
     coverageStartTime: '2026-11-07T19:00:00+13:00',
-    coverageEndTime: electionInfo.officialResultIso,
     publisher: { '@type': 'Organization', name: 'Downunder Voices' },
     liveBlogUpdate: updates.map((u) => ({ '@type': 'BlogPosting', headline: u.headline, articleBody: u.body })),
   }
@@ -58,21 +56,21 @@ export default function NzElectionLivePage() {
 
       <div className="flex flex-wrap items-center gap-3">
         <span className="inline-flex items-center gap-2 rounded-full bg-red-700 px-4 py-1.5 text-xs font-black uppercase tracking-wide text-white">
-          <span className="size-2 animate-pulse rounded-full bg-white" /> Counting special votes
+          Official result
         </span>
         <span className="text-sm font-semibold text-slate-500">Last updated {electionInfo.lastUpdated}</span>
       </div>
 
       <h1 className="mt-4 font-serif text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">
-        NZ Election 2026: too close to call
+        NZ Election 2026: no majority, coalition talks continue
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">
-        Labour and National finished almost level on the party vote. The governing coalition has a one-seat majority on election-night figures, but {electionInfo.specialVotesExpected} special votes, including votes from Kiwis in Australia and around the world, are still being counted.
+        Labour narrowly won the party vote, but National won the most seats. National, ACT and NZ First together finished one seat short of a majority once {electionInfo.specialVotes} special votes were counted, which leaves Opportunity holding the balance. Talks to form a government resume after Christmas.
       </p>
 
       <Link href="/story/nz-election-prediction-specials-hung-parliament-opportunity-decides-2026" className="mt-5 block rounded-xl border-l-4 border-red-700 bg-slate-50 p-4 hover:bg-slate-100">
-        <span className="text-xs font-black uppercase tracking-wide text-red-700">Opinion · Our prediction</span>
-        <span className="mt-1 block font-serif text-xl font-black text-slate-950">History says the special votes will cost Luxon his majority →</span>
+        <span className="text-xs font-black uppercase tracking-wide text-red-700">Opinion · Our prediction before the final count</span>
+        <span className="mt-1 block font-serif text-xl font-black text-slate-950">What we said: special votes would cost Luxon his majority →</span>
       </Link>
 
       <div className="mt-5 flex flex-wrap gap-2">
@@ -87,7 +85,7 @@ export default function NzElectionLivePage() {
       <section className="mt-8 rounded-xl border border-slate-200 p-5">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500">Seats on preliminary count</p>
+            <p className="text-xs font-black uppercase tracking-[0.18em] text-slate-500">Seats on the official count</p>
             <p className="mt-1 text-sm text-slate-600">{electionInfo.totalSeats} seats ({electionInfo.overhang} overhang) · {electionInfo.majority} needed to govern</p>
           </div>
         </div>
@@ -138,12 +136,12 @@ export default function NzElectionLivePage() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-2 text-xs text-slate-500">Preliminary count, excluding special votes. ≈ = rounded figure. Source: <a href={electionInfo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">NZ Electoral Commission</a>.</p>
+            <p className="mt-2 text-xs text-slate-500">Official result declared 27 November 2026, including special votes. Source: <a href={electionInfo.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">NZ Electoral Commission</a>.</p>
           </section>
 
           {/* Live updates */}
           <section className="mt-10">
-            <h2 className="font-serif text-2xl font-black text-slate-950">Live updates</h2>
+            <h2 className="font-serif text-2xl font-black text-slate-950">Updates</h2>
             <ol className="mt-4 border-l-2 border-slate-200">
               {updates.map((u, i) => (
                 <li key={i} className="relative pb-6 pl-6">
@@ -158,16 +156,14 @@ export default function NzElectionLivePage() {
         </div>
 
         <aside className="space-y-6">
-          <ElectionCountdown targetIso={electionInfo.officialResultIso} label={`The Electoral Commission aims to declare the official result on ${electionInfo.officialResultLabel}.`} />
-
           <section className="rounded-xl border border-slate-200 p-5">
-            <h2 className="font-serif text-xl font-black">Seats on a knife-edge</h2>
-            <p className="mt-1 text-xs text-slate-500">Electorate leads on the night. Special votes could flip these.</p>
+            <h2 className="font-serif text-xl font-black">Seats that changed hands</h2>
+            <p className="mt-1 text-xs text-slate-500">Electorates where the election-night leader lost once special votes were counted.</p>
             <ul className="mt-3 divide-y divide-slate-200">
-              {closeSeats.map((s) => (
+              {flippedSeats.map((s) => (
                 <li key={s.seat} className="py-2.5 text-sm">
                   <div className="flex justify-between gap-2"><span className="font-black">{s.seat}</span><span className="font-bold tabular-nums text-red-700">{s.margin.toLocaleString('en-NZ')} votes</span></div>
-                  <div className="text-slate-600">{s.leader} leads {s.chaser}</div>
+                  <div className="text-slate-600">{s.winner} won; {s.before} led on the night</div>
                 </li>
               ))}
             </ul>
@@ -176,17 +172,17 @@ export default function NzElectionLivePage() {
           <section className="rounded-xl bg-amber-50 p-5">
             <h2 className="font-serif text-xl font-black">Voted from overseas?</h2>
             <p className="mt-2 text-sm leading-6 text-slate-700">
-              Votes from New Zealanders in Australia and elsewhere are <strong>special votes</strong>. They were not part of the election-night count. In past elections special votes have moved one or two seats, so the overseas Kiwi vote really can make the difference this time.
+              Votes from New Zealanders in Australia and elsewhere are counted as <strong>special votes</strong>, after election night. This time special votes helped change three electorates and removed the election-night majority of National, ACT and NZ First.
             </p>
           </section>
         </aside>
       </div>
 
       <div className="mt-10 border-t border-slate-200 pt-6 text-sm leading-6 text-slate-500">
-        Downunder Voices reports these results neutrally and will update this page as news comes in. Figures are preliminary until the Electoral Commission declares the official result.
+        Downunder Voices reports these results neutrally and will update this page as news comes in. Seat and vote figures are the official result.
         <div className="mt-3 flex flex-wrap gap-4">
-          <Link href="/story/nz-election-prediction-specials-hung-parliament-opportunity-decides-2026" className="font-bold text-red-700 hover:underline">Our prediction: what the special votes will do →</Link>
-          <Link href="/story/nz-election-2026-too-close-to-call-national-labour-level" className="font-bold text-neutral-900 hover:underline">Read our full report →</Link>
+          <Link href="/story/nz-election-prediction-specials-hung-parliament-opportunity-decides-2026" className="font-bold text-red-700 hover:underline">Our prediction before the final count →</Link>
+          <Link href="/story/nz-election-2026-too-close-to-call-national-labour-level" className="font-bold text-neutral-900 hover:underline">Our election-night report →</Link>
           <Link href="/category/new-zealand" className="font-bold text-neutral-900 hover:underline">More New Zealand news →</Link>
         </div>
       </div>

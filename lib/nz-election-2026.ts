@@ -1,8 +1,7 @@
 // NZ General Election 2026 — data for the /nz-election-live page.
-// Preliminary count (7 November 2026) from the NZ Electoral Commission.
-// These figures do not change until the official result (with special votes)
-// is declared on 27 November 2026. To post a new update, add an item to the
-// TOP of `updates` and change `lastUpdated`.
+// Official result declared by the NZ Electoral Commission on 27 November 2026.
+// To post a new update (e.g. a coalition deal), add an item to the TOP of
+// `updates` and change `lastUpdated`.
 
 export type PartyResult = {
   name: string
@@ -15,40 +14,46 @@ export type PartyResult = {
 }
 
 export const electionInfo = {
-  title: 'NZ Election 2026 Live',
-  status: 'Too close to call — waiting for special votes',
+  title: 'NZ Election 2026',
+  status: 'Official result: no bloc has a majority',
   electionDate: '7 November 2026',
   officialResultIso: '2026-11-27T14:00:00+13:00',
   officialResultLabel: 'Friday 27 November 2026',
-  lastUpdated: '16 November 2026, 4:30am NZT',
-  totalSeats: 131,
+  lastUpdated: '25 December 2026',
+  totalSeats: 130,
   majority: 66,
-  overhang: 11,
-  specialVotesExpected: 'about 400,000',
+  overhang: 10,
+  specialVotes: '484,865',
   sourceUrl: 'https://electionresults.govt.nz/ge2026/',
 }
 
 export const parties: PartyResult[] = [
-  { name: 'National', short: 'NAT', bloc: 'right', color: '#1f4e9c', votePct: '29.21%', electorate: 42, list: 0 },
-  { name: 'ACT', short: 'ACT', bloc: 'right', color: '#f5c400', votePct: '10.92%', electorate: 1, list: 12 },
-  { name: 'NZ First', short: 'NZF', bloc: 'right', color: '#222222', votePct: '9.78%', electorate: 0, list: 12 },
-  { name: 'Labour', short: 'LAB', bloc: 'left', color: '#d82a20', votePct: '29.36%', electorate: 21, list: 15 },
-  { name: 'Greens', short: 'GRN', bloc: 'left', color: '#2e9e44', votePct: '13.30%', electorate: 2, list: 14 },
-  { name: 'Te Pāti Māori', short: 'TPM', bloc: 'left', color: '#7a1f2b', votePct: '0.56%', electorate: 5, list: 0 },
-  { name: 'Opportunity', short: 'TOP', bloc: 'other', color: '#0fa3a3', votePct: '5.96%', electorate: 0, list: 7 },
+  { name: 'National', short: 'NAT', bloc: 'right', color: '#1f4e9c', votePct: '28.35%', electorate: 40, list: 0 },
+  { name: 'ACT', short: 'ACT', bloc: 'right', color: '#f5c400', votePct: '10.54%', electorate: 1, list: 12 },
+  { name: 'NZ First', short: 'NZF', bloc: 'right', color: '#222222', votePct: '9.60%', electorate: 0, list: 12 },
+  { name: 'Labour', short: 'LAB', bloc: 'left', color: '#d82a20', votePct: '29.88%', electorate: 22, list: 14 },
+  { name: 'Greens', short: 'GRN', bloc: 'left', color: '#2e9e44', votePct: '14.06%', electorate: 3, list: 14 },
+  { name: 'Te Pāti Māori', short: 'TPM', bloc: 'left', color: '#7a1f2b', votePct: '0.63%', electorate: 5, list: 0 },
+  { name: 'Opportunity', short: 'TOP', bloc: 'other', color: '#0fa3a3', votePct: '6.06%', electorate: 0, list: 7 },
 ]
 
-export const closeSeats = [
-  { seat: 'Wairarapa', leader: 'Mike Butterick (National)', chaser: 'Kieran McAnulty (Labour)', margin: 139 },
-  { seat: 'Mt Roskill', leader: 'Michael Wood (Labour)', chaser: 'Carlos Cheung (National)', margin: 252 },
-  { seat: 'Hamilton East', leader: 'Ryan Hamilton (National)', chaser: 'Georgie Dansey (Labour)', margin: 456 },
-  { seat: 'Hutt South', leader: 'Ginny Andersen (Labour)', chaser: 'Chris Bishop (National)', margin: 889 },
-  { seat: 'Whangārei', leader: 'Lloyd Budd (National)', chaser: 'Gary Payinda (Labour)', margin: 1061 },
-  { seat: 'Nelson', leader: 'Blair Cameron (National)', chaser: 'Rachel Boyack (Labour)', margin: 1210 },
-  { seat: 'Takanini', leader: 'Rima Nakhle (National)', chaser: 'Kharag Singh (Labour)', margin: 1484 },
+export const flippedSeats = [
+  { seat: 'Wairarapa', winner: 'Kieran McAnulty (Labour)', before: 'Mike Butterick (National)', margin: 81 },
+  { seat: 'Hamilton East', winner: 'Georgie Dansey (Labour)', before: 'Ryan Hamilton (National)', margin: 173 },
+  { seat: 'Wellington Bays', winner: 'Julie Anne Genter (Greens)', before: 'Craig Renney (Labour)', margin: 1610 },
 ]
 
 export const updates = [
+  {
+    time: '24 Dec',
+    headline: 'No coalition deal before Christmas; talks resume next week',
+    body: 'National leader Christopher Luxon said on Christmas Eve that "we don\'t have a deal yet". National, ACT, NZ First and Opportunity are taking a short break and will resume talks in the week after Christmas. The caretaker government stays in place until a new one is formed.',
+  },
+  {
+    time: '27 Nov',
+    headline: 'Official result: National, ACT and NZ First fall one seat short',
+    body: 'The Electoral Commission declared the official result. National lost two seats to finish on 40 and the Greens gained one to reach 17. National, ACT and NZ First have 65 of the 130 seats, one short of the 66 needed. Labour, the Greens and Te Pāti Māori have 58, and Opportunity holds the balance with 7. There were 484,865 special votes, and turnout was 77.2% of enrolled voters.',
+  },
   {
     time: '16 Nov',
     headline: 'Day 9 of the special-vote count: 11 days to the official result',

@@ -31,6 +31,67 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'christmas-ducks-turkeys-killed-can-we-stop-this-2026',
+    publishedAt: '2026-12-24T13:50:00.000Z',
+    category: 'editorial-view',
+    title: `Peace on earth, but not for the ducks: can we stop the Christmas killing?`,
+    summary: `Millions of ducks and turkeys are raised in sheds and killed at a few weeks or months old, many of them for one lunch. We may not end it by next Christmas, but we can end the worst of it, and each of us can start today.`,
+    body: `Today many of us will sit down with our families and speak of peace, kindness and goodwill. On a great many tables, the centrepiece will be a bird that saw very little of any of them.
+
+This is not a comfortable subject for Christmas Day. But Christmas is exactly when we should talk about it, because it is when so many of these birds are eaten.
+
+A short life in a shed
+
+Start with the duck. RSPCA Australia says about 8 million ducks are farmed in Australia each year for meat and eggs. Most spend their whole lives in indoor sheds. Ducks raised for meat are killed at about six to seven weeks old. A wild duck, the RSPCA says, can live for up to 12 years.
+
+Then there is the cruelty that should shame us most. Ducks are water birds. They want to swim, bathe, dip their heads and clean their feathers. Yet the RSPCA says most farmed ducks get no open water at all beyond what they drink. We take an animal made for water and never let it bathe.
+
+At the end, ducks in Australia are stunned in an electrified water bath and their necks are cut. The RSPCA warns that birds can suffer in the handling and the process before they die.
+
+Turkeys fare little better. The animal-rights group Farm Transparency Project has estimated that about 6 million turkeys are killed in Australia each year, roughly 4.5 million of them eaten at Christmas. That is a campaign group's estimate, not an official count, but nobody disputes when demand is at its highest.
+
+New Zealand cannot look away either. The SPCA there says farmed ducks and geese should always have clean, suitable water to bathe in. The campaign group Animals Aotearoa says more than 300,000 chickens are killed for meat in New Zealand every day.
+
+The rules are coming, slowly
+
+Australia's agriculture ministers endorsed new national poultry standards in 2023. They include water for ducks to clean themselves. But a national standard means little until each state writes it into law.
+
+Look at Victoria. Its agriculture department earlier told duck farmers the new rules would come in during 2026. Its website now says mid-2027. Existing breeding farms have until 2032 to provide water for ducks to dip their heads or shower.
+
+A duck raised for meat lives about seven weeks. Another six years of waiting is more than 40 of those lifetimes.
+
+What farmers will say
+
+There is another side, and it deserves a fair hearing. Farmers work within the law as it stands. Open water in a shed can foul the litter and spread disease if it is badly managed, and better systems cost money. Many families are struggling and buy what they can afford. For many people, a Christmas roast is also a tradition handed down by parents and grandparents.
+
+Those are reasons to help farmers change. They are not reasons to leave things as they are.
+
+So, can we stop it?
+
+Not all of it, and not by next Christmas. Most people in Australia and New Zealand eat meat, and nobody should pretend that will change overnight. But we can stop the worst of it, and we can cut the numbers. Here is where to begin.
+
+Leave the duck or turkey off the table next year, or serve a smaller one. No bird needs to die to be scraped into the bin on Boxing Day.
+
+If you do buy, ask the shop or the brand one simple question: did these ducks have water to bathe in? The RSPCA encourages shoppers to ask exactly how the ducks were farmed. If the company cannot answer, that is your answer.
+
+Write to your state MP and ask when the poultry standards will become law, and why ducks must wait.
+
+And governments should stop letting the dates slide. Every state should bring the standards into law in 2027, with help for farmers who need to rebuild their sheds.
+
+Nobody has to feel guilty over today's lunch. But a season about kindness should have a little room in it for the creatures who have no voice at all. This year, let us at least ask the question. Next year, let us do better.
+
+Merry Christmas from Downunder Voices.
+
+This is an opinion column.
+
+Sources: RSPCA Australia, "Farmed duck welfare needs our attention", 25 March 2024; RSPCA Knowledgebase, "What are the animal welfare issues associated with duck production?"; RSPCA Australia, Australian Animal Welfare Standards and Guidelines for Poultry; Agriculture Victoria, "New requirements for duck producers and breeders"; SPCA New Zealand, position statement on farmed ducks and geese; Farm Transparency Project, "The Life of a Christmas Turkey"; Animals Aotearoa, "Are chickens killed humanely in New Zealand?", 22 August 2026.
+
+Photo: "Florida Pekin Ducks" by Katie Chodil via Wikimedia Commons (CC BY 2.0). The ducks pictured are not from any farm mentioned in this article.`,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Florida_Pekin_Ducks.jpg?width=1280',
+    author: 'Downunder Voices Editorial',
+    importMethod: 'automated-editorial',
+  },
+  {
     slug: 'nz-unemployment-174000-out-of-work-jobs-must-be-first-test-next-government-2026',
     publishedAt: '2026-12-23T21:30:00.000Z',
     category: 'editorial-view',
