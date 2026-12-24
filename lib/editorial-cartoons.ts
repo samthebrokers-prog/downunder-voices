@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '25 December 2026',
+    image: '/editorial-cartoons/2026-12-25-barbecuing-anyway.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon of a rainy Sydney backyard on Christmas Day. A fictional dad in a soggy Santa hat, wet shirt, apron, board shorts and thongs stands in the rain at a hooded barbecue with tongs and a plate of sausages. He has taped a beach umbrella to the barbecue so the sausages stay dry while he gets soaked, and says: She’ll be right — it’s only a shower… or two. Behind him are a paling fence, a gum tree, a neighbour’s house, a Hills Hoist with dripping washing, a backyard cricket set, an esky and puddles on the lawn. On the dry verandah, hung with fairy lights and a wreath, a fictional nan in glasses holds up a tablet showing a sunny beach and says: Auntie Bev says it’s 34 and sunny in Perth. The prawns are on the beach. A bored grandson in a paper crown leans on the table beside a pavlova and a ham. The caption says 21 degrees and a shower or two. Dad is barbecuing anyway.',
+    headline: '21 degrees and a shower or two. Dad is barbecuing anyway',
+    summary:
+      'SBS News, citing the Bureau of Meteorology, reported that Sydney’s Christmas Day forecast was a top of 21°C with a shower or two, while Perth was expected to reach 34°C. The cartoon imagines one Sydney dad who refuses to let a bit of rain move the Christmas barbecue indoors.',
+    sourceUrl: 'https://www.sbs.com.au/news/article/christmas-day-2026-weather-forecast-australia/9m4ap5akq',
+    sourceLabel: 'SBS News — Christmas Day weather forecast across Australia, from the Bureau of Meteorology',
+    question: 'Rain or shine, where does your Christmas lunch happen — backyard, beach or indoors? Tell us below.',
+  },
+  {
     "date": "24 December 2026",
     "image": "/editorial-cartoons/2026-12-24-wrap-the-list.jpg",
     "alt": "Black-and-white satire: a Martin Place market stallholder wraps a gift for a shopper whose long to-do list trails across the ground.",
