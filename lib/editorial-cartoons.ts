@@ -11,6 +11,15 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    "date": "24 December 2026",
+    "image": "/editorial-cartoons/2026-12-24-wrap-the-list.jpg",
+    "alt": "Black-and-white satire: a Martin Place market stallholder wraps a gift for a shopper whose long to-do list trails across the ground.",
+    "headline": "Would you like me to wrap the rest of your to-do list?",
+    "summary": "The Martin Place Christmas Markets in Sydney listed a 23 December session with stalls selling gifts and handmade goods. In the cartoon, one last-minute shopper has a list long enough to need its own wrapping paper.",
+    "sourceUrl": "https://www.cambridgemarkets.com.au/markets/martin-place-christmas-markets-1/",
+    "sourceLabel": "Cambridge Markets — Martin Place Christmas Markets, 23 December 2026"
+  },
+  {
     date: '24 December 2026',
     image: '/editorial-cartoons/2026-12-24-full-price.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon on a shopping street on Christmas Eve, under a verandah hung with tinsel and baubles. In the window of a toy shop called The Toy Box, a teddy bear, a rocking horse, alphabet blocks and a toy train are all tagged 50% off, with stickers reading Everything 50% off and Shop late, pay less! A fictional shop assistant in an apron stands on a step ladder taping up a banner that says Boxing Day Sale — Now On! and says over her shoulder: Sorry, love — Boxing Day started early this year. On the footpath, Santa Claus stands with a bulging sack of presents over his shoulder and a long receipt marked Total trailing to the ground, eyes wide in shock, and says: Hang on… I paid full price for the whole sack? Next door is the Gum Leaf Café with a chalkboard advertising a Boxing Day brunch sale, an outdoor table and a seagull perched on a rubbish bin. The masthead reads Downunder Voices — Cartoon of the Day, the work is marked Satire, and the caption says Boxing Day beat Christmas this year. Santa paid full price.',
