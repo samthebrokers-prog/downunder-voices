@@ -3,7 +3,7 @@
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.downundervoices.com').replace(/\/$/, '')
 
 export function editorialImageUrl(slug: string): string {
-  return `${SITE_URL}/api/editorial-image/${encodeURIComponent(slug)}?v=2`
+  return `${SITE_URL}/api/editorial-image/${encodeURIComponent(slug)}?v=3`
 }
 
 // Older stories saved the unversioned link; give them the current one.

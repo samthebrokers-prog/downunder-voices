@@ -104,6 +104,48 @@ async function commonsPhoto(query: string, slug: string): Promise<string | null>
   }
 }
 
+// Owner request (25 Dec 2026): no black "Commentary" panels and only good photos.
+// Daily round-ups use hand-picked public-domain / CC0 photos per section, changing
+// each day; other stories with no matching photo get a photo of their region.
+const SYDNEY_SUNSET = 'Sydney Harbour including Harbour bridge and Opera House.jpg'
+const SYDNEY_BRIDGE = 'Sydney Harbour Bridge. (53151250607).jpg'
+const MELBOURNE_DAY = 'Melbourne and the Yarra River. (22115562453).jpg'
+const MELBOURNE_NIGHT = 'Melbourne and the Yarra River. (21110609485).jpg'
+const PERTH = 'Central Perth from Kings Park.jpg'
+const BONDI = 'Bondi Beach - distant view.JPG'
+const AUCKLAND_DAY = 'Auckland CBD skyline from Waitemata Harbour entrance.jpg'
+const AUCKLAND_DUSK = 'Tāmaki Makaurau Auckland, Part V - Auckland9578.jpg'
+const AUCKLAND_NIGHT = 'Tāmaki Makaurau Auckland, Part I - Auckland9663.jpg'
+const WELLINGTON = 'Wellington - Te Whanganui-a-Tara, Part II - Wellington9236.jpg'
+const QUEENSTOWN = 'Queenstown - 2026 (10115).jpg'
+const AU_POOL = [SYDNEY_SUNSET, MELBOURNE_NIGHT, PERTH, BONDI, SYDNEY_BRIDGE, MELBOURNE_DAY]
+const NZ_POOL = [AUCKLAND_DAY, WELLINGTON, QUEENSTOWN, AUCKLAND_DUSK]
+const WORLD_POOL = ['Earth From the Perspective of Artemis II.jpg', 'United Nations Headquarters Glistens in Afternoon Sun Day Before General Assembly Begins.jpg', 'United Nations headquarters 3.jpg']
+const SECTION_POOLS: Array<[RegExp, string[]]> = [
+  [/^sports?-/, ['MCG under lights.jpg', 'Australia v. West Indies The Gabba Day One first ball Starc to Brathwaite 25 January 2024.jpg', 'MCG August 2007.jpg', 'Wild oats xi city index leopard skandia going through heads.jpg']],
+  [/^australia-/, AU_POOL],
+  [/^new-zealand-/, NZ_POOL],
+  [/^world-/, WORLD_POOL],
+  [/^trade-/, ['Container terminal. Port of Melbourne. (21891290959).jpg', 'Ports of Auckland Container Shipping.jpg', 'Australian road train headed by Volvo NH15.jpg']],
+  [/^business-/, [MELBOURNE_DAY, AUCKLAND_NIGHT, PERTH, AUCKLAND_DAY, MELBOURNE_NIGHT]],
+  [/^community-/, [BONDI, QUEENSTOWN, 'Evening along the Yarra River Melbourne. (27815375761).jpg', WELLINGTON]],
+  [/^social-issues-/, [PERTH, AUCKLAND_DUSK, MELBOURNE_DAY, SYDNEY_BRIDGE]],
+]
+const REGION_POOLS: Record<string, string[]> = { 'New Zealand': NZ_POOL, Australia: AU_POOL, World: WORLD_POOL }
+
+function commonsFile(name: string) {
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(name.replace(/ /g, '_'))}?width=1280`
+}
+
+function roundupPhoto(slug: string): string | null {
+  const day = slug.match(/-roundup-(\d{1,2}-[a-z]+-\d{4})/)?.[1]
+  const pool = day ? SECTION_POOLS.find(([pattern]) => pattern.test(slug))?.[1] : undefined
+  if (!day || !pool) return null
+  const time = Date.parse(`${day.replace(/-/g, ' ')} UTC`)
+  const index = Number.isNaN(time) ? hash(slug) : Math.floor(time / 86400000)
+  return commonsFile(pool[index % pool.length])
+}
+
 function topicOf(text: string) {
   return TOPICS.find(([, pattern]) => pattern.test(text))?.[0] ?? 'Commentary'
 }
@@ -138,8 +180,9 @@ export async function GET(_request: Request, { params }: RouteContext) {
   // Politics: NZ always gets the Beehive; Australia searches for Parliament House Canberra.
   const fixed = topic === 'Politics' ? PARLIAMENT_PHOTOS[region] : undefined
   const query = topic === 'Politics' && region === 'Australia' ? 'Parliament House Canberra' : (PHOTO_QUERIES[topic] ?? REGION_QUERIES[region])
-  const photo = fixed ?? (await commonsPhoto(query, slug))
+  const photo = roundupPhoto(slug) ?? fixed ?? (await commonsPhoto(query, slug))
     ?? (PHOTO_QUERIES[topic] ? await commonsPhoto(REGION_QUERIES[region], slug) : null)
+    ?? commonsFile(REGION_POOLS[region][hash(slug) % REGION_POOLS[region].length])
   if (photo) {
     return new Response(null, {
       status: 302,
