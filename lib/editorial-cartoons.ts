@@ -11,6 +11,15 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    "date": "25 December 2026",
+    "image": "/editorial-cartoons/2026-12-25-prawn-marathon.jpg",
+    "alt": "Black-and-white satire: a shopper crosses a finish line at Sydney Fish Market and a fishmonger offers a prawn-shaped medal.",
+    "headline": "My personal best is two kilos of prawns",
+    "summary": "Sydney Fish Market scheduled its first 36-Hour Seafood Marathon at its new home to finish at 5 pm on Christmas Eve. The cartoon takes the word marathon literally, with a prawn medal for a shopper who makes it to the finish.",
+    "sourceUrl": "https://www.sydneyfishmarket.com.au/wouldnt-be-christmas-without-it/",
+    "sourceLabel": "Sydney Fish Market — 36-Hour Seafood Marathon, 23–24 December 2026"
+  },
+  {
     date: '25 December 2026',
     image: '/editorial-cartoons/2026-12-25-barbecuing-anyway.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon of a rainy Sydney backyard on Christmas Day. A fictional dad in a soggy Santa hat, wet shirt, apron, board shorts and thongs stands in the rain at a hooded barbecue with tongs and a plate of sausages. He has taped a beach umbrella to the barbecue so the sausages stay dry while he gets soaked, and says: She’ll be right — it’s only a shower… or two. Behind him are a paling fence, a gum tree, a neighbour’s house, a Hills Hoist with dripping washing, a backyard cricket set, an esky and puddles on the lawn. On the dry verandah, hung with fairy lights and a wreath, a fictional nan in glasses holds up a tablet showing a sunny beach and says: Auntie Bev says it’s 34 and sunny in Perth. The prawns are on the beach. A bored grandson in a paper crown leans on the table beside a pavlova and a ham. The caption says 21 degrees and a shower or two. Dad is barbecuing anyway.',
