@@ -3,6 +3,7 @@ import { Mail, MessageSquare, Newspaper } from 'lucide-react'
 import { ContactForm } from '@/components/contact-form'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact' },
   title: 'Contact',
   description:
     'Contact Downunder Voices with news tips, community stories, advertising enquiries or general feedback.',

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 
 export const metadata = {
+  alternates: { canonical: '/downunder-original/wordle-puzzles-trends-au-nz' },
   title: 'Wordle, Quordle and the Daily Routine | Downunder Voices',
   description: 'Why daily word puzzles have become a lasting digital habit across Australia and New Zealand.',
 }

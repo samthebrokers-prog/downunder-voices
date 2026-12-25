@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { LegalPage } from '@/components/legal-page'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy' },
   title: 'Privacy Policy | Downunder Voices',
   description: 'How Downunder Voices collects, uses, stores and protects personal information, including cookies and advertising.',
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { SubmitStoryForm } from '@/components/submit-story-form'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/submit' },
   title: 'Submit Your Story',
   description:
     'Share your community story with Downunder Voices. Tell us what matters to your neighbourhood across New Zealand, Australia and the Pacific.',

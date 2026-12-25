@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { ArrowRight, Clock3, Mic2, Newspaper, Radio } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/sponsor' },
   title: 'Sponsor Downunder Voices Radio',
   description: 'Support an independent Australia and New Zealand radio station by sponsoring a Downunder Voices Radio programme or the hourly news.',
 }

@@ -8,6 +8,7 @@ import {
 import { editorialImageUrl, upgradeEditorialImageUrl } from '@/lib/editorial-image'
 import { decodeNewsText } from '@/lib/decode-news-text'
 import { isJunkTitle } from '@/lib/news-filter'
+import { isIndexableStory } from '@/lib/original-content'
 import { DV_ORIGINALS } from '@/lib/dv-originals'
 import { cleanSummary, correctFeedCategory, displaySourceName, fixHeadline, isBorrowedImage, removeDuplicateStories } from '@/lib/story-corrections'
 
@@ -189,6 +190,30 @@ export async function getPublishedStories(limit = 60): Promise<Story[]> {
     console.error('Falling back to seed stories:', error)
     return seedSorted().slice(0, limit)
   }
+}
+
+// Search the original-content archive independently of the rolling news feed.
+// Otherwise older originals disappear from the sitemap as imported headlines arrive.
+export async function getIndexableSitemapStories(): Promise<Story[]> {
+  const recent = await getPublishedStories(1000)
+  let archive: Story[] = []
+  if (isDatabaseConfigured()) {
+    try {
+      const rows = await dbRequest<StoryRow[]>('stories', {
+        query: '?select=*' + '&status=eq.published' +
+          '&or=(category.eq.editorial-view,import_method.eq.automated-editorial,author.not.is.null,source_name.ilike.*downunder%20voices*,source_url.ilike.*downundervoices.com*,source_url.is.null)' +
+          '&order=published_at.desc.nullslast,created_at.desc&limit=1000',
+      })
+      archive = rows.map(rowToStory).filter(isRealStory)
+    } catch (error) {
+      console.error('Sitemap archive lookup failed:', error)
+    }
+  }
+  const bySlug = new Map<string, Story>()
+  for (const story of [...archive, ...recent].filter(isIndexableStory)) {
+    bySlug.set(story.slug ?? story.id, story)
+  }
+  return Array.from(bySlug.values())
 }
 
 export async function getStoriesByCategory(category: CategorySlug, limit = 30): Promise<Story[]> {

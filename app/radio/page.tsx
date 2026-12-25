@@ -4,6 +4,7 @@ import { Clock3, Headphones, Mic2, Radio, ShieldCheck } from 'lucide-react'
 import LiveRadioPlayer from '@/components/live-radio-player'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/radio' },
   title: 'Downunder Voices Radio — Live Australia & New Zealand News',
   description: 'Listen to Downunder Voices Radio for rolling Australia, New Zealand and world news, sport, mysteries, technology, entertainment and original talk programmes.',
 }

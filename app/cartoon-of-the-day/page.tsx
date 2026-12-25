@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { currentCartoon, archivedCartoons, cartoonShareImage } from '@/lib/editorial-cartoons'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/cartoon-of-the-day' },
   title: 'Cartoon of the Day',
   description: 'Original daily Australian and New Zealand news satire from Downunder Voices.',
   openGraph: {

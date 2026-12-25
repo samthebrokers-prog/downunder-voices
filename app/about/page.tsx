@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata = {
+  alternates: { canonical: '/about' },
   title: 'About Downunder Voices',
   description: 'About Downunder Voices, an independent news and community platform covering Australia, New Zealand and the world.',
 }

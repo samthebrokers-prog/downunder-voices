@@ -15,6 +15,13 @@ import { categories, normaliseCategorySlug, type CategorySlug } from '@/lib/news
 import { sortStoriesByScore } from '@/lib/story-score'
 import { getPublishedStories } from '@/lib/story-service'
 
+export const metadata = {
+  alternates: {
+    canonical: '/',
+    types: { 'application/rss+xml': 'https://www.downundervoices.com/rss.xml' },
+  },
+}
+
 export const revalidate = 300
 type HomeStory = Awaited<ReturnType<typeof getPublishedStories>>[number]
 

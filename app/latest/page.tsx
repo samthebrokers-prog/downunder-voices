@@ -9,6 +9,7 @@ import { getPublishedStories } from '@/lib/story-service'
 export const revalidate = 300
 
 export const metadata = {
+  alternates: { canonical: '/latest' },
   title: 'Latest News',
   description:
     'The latest news and community stories from New Zealand, Australia and the Pacific.',

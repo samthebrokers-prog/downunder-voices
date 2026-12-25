@@ -6,6 +6,7 @@ import { getStoriesByCategory } from '@/lib/story-service'
 export const revalidate = 600
 
 export const metadata = {
+  alternates: { canonical: '/downunder-original' },
   title: 'Downunder Original | Downunder Voices',
   description: 'Original stories, analysis and everyday issues from Australia and New Zealand.',
 }

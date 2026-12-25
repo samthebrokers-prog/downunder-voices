@@ -1,6 +1,11 @@
 import Link from 'next/link'
 import { LegalPage } from '@/components/legal-page'
 
+export const metadata = {
+  title: 'Corrections Policy',
+  alternates: { canonical: '/corrections' },
+}
+
 export default function Page() {
   return (
     <LegalPage eyebrow="Standards" title="Corrections Policy">

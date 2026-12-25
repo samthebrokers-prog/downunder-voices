@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { LegalPage } from '@/components/legal-page'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/advertising-policy' },
   title: 'Advertising Policy | Downunder Voices',
   description: 'How Downunder Voices accepts, labels and separates advertising and sponsorship from its journalism.',
 }
