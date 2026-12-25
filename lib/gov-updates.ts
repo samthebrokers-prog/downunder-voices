@@ -7,7 +7,7 @@
 
 import { resolveGoogleNewsLink } from './google-news-link'
 
-export type GovHeadline = { title: string; link: string; source: string; publishedAt: string }
+export type GovHeadline = { title: string; link: string; source: string; publishedAt: string; sourceUrl?: string }
 
 export type GovAgency = {
   name: string
@@ -77,6 +77,7 @@ async function readFeed(url: string, defaultSource: string): Promise<GovHeadline
       let link = tag(block, 'link')
       if (!link || link.includes('<')) link = block.match(/<link\b[^>]*href=["']([^"']+)["']/i)?.[1] ?? ''
       let source = tag(block, 'source') || defaultSource
+      const sourceUrl = block.match(/<source\b[^>]*url=["']([^"']+)["']/i)?.[1]
       // Google News titles end with " - Publisher"; keep the headline clean.
       if (source && title.endsWith(` - ${source}`)) title = title.slice(0, -(source.length + 3)).trim()
       const rawDate = tag(block, 'pubDate') || tag(block, 'published') || tag(block, 'updated') || tag(block, 'dc:date')
@@ -85,6 +86,7 @@ async function readFeed(url: string, defaultSource: string): Promise<GovHeadline
         title,
         link: decode(link).trim(),
         source,
+        sourceUrl,
         publishedAt: date && !Number.isNaN(date.valueOf()) ? date.toISOString() : '',
       }
     })
@@ -96,18 +98,17 @@ function isRecent(item: GovHeadline) {
   return Date.now() - new Date(item.publishedAt).valueOf() < MAX_AGE_DAYS * 24 * 60 * 60 * 1000
 }
 
-// Well-known AU/NZ outlets and official sites are listed first when available.
-const TRUSTED = /^(RNZ|NZ Herald|The New Zealand Herald|Stuff|1News|1 News|Newsroom|The Spinoff|Otago Daily Times|ODT|interest\.co\.nz|BusinessDesk|The Post|ABC|ABC News|SBS|SBS News|The Guardian|Guardian Australia|AAP|The Sydney Morning Herald|The Age|news\.com\.au|9News|7NEWS|The Conversation|Australian Financial Review|SmartCompany|The Mandarin|Canberra Times|Inland Revenue|Australian Taxation Office|ATO|Services Australia|Fair Work Ombudsman|Immigration New Zealand|New Zealand Customs Service|Beehive\.govt\.nz)$/i
+// Only well-known AU/NZ outlets and official government sites may appear in the boxes.
+const TRUSTED = /^(RNZ|NZ Herald|The New Zealand Herald|Stuff|1News|1 News|Newsroom|The Spinoff|Otago Daily Times|ODT|interest\.co\.nz|BusinessDesk|The Post|ABC|ABC News|SBS|SBS News|The Guardian|Guardian Australia|AAP|The Sydney Morning Herald|The Age|news\.com\.au|9News|7NEWS|The Conversation|Australian Financial Review|SmartCompany|The Mandarin|Canberra Times|Inland Revenue|Australian Taxation Office|ATO|Services Australia|Fair Work Ombudsman|Immigration New Zealand|New Zealand Customs Service|Beehive\.govt\.nz|Australian Broadcasting Corporation|The Guardian Australia|Brisbane Times|WAtoday|The West Australian|PerthNow|The Australian|The Daily Telegraph|Herald Sun|The Courier[- ]Mail|The Advertiser|Sky News Australia|The Nightly|Crikey|Newshub|Waikato Times|The Press|Te Ao Māori News|Scoop)$/i
+
+function isTrusted(item: GovHeadline) {
+  if (TRUSTED.test(item.source)) return true
+  return /(^|\.)(govt\.nz|gov\.au)$/i.test(hostLabel(item.sourceUrl || item.link))
+}
 
 function looksEnglish(item: GovHeadline) {
   // Skip headlines or sources written in non-Latin scripts (foreign agencies).
   return !/[^\u0000-\u024F\u2010-\u206F\u20A0-\u20CF]/.test(`${item.title}${item.source}`)
-}
-
-function trustedFirst(a: GovHeadline, b: GovHeadline) {
-  const ta = TRUSTED.test(a.source) ? 0 : 1
-  const tb = TRUSTED.test(b.source) ? 0 : 1
-  return ta - tb || newestFirst(a, b)
 }
 
 function newestFirst(a: GovHeadline, b: GovHeadline) {
@@ -136,6 +137,7 @@ export async function latestForAgency(agency: GovAgency, limit = 2): Promise<Gov
     const items = (await readFeed(googleNewsUrl(agency), ''))
       .filter(item => agency.keywords.test(item.title))
       .filter(item => !agency.exclude || !agency.exclude.test(item.title))
+      .filter(isTrusted)
       .filter(looksEnglish)
       .filter(isRecent)
       .filter(item => {
@@ -145,7 +147,7 @@ export async function latestForAgency(agency: GovAgency, limit = 2): Promise<Gov
         return true
       })
       .map(item => ({ ...item, source: item.source || hostLabel(item.link) }))
-      .sort(trustedFirst)
+      .sort(newestFirst)
     // Link straight to the publisher's article, not a Google News redirect.
     return Promise.all(items.slice(0, limit).map(async item => ({ ...item, link: await resolveGoogleNewsLink(item.link) })))
   } catch {
@@ -156,7 +158,7 @@ export async function latestForAgency(agency: GovAgency, limit = 2): Promise<Gov
 export const AU_AGENCIES: GovAgency[] = [
   {
     name: 'Services Australia (Centrelink)', tip: 'Payments, Medicare & Centrelink updates', url: 'https://www.servicesaustralia.gov.au/', country: 'AU',
-    query: '"Services Australia" OR Centrelink', keywords: /services australia|centrelink/i,
+    query: '"Services Australia" OR Centrelink', keywords: /(?<!air ?)services australia|centrelink/i,
   },
   {
     name: 'Australian Taxation Office', tip: 'Tax time, deadlines & news', url: 'https://www.ato.gov.au/', country: 'AU',
