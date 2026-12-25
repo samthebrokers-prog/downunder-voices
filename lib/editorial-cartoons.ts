@@ -11,6 +11,17 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    date: '26 December 2026',
+    image: '/editorial-cartoons/2026-12-26-hobart-ham.svg',
+    alt: 'Black-and-white pen-and-ink newspaper cartoon of a fictional family picnicking on a grassy harbour foreshore on Boxing Day, watching the Sydney to Hobart yachts set off. A boy in a cap points at the yachts and asks: How long till the yachts get to Hobart? Dad, in a bucket hat and floral shirt in a camp chair with binoculars, says: About two days, if the wind’s right. Mum, in a wide sun hat, holds a huge leftover Christmas ham and says: Lucky them. This ham’s with us till New Year. An esky labelled Leftovers is stacked with containers of ham, turkey, trifle and pav, a seagull eyes the ham, and a TV helicopter flies over the harbour. The caption says the yachts will reach Hobart before we finish the ham.',
+    headline: 'The yachts will reach Hobart before we finish the ham',
+    summary:
+      'The NSW Government’s events guide says the Sydney to Hobart yacht race leaves Sydney Harbour on Boxing Day and sails 628 nautical miles, with the fleet finishing in Hobart by 2 January. The cartoon imagines one foreshore family whose Christmas leftovers look set to take even longer.',
+    sourceUrl: 'https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/rolex-sydney-hobart-yacht-race-2026',
+    sourceLabel: 'NSW Government — Sydney to Hobart yacht race starts on Boxing Day, finishing by 2 January',
+    question: 'Are you watching the yachts today, and how long will your Christmas leftovers last? Tell us below.',
+  },
+  {
     "date": "25 December 2026",
     "image": "/editorial-cartoons/2026-12-25-prawn-marathon.jpg",
     "alt": "Black-and-white satire: a shopper crosses a finish line at Sydney Fish Market and a fishmonger offers a prawn-shaped medal.",
