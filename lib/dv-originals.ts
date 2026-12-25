@@ -31,6 +31,472 @@ export type DvOriginal = {
 
 export const DV_ORIGINALS: DvOriginal[] = [
   {
+    slug: 'opportunity-coalition-talks-resume-hold-out-for-real-change-2026',
+    publishedAt: '2026-12-25T21:30:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Coalition talks resume tomorrow. Opportunity holds the key, and it should hold out for real change, not a rubber stamp`,
+    summary: `National cannot govern without the Opportunity Party's seven MPs, and talks restart on 27 December after missing a Christmas deadline. Opportunity should use that leverage to win serious reform on tax, housing and fairness, and remember that Labour was ready to accept every one of its bottom lines.`,
+    body: `Tomorrow the people trying to form New Zealand's next government go back to work. After four weeks, almost 600 policy commitments and a missed Christmas deadline, there is still no deal. The caretaker government carries on in the meantime.
+
+The arithmetic explains why. According to The Spinoff's analysis of the final results, National won 40 seats, ACT 13 and New Zealand First 12. That is 65 seats in a Parliament of 130, one short of the 66 needed to govern. Labour won 36, the Greens 17 and Te Pāti Māori 5. Sitting between the blocs is the Opportunity Party with seven MPs, and without them the right cannot command a majority.
+
+That gives Opportunity more leverage than any small party has had in years. The question for the new year is whether it uses it.
+
+Where the talks stand
+
+On 24 December, 1News reported that caretaker Prime Minister Christopher Luxon said almost 600 policy commitments had been worked through. National was reported to be close to agreements with ACT and Opportunity, but further behind with New Zealand First, and formal talks about ministerial jobs had not even started. ACT leader David Seymour admitted it had "taken longer than any of us would have liked."
+
+Luxon's line was that "getting it right matters more than getting it done quickly." On that, at least, he is right. But "getting it right" should not mean Opportunity signing up to three more years of the same policies that its voters rejected.
+
+Opportunity's leader Qiulae Wong told 1News her party was "still working through the areas of common ground with National". That is a reasonable place to start. The danger is that common ground becomes the only ground, and that a party which campaigned on changing the system ends up propping it up.
+
+What Opportunity voters asked for
+
+People did not vote for Opportunity because they wanted a slightly different version of the last government. They voted for a party that promised to rethink how New Zealand taxes, saves and shares.
+
+Its central policy, as 1News explained in August, is a land value tax of 1.75 per cent a year on urban land and 0.5 per cent on rural land, with exemptions and deferrals for land-rich, cash-poor owners such as farmers and retirees. Alongside it sits a citizen's income of $19,400 a year for adults, pegged to the Jobseeker rate and replacing several benefits, funded largely by raising income tax to 28 per cent on earnings up to $50,000. The party also wants compulsory KiwiSaver contributions to rise to 6 per cent over time to build capital for infrastructure.
+
+You do not have to agree with every detail to see the point. New Zealand taxes work and lets land and housing wealth grow largely untouched. That is a big reason young people cannot buy homes and why so many families on wages fall further behind. Shifting some of the tax burden from work to land is an idea many economists take seriously, and it is very different from what National has offered.
+
+So the test for any deal is simple. Does it move New Zealand towards fairer tax and more affordable housing, or does it merely give National a majority in exchange for a few policy pilots and some committee chairs?
+
+Labour showed what a serious offer looks like
+
+It is worth remembering what happened earlier this month. On 10 December, 1News reported that Labour leader Chris Hipkins had prepared a signed letter to Wong conceding all of Opportunity's bottom lines and core campaign commitments, as the basis to start negotiations. He described it as "an offer, the basis to start negotiations". The letter was never sent, because the numbers did not add up: as The Spinoff noted, even Labour, the Greens and Te Pāti Māori together with Opportunity would hold 65 seats, one short of a majority.
+
+But the gesture matters. It shows the centre-left was prepared to treat Opportunity as a genuine partner rather than a convenient extra seven votes. National should be held to at least that standard. If Labour could accept Opportunity's bottom lines in full, National can hardly claim that they are unreasonable.
+
+One of those bottom lines has been public for weeks. According to The Spinoff, Wong has said Winston Peters would not be foreign minister in a government she supported, and a party spokesperson confirmed it remained a bottom line. Whatever one thinks of that particular demand, Opportunity has already shown it will set conditions. It should set them on the things that matter most to its voters too.
+
+The leverage is real
+
+There is a temptation for a new party to take what is offered and avoid the risk of being blamed for a stalemate. Opportunity should resist it.
+
+Polling suggests voters are not punishing anyone for taking time. A Taxpayers' Union-Curia poll reported by The Spinoff on 11 December had Labour on 32 per cent, up from election night, National on 28.1 per cent and Opportunity on 5.3 per cent, still above the threshold. Wong herself said she would consider all options, including a second election, if no deal could be reached. Nobody wants a second election, but a party that is willing to walk away is a party that gets listened to.
+
+National needs Opportunity far more than Opportunity needs National. ODT reported on 10 December that Wong described the two parties as building a good relationship and that Opportunity had complained its team was ready to meet every day while National was not always available. A good relationship is welcome. It should be built on a real agreement, not goodwill alone.
+
+What a good deal would include
+
+If Opportunity is going to make the numbers work for a National-led government, it should leave the table with commitments that will still matter in three years:
+
+A real start on shifting tax from work to land, with protections for farmers and retirees, and a timeline written into the agreement rather than a vague promise to "investigate".
+
+Protection for people on the lowest incomes. Any welfare reform has to leave the poorest households better off, not use simplification as cover for cuts.
+
+Housing supply measured in homes, not press releases, including public and affordable housing.
+
+Honest, evidence-based climate and ocean policy.
+
+A clear say for Opportunity on Budget priorities while the country faces a tight fiscal outlook.
+
+And if National will not agree to a package that looks something like that, Opportunity should be prepared to sit on the cross benches and vote issue by issue. That would give it influence over every major bill without owning every decision.
+
+The government's case
+
+National would argue it won the most seats, that New Zealanders want stable government quickly, and that its coalition partners also have mandates that must be respected. It would say almost 600 commitments have been worked through in good faith and that a responsible government cannot sign up to radical tax changes without careful costings. Luxon would also point out that a second election would cost money and delay decisions on the economy. Those are fair points. But stability bought by abandoning everything Opportunity stood for would not be stability for its voters; it would be a betrayal.
+
+The bottom line
+
+Opportunity campaigned as the party that would break the left-right stalemate with evidence and fresh ideas. It now has the chance to prove that small parties can change a government's direction rather than simply keep it in office.
+
+Labour and the Greens will hold the government to account whatever is agreed, and they remain the clearest alternative in 2029. But for now, the most important decisions in New Zealand politics will be made in the room Opportunity walks back into tomorrow. It should walk in remembering who sent it there.
+
+This is an opinion column.
+
+Sources: The Spinoff (Joel MacManus), "The final 2026 election results are in, but who actually won?", 27 November 2026; 1News, "No govt by Xmas: Luxon, Seymour say 'important', 'difficult' issues remain", 24 December 2026; 1News, "Coalition talks on Xmas break as Seymour says 'difficult issues' remain", 24 December 2026; 1News, "Hipkins had letter ready – conceding all of Opportunity's bottom lines", 10 December 2026; The Spinoff (The Bulletin), "There's something about Opportunity: a new poll, the foreign minister rule-out and a negotiation update", 11 December 2026; 1News, "What are the Opportunity party's land tax and 'citizen's income'?", 15 August 2026; Otago Daily Times (RNZ), "Opportunity and National building good relationship", 10 December 2026; Otago Daily Times, "Luxon stays tight-lipped on state of coalition talks", 8 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/opportunity-coalition-talks-resume-hold-out-for-real-change-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'free-dental-care-should-not-stop-at-18-new-zealand-2026',
+    publishedAt: '2026-12-25T21:25:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: Free dental care should not stop on your 18th birthday. The next government should finish the job`,
+    summary: `New Zealand pays for children's teeth and then abandons adults to the private market, with emergency departments picking up the pieces. Labour's plan for free care for under-30s and the Greens' Dental for All plan show the way forward.`,
+    body: `Every New Zealander gets free dental care until their 18th birthday. The day after, a check-up, a filling or an extraction becomes a private bill. For many young adults, especially students, apprentices and people in their first low-paid jobs, that bill is simply not paid. Teeth are left until the pain becomes unbearable.
+
+Campaigners, health workers and patients have spent the past year calling for that cliff to go, and their case deserves a hearing from whoever forms the next government. The case is strong, the costs of doing nothing are high, and the parties of the centre-left have already done the policy work.
+
+The cost of a toothache
+
+The prices are not small. The Rotorua Daily Post, citing a dental fee survey, reported in January that an average examination cost $89, an extraction $291 and a crown $1,624. For someone earning the minimum wage, a single crown is more than a week's take-home pay.
+
+The consequences of putting off care show up in our hospitals. In September 2025 the Northland Age reported that emergency departments in Northland were seeing patients with abscesses, sepsis and airway blockages caused by untreated dental problems, many of whom needed surgery or admission. Northland emergency doctor Gary Payinda put it plainly: "We think we are saving money but in reality, it ends up costing society and taxpayers."
+
+That is the heart of it. We are already paying for bad teeth. We just pay later, in emergency departments, in lost work and in poorer health, instead of paying earlier for cheap preventive care.
+
+The Dental for All campaign, led by ActionStation Aotearoa, says universal care would cost between $1 billion and $2 billion a year, and cites research putting the current approach at $2.5 billion in lost productivity and $3.1 billion in reduced quality of life, according to the Rotorua Daily Post. Those are the campaign's estimates and should be tested, but they suggest neglect is not cheap.
+
+The safety net has holes
+
+The caretaker government points to free dentistry up to 18, toothbrushes and toothpaste for preschoolers, and hardship grants of up to $1,000 a year for urgent treatment. Those help. But the grants are designed for emergencies, not prevention, and they are means-tested in ways that leave many people just outside the line. The Rotorua Daily Post reported the case of a Whakatāne resident refused a grant because their partner earned just over the threshold, describing people "suffering in pain" and unable to work.
+
+Labour and the Greens have the answers
+
+This is not a new idea, and it is not an unaffordable one if done in stages.
+
+In 2023 Labour campaigned on free dental care for everyone under 30, starting with 18 to 23-year-olds, covering annual check-ups, cleaning, basic fillings and extractions, at a cost of $390 million over four years, the Otago Daily Times reported. It also promised to lift the cap on dental training places by 50 per cent so the workforce could keep up. Chris Hipkins said at the time that in 2022 alone 1.5 million New Zealanders had not visited a dentist because of cost. National won that election and the policy never happened.
+
+The Greens go further. Their Dental for All policy would bring dental care into the public health system for everyone, with free annual check-ups and cleanings, free basic care, mobile dental vans and support for community and marae clinics, and more training places.
+
+A sensible path combines the two: start with young adults, where the gap after 18 is most obvious and where good habits last a lifetime, then widen eligibility as the workforce grows.
+
+The government's case
+
+The caretaker government would argue that the country faces tight finances, that the health system has more urgent pressures such as hospital waiting lists, and that there are not enough dentists to deliver a big expansion quickly. Health Minister Simeon Brown has pointed to free care for under-18s and the hardship grants as evidence that help exists for those who need it most. Workforce limits are a real constraint. But that is an argument for training more dentists now, not for leaving adults without care indefinitely.
+
+A test for 2027
+
+Whoever governs next year will talk about productivity and health system pressures. Fixing the cliff at 18 would help both. It would keep young workers out of emergency departments and in jobs, and it would treat teeth as what they are: part of the body.
+
+The Opportunity Party, which will help decide the next government, prides itself on evidence-based policy. The evidence here points one way. Free dental care for young adults should be on the table in the coalition talks, and Labour and the Greens should keep campaigning until it happens.
+
+This is an opinion column.
+
+Sources: Rotorua Daily Post (Megan Wilson), "Dentist costs: Whakatāne resident joins advocacy calls for free universal care", 4 January 2026; Northland Age (Yolisa Tswanya), "Calls grow for free dental care as Northland patients flood emergency departments", 15 September 2025; Otago Daily Times, "Labour announces free dental care for under-30s", 2 September 2023; Green Party of Aotearoa New Zealand, "Dental for All" policy page; Scoop (Dental for All coalition), "Community groups, oral health professionals welcome the Green Party's re-commitment to free dental care", May 2025.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/free-dental-care-should-not-stop-at-18-new-zealand-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'nsw-social-housing-waitlist-73000-labor-must-build-faster-2026',
+    publishedAt: '2026-12-25T21:20:00.000Z',
+    category: 'editorial-view',
+    title: `Opinion: 73,000 households waiting for a home in NSW alone. Labor must build social housing faster`,
+    summary: `A new seniors' housing block in Western Sydney is a welcome Christmas story, but it houses 20 people while the NSW waiting list tops 73,000 households. Federal and state Labor governments need to move from pilot projects to building at scale.`,
+    body: `Just before Christmas, 20 older people in Western Sydney got the keys to new homes. The ABC reported that the $8.5 million complex, managed by Homes NSW, offers one and two-bedroom units for people over 55 who cannot find an affordable private rental. One new tenant, 66-year-old Sashi, summed it up simply: "It's a nice, good house. Just beautiful."
+
+It is a good story, and the people who built it deserve credit. But it also shows how far there is to go. The same ABC report noted that the NSW social housing waiting list reached 73,121 households in October. Twenty homes is a start. It is not a response to a crisis of that size.
+
+The scale of the problem
+
+The numbers keep getting worse. The Australian Homelessness Monitor 2026, released this month by UNSW's City Futures Research Centre and Homelessness Australia, found that national median advertised rents rose 69 per cent between 2020 and 2026, and now take 33.4 per cent of median incomes, the highest ratio on record. The number of people seeking homelessness help because of rental stress rose 33 per cent in six years, and older Australians using homelessness services rose 50 per cent.
+
+The ABC reported that median Sydney rents would take 84 per cent of a single pensioner's income. Wayside Chapel told the ABC it had seen a rise of about 51 per cent over 12 months in people saying they were homeless, and planned to feed almost 1,000 people at Christmas.
+
+And the safety net has shrunk. According to the Homelessness Monitor, social housing now makes up about 4 per cent of Australian households, down from about 6 per cent in the 1990s. It will not reverse by accident.
+
+The report's lead author, UNSW's Dr Andrew Clarke, made the point that matters most: "Homelessness is not inevitable. We know what works." What works is building homes that people on low incomes can afford, and keeping them that way.
+
+Credit where it is due, and a push for more
+
+The Albanese government has done more on social housing than its predecessors. The Housing Australia Future Fund is now producing homes. According to a media release from Housing Minister Clare O'Neil in October, more than 2,000 homes had been completed under the fund, more than 8,000 completed across its programs, and a further 22,000 were in planning or construction, towards a target of 55,000 social and affordable homes. Round three approved more than 5,600 new homes across 16 projects.
+
+That is real progress. But it is progress measured against a waiting list of 73,000 households in one state. The target of 55,000 social and affordable homes is for the whole country, and only a fraction are built.
+
+So the centre-left case is not that Labor has failed. It is that Labor has proved public investment in housing works, and now needs the courage to do much more of it, faster. The Greens and housing advocates are right to keep up the pressure.
+
+What should happen next
+
+First, scale. The federal government should set a long-term target to lift social housing back towards 6 per cent of all homes, with funding that does not depend on the ups and downs of an investment fund.
+
+Second, speed. State governments, including the Minns government in NSW, should fast-track public land and planning approvals for social housing so that projects like the Western Sydney complex become routine rather than newsworthy.
+
+Third, focus on older Australians. People over 55, especially women who rent alone, are the fastest-growing group at risk. Purpose-built seniors' housing near transport and services is a sound investment.
+
+Fourth, protect renters while supply catches up, including limits on how often rents can rise and stronger protections against no-grounds evictions.
+
+The other side
+
+The Coalition and many economists argue that the deeper problem is overall housing supply, and that planning reform, faster approvals and more private construction will do more than government building programs. They also warn that big public spending can push up construction costs and compete with private builders for scarce tradespeople. Those concerns have some merit; more private supply matters too. But the private market has never housed people on the lowest incomes without public help, and the waiting list proves it.
+
+The best Christmas present
+
+For Sashi and her new neighbours, this Christmas will be the first in a secure, affordable home. Nobody should begrudge them that joy. The task for 2027 is to make sure the next 73,000 households do not have to wait years for the same chance.
+
+This is an opinion column.
+
+Sources: ABC News, "Seniors social housing opens to tenants in Western Sydney in time for Christmas", 24 December 2026; UNSW Newsroom (City Futures Research Centre and Homelessness Australia), "Housing crisis driving homelessness across Australia, new report finds", 17 December 2026; Treasury ministers (Clare O'Neil), "Housing Australia Future Fund building momentum", media release, 28 October 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/nsw-social-housing-waitlist-73000-labor-must-build-faster-2026',
+    author: 'Downunder Voices Opinion',
+  },
+  {
+    slug: 'sport-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:07:00.000Z',
+    category: 'sports',
+    title: `Sport today, 26 December: Cummins and Hazlewood back as Boxing Day Test begins, Sydney to Hobart braces for a tactical race`,
+    summary: `Australia have made four changes for the third Test against New Zealand at the MCG, with the Black Caps one win from a series victory. The Sydney to Hobart fleet faces light winds at the start and a strong northerly later.`,
+    body: `Boxing Day brings two of the biggest events on the Australasian sporting calendar: the third Test between Australia and New Zealand at the MCG and the start of the Sydney to Hobart yacht race. Here are the stories that matter today.
+
+Australia make four changes for the MCG Test
+
+Australia have named their team for the Boxing Day Test with four changes, according to Yahoo Sports, citing The Cricket News. Captain Pat Cummins returns from a shoulder problem and fast bowler Josh Hazlewood comes back from a back injury. Off-spinner Todd Murphy replaces Mitchell Swepson and is set to play his first Test on home soil, while Jake Weatherald comes in at the top of the order for the injured Matt Renshaw. Mitchell Starc misses out with a hamstring injury and Michael Neser has been left out. Wicketkeeper Alex Carey plays despite a fractured right ring finger.
+
+The stakes are high. New Zealand lead the four-match series 1-0 after a draw in Perth and a 77-run win in Adelaide, Yahoo Sports reported. A win in Melbourne would clinch the series for the Black Caps with a Test to spare. The match runs from 26 to 30 December.
+
+Latham to lead New Zealand in his 100th Test
+
+New Zealand captain Tom Latham will play his 100th Test at the MCG, News24 reported on Christmas Day. Kyle Jamieson is expected to return to the attack, while Matt Henry's fitness was still in question before the toss. Latham had not named his side by Christmas, so the final New Zealand XI was due to be confirmed on the morning of the match. For the Black Caps, simply avoiding defeat in Melbourne would keep their hopes of a historic series win alive heading into the final Test.
+
+Sydney to Hobart: a "chess match" on the water
+
+The 142-boat Sydney to Hobart fleet sets off from Sydney Harbour this afternoon, and the forecast has changed from earlier in the week. AAP reported that the Bureau of Meteorology expects east to south-easterly winds of 10 to 20 km/h at the start, strengthening to 40 to 50 km/h from the north as the fleet moves down the New South Wales coast, before light and variable conditions in Bass Strait. That mix is likely to reward careful navigation over raw speed.
+
+Alice Tarnawski, navigator on the nine-time line honours winner now sailing as Palm Beach XI, told AAP it was "really looking like a chess match, which is my favourite kind of sailing." Six supermaxis are competing for line honours, while 2024 overall winner Sam Haynes returns with Celestial V70.
+
+Big Bash: Renegades on a roll, two games today
+
+The Melbourne Renegades won their second match in three days on Christmas Eve, beating the Hobart Hurricanes by six wickets under the rain rules in Melbourne, ESPN's scoreboard shows. Two days earlier they had posted 228 for 9 to beat the Sydney Sixers by 25 runs. Tonight the Sixers host the Brisbane Heat in Sydney before the Perth Scorchers take on the Melbourne Stars in Perth.
+
+A year to remember for New Zealand sport
+
+1News marked Boxing Day by asking its sports team for the best moment of 2026. Their picks included Carlos Ulberg winning a UFC title despite tearing his knee early in the fight, Ryan Fox's winning putt on the 18th green at The Open, Elijah Just's goal that put the All Whites ahead against Iran at the World Cup, and the Black Caps' tense Test win over Australia in Adelaide. The next few days at the MCG could add another.
+
+Sources: Yahoo Sports (Soham Mukherjee, The Cricket News), "AUS vs NZ Boxing Day Test lineups: Pat Cummins returns as captain amid four Australia changes", 25 December 2026; News24, "Boxing Day Test: New Zealand chase historic series victory as Australia fight to stay alive", 25 December 2026; AAP, "Sailors eye SydHob chess match after weather forecast", December 2026; ESPN, Big Bash League fixtures and results, accessed 26 December 2026; 1News, "Roundtable: Best sporting moment of 2026", 26 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/sport-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'community-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:06:00.000Z',
+    category: 'community',
+    title: `Community today, 26 December: Wild Christmas Day storms leave thousands without power in NSW, water safety warnings after holiday deaths`,
+    summary: `Sydney had its coldest Christmas Day in decades as storms brought flood rescues and outages, while outback WA sweltered. Lifeguards on both sides of the Tasman are urging caution after several water-related deaths on Christmas Day.`,
+    body: `Christmas Day brought very different weather to communities across Australia and New Zealand, and a sad reminder of the dangers of the water over the holidays. Here are the community stories that matter today.
+
+Storms, rescues and outages in NSW
+
+More than 20,000 homes and businesses lost power as a deep low battered the New South Wales coast on Christmas Day, the ABC reported. Data from Ausgrid, Endeavour Energy and Essential Energy showed about 22,000 customers without power by mid-afternoon. SES volunteers responded to hundreds of calls, mostly for fallen trees and powerlines, and nine people were rescued from floodwaters across the state, most of them from cars caught in water.
+
+Some areas recorded more than 100 millimetres of rain, and the Bureau of Meteorology warned of southerly winds above 90 km/h. Bureau meteorologist Jonathan How said that if Sydney stayed below 20C it would be the city's coldest Christmas Day since 1994. Flood advice covered the Woronora and Cooks rivers, the latter because of an unusually high tide. For anyone travelling on Boxing Day, it is worth checking for fallen trees and road closures before setting out.
+
+Outback WA swelters, fire risk high
+
+At the other end of the country, Gascoyne Junction in northern Western Australia was forecast to be Australia's hottest town on Christmas Day, with a top of 44C, the ABC reported. Fewer than 10 of its residents stayed home; others headed to neighbouring towns. Much of WA was under fire weather warnings and a total fire ban, according to the ABC's national weather wrap, which also noted a 46C to 47C forecast inland from Onslow. On Boxing Day morning the ABC reported that the WA town of Ongerup had been evacuated as a bushfire burned through farmland. Residents should follow Emergency WA for the latest alerts.
+
+Water safety warnings after Christmas Day deaths
+
+Lifeguards had warned before Christmas that hot, fine days with small waves are when serious incidents happen. Surf Life Saving told 1News that beaches from Raglan through Piha and Muriwai to Baylys Beach near Dargaville faced high-risk conditions over Christmas and the weekend. "People shouldn't be fooled by smaller waves," the organisation said. Lifeguards made nine rescues the previous weekend.
+
+Sadly, the holiday has already brought losses. 1News reported that a person died in a water incident at Maraetai in Auckland on Christmas Day, and that police are investigating the death of a young child after a water-related incident at a home in Mamaku, near Rotorua, on Christmas evening. In Victoria, the ABC reported a man drowned at Phillip Island on Christmas Day. Our thoughts are with the families. Swim between the flags, keep young children within arm's reach around any water, including at home, and check Safeswim or local beach conditions before heading out.
+
+A cooler, showery Boxing Day in New Zealand
+
+MetService's Boxing Day forecast, reported by 1News, points to a more settled day for most of New Zealand, with a few afternoon showers in the north, a cloudy start with showers clearing in the lower North Island, and light rain or drizzle in Canterbury clearing in the afternoon. Any damp weather will be welcome for crews still working on the West Melton fire near Christchurch, where hundreds of residents remain displaced.
+
+Sources: ABC News, "Power outages, fallen trees and flood rescues as wild Christmas Day weather batters NSW", 25 December 2026; ABC News, "Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town", 25 December 2026; ABC News, "Christmas Day brings mixed bag of weather across Australia", 25 December 2026; ABC News, "Outback WA town evacuated as bushfire rips through farmland" and "Man drowns at Phillip Island in Christmas Day tragedy", 25–26 December 2026; 1News, "Lifeguards warn of high-risk conditions on Christmas Day and weekend", 25 December 2026; 1News, "Person dies in water incident at Auckland's Maraetai", 25 December 2026; 1News, "Young child dies in Christmas Day water incident near Rotorua", 26 December 2026; 1News, "How Boxing Day weather is looking across New Zealand", 26 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/community-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'social-issues-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:05:00.000Z',
+    category: 'social-issues',
+    title: `Social issues today, 26 December: Hundreds of children held on remand over Christmas, seniors' social housing opens as NSW waitlist tops 73,000`,
+    summary: `Most young people in Australian detention have not been sentenced, and many are spending Christmas behind bars. A new Western Sydney housing block offers homes to 20 older people as homelessness services report soaring demand.`,
+    body: `Children on remand at Christmas, a small win in the fight against homelessness among older Australians, and a camp that gave families of children with high needs a break lead today's social issues news.
+
+Most children in detention have not been sentenced
+
+Hundreds of young people are spending Christmas in youth detention, and most of them have not been found guilty of anything, the ABC reported. Nationally, nearly three-quarters of young people in detention on an average day are unsentenced, according to the Australian Institute of Health and Welfare. The average daily number of young people in detention reached 1,037 in the June quarter, up 17 per cent on a year earlier.
+
+In Western Australia, 45 of 75 young people at Banksia Hill were unsentenced as of mid-December, while in the Northern Territory 44 of 68 children were on remand, and nearly two-thirds of detained children were Aboriginal or Torres Strait Islander, the ABC reported. Nick Espie, executive director of the National Aboriginal and Torres Strait Islander Legal Services, said detaining children before they are found guilty should be an "exceptional, not routine, response." NT Chief Minister Lia Finocchiaro has said her government will do "whatever it takes" to restore community safety. The figures matter because time on remand can disrupt schooling, family ties and jobs, even for children who are later found not guilty.
+
+New homes for older renters, but a long queue
+
+Twenty people aged over 55 moved into a new $8.5 million social housing complex in Western Sydney just before Christmas, the ABC reported. The one and two-bedroom units, managed by Homes NSW, are for people who cannot find an affordable private rental. The ABC noted that the NSW social housing waiting list reached 73,121 households in October, and that median Sydney rents would take 84 per cent of a single pensioner's income.
+
+Homelessness services say demand keeps rising. Wayside Chapel told the ABC it had seen about a 51 per cent increase over the past year in people saying they were homeless, and planned to feed almost 1,000 people over Christmas. UNSW researcher Dr Andrew Clarke said that for a growing number of Australians "there are too few homes they can afford."
+
+Camp gives families of high-needs children a break
+
+Two Christchurch secondary schools, Christ's College and St Margaret's College, hosted a two-night camp for 16 families of children with high needs just before Christmas, 1News reported. Each child was looked after by three student volunteers during the day, with swimming, gingerbread house decorating and a disco. The camp was funded by the Australia-based Sony Foundation, whose chief executive Sophie Ryan said it was the foundation's first and only camp in New Zealand; it runs similar camps at more than 50 Australian schools.
+
+One parent told 1News: "we never thought he'd get to go on camp so it's meant the world to us." For many families of disabled children, respite of any kind is hard to find, which is why programmes like this matter well beyond a single weekend.
+
+Sources: ABC News (Dana Morse and Kirstie Wellauer), "As youth detainee numbers surge, hundreds will spend this Christmas behind bars", 24 December 2026; ABC News, "Seniors social housing opens to tenants in Western Sydney in time for Christmas", 24 December 2026; 1News, "Christchurch secondary schools pitch in for high needs children", 25 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/social-issues-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'trade-logistics-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:04:00.000Z',
+    category: 'trade-logistics',
+    title: `Trade and logistics today, 26 December: China warns of countermeasures over US AI chip curbs, iron ore earnings forecast to fall by a quarter`,
+    summary: `Beijing has threatened retaliation after the US Congress passed tough new controls on AI chip exports, a risk for the fragile trade truce. Australia's iron ore export earnings are forecast to drop sharply over five years.`,
+    body: `A new flashpoint in US-China trade, a sobering forecast for Australia's biggest export, shrinking fire insurance for New Zealand's forests and holiday disruption to shipping schedules lead today's trade and logistics news.
+
+China threatens retaliation over US chip controls
+
+China has warned it will take countermeasures if the United States enacts new controls on exports of advanced AI chips passed by Congress, the Associated Press reported. The package would allow exported US chips to be required to carry location-verification features, raise penalties for breaking export controls and further limit China's access to chipmaking equipment from Dutch company ASML. China's Commerce Ministry accused Washington of "imposing frantic restrictions and barriers" on technology cooperation. The ABC reported the bill is one President Donald Trump is expected to sign.
+
+The dispute matters for Australia and New Zealand because both depend heavily on stable trade with China and the United States. Any new round of tit-for-tat measures could unsettle the trade truce the two powers recently extended, with knock-on effects for commodity prices and shipping demand.
+
+Iron ore earnings forecast to fall by a quarter
+
+Australia's iron ore export earnings are forecast to fall by about a quarter over the next five years, to $77 billion, according to the Office of the Chief Economist's latest outlook, as reported by Reuters and summarised by GMK Center. Iron ore is expected to earn $103 billion this financial year, about a quarter of total resource exports, which are forecast at $430 billion, up 7 per cent. The forecast cites growing global supply, weaker Chinese steel demand and greater bargaining power for China's state-owned buyer.
+
+For ordinary Australians, a fall in iron ore income means less company tax and royalty revenue for Canberra and Western Australia, which helps pay for services. It also strengthens the case for diversifying exports.
+
+Forest fire insurance cover shrinks by 41 per cent
+
+As crews fight the West Melton fire near Christchurch, B2B News reported that the area of insured plantation forest in New Zealand has fallen by about 41 per cent in three years, from 518,400 hectares to 304,200 hectares. The figures come from research by the Forest Owners Association and the NZ Farm Forestry Association, which pointed to higher premiums, tighter policy terms and less available cover. The research also found trained incident management staff were down 21 per cent and firefighters and crew leaders down 11 per cent since 2022. Forestry is one of New Zealand's largest export earners, so uninsured losses could hit growers and the wider supply chain.
+
+Holiday shutdowns hit shipping schedules
+
+Importers waiting on goods should expect delays over the next week. Freight platform iContainers reported that the holiday window runs from 24 December to 4 January, with terminal closures at major European, British and North American ports over Christmas and New Year, and blank sailings on some Asia–Europe services, including a cancelled Shanghai departure. Businesses in Australia and New Zealand importing from Europe or North America should allow extra time when restocking after Christmas.
+
+Lamb decision moves into the new year
+
+US President Donald Trump is expected to decide on possible new tariffs or quotas on imported lamb some time after 11 January, and must decide before 12 March, Beef Central reported. US producers want tariffs of at least 20 per cent within a quota and 40 per cent above it, on top of the existing duty. The United States took about a quarter of Australia's lamb exports in the year to November, making the decision a major risk for farmers on both sides of the Tasman.
+
+Sources: Associated Press via OPB, "China warns of countermeasures if U.S. enacts Congress' AI export controls", 22 December 2026; ABC News, "The US is tightening its grip on AI chips. Here's what it means", 25 December 2026; GMK Center (citing Reuters and the Office of the Chief Economist), "Australia forecasts 25% drop in iron ore exports by 2031", 21 December 2026; B2B News, "Canterbury wildfires expose 41% drop in forestry fire cover", 25 December 2026; iContainers, "Christmas and New Year shipping delays 2026–27", updated 14 December 2026; Beef Central (Jon Condon), "US tariff decision next week could have profound impact on Aussie lamb's fortunes in 2027", 18 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/trade-logistics-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'business-cost-of-living-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:03:00.000Z',
+    category: 'small-business',
+    title: `Business and cost of living today, 26 December: Boxing Day sales begin, Christmas cyber attacks shut Pak'nSave and New World online shopping`,
+    summary: `Australians are expected to spend billions in today's Boxing Day sales. In New Zealand, Foodstuffs has shut its supermarket websites after an attempted cyber attack, and Electrolux has disabled payments on five Australian websites after card-skimming code was found.`,
+    body: `Boxing Day sales, a wave of Christmas cyber attacks on retailers and charities, and fresh warnings for online shoppers lead today's business and cost of living news.
+
+Boxing Day sales: bigger budgets, careful shoppers
+
+About a third of Australians, or more than 7.6 million people, plan to hit the Boxing Day sales, according to a Finder survey of 1,009 people. Those planning to shop expect to spend an average of $486, up from $440 last year, which Finder estimates adds up to $3.7 billion nationally. Gen Y shoppers expect to spend the most, at $583 on average.
+
+Other forecasts are more modest: industry figures reported earlier this week put the in-store and online total at a record $1.64 billion. Whatever the final number, retailers are hoping for a strong finish after a tough year. Shoppers should compare prices before buying, since not every "sale" price is a real discount.
+
+Christmas cyber attacks hit supermarkets and Coastguard
+
+Foodstuffs, which owns Pak'nSave, New World and Four Square, has shut its customer websites after detecting an attempted cyber attack on Christmas Eve, 1News reported. The company said "no breach or loss of customer data has occurred" and stores and in-store checkouts were operating normally, but it could not say when online shopping would return. New online orders cannot be placed, and some orders placed before 4pm on Christmas Eve cannot be delivered, though customers can arrange collection from their store.
+
+That leaves both big supermarket groups without online shopping. 1News reported that Woolworths has been offline since a major breach earlier in December and expects its services back in the new year; in the meantime it has added more than 150 stores to the DoorDash app.
+
+The maritime rescue charity Coastguard was also hit on Christmas Day, 1News reported, when an intruder reached its database through a third-party email platform. Coastguard said "no full credit card numbers were taken", notified the Privacy Commissioner and took its websites offline, meaning people cannot currently join, renew, donate or book courses online. Its on-water rescue services, app and VHF radio were not affected.
+
+Card-skimming code found on Electrolux websites
+
+In Australia, card-skimming code was found on Electrolux's online store and four sister-brand sites sharing the same platform, Westinghouse, AEG Australia, Beefeater BBQ and Unilux, the ABC reported. Cybersecurity firm Dvuln said the code showed a fake payment window to some shoppers on the genuine sites and had been present on the Westinghouse site since at least 30 November. Electrolux has disabled payments on the affected sites and said it was investigating "the extent of any activity". It follows a similar attack on fashion retailer Supré.
+
+Anyone who bought from these sites recently should check their bank statements and contact their bank about any unfamiliar transactions. With many shoppers heading online for Boxing Day deals, it is a good time to use payment methods that offer extra protection, such as virtual card numbers or digital wallets.
+
+Sources: Finder, "Boxing Day bounce back: Aussies set to spend $3.7 billion on sales", 21 December 2026; 1News, "No return time yet for New World, Pak'nSave sites after cyber-attack", 26 December 2026; 1News, "New World, Pak'nSave websites down over attempted cyber-breach", 25 December 2026; 1News, "Coastguard hit by Christmas Day cyber-attack", 25 December 2026; ABC News, "Electrolux customers exposed in latest credit card skimming attack", 25 December 2026; ABC News, "Boxing Day sales to drive record numbers but growth points to changing landscape", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/business-cost-of-living-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'world-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:02:00.000Z',
+    category: 'world',
+    title: `World today, 26 December: Ukraine's Christmas truce ends with no extension, Pope Leo urges the world to "wake up"`,
+    summary: `The first of three short US-brokered ceasefires between Russia and Ukraine expired without agreement to extend it. Pope Leo XIV used his Christmas message to pray for victims in Ukraine, Gaza and Sudan and to warn about artificial intelligence.`,
+    body: `The end of a short Christmas truce in Ukraine, the Pope's Christmas message, a subdued celebration for Gaza's Christians and storms disrupting holiday travel in the United States lead today's world news.
+
+Ukraine's Christmas truce expires without extension
+
+A US-brokered 48-hour Christmas truce between Russia and Ukraine expired late on Christmas Day without any agreement to extend it, NBC News reported. The pause largely held, with no reports of major assaults, but both sides accused each other of violations. The Kremlin said it had not discussed extending the ceasefire, even though Ukraine, backed by Britain, France, Germany and other European governments, had asked for a pause running into January.
+
+Euronews, drawing on Associated Press reporting, said Ukrainian police reported two people killed by Russian attacks in Donetsk, while officials in Kramatorsk said Russian strikes left the city without power. Russia's Defence Ministry claimed thousands of Ukrainian violations, which could not be verified. President Volodymyr Zelenskyy said: "It would be even better not to return to war after these ceasefires." Further 48-hour pauses are planned for New Year and Orthodox Christmas on 7 January.
+
+Pope Leo calls for an awakening of conscience
+
+In his Christmas Day Urbi et Orbi blessing, Pope Leo XIV prayed for civilian victims in Gaza, Sudan and Ukraine, Euronews reported, describing "insufficient humanitarian aid" in Gaza and a "seemingly endless war" in Sudan. CBS News, citing the Associated Press, reported that he urged people to wake up from "the slumber of reason and responsibility". In his Christmas homily the Pope named artificial intelligence and a culture that "exalts efficiency and individual success" among the urgent challenges facing humanity.
+
+A quiet Christmas for Gaza's Christians
+
+Families displaced by the war in Gaza marked Christmas in the overcrowded Holy Family Church in Gaza City, Al Jazeera reported. The parish cancelled outdoor celebrations but kept Mass, children's activities and gifts, with families making decorations from cardboard and scraps of fabric. Al Jazeera said Israeli strikes have continued nearby despite a ceasefire agreed more than a year ago, and that Palestinian Christians in Gaza can no longer obtain permits to travel to Bethlehem for Christmas.
+
+Storms snarl US holiday travel
+
+Severe weather complicated travel for more than 121 million Americans expected to travel over the holiday period, the Associated Press reported via 1News. More than 10,000 US flights were delayed and 400 cancelled on the busiest travel day, high winds grounded planes at New York airports, and blizzard-like conditions caused hundreds of crashes in Iowa and Minnesota. A plane carrying 196 people left the runway surface at Minneapolis-St Paul airport, with no injuries reported. About 250,000 customers were without power. Australians and New Zealanders travelling in the US should check with their airlines before heading to the airport.
+
+Sources: NBC News via Yahoo News, "Russia-Ukraine Christmas truce holds, but an extension is elusive", 25 December 2026; Euronews (with AP), "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations", 25 December 2026; Euronews, "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing", 25 December 2026; CBS News (AP), "Pope Leo, in Christmas Day message, urges world to 'wake up' for human dignity amid wars, rise in AI", 25 December 2026; Al Jazeera (Enas Abu Ghayad), "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza", 23 December 2026; 1News (AP), "US Christmas travellers face delayed flights and flooded roads", 25 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/world-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'new-zealand-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:01:00.000Z',
+    category: 'new-zealand',
+    title: `New Zealand today, 26 December: West Melton fire grows to 2900ha with homes lost, Auckland's Eastern Busway eyes April opening`,
+    summary: `Firefighters face another full day at the Canterbury blaze that has burned about 2900 hectares and displaced hundreds of people. Auckland Transport is working towards an April opening for the $1.2 billion Eastern Busway extension.`,
+    body: `A Canterbury wildfire that has destroyed homes, a big public transport milestone for east Auckland, a collision on the tarmac for an Air New Zealand jet and a fatal house fire in Rotorua lead today's New Zealand news.
+
+West Melton fire: homes lost, hundreds displaced
+
+Firefighters face another full day battling the fire near West Melton, west of Christchurch, which has burned about 2900 hectares inside a perimeter of roughly 30 kilometres since Christmas Eve, 1News and RNZ reported. Some houses have been lost, though authorities had not confirmed how many, and around 600 people were evacuated from an area bounded by Old West Coast Road, West Coast Road and Weedons Ross Road. Christchurch and Selwyn remain under a local state of emergency.
+
+More than 100 personnel worked through the night, with fresh crews taking over at daybreak. Fires in Eyrewell Forest and the Waimakariri riverbed have been contained, and State Highway 73 reopened early on Boxing Day morning, according to RNZ via the Otago Daily Times. The cause is not yet known; caretaker Emergency Management Minister Mark Mitchell said the fire began on the riverbank before winds pushed it towards town. "The reason why these evacuations happen is to keep them safe, so we don't lose any lives," he said.
+
+Eastern Busway aims for April opening
+
+Auckland Transport is working towards an April opening for the 5-kilometre Pakūranga–Botany section of the Eastern Busway, 1News reported, and is investigating opening some parts earlier. Auckland Council's Andy Huang put the cost of the extension at about $1.166 billion, including $913 million for the busway, $152 million for the Rā Hihi flyover and $101 million for the Guys Reserve link to Botany Town Centre. Buses will run without passengers for four weeks from late January, and the opening date is due to be announced in January.
+
+The first section, from Panmure to Pakūranga, opened in December 2021. For east Auckland commuters, the full busway promises faster and more reliable bus trips.
+
+Air New Zealand jet struck at Vancouver
+
+An Air New Zealand plane due to fly from Vancouver to Auckland was struck by an Air Canada jet being pushed back from a nearby gate, 1News reported. The Air New Zealand flight, NZ23, was cancelled and passengers were taken off the plane, with no injuries reported. Air New Zealand chief operations officer Kate Boyer said engineers were assessing the damage, and affected customers had been rebooked on other flights.
+
+One dead after Rotorua house fire
+
+One person has died and another is in a critical condition after a house fire in Ōwhata, Rotorua, late on Christmas night, 1News reported. Police were called shortly before 11.30pm and found two unconscious people, who were taken from the house. A fire investigator was due to examine the scene. It is a good reminder to check that smoke alarms are working over the holiday period.
+
+Coalition talks resume tomorrow
+
+Negotiations to form the next government are due to restart around 27 December after a Christmas break, 1News reported, with caretaker Prime Minister Christopher Luxon saying almost 600 policy commitments have been worked through but formal talks about ministerial portfolios not yet started.
+
+Sources: 1News, "Firefighters face another full day of battling West Melton blaze", 26 December 2026; Otago Daily Times (RNZ), "Canterbury crews continue to battle West Melton fire", 25 December 2026; 1News (Justin Hu), "April opening eyed for Auckland busway with $1.2b price tag", 25 December 2026; 1News, "Air NZ plane struck by aircraft at Vancouver airport", 25 December 2026; 1News, "One dead, another critical after Christmas Day house fire in Rotorua", 26 December 2026; 1News, "Coalition talks on Xmas break as Seymour says 'difficult issues' remain", 24 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/new-zealand-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
+    slug: 'australia-today-news-roundup-26-december-2026',
+    publishedAt: '2026-12-25T21:00:00.000Z',
+    category: 'australia',
+    title: `Australia today, 26 December: Five dead in Bicheno boating tragedy, Flinders Island fire burns through Christmas`,
+    summary: `The bodies of the two missing men have been found after a boat capsized off Tasmania's east coast, bringing the toll to five. A lightning-sparked fire on Flinders Island has burned more than 20,000 hectares.`,
+    body: `A boating tragedy in Tasmania, a large bushfire on Flinders Island, how Australians marked Christmas and a turning point for South Australia's government lead today's Australian news.
+
+Five dead after boat capsizes off Bicheno
+
+Two more bodies have been found after a boating accident off Bicheno on Tasmania's east coast, bringing the death toll to five, the ABC reported on Christmas Day. The 5.1-metre boat left Bicheno early on Wednesday with five people aboard, two men aged 62 and 57 and three children, to check craypots, and failed to return, The Nightly reported. The bodies of the three children were recovered on Christmas Eve near the upturned boat close to Ironhouse Point; the two men had been missing until the latest discovery.
+
+Police vessels, two helicopters and an Australian Maritime Safety Authority rescue jet took part in the search. The tragedy is a reminder to wear lifejackets and check the forecast before heading out over the holidays.
+
+Flinders Island fire burns through Christmas
+
+A fire on Flinders Island, in Bass Strait, sparked by dry lightning, has burned more than 20,000 hectares, the ABC reported in its Christmas Day round-up. Flinders Council mayor Rachel Summers said emergency workers remained on duty on Christmas Day. Residents and visitors should follow TasALERT for the latest warnings.
+
+How Australians marked Christmas
+
+Christmas Day was one of contrasts, the ABC reported. Prime Minister Anthony Albanese served lunch at the Reverend Bill Crews's Exodus Foundation in Sydney's inner west, a tradition he has kept for more than 30 years, calling it an "institution of kindness". In Hobart, CatholicCare Tasmania's lunch drew nearly 600 people and about 80 volunteers, while Melbourne's Royal Children's Hospital welcomed Santa's fire truck for the 98th year. At the same time, storms in New South Wales brought flood rescues and power cuts, and firefighters, lifesavers and emergency workers spent the day on duty across the country.
+
+Has South Australia's premier passed his peak?
+
+Premier Peter Malinauskas led Labor to a record election win in March, but 2026 may prove a turning point, an ABC analysis argued on Boxing Day. A DemosAU poll in November had Labor's primary vote at 33 per cent, down 4.5 points since the election, with One Nation on 25 per cent and the Liberals on 20 per cent, from a sample of 975 voters with a 4 per cent margin of error. The ABC pointed to controversies including the collapse of Adelaide Writers' Week, protests over trees lost in the parklands, continued ambulance ramping and job losses at the Whyalla steelworks. Its author concluded that Malinauskas "may have passed his peak, but you'd still be incredibly brave to bet against him in 2030."
+
+The ABC noted the Liberals under Ashton Hurn hold five seats and remain the official opposition, while One Nation has overtaken Labor in two seats.
+
+Sources: ABC News, "Five dead in Tasmanian boat accident as two more bodies found", 25 December 2026; The Nightly, "Bicheno, Tasmania: Search for five people, including three children, underway after boat failed to return", 24 December 2026; ABC News, "How Australians are spending Christmas Day", 25 December 2026; ABC News (Thomas Kelsall), "Why 2026 may have been a turning point in the Peter Malinauskas era", 26 December 2026.
+
+Photo: public-domain photograph via Wikimedia Commons (public domain / CC0), chosen automatically to match the topic.`,
+    imageUrl: 'https://www.downundervoices.com/api/editorial-image/australia-today-news-roundup-26-december-2026',
+    author: 'Downunder Voices Desk',
+  },
+  {
     slug: 'child-hardship-169000-children-christmas-new-zealand-can-end-this-2026',
     publishedAt: '2026-12-24T21:30:00.000Z',
     category: 'editorial-view',
