@@ -45,7 +45,7 @@ export function MainHeader() {
   const [today, setToday] = useState('')
 
   useEffect(() => {
-    setToday(new Date().toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))
+    setToday(new Date().toLocaleDateString('en-NZ', { timeZone: 'Pacific/Auckland', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))
   }, [])
 
   function closeMenus() { setOpen(false); setMoreOpen(false); setSearchOpen(false) }

@@ -86,6 +86,7 @@ export function SiteHeader() {
       new Date().toLocaleDateString(
         'en-NZ',
         {
+          timeZone: 'Pacific/Auckland',
           weekday: 'long',
           day: 'numeric',
           month: 'long',

@@ -107,11 +107,11 @@ function createFallbackImage(category: CategorySlug, title: string): string {
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`
 }
 
-// Show the Australian/NZ calendar day, not the UTC day (a 5am Perth article is still "yesterday" in UTC).
+// The site runs on New Zealand time (owner's choice, Dec 2026).
 function localDay(iso: string): string {
   const time = new Date(iso)
   if (Number.isNaN(time.getTime())) return iso.slice(0, 10)
-  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit' }).format(time)
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Pacific/Auckland', year: 'numeric', month: '2-digit', day: '2-digit' }).format(time)
 }
 
 function rowToStory(row: StoryRow): Story {

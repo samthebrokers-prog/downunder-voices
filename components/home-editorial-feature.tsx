@@ -65,7 +65,7 @@ export function HomeEditorialFeature() {
       <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-slate-950 shadow-sm">
         <div className="flex transition-transform duration-700 ease-in-out" style={{ transform: `translateX(-${index * 100}%)` }}>
           {eds.map((ed, i) => {
-            const date = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(ed.published_at))
+            const date = new Intl.DateTimeFormat('en-AU', { timeZone: 'Pacific/Auckland', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(ed.published_at))
             const summary = (ed.summary || '').replace(/\s+/g, ' ').slice(0, 170)
             return (
               <Link
