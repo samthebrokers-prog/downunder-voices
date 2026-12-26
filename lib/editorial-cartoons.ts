@@ -11,6 +11,15 @@ export type EditorialCartoon = {
 
 export const editorialCartoons: EditorialCartoon[] = [
   {
+    "date": "26 December 2026",
+    "image": "/editorial-cartoons/2026-12-26-top-table.jpg",
+    "alt": "Black-and-white satire: a child at Christmas lunch sees a giraffe reaching for leaves over its enclosure and declares that it booked the top table.",
+    "headline": "The giraffe booked the top table",
+    "summary": "Perth Zoo advertised a festive lunch and opened its gates for Christmas Day on 25 December. The cartoon imagines a giraffe with its own idea of the best seat in the house.",
+    "sourceUrl": "https://perthzoo.wa.gov.au/whats-on/event/christmas-at-perth-zoo",
+    "sourceLabel": "Perth Zoo — Christmas Day at Perth Zoo"
+  },
+  {
     date: '26 December 2026',
     image: '/editorial-cartoons/2026-12-26-hobart-ham.svg',
     alt: 'Black-and-white pen-and-ink newspaper cartoon of a fictional family picnicking on a grassy harbour foreshore on Boxing Day, watching the Sydney to Hobart yachts set off. A boy in a cap points at the yachts and asks: How long till the yachts get to Hobart? Dad, in a bucket hat and floral shirt in a camp chair with binoculars, says: About two days, if the wind’s right. Mum, in a wide sun hat, holds a huge leftover Christmas ham and says: Lucky them. This ham’s with us till New Year. An esky labelled Leftovers is stacked with containers of ham, turkey, trifle and pav, a seagull eyes the ham, and a TV helicopter flies over the harbour. The caption says the yachts will reach Hobart before we finish the ham.',
